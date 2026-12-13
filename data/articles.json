@@ -1,5 +1,2517 @@
 [
  {
+  "id": "fcc885aa49bbe807",
+  "city": "germany",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-aktsii-kontserna-allianz-poteryali-bolee-chetyreh-protsentov-za-dva-dn-fcc8",
+  "source": "AktienCheck.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzB5QXFEalI4ajRZZTBDRmpibERZdHhsMVh4N1RzcmZOQVhGUmtvaVYycEZQNTdHelI1b3ZtbDdhcjZic2d4SDJYN1VlYkJMb2FUSG1EQTJCZ3A3Y2tlNkZ4dWhmQ2UtMm95TmxrSFZkSTdCN21VUkV5bnNHQTJqX3dNWTRidkdjLV9iU3BsMzNhVks0MW5lN0Y3QzdzM29DQUR5Y3N2MFVXdw?oc=5",
+  "tags": [
+   "деньги"
+  ],
+  "cat": "finansy",
+  "rank": 2,
+  "district": "",
+  "src_title": "Allianz Aktie: Die ruhigste Aktie im DAX verliert in zwei Tagen 4,3 Prozent – am Donnerstag kündigte der Konzern einen neuen Finanzchef an - AktienCheck.de",
+  "tr": {
+   "ru": {
+    "title": "Акции концерна Allianz потеряли более четырех процентов за два дня",
+    "text": "Ценные бумаги немецкой страховой группы Allianz подешевели на 4,3% в течение двух торговых сессий. Падение стоимости произошло на фоне объявления о предстоящей смене финансового директора компании в минувший четверг. Акции страховщика традиционно считаются одной из самых устойчивых позиций в немецком биржевом индексе DAX. Инвесторы анализируют возможные последствия перестановок в высшем руководстве для дивидендной политики.",
+    "why": "Колебания курса бумаг Allianz сказываются на доходности немецких индексных фондов и пенсионных накоплений.",
+    "bullets": [
+     "Акции Allianz упали на 4,3% после новости о смене руководства",
+     "Касается держателей акций и вкладчиков инвестиционных фондов DAX",
+     "Оцените риски и сохраняйте плановый горизонт инвестиций"
+    ]
+   },
+   "uk": {
+    "title": "Акції Allianz втратили понад 4% за два дні",
+    "text": "Цінні папери німецької страхової групи Allianz здешевшали на 4,3% за дві торговельні сесії. Падіння котирувань сталося на тлі оголошення минулого четверга про майбутню зміну фінансового директора. Акції страховика традиційно вважаються однією з найстабільніших позицій у німецькому індексі DAX. Інвестори наразі оцінюють, як кадрові перестановки у вищому керівництві вплинуть на дивідендну політику.",
+    "why": "Коливання курсу акцій Allianz впливають на дохідність німецьких індексних фондів та пенсійних заощаджень.",
+    "bullets": [
+     "Акції Allianz упали на 4,3% після новин про зміну керівництва",
+     "Стосується акціонерів і вкладників інвестиційних фондів DAX",
+     "Оцінюйте ризики та дотримуйтеся планового інвестиційного горизонту"
+    ]
+   },
+   "de": {
+    "title": "Allianz-Aktie verliert mehr als vier Prozent an zwei Tagen",
+    "text": "Die Papiere des Münchener Versicherungskonzerns Allianz haben binnen zwei Handelstagen um 4,3 Prozent nachgegeben. Auslöser war die Ankündigung eines Wechsels auf dem Finanzchefposten am vergangenen Donnerstag. Die Aktie gilt traditionsgemäß als einer der defensivsten und stabilsten Werte im DAX. Anleger wägen nun ab, welche Folgen das Stühlerücken im Vorstand für die künftige Dividendenpolitik haben könnte.",
+    "why": "Schwankungen der Allianz-Aktie wirken sich direkt auf DAX-ETFs und fondsgebundene Altersvorsorgepläne aus.",
+    "bullets": [
+     "Allianz-Aktie verliert nach angekündigtem Führungswechsel 4,3 Prozent",
+     "Wichtig für Aktionäre und Anleger in DAX-Fonds",
+     "Risiken nüchtern prüfen und am langfristigen Anlagehorizont festhalten"
+    ]
+   },
+   "en": {
+    "title": "Allianz shares shed over 4% in two days",
+    "text": "Shares in German insurer Allianz dropped 4.3% across two trading sessions following Thursday's announcement of an upcoming CFO transition. Traditionally seen as one of the most defensive, stable anchors in Germany's blue-chip DAX index, the stock fell as investors weighed what the executive shake-up might mean for the company's dividend policy.",
+    "why": "Movements in Allianz stock directly affect returns for German index funds and pension savings.",
+    "bullets": [
+     "Allianz shares down 4.3% following CFO succession news",
+     "Relevant for equity investors and DAX index fund holders",
+     "Assess risks objectively and stick to your investment horizon"
+    ]
+   },
+   "tr": {
+    "title": "Allianz hisseleri iki günde yüzde dörtten fazla değer kaybetti",
+    "text": "Alman sigorta devi Allianz'ın hisseleri iki işlem gününde %4,3 geriledi. Bu düşüş, şirketin perşembe günü yeni bir mali işler müdürü (CFO) atayacağını duyurmasının ardından geldi. Sigorta şirketinin hisseleri, Almanya borsa endeksi DAX'ın geleneksel olarak en istikrarlı kâğıtları arasında gösteriliyor. Yatırımcılar, üst yönetimdeki bu değişimin temettü politikasına olası etkilerini değerlendiriyor.",
+    "why": "Allianz hisselerindeki dalgalanmalar, Alman endeks fonlarının ve emeklilik birikimlerinin getirisini doğrudan etkiliyor.",
+    "bullets": [
+     "Yönetim değişikliği haberinin ardından Allianz hisseleri %4,3 düştü",
+     "Hissedarları ve DAX yatırım fonu katılımcılarını ilgilendiriyor",
+     "Risklerinizi tartın ve planladığınız yatırım vadesine sadık kalın"
+    ]
+   },
+   "ar": {
+    "title": "أسهم مجموعة Allianz تفقد أكثر من أربعة بالمئة في يومين",
+    "text": "تراجعت أسهم مجموعة التأمين الألمانية Allianz بنسبة 4.3% خلال جلستي تداول، وجاء هذا الهبوط عقب إعلان الشركة يوم الخميس الماضي عن تغيير وشيك لمديرها المالي. وتُعد أسهم شركة التأمين تقليدياً من أكثر الأصول استقراراً في مؤشر البورصة الألماني DAX. ويعكف المستثمرون حالياً على تقييم التداعيات المحتملة لهذا التغيير في الإدارة العليا على سياسة توزيع الأرباح.",
+    "why": "تؤثر تقلبات أسهم Allianz على عوائد صناديق المؤشرات الألمانية والمدخرات التقاعدية.",
+    "bullets": [
+     "هبوط أسهم Allianz بنسبة 4.3% عقب الإعلان عن تغيير في الإدارة",
+     "الأمر يهم حملة الأسهم ومستثمري صناديق مؤشر DAX",
+     "يُنصح بتقييم المخاطر والحفاظ على الأفق الاستثماري المخطط له"
+    ]
+   },
+   "pl": {
+    "title": "Akcje koncernu Allianz straciły ponad cztery procent w dwa dni",
+    "text": "Papiery wartościowe niemieckiej grupy ubezpieczeniowej Allianz potaniały o 4,3% w ciągu dwóch sesji giełdowych. Spadek notowań nastąpił po czwartkowym komunikacie o planowanej zmianie na stanowisku dyrektora finansowego spółki. Akcje tego ubezpieczyciela uchodzą tradycyjnie za jedną z najbardziej stabilnych pozycji w niemieckim indeksie giełdowym DAX. Inwestorzy analizują obecnie potencjalny wpływ roszad w zarządzie na przyszłą politykę dywidendową.",
+    "why": "Wahania kursu akcji Allianz wpływają na rentowność niemieckich funduszy indeksowych i oszczędności emerytalnych.",
+    "bullets": [
+     "Akcje Allianz spadły o 4,3% po informacji o zmianach w kierownictwie",
+     "Sprawa dotyczy akcjonariuszy oraz inwestorów funduszy opartych na indeksie DAX",
+     "Warto ocenić ryzyko i zachować przyjęty horyzont inwestycyjny"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "finansy"
+ },
+ {
+  "id": "027e82dba3461dd3",
+  "city": "germany",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-kompaniya-openai-mozhet-vyyti-na-birzhu-v-nachale-2027-goda-027e",
+  "source": "Golem.de",
+  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVRJVjJzQ0lmS180ZkhDYjJaMEtBUjVMalRPWUx5UUgzdHNJOFk4STBlS2pNWFdjbllOa1dpTVJRbWZETTVLNE04VDZmcE9aTkV1Z3RIT0JBMEFnQTJuTDB0Y2I2bnc2blF2UUNQNEV2N0ZXR0ZCRkZvRUM0UEJnLVVtUTB0UTJ3UWd4akNpUFduY2s2TnFMVw?oc=5",
+  "tags": [
+   "деньги",
+   "события"
+  ],
+  "cat": "finansy",
+  "rank": 2,
+  "district": "",
+  "src_title": "IPO: OpenAI könnte Anfang 2027 an die Börse gehen - Golem.de",
+  "tr": {
+   "ru": {
+    "title": "Компания OpenAI может выйти на биржу в начале 2027 года",
+    "text": "Разработчик технологий искусственного интеллекта OpenAI рассматривает возможность первичного размещения акций на бирже в начале 2027 года. Компания ведет внутреннюю подготовку к переходу к полноценной коммерческой корпоративной структуре. Публичный статус позволит привлечь десятки миллиардов долларов для покрытия растущих расходов на серверные мощности. Эксперты рынка называют возможное IPO одним из крупнейших в технологическом секторе за последние годы.",
+    "why": "Биржевой дебют разработчика ChatGPT может изменить расстановку сил в глобальных инвестиционных фондах и индексах.",
+    "bullets": [
+     "OpenAI планирует первичное биржевое размещение к началу 2027 года",
+     "Касается частных инвесторов и технологического сектора",
+     "Учитывайте перспективы сектора искусственного интеллекта в портфеле"
+    ]
+   },
+   "uk": {
+    "title": "OpenAI може вийти на біржу на початку 2027 року",
+    "text": "Розробник технологій штучного інтелекту OpenAI розглядає можливість проведення IPO на початку 2027 року. Компанія веде внутрішню підготовку до переходу на повноцінну комерційну корпоративну структуру. Публічний статус дозволить залучити десятки мільярдів доларів на покриття стрімко зростаючих витрат на серверну інфраструктуру. Аналітики називають майбутній лістинг одним із наймасштабніших у технологічному секторі за останні роки.",
+    "why": "Вихід творця ChatGPT на біржу здатен суттєво змінити структуру глобальних інвестиційних фондів та індексів.",
+    "bullets": [
+     "OpenAI планує провести первинне розміщення акцій до початку 2027 року",
+     "Важливо для приватних інвесторів і технологічної галузі",
+     "Враховуйте довгостроковий потенціал ШІ-сектора у своєму портфелі"
+    ]
+   },
+   "de": {
+    "title": "OpenAI peilt Börsengang für Anfang 2027 an",
+    "text": "Der KI-Pionier OpenAI zieht einen Börsengang Anfang 2027 in Betracht. Hinter den Kulissen treibt das Unternehmen den Umbau in eine gewinnorientierte Kapitalgesellschaft voran. Der Schritt aufs Parkett soll zweistellige Milliardenbeträge einbringen, um die explodierenden Rechen- und Infrastrukturkosten zu decken. Marktbeobachter sehen darin einen der potenziell größten Tech-Börsengänge der vergangenen Jahre.",
+    "why": "Das Debüt der ChatGPT-Mutter könnte die Gewichtung globaler Tech-Fonds und Indizes spürbar verändern.",
+    "bullets": [
+     "OpenAI erwägt IPO bis Anfang 2027",
+     "Relevant für Privatanleger und die gesamte Tech-Branche",
+     "Chancen und Risiken des KI-Segments im Depot berücksichtigen"
+    ]
+   },
+   "en": {
+    "title": "OpenAI weighs IPO in early 2027",
+    "text": "Artificial intelligence pioneer OpenAI is exploring an initial public offering in early 2027 as it moves to restructure into a traditional for-profit corporation. A public listing would help the company raise tens of billions of dollars to fund soaring computing and infrastructure expenses. Market analysts view the potential debut as one of the biggest tech IPOs in years.",
+    "why": "A stock market launch by the maker of ChatGPT could shift weightings across major global indices and funds.",
+    "bullets": [
+     "OpenAI targeting initial public offering by early 2027",
+     "Of interest to retail investors and the broader tech sector",
+     "Factor AI sector developments into portfolio planning"
+    ]
+   },
+   "tr": {
+    "title": "OpenAI 2027 başında halka açılabilir",
+    "text": "Yapay zekâ teknolojileri geliştiren OpenAI, 2027 yılının başında ilk halka arzını (IPO) gerçekleştirmeyi planlıyor. Şirket, kâr amaçlı tam teşekküllü bir kurumsal yapıya geçiş için kurum içi hazırlıklarını sürdürüyor. Halka açılma, hızla artan sunucu altyapısı maliyetlerini karşılamak amacıyla on milyarlarca dolarlık kaynak sağlamayı hedefliyor. Piyasa uzmanları, olası bir halka arzı son yıllarda teknoloji sektöründeki en büyük gelişmelerden biri olarak nitelendiriyor.",
+    "why": "ChatGPT geliştiricisinin borsaya adım atması, küresel yatırım fonları ve endekslerdeki dengeleri değiştirebilir.",
+    "bullets": [
+     "OpenAI, 2027 başına kadar halka arz gerçekleştirmeyi hedefliyor",
+     "Bireysel yatırımcıları ve teknoloji sektörünü yakından ilgilendiriyor",
+     "Portföy yönetiminde yapay zekâ sektörünün sunduğu fırsatları dikkate alın"
+    ]
+   },
+   "ar": {
+    "title": "شركة OpenAI قد تطرح أسهمها للاكتتاب العام أوائل عام 2027",
+    "text": "تدرس شركة OpenAI، المطورة لتقنيات الذكاء الاصطناعي، إمكانية إجراء طرح عام أولي لأسهمها في البورصة مع مطلع عام 2027. وتجري الشركة استعدادات داخلية للتحول إلى هيكل مؤسسي تجاري بالكامل. ومن شأن الإدراج العام أن يتيح لها جمع عشرات المليارات من الدولارات لتغطية التكاليف المتزايدة لسعات الخوادم ومراكز البيانات. ويصف خبراء الأسواق هذا الاكتتاب المحتمل بأنه قد يكون من بين الأضخم في قطاع التكنولوجيا خلال السنوات الأخيرة.",
+    "why": "قد يؤدي الظهور الأول لمطوّر ChatGPT في البورصة إلى إعادة ترتيب موازين القوى في صناديق الاستثمار والمؤشرات العالمية.",
+    "bullets": [
+     "تخطط OpenAI لطرح عام أولي بحلول أوائل عام 2027",
+     "الخطوة تهم المستثمرين الأفراد وقطاع التكنولوجيا عموماً",
+     "يُستحسن مراعاة آفاق قطاع الذكاء الاصطناعي عند بناء المحفظة الاستثمارية"
+    ]
+   },
+   "pl": {
+    "title": "OpenAI może wejść na giełdę na początku 2027 roku",
+    "text": "Twórca rozwiązań z zakresu sztucznej inteligencji, firma OpenAI, rozważa przeprowadzenie pierwszej oferty publicznej (IPO) na początku 2027 roku. Spółka prowadzi wewnętrzne przygotowania do przekształcenia się w pełnoprawną strukturę komercyjną. Status spółki publicznej pozwoliłby na pozyskanie dziesiątek miliardów dolarów na pokrycie rosnących kosztów infrastruktury serwerowej. Eksperci rynkowi oceniają potencjalny debiut jako jedno z największych wydarzeń w sektorze technologicznym w ostatnich latach.",
+    "why": "Debiut giełdowy twórcy ChatGPT może zmienić układ sił w globalnych funduszach inwestycyjnych i indeksach.",
+    "bullets": [
+     "OpenAI planuje debiut giełdowy na początku 2027 roku",
+     "Dotyczy inwestorów indywidualnych i branży technologicznej",
+     "Warto uwzględnić perspektywy sektora sztucznej inteligencji w portfelu inwestycyjnym"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "finansy"
+ },
+ {
+  "id": "cb579de8a589c066",
+  "city": "germany",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-kollektivnye-iski-v-germanii-isttsy-godami-zhdut-vyplat-kompensatsiy-cb57",
+  "source": "tagesschau.de",
+  "source_url": "https://www.tagesschau.de/wirtschaft/verbraucher/sammelklagen-100.html",
+  "tags": [
+   "деньги",
+   "документы"
+  ],
+  "cat": "finansy",
+  "rank": 3,
+  "district": "",
+  "src_title": "Sammelklagen als Geschäftsmodell: Wenn Mandate zur Ware werden",
+  "tr": {
+   "ru": {
+    "title": "Коллективные иски в Германии: истцы годами ждут выплат компенсаций",
+    "text": "Участие в коллективных судебных исках через коммерческих финансистов все чаще приводит к задержкам выплат для рядовых потребителей. Многие заявители по делам о дизельном скандале до сих пор не получили причитающиеся средства. Эксперты по защите прав потребителей критикуют модель, при которой судебные претензии граждан становятся предметом коммерческой перепродажи. Подобные схемы гарантируют отсутствие судебных расходов на старте, но не защищают от многолетнего ожидания денег.",
+    "why": "Перед передачей прав на судебный иск посредникам важно внимательно изучать комиссии и сроки выплат.",
+    "bullets": [
+     "Коллективные иски затягивают реальное получение денег истцами",
+     "Касается участников споров с автопроизводителями и потребителей",
+     "Проверяйте условия договоров и комиссии судебных посредников"
+    ]
+   },
+   "uk": {
+    "title": "Колективні позови в Німеччині: позивачі роками чекають на компенсації",
+    "text": "Участь у колективних позовах через комерційних судових фінансистів дедалі частіше обертається тривалим очікуванням грошей для споживачів. Чимало позивачів у справах щодо «дизельгейту» досі не отримали призначених коштів. Захисники прав споживачів критикують схему, де вимоги громадян стають товаром для перепродажу: вона звільняє від судових витрат на старті, але прирікає людей на роки невизначеності.",
+    "why": "Перш ніж поступатися правом на позов комерційним посередникам, варто ретельно вивчати їхні комісії та графік виплат.",
+    "bullets": [
+     "Колективні позови затримують реальне отримання грошей позивачами",
+     "Стосується учасників спорів з автовиробниками та споживачів",
+     "Уважно перевіряйте умови договорів і відсоток посередників"
+    ]
+   },
+   "de": {
+    "title": "Sammelklagen in Deutschland: Kläger warten jahrelang auf Entschädigungen",
+    "text": "Die Beteiligung an Sammelklagen über gewerbliche Prozessfinanzierer führt für Verbraucher immer häufiger zu massiven Verzögerungen bei der Auszahlung. Etliche Kläger aus dem Diesel-Skandal haben bis heute kein Geld gesehen. Verbraucherschützer kritisieren das Geschäftsmodell, bei dem Verbraucheransprüche gebündelt und weiterverkauft werden: Es schützt zwar vor Kostenrisiken zum Auftakt, führt aber oft zu einer jahrelangen Hängepartie.",
+    "why": "Vor der Abtretung von Klageansprüchen sollten Konditionen, Erfolgshonorare und Auszahlungsfristen genau geprüft werden.",
+    "bullets": [
+     "Sammelklagen verzögern oft die tatsächliche Auszahlung an Kläger",
+     "Betrifft Beteiligte an Diesel-Verfahren und Verbraucher allgemein",
+     "Vertragsklauseln und Provisionen von Prozessfinanzierern vorab prüfen"
+    ]
+   },
+   "en": {
+    "title": "Class actions in Germany: Claimants face years-long waits for payouts",
+    "text": "Joining collective lawsuits via commercial litigation funders is increasingly leaving consumers stuck in years-long limbo before seeing any money. Many claimants involved in diesel emissions suits are still waiting for their payouts. Consumer advocates are critical of models that bundle and trade legal claims: while they eliminate upfront legal costs, they offer no protection against protracted settlement delays.",
+    "why": "Before assigning legal claims to commercial intermediaries, carefully check fee structures and payout timelines.",
+    "bullets": [
+     "Commercial class actions often delay actual payouts to consumers",
+     "Affects dieselgate claimants and litigating consumers",
+     "Scrutinize contract terms and intermediary commissions beforehand"
+    ]
+   },
+   "tr": {
+    "title": "Almanya'da toplu davalar: Davacılar tazminat için yıllarca bekliyor",
+    "text": "Toplu davalara ticari dava finansman şirketleri aracılığıyla katılmak, bireysel tüketiciler için ödemelerin giderek daha fazla gecikmesine yol açıyor. Dizel skandalı davasındaki birçok başvurucu, hak ettiği tazminatı hâlâ alabilmiş değil. Tüketici hakları uzmanları, vatandaşların yasal taleplerinin ticari bir alım satım nesnesine dönüştüğü bu modeli eleştiriyor. Bu tür sistemler başlangıçta mahkeme masrafı çıkarmasa da yıllar süren para bekleme sürecinin önüne geçemiyor.",
+    "why": "Dava haklarını aracılara devretmeden önce komisyon oranlarını ve ödeme vadelerini dikkatle incelemek büyük önem taşıyor.",
+    "bullets": [
+     "Toplu davalar, tüketicilerin tazminatlarını fiilen almasını geciktiriyor",
+     "Otomotiv üreticileriyle ihtilaflı olan davacıları ve tüketicileri ilgilendiriyor",
+     "Aracı kurumların sözleşme şartlarını ve komisyon kesintilerini kontrol edin"
+    ]
+   },
+   "ar": {
+    "title": "الدعاوى الجماعية في ألمانيا: المدّعون ينتظرون التعويضات لسنوات",
+    "text": "تتسبب المشاركة في الدعاوى القضائية الجماعية عبر شركات التمويل التجاري في تأخير صرف التعويضات للمستهلكين بشكل متزايد. ولا يزال العديد من المطالبين في قضايا «فضيحة الديزل» بانتظار استلام مستحقاتهم المالية حتى الآن. ويوجه خبراء حماية المستهلك انتقادات واسعة لهذا النموذج الذي تُباع فيه مطالبات المواطنين القانونية وتُشترى تجارياً؛ فرغم أن هذه الآلية تعفي من المصاريف القضائية في البداية، إلا أنها تترك أصحاب الحقوق في انتظار أموالهم لسنوات طويلة.",
+    "why": "من الضروري تدقيق نسب العمولات ومواعيد الصرف قبل التنازل عن حقوق التقاضي للوسطاء.",
+    "bullets": [
+     "الدعاوى الجماعية تؤخر استلام التعويضات النقدية للمدّعين",
+     "المسألة تهم أطراف النزاعات مع شركات السيارات والمستهلكين عامة",
+     "يُنصح بمراجعة شروط العقود وعمولات وسطاء التقاضي بدقة"
+    ]
+   },
+   "pl": {
+    "title": "Pozwy zbiorowe w Niemczech: powodowie latami czekają na wypłatę odszkodowań",
+    "text": "Udział w pozwach zbiorowych za pośrednictwem komercyjnych firm finansujących spory coraz częściej oznacza dla konsumentów wieloletnie opóźnienia w wypłacie środków. Wielu poszkodowanych w tzw. aferze dieslowej do dziś nie otrzymało należnych pieniędzy. Rzecznicy praw konsumentów krytykują model biznesowy, w którym roszczenia prawne obywateli stają się przedmiotem komercyjnego handlu. Choć takie rozwiązania zdejmują ryzyko kosztów sądowych na starcie, nie chronią przed wieloletnim oczekiwaniem na rekompensatę.",
+    "why": "Przed przekazaniem praw do roszczenia pośrednikom należy uważnie sprawdzić prowizje oraz przewidywane terminy wypłat.",
+    "bullets": [
+     "Pozwy zbiorowe opóźniają realną wypłatę odszkodowań poszkodowanym",
+     "Sprawa dotyczy uczestników sporów z koncernami motoryzacyjnymi i konsumentów",
+     "Warto dokładnie weryfikować warunki umów oraz prowizje pobierane przez pośredników"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "finansy"
+ },
+ {
+  "id": "12260d62c3eb9697",
+  "city": "germany",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-neftyanoy-sektor-venesuely-ozhidaet-pritoka-mezhdunarodnyh-investitsiy-1226",
+  "source": "tagesschau.de",
+  "source_url": "https://www.tagesschau.de/ausland/amerika/venezuela-lage-oelindustrie-wiederaufbau-demokratie-100.html",
+  "tags": [
+   "деньги",
+   "общество"
+  ],
+  "cat": "mir",
+  "rank": 2,
+  "district": "",
+  "src_title": "Venezuela: Warten auf die Öl-Dividende",
+  "tr": {
+   "ru": {
+    "title": "Нефтяной сектор Венесуэлы ожидает притока международных инвестиций",
+    "text": "В районах нефтедобычи Венесуэлы местное население рассчитывает на скорое заключение новых международных контрактов. Жители надеются, что приход иностранного капитала создаст рабочие места и оживит местную экономику. При этом эксперты отмечают неопределенность относительно распределения будущих доходов. Политическая нестабильность в стране по-прежнему усложняет прогнозирование результатов отраслевых сделок.",
+    "why": "Развитие событий вокруг южноамериканских месторождений влияет на мировые нефтяные котировки и стоимость топлива в Европе.",
+    "bullets": [
+     "Нефтяная отрасль Венесуэлы ждет зарубежных инвестиций",
+     "Касается мирового рынка энергоносителей и динамики цен на топливо",
+     "Следите за изменениями розничных цен на бензин и дизель"
+    ]
+   },
+   "uk": {
+    "title": "Нафтовий сектор Венесуели розраховує на приплив міжнародних інвестицій",
+    "text": "У нафтовидобувних регіонах Венесуели місцеві громади очікують на швидке підписання нових міжнародних угод. Люди сподіваються, що прихід закордонного капіталу створить робочі місця та дасть поштовх місцевій економіці. Водночас аналітики застерігають щодо непрозорості розподілу майбутніх доходів, а затяжна політична криза в країні ускладнює будь-які галузеві прогнози.",
+    "why": "Ситуація навколо південноамериканських родовищ впливає на світові котирування нафти та ціни на пальне в Європі.",
+    "bullets": [
+     "Нафтовий сектор Венесуели очікує іноземних капіталовкладень",
+     "Стосується світового енергоринку та ціноутворення на пальне",
+     "Слідкуйте за динамікою роздрібних цін на бензин і дизель"
+    ]
+   },
+   "de": {
+    "title": "Venezuelas Ölsektor hofft auf frisches Auslandskapital",
+    "text": "In den Erdölregionen Venezuelas setzen die Menschen auf den baldigen Abschluss neuer internationaler Förderverträge. Die Hoffnung vor Ort ist groß, dass ausländische Investitionen Arbeitsplätze schaffen und der darbenden Wirtschaft neuen Schwung verleihen. Branchenexperten warnen jedoch vor Unklarheiten bei der künftigen Mittelverwendung: Die anhaltende politische Instabilität erschwert belastbare Prognosen für das Geschäft.",
+    "why": "Die Entwicklung der Ölförderung in Südamerika schlägt sich auf die Weltmarktpreise und die Kraftstoffkosten in Europa nieder.",
+    "bullets": [
+     "Venezuelas Ölindustrie hofft auf internationale Investoren",
+     "Relevant für die globalen Energiemärkte und Tankstellenpreise",
+     "Preistrends bei Benzin und Diesel im Blick behalten"
+    ]
+   },
+   "en": {
+    "title": "Venezuela's oil sector anticipates influx of foreign investment",
+    "text": "In Venezuela's oil-producing regions, local communities are pinning hopes on the imminent signing of fresh international joint ventures. Residents expect foreign capital to create jobs and revitalize the regional economy. However, energy experts point out lingering uncertainty over how revenues will be distributed, with political instability continuing to cloud the outlook for major industry deals.",
+    "why": "Developments in South American oil output influence global crude benchmarks and European fuel prices.",
+    "bullets": [
+     "Venezuela's oil industry eyes renewed foreign investment",
+     "Relevant for global energy markets and pump prices",
+     "Monitor retail fuel price trends"
+    ]
+   },
+   "tr": {
+    "title": "Venezuela petrol sektörü uluslararası yatırımların önünü açmaya hazırlanıyor",
+    "text": "Venezuela'nın petrol üretimi yapılan bölgelerinde halk, yeni uluslararası anlaşmaların hızla imzalanmasını bekliyor. Bölge sakinleri, yabancı sermaye girişinin yeni istihdam yaratacağını ve yerel ekonomiyi canlandıracağını umuyor. Ancak uzmanlar, gelecekte elde edilecek gelirlerin nasıl dağıtılacağı konusundaki belirsizliğe dikkat çekiyor. Ülkedeki siyasi istikrarsızlık, sektörel anlaşmaların sonuçlarını öngörmeyi güçleştirmeye devam ediyor.",
+    "why": "Güney Amerika'daki petrol yataklarında yaşanan gelişmeler, küresel petrol fiyatlarını ve Avrupa'daki akaryakıt maliyetlerini etkiliyor.",
+    "bullets": [
+     "Venezuela petrol sektörü yabancı yatırımcıları bekliyor",
+     "Küresel enerji piyasasını ve akaryakıt fiyatlarını doğrudan etkiliyor",
+     "Benzin ve motorin pompa fiyatlarındaki değişimleri takip edin"
+    ]
+   },
+   "ar": {
+    "title": "قطاع النفط في فنزويلا يترقب تدفق الاستثمارات الدولية",
+    "text": "يعقد السكان المحليون في مناطق إنتاج النفط بفنزويلا آمالاً عريضة على إبرام عقود دولية جديدة قريباً. ويأمل الأهالي أن يؤدي تدفق رؤوس الأموال الأجنبية إلى خلق فرص عمل جديدة وإنعاش الاقتصاد المحلي. وفي المقابل، يشير الخبراء إلى حالة من عدم اليقين بشأن آليات توزيع الإيرادات المستقبلية؛ إذ لا يزال عدم الاستقرار السياسي في البلاد يعقّد التنبؤ بنتائج الصفقات في هذا القطاع.",
+    "why": "تؤثر التطورات المحيطة بحقول النفط في أمريكا الجنوبية على أسعار الخام عالمياً وتكلفة الوقود في أوروبا.",
+    "bullets": [
+     "قطاع النفط الفنزويلي يترقب استثمارات أجنبية",
+     "الأمر يؤثر على أسواق الطاقة العالمية وحركة أسعار الوقود",
+     "يُوصى بمتابعة التغيرات في أسعار التجزئة للبنزين والديزل"
+    ]
+   },
+   "pl": {
+    "title": "Sektor naftowy Wenezueli czeka na napływ międzynarodowych inwestycji",
+    "text": "Mieszkańcy wenezuelskich rejonów wydobycia ropy liczą na rychłe podpisanie nowych kontraktów międzynarodowych. Lokalna społeczność ma nadzieję, że napływ zagranicznego kapitału przyniesie miejsca pracy i ożywi gospodarkę. Eksperci zwracają jednak uwagę na brak jasności co do podziału przyszłych zysków. Utrzymująca się niestabilność polityczna w kraju wciąż utrudnia prognozowanie realnych skutków porozumień w tej branży.",
+    "why": "Sytuacja wokół złóż w Ameryce Południowej ma bezpośredni wpływ na globalne notowania ropy i ceny paliw w Europie.",
+    "bullets": [
+     "Wenezuelski sektor naftowy oczekuje na zagraniczne inwestycje",
+     "Wpływ na globalny rynek energii i kształtowanie się cen paliw",
+     "Warto monitorować zmiany cen detalicznych benzyny i oleju napędowego"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "mir"
+ },
+ {
+  "id": "c0eb6dc758f84e03",
+  "city": "germany",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-polshe-prohodit-masshtabnaya-rozhdestvenskaya-aktsiya-blagorodnyy-pa-c0eb",
+  "source": "tagesschau.de",
+  "source_url": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html",
+  "tags": [
+   "общество",
+   "события"
+  ],
+  "cat": "mir",
+  "rank": 2,
+  "district": "",
+  "src_title": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\"",
+  "tr": {
+   "ru": {
+    "title": "В Польше проходит масштабная рождественская акция «Благородный пакет»",
+    "text": "В Польше в эти выходные волонтеры вручают праздничные посылки малоимущим гражданам в рамках кампании Szlachetna Paczka. Это одна из крупнейших благотворительных инициатив страны перед Рождеством. Тысячи жителей собрали индивидуальные подарки с вещами первой необходимости для нуждающихся семей. Передача собранной помощи традиционно проходит во второй половине декабря.",
+    "why": "Жители приграничных регионов Германии могут следить за ходом соседских социальных программ или поддержать похожие местные инициативы.",
+    "bullets": [
+     "В Польше стартовала доставка рождественской помощи малоимущим",
+     "Касается волонтеров, жертвователей и нуждающихся граждан",
+     "При желании участвуйте в местных рождественских благотворительных сборах"
+    ]
+   },
+   "uk": {
+    "title": "У Польщі проходить масштабна різдвяна акція Szlachetna Paczka",
+    "text": "У Польщі цими вихідними волонтери доправляють святкові посилки малозабезпеченим родинам у межах кампанії Szlachetna Paczka. Це одна з наймасштабніших благодійних ініціатив країни напередодні Різдва. Тисячі громадян зібрали пакунки з речами першої потреби для тих, хто опинився у скруті. Доставка допомоги традиційно припадає на другу половину грудня.",
+    "why": "Жителі прикордонних регіонів Німеччини можуть стежити за досвідом сусідів або підтримати подібні місцеві ініціативи.",
+    "bullets": [
+     "У Польщі стартувала доставка різдвяної допомоги потребуючим",
+     "Стосується волонтерів, донорів і підопічних фондів",
+     "Долучайтеся за бажанням до місцевих різдвяних благодійних зборів"
+    ]
+   },
+   "de": {
+    "title": "Große Weihnachtsaktion „Szlachetna Paczka“ in Polen gestartet",
+    "text": "An diesem Wochenende überbringen Freiwillige in ganz Polen bedürftigen Bürgern Hilfspakete im Rahmen der Aktion „Szlachetna Paczka“. Die Kampagne zählt zu den größten vorweihnachtlichen Wohltätigkeitsinitiativen des Landes. Tausende Menschen haben gezielt Sachspenden und Grundgüter für Familien in Notlagen zusammengestellt. Das feierliche Verteilen der Hilfen findet traditionell kurz vor Weihnachten statt.",
+    "why": "Grenzregionen in Deutschland können das Engagement der Nachbarn verfolgen oder ähnliche lokale Spendenaktionen unterstützen.",
+    "bullets": [
+     "Start der Weihnachtshilfe für Bedürftige in Polen",
+     "Wichtig für Ehrenamtliche, Spender und Betroffene",
+     "Möglichkeit zur Beteiligung an regionalen Weihnachtsspenden nutzen"
+    ]
+   },
+   "en": {
+    "title": "Poland's major holiday charity 'Szlachetna Paczka' delivers aid",
+    "text": "Volunteers across Poland are delivering holiday care packages to low-income households this weekend as part of the nationwide Szlachetna Paczka campaign. It is one of the country's most prominent pre-Christmas charitable traditions. Thousands of donors have put together personalized packages of essentials for families in need, with deliveries taking place during the campaign's traditional mid-December weekend.",
+    "why": "Residents in German border areas can follow cross-border community drives or support local holiday charities.",
+    "bullets": [
+     "Szlachetna Paczka holiday aid deliveries underway across Poland",
+     "Relevant for volunteers, donors, and recipient families",
+     "Consider supporting local holiday charity drives"
+    ]
+   },
+   "tr": {
+    "title": "Polonya'da geniş kapsamlı «Szlachetna Paczka» Noel kampanyası yürütülüyor",
+    "text": "Polonya'da gönüllüler bu hafta sonu Szlachetna Paczka kampanyası kapsamında dar gelirli vatandaşlara bayram paketleri ulaştırıyor. Bu çalışma, ülkenin Noel öncesi en büyük yardım girişimlerinden biri olarak biliniyor. Binlerce vatandaş, ihtiyaç sahibi aileler için temel gereksinimleri içeren özel hediyeler hazırladı. Toplanan yardımların teslimatı geleneksel olarak aralık ayının ikinci yarısında gerçekleştiriliyor.",
+    "why": "Almanya'nın sınır bölgelerinde yaşayanlar, komşu ülkedeki sosyal dayanışma projelerini takip edebilir ya da benzer yerel girişimlere destek verebilir.",
+    "bullets": [
+     "Polonya'da dar gelirlilere Noel yardımlarının dağıtımı başladı",
+     "Gönüllüleri, bağışçıları ve ihtiyaç sahibi vatandaşları ilgilendiriyor",
+     "Dilerseniz çevrenizdeki Noel yardım kampanyalarına katılabilirsiniz"
+    ]
+   },
+   "ar": {
+    "title": "بولندا تشهد انطلاق حملة «Szlachetna Paczka» الخيرية الواسعة بمناسبة أعياد الميلاد",
+    "text": "يواصل المتطوعون في بولندا خلال عطلة نهاية هذا الأسبوع تسليم طرود المساعدات للأسر ذات الدخل المحدود ضمن حملة Szlachetna Paczka. وتُعد هذه المبادرة من أضخم الأنشطة الخيرية في البلاد قبيل حلول عيد الميلاد. وشارك آلاف السكان في تجهيز هدايا فردية تتضمن المواد الأساسية للعائلات المحتاجة، حيث يُجرى تسليم المساعدات تقليدياً في النصف الثاني من شهر ديسمبر.",
+    "why": "يمكن لسكان المناطق الحدودية في ألمانيا متابعة هذه البرامج الاجتماعية لدى الجيران أو دعم مبادرات محلية مماثلة.",
+    "bullets": [
+     "بدء توزيع مساعدات أعياد الميلاد على المحتاجين في بولندا",
+     "الحدث يهم المتطوعين والمتبرعين والأسر المستفيدة",
+     "يمكنكم المساهمة في حملات التبرع الخيرية المحلية المماثلة بمناسبة الأعياد"
+    ]
+   },
+   "pl": {
+    "title": "W Polsce trwa Finał Szlachetnej Paczki",
+    "text": "W ten weekend w całej Polsce wolontariusze przekazują świąteczne paczki potrzebującym w ramach akcji Szlachetna Paczka. To jedna z największych przedświątecznych inicjatyw charytatywnych w kraju. Tysiące darczyńców przygotowało spersonalizowaną pomoc z artykułami pierwszej potrzeby dla rodzin w trudnej sytuacji materialnej. Finał akcji tradycyjnie odbywa się w drugiej połowie grudnia.",
+    "why": "Mieszkańcy regionów przygranicznych w Niemczech mogą śledzić przebieg sąsiedzkich programów społecznych lub wesprzeć podobne lokalne inicjatywy.",
+    "bullets": [
+     "W Polsce ruszyło doręczanie świątecznej pomocy dla potrzebujących",
+     "Sprawa angażuje wolontariuszy, darczyńców i rodziny w potrzebie",
+     "Można włączyć się w lokalne przedświąteczne zbiórki charytatywne"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "mir"
+ },
+ {
+  "id": "d67b059979888071",
+  "city": "essen",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-essene-sozdana-komissiya-po-rassledovaniyu-ubiystva-posle-gibeli-muz-d67b",
+  "source": "WDR",
+  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2JYSzgxZENaWkdrS3hlWWljazJ4aWRrZmlEYXZOdWRqMkJEdVVTX1QyQ2N4eXVPdVVoMXN1NmZ2NFpXRVFtbHMzNWxWNkNIQjUxQjNYdEQ3ekF6N0tCVFRQcHBpTGt0cHBLUkh2eENPQUs5eXBsbVZSMGFmZWtBakFVWG5WUW81?oc=5",
+  "tags": [
+   "безопасность",
+   "происшествия",
+   "криминал"
+  ],
+  "cat": "bezopasnost",
+  "rank": 2,
+  "district": "",
+  "src_title": "Ein Toter nach Wohnungsbrand in Essen – steckt ein Verbrechen dahinter? - WDR",
+  "tr": {
+   "ru": {
+    "title": "В Эссене создана комиссия по расследованию убийства после гибели мужчины на пожаре",
+    "text": "Полиция Эссена сформировала комиссию по расследованию убийств после обнаружения погибшего при квартирном пожаре в районе Schönebeck. Следователи и судмедэксперты проверяют версию о насильственной смерти и возможном поджоге с целью сокрытия преступления. Точную причину гибели мужчины установит судебно-медицинская экспертиза.",
+    "why": "Жителям района Schönebeck следует учитывать активные следственные действия полиции на месте происшествия.",
+    "bullets": [
+     "Мужчина погиб в сгоревшей квартире в районе Schönebeck",
+     "Касается жителей района и соседних домов",
+     "Сообщайте сведения в полицию, если видели подозрительных лиц"
+    ]
+   },
+   "uk": {
+    "title": "В Ессені створили комісію з розслідування вбивства після загибелі чоловіка під час пожежі",
+    "text": "Поліція Ессена сформувала комісію з розслідування вбивств після того, як у районі Schönebeck під час пожежі у квартирі виявили тіло чоловіка. Слідчі та судмедексперти перевіряють версію насильницької смерті та можливого підпалу з метою приховати злочин. Точну причину смерті встановлюють судово-медичні експерти.",
+    "why": "Жителям району Schönebeck слід зважати на активні слідчі дії поліції на місці події.",
+    "bullets": [
+     "У районі Schönebeck під час пожежі у квартирі загинув чоловік",
+     "Стосується мешканців кварталу та сусідніх будинків",
+     "Повідомляйте поліцію, якщо помітили підозрілих осіб"
+    ]
+   },
+   "de": {
+    "title": "Tote Person bei Wohnungsbrand in Essen: Mordkommission ermittelt",
+    "text": "Nach einem Wohnungsbrand im Essener Stadtteil Schönebeck hat die Polizei eine Mordkommission eingerichtet. Einsatzkräfte hatten in den verrauchten Räumen einen Mann nur noch tot bergen können. Brandermittler und Gerichtsmediziner prüfen den Verdacht auf ein Tötungsdelikt sowie eine mögliche Brandstiftung zur Vertuschung der Tat. Die genaue Todesursache soll eine Obduktion klären.",
+    "why": "Anwohner im Stadtteil Schönebeck müssen wegen laufender Spurensicherungsmaßnahmen mit Polizeipräsenz rechnen.",
+    "bullets": [
+     "Mann stirbt bei Wohnungsbrand im Stadtteil Schönebeck",
+     "Relevant für Anwohner der umliegenden Straßen",
+     "Hinweise auf verdächtige Beobachtungen an die Polizei melden"
+    ]
+   },
+   "en": {
+    "title": "Essen police launch homicide inquiry after fatal flat fire",
+    "text": "Essen police have established a homicide commission after a man was found dead following an apartment fire in the Schönebeck district. Investigators and forensic specialists are examining whether foul play was involved and if the fire was set intentionally to conceal a crime. An autopsy will determine the exact cause of death.",
+    "why": "Residents in Schönebeck should expect a noticeable police and forensics presence in the area.",
+    "bullets": [
+     "Man found dead in flat fire in Essen-Schönebeck",
+     "Relevant for nearby residents and neighborhood community",
+     "Witnesses with suspicious observations urged to contact police"
+    ]
+   },
+   "tr": {
+    "title": "Essen'de yangında ölen kişinin ardından cinayet masası kuruldu",
+    "text": "Essen polisi, Schönebeck semtindeki bir daire yangınında bir kişinin ölü bulunması üzerine cinayet masası görevlendirdi. Dedektifler ve adli tıp uzmanları, olayın cinayet olup olmadığını ve yangının suçu örtbas etmek amacıyla çıkarılıp çıkarılmadığını araştırıyor. Şahsın kesin ölüm nedeni adli tıp incelemesinin ardından netleşecek.",
+    "why": "Schönebeck semtinde oturanların, olay yerinde polisin yürüttüğü yoğun soruşturma faaliyetlerini dikkate alması tavsiye ediliyor.",
+    "bullets": [
+     "Schönebeck semtinde yanan bir dairede bir erkek hayatını kaybetti",
+     "Mahalle sakinlerini ve çevre binalarda oturanları ilgilendiriyor",
+     "Şüpheli birini gördüyseniz bilgileri derhal polise iletin"
+    ]
+   },
+   "ar": {
+    "title": "تشكيل لجنة تحقيق في جريمة قتل بمدينة Essen عقب العثور على جثة في حريق",
+    "text": "شكلت شرطة مدينة Essen لجنة للتحقيق في جرائم القتل بعد العثور على رجل متوفى إثر حريق في شقة سكنية بحي Schönebeck. ويعمل المحققون وخبراء الطب الشرعي على التحقق من فرضية القتل العمد وإمكانية إشعال الحريق بهدف طمس معالم الجريمة. ومن المقرر أن يحدد تقرير الطب الشرعي السبب الدقيق للوفاة.",
+    "why": "يُرجى من سكان حي Schönebeck أخذ الإجراءات الأمنية المكثفة للشرطة في موقع الحادث بعين الاعتبار.",
+    "bullets": [
+     "العثور على جثة رجل داخل شقة احترقت في حي Schönebeck",
+     "الأمر يهم سكان الحي والمباني المجاورة",
+     "يُرجى إبلاغ الشرطة بأي معلومات في حال مشاهدة أشخاص مشبوهين"
+    ]
+   },
+   "pl": {
+    "title": "W Essen powołano komisję śledczą ds. zabójstwa po śmierci mężczyzny w pożarze",
+    "text": "Policja w Essen powołała komisję śledczą ds. zabójstw po tym, jak w pożarze mieszkania w dzielnicy Schönebeck znaleziono ciało mężczyzny. Śledczy i medycy sądowi sprawdzają wersję o gwałtownej śmierci oraz o celowym podpaleniu w celu zatarcia śladów przestępstwa. Dokładną przyczynę zgonu wykaże zarządzona sekcja zwłok.",
+    "why": "Mieszkańcy dzielnicy Schönebeck powinni liczyć się ze wzmożonymi działaniami operacyjnymi policji na miejscu zdarzenia.",
+    "bullets": [
+     "Mężczyzna zginął w spalonym mieszkaniu w dzielnicy Schönebeck",
+     "Sprawa dotyczy mieszkańców dzielnicy i sąsiednich budynków",
+     "Świadkowie, którzy widzieli podejrzane osoby, proszeni są o kontakt z policją"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "d07bb8350f9b354b",
+  "city": "dortmund",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-dortmunde-proshla-demonstratsiya-protiv-deportatsii-bratev-drame-d07b",
+  "source": "wdr.de",
+  "source_url": "https://www1.wdr.de/nrw/dortmund/brueder-mouhamed-drame-ausreise-demo-dortmund-100.html",
+  "tags": [
+   "общество",
+   "митинги",
+   "город"
+  ],
+  "cat": "obshchestvo",
+  "rank": 2,
+  "district": "",
+  "src_title": "Dortmund: Demo gegen Ausreise von Dramé-Brüdern",
+  "tr": {
+   "ru": {
+    "title": "В Дортмунде прошла демонстрация против депортации братьев Драме",
+    "text": "Около 300 человек вышли на улицы Дортмунда на акцию протеста против высылки из страны братьев Драме. Молодые люди получили предписание покинуть Германию, что вызвало активную реакцию местной общественности. Акции солидарности с братьями прошли не только на митинге, но и на городском футбольном стадионе.",
+    "why": "Демонстрации привлекают внимание к строгим миграционным регламентам и возможным перекрытиям улиц во время шествий.",
+    "bullets": [
+     "300 человек митинговали против высылки братьев Драме",
+     "Касается участников акций и миграционного сообщества",
+     "Учитывайте скопления людей во время городских акций"
+    ]
+   },
+   "uk": {
+    "title": "У Дортмунді відбулася демонстрація проти депортації братів Драме",
+    "text": "Близько 300 людей вийшли на вулиці Дортмунда на акцію протесту проти висилки з країни братів Драме. Молоді люди отримали припис залишити Німеччину, що викликало значний суспільний резонанс на місцевому рівні. Акції солідарності з братами пройшли не лише під час вуличного мітингу, а й на міському футбольному стадіоні.",
+    "why": "Демонстрації привертають увагу до суворих міграційних правил та можуть спричиняти тимчасові перекриття вулиць.",
+    "bullets": [
+     "300 людей мітингували в Дортмунді проти депортації братів Драме",
+     "Стосується учасників протестів та іммігрантської спільноти",
+     "Зважайте на скупчення людей та можливі перекриття під час міських акцій"
+    ]
+   },
+   "de": {
+    "title": "Protest in Dortmund gegen Abschiebung der Dramé-Brüder",
+    "text": "Rund 300 Menschen haben in Dortmund gegen die drohende Abschiebung der Brüder Dramé demonstriert. Die beiden jungen Männer haben eine Ausreiseaufforderung erhalten, was vor Ort für erhebliche Empörung sorgt. Solidaritätsbekundungen für ihren Verbleib in Deutschland gab es neben dem Demonstrationszug auch im Dortmunder Fußballstadion.",
+    "why": "Der Fall rückt die rigide Ausweisungspraxis in den Fokus und kann zu kurzzeitigen Straßensperren in der Innenstadt führen.",
+    "bullets": [
+     "300 Demonstranten protestieren gegen Ausweisung der Brüder Dramé",
+     "Betrifft die lokale Stadtgesellschaft und migrantische Netzwerke",
+     "Verkehrsbehinderungen bei Demonstrationszügen einplanen"
+    ]
+   },
+   "en": {
+    "title": "Protest in Dortmund against deportation of the Dramé brothers",
+    "text": "Around 300 demonstrators took to the streets of Dortmund to protest the impending deportation of the Dramé brothers. The young men received orders to leave Germany, sparking widespread pushback from the local community. Solidarity with the brothers was voiced both during the march and inside the city's football stadium.",
+    "why": "The protests highlight contentious deportation rules and may lead to temporary traffic disruptions in the city center.",
+    "bullets": [
+     "300 people rally against the deportation of the Dramé brothers",
+     "Relevant to the local community and migrant advocacy groups",
+     "Expect crowds and possible rolling road closures during demonstrations"
+    ]
+   },
+   "tr": {
+    "title": "Dortmund'da Dramé kardeşlerin sınır dışı edilmesine karşı gösteri düzenlendi",
+    "text": "Dortmund'da yaklaşık 300 kişi, Dramé kardeşlerin sınır dışı edilmesini protesto etmek için sokaklara çıktı. Gençlere Almanya'yı terk etmeleri yönünde tebligat yapılması yerel kamuoyunda büyük tepki çekti. Kardeşlerle dayanışma eylemleri sadece yürüyüşle sınırlı kalmayıp kentin futbol stadyumuna da taşındı.",
+    "why": "Gösteriler, katı göçmenlik kurallarına dikkat çekerken yürüyüşler sırasında yolların geçici olarak trafiğe kapatılmasına neden olabilir.",
+    "bullets": [
+     "Yaklaşık 300 kişi Dramé kardeşlerin sınır dışı kararına karşı yürüdü",
+     "Eylemcileri ve göçmen topluluğunu yakından ilgilendiriyor",
+     "Şehirdeki gösteriler sırasında olası kalabalıklara ve trafik aksamalarına dikkat edin"
+    ]
+   },
+   "ar": {
+    "title": "مظاهرة في Dortmund احتجاجاً على ترحيل الشقيقين Dramé",
+    "text": "خرج نحو 300 شخص إلى شوارع مدينة Dortmund في تظاهرة احتجاجية ضد ترحيل الشقيقين Dramé من البلاد. وكان الشابان قد تلقيا إخطاراً بمغادرة ألمانيا، ما أثار موجة غضب وتضامن واسعة بين السكان المحليين. ولم تقتصر فعاليات التضامن معهما على المسيرة فحسب، بل امتدت أيضاً إلى مدرجات ملعب كرة القدم في المدينة.",
+    "why": "تسلط هذه المظاهرات الضوء على صرامة قوانين الهجرة، وقد تتسبب في إغلاق بعض الطرق مؤقتاً أثناء المسيرات.",
+    "bullets": [
+     "تظاهر 300 شخص احتجاجاً على ترحيل الشقيقين Dramé",
+     "الأمر يهم المشاركين في الفعاليات وأبناء مجتمع المهاجرين",
+     "يُرجى الانتباه إلى الازدحام وإغلاقات الطرق أثناء المسيرات في المدينة"
+    ]
+   },
+   "pl": {
+    "title": "W Dortmundzie odbyła się demonstracja przeciwko deportacji braci Dramé",
+    "text": "Około 300 osób wyszło na ulice Dortmundu, by zaprotestować przeciwko deportacji braci Dramé. Młodzi mężczyźni otrzymali nakaz opuszczenia Niemiec, co wywołało sprzeciw lokalnej społeczności. Akcje solidarności z braćmi zorganizowano nie tylko podczas samego marszu, lecz także na miejskim stadionie piłkarskim.",
+    "why": "Demonstracje zwracają uwagę na restrykcyjne przepisy migracyjne i mogą wiązać się z czasowymi utrudnieniami w ruchu drogowym.",
+    "bullets": [
+     "300 osób protestowało przeciwko wydaleniu z kraju braci Dramé",
+     "Wydarzenie dotyczy uczestników demonstracji i środowisk migracyjnych",
+     "Należy liczyć się ze zgromadzeniami i utrudnieniami w centrum miasta"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "3acd7b39e642e7f7",
+  "city": "bremen",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-krupnyy-pozhar-v-rayone-kattenturm-v-bremene-oslozhnili-vzryvy-piroteh-3acd",
+  "source": "OZ online",
+  "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWVYbDZvQ3h4aTJDUTZDU3lFSEV0TG9panNWc29RUklfVGpNTDkwZmVqa0o1bjhXbjFhTHBnQ3Z3d0pFMWZVUXFZU2piMjdkSXBRcEVGN2tfYmphMjVVb3habmFhYi1yYXpETm5VVVpVVUVmb0twRy1NeTRHM0NJQlU3VldRVUxsei1veFNKOWl5U1FDZXltOWRYYzJPS0F6a2VqaVdSOGZTaFYtX3pXZ2dtdzJzNGFCX0ktRXc0djY0TkJMMjdDVQ?oc=5",
+  "tags": [
+   "пожар",
+   "безопасность",
+   "происшествия"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Großbrand in Bremen-Kattenturm: Explodierende Feuerwerkskörper erschweren Löscheinsatz - OZ online",
+  "tr": {
+   "ru": {
+    "title": "Крупный пожар в районе Каттентурм в Бремене осложнили взрывы пиротехники",
+    "text": "В бременском районе Kattenturm вспыхнул крупный пожар, тушение которого существенно затруднили разрывавшиеся петарды и фейерверки. Экстренным службам пришлось работать в условиях повышенной опасности из-за постоянных детонаций пиротехники. Полиция также расследует параллельные случаи возгораний в районе Woltmershausen и разыскивает свидетелей.",
+    "why": "Жителям районов Kattenturm и Woltmershausen стоит соблюдать осторожность и сообщать в полицию о любых подозрительных действиях.",
+    "bullets": [
+     "В Kattenturm произошел сильный пожар со взрывами петард",
+     "Касается жителей районов Kattenturm и Woltmershausen",
+     "Очевидцев просят передать данные в полицию Бремена"
+    ]
+   },
+   "uk": {
+    "title": "Масштабну пожежу в районі Каттентурм у Бремені ускладнили вибухи піротехніки",
+    "text": "У бременському районі Kattenturm спалахнула велика пожежа, ліквідацію якої значно ускладнили петарди та феєрверки, що детонували у вогні. Рятувальникам довелося діяти в умовах підвищеної небезпеки через безперервні вибухи. Поліція також розслідує серію займань у сусідньому районі Woltmershausen і розшукує свідків.",
+    "why": "Мешканцям районів Kattenturm і Woltmershausen варто бути пильними та повідомляти в поліцію про будь-які підозрілі події.",
+    "bullets": [
+     "У Kattenturm сталася сильна пожежа з детонацією петард",
+     "Стосується жителів районів Kattenturm та Woltmershausen",
+     "Свідків просять передати інформацію до поліції Бремена"
+    ]
+   },
+   "de": {
+    "title": "Großbrand in Bremen-Kattenturm durch Feuerwerkskörper erschwert",
+    "text": "Ein Großfeuer im Bremer Stadtteil Kattenturm hat die Einsatzkräfte in Atem gehalten: Explodierende Böller und Raketen erschwerten die Löscharbeiten erheblich. Die Feuerwehr musste unter extremen Schutzvorkehrungen gegen die Flammen vorgehen. Parallel dazu ermittelt die Polizei wegen weiterer verdächtiger Brände im Stadtteil Woltmershausen und sucht Zeugen.",
+    "why": "Anwohner in Kattenturm und Woltmershausen sollten wachsam sein und verdächtige Wahrnehmungen umgehend melden.",
+    "bullets": [
+     "Großbrand in Kattenturm von explodierender Pyrotechnik begleitet",
+     "Betrifft Anwohner in Kattenturm und Woltmershausen",
+     "Polizei Bremen bittet Zeugen um sachdienliche Hinweise"
+    ]
+   },
+   "en": {
+    "title": "Major fire in Bremen-Kattenturm complicated by exploding fireworks",
+    "text": "Firefighters in Bremen's Kattenturm district faced hazardous conditions during a major blaze as stockpiled firecrackers and fireworks detonated inside the burning premises. Emergency crews had to battle the fire under heightened safety precautions due to the constant blasts. Police are also investigating concurrent fires in nearby Woltmershausen and are appealing for witnesses.",
+    "why": "Residents in Kattenturm and Woltmershausen should stay alert and report suspicious activity to law enforcement.",
+    "bullets": [
+     "Major blaze in Kattenturm fueled by detonating fireworks",
+     "Relevant for residents in Kattenturm and Woltmershausen",
+     "Bremen police seek eyewitness information"
+    ]
+   },
+   "tr": {
+    "title": "Bremen Kattenturm'daki büyük yangına havai fişek patlamaları engel oldu",
+    "text": "Bremen'in Kattenturm semtinde çıkan büyük yangın, içeride patlayan torpil ve havai fişekler nedeniyle güçlükle kontrol altına alındı. İtfaiye ekipleri, sürekli patlayan piroteknik malzemeler yüzünden yüksek hayati tehlike altında müdahale etmek zorunda kaldı. Polis, Woltmershausen semtinde eşzamanlı meydana gelen kundaklama şüphesi taşıyan yangınları da inceliyor ve görgü tanıkları arıyor.",
+    "why": "Kattenturm ve Woltmershausen sakinlerinin dikkatli olmaları ve şüpheli durumları vakit kaybetmeden polise bildirmeleri gerekiyor.",
+    "bullets": [
+     "Kattenturm'da patlayan havai fişekler nedeniyle şiddetli yangın çıktı",
+     "Kattenturm ve Woltmershausen sakinlerini ilgilendiriyor",
+     "Görgü tanıklarının Bremen polisine bilgi vermesi isteniyor"
+    ]
+   },
+   "ar": {
+    "title": "انفجارات الألعاب النارية تعرقل إخماد حريق ضخم في حي Kattenturm بمدينة Bremen",
+    "text": "اندلع حريق ضخم في حي Kattenturm بمدينة Bremen، حيث واجهت فرق الإطفاء صعوبات بالغة بسبب انفجار كميات من المفرقعات والألعاب النارية. واضطرت فرق الطوارئ للتعامل مع الموقف وسط مخاطر متزايدة ناجمة عن دوي الانفجارات المتتالية. وتحقق الشرطة أيضاً في حرائق متزامنة شهدها حي Woltmershausen، وتدعو شهود العيان للإدلاء بإفاداتهم.",
+    "why": "يُنصح سكان حيَّي Kattenturm وWoltmershausen بتوخي الحيطة وإبلاغ الشرطة عن أي تحركات مشبوهة.",
+    "bullets": [
+     "اندلاع حريق مروع في Kattenturm تخللته انفجارات لمفرقعات",
+     "الأمر يهم سكان منطقتي Kattenturm وWoltmershausen",
+     "الشرطة في Bremen تناشد شهود العيان تقديم أي معلومات متاحة"
+    ]
+   },
+   "pl": {
+    "title": "Duży pożar w bremeńskiej dzielnicy Kattenturm utrudniony przez eksplozje fajerwerków",
+    "text": "W dzielnicy Kattenturm w Bremie wybuchł groźny pożar, którego gaszenie znacząco utrudniały eksplodujące petardy i fajerwerki. Służby ratunkowe musiały prowadzić akcję w warunkach podwyższonego ryzyka z powodu nieustannych detonacji materiałów pirotechnicznych. Policja bada również powiązane przypadki podpaleń w dzielnicy Woltmershausen i poszukuje świadków.",
+    "why": "Mieszkańcy dzielnic Kattenturm i Woltmershausen powinni zachować czujność i zgłaszać policji wszelkie podejrzane zdarzenia.",
+    "bullets": [
+     "Groźny pożar z eksplozjami petard w dzielnicy Kattenturm",
+     "Dotyczy mieszkańców dzielnic Kattenturm i Woltmershausen",
+     "Świadkowie proszeni są o kontakt z policją w Bremie"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "4c63484b20018df1",
+  "city": "dresden",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-drezdene-pozharnye-spasli-zhiloy-dom-ot-perekinuvshegosya-plameni-iz-4c63",
+  "source": "Meidresden",
+  "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1JndklQV2RJckltMEpEdFNLT3ZDdUdidU9peTJtRjFQZVVZNkdnWEdPVFNublB4RktDWnEwWFlfcFh2ZUZCTUtnVjhmV2RvZmlNWW9lNlRJWEQ5dTUxa3dROHpYZW1Md1FZM1RRNnpoTnZzMzQ1dFFlY2lVV0pmdGRGMEt2WmxnaEVWc3BPUl9oSjYyUVlMX3Z3bDc2R25SOFB3UmhPbHFDMlc1YXA2SXBR?oc=5",
+  "tags": [
+   "происшествия",
+   "безопасность",
+   "пожар"
+  ],
+  "cat": "bezopasnost",
+  "rank": 2,
+  "district": "",
+  "src_title": "FW Dresden: Brand einer Doppelgarage - Wohnhaus in Gefahr - Meidresden",
+  "tr": {
+   "ru": {
+    "title": "В Дрездене пожарные спасли жилой дом от перекинувшегося пламени из гаража",
+    "text": "В Дрездене произошел сильный пожар в двойном гараже, создавший прямую угрозу соседнему жилому дому. Пожарная служба оперативно локализовала возгорание и предотвратила переход огня на жилое здание. О пострадавших жильцах не сообщается, причины инцидента выясняются.",
+    "why": "Жителям частного сектора важно помнить о правилах пожарной безопасности при хранении горючих материалов в гаражах.",
+    "bullets": [
+     "В Дрездене сгорел двойной гараж рядом с домом",
+     "Коснулось жильцов дома и соседей по улице",
+     "Соблюдайте меры противопожарной безопасности в гаражах"
+    ]
+   },
+   "uk": {
+    "title": "У Дрездені пожежники захистили житловий будинок від палаючого гаража",
+    "text": "У Дрездені сталася масштабна пожежа в подвійному гаражі, полум'я з якого загрожувало перекинутися на розташований поруч житловий будинок. Рятувальники оперативно локалізували вогонь і запобігли його поширенню на житлову споруду. Постраждалих серед мешканців немає, причини займання наразі встановлюються.",
+    "why": "Власникам приватних будинків важливо дотримуватися правил безпеки під час зберігання займистих речовин у гаражах.",
+    "bullets": [
+     "У Дрездені вщент згорів подвійний гараж поруч із будинком",
+     "Стосується мешканців кварталу та сусідніх будинків",
+     "Дотримуйтеся вимог протипожежної безпеки в гаражних приміщеннях"
+    ]
+   },
+   "de": {
+    "title": "Feuerwehr Dresden schützt Wohnhaus vor brennender Doppelgarage",
+    "text": "In Dresden ist eine Doppelgarage in Brand geraten; die Flammen drohten unmittelbar auf das angrenzende Wohnhaus überzugreifen. Die Feuerwehr brachte den Brand zügig unter Kontrolle und verhinderte ein Übergreifen auf das Gebäude. Verletzt wurde niemand, die Brandursache ist Gegenstand laufender Ermittlungen.",
+    "why": "Hausbesitzer sollten Sicherheitsabstände und Vorschriften zur Lagerung brennbarer Stoffe in Garagen beachten.",
+    "bullets": [
+     "Doppelgarage in Dresden stand in Vollbrand",
+     "Betrifft Hausbewohner und Anwohner in der Nachbarschaft",
+     "Brandschutzregeln bei der Garagennutzung konsequent einhalten"
+    ]
+   },
+   "en": {
+    "title": "Dresden firefighters save home as adjacent double garage burns",
+    "text": "Firefighters in Dresden intervened to stop a heavy fire from spreading to a residential home after a neighboring double garage went up in flames. Quick suppression efforts contained the blaze before it could reach the dwelling. No injuries were reported, and the cause of the fire remains under investigation.",
+    "why": "Property owners should observe fire safety guidelines regarding combustible materials stored in garages.",
+    "bullets": [
+     "Double garage destroyed by fire next to residential home in Dresden",
+     "Relevant for nearby homeowners and neighborhood residents",
+     "Follow proper fire prevention protocols in domestic garages"
+    ]
+   },
+   "tr": {
+    "title": "Dresden'de itfaiye garajdan sıçrayan alevlerin müstakil eve ulaşmasını önledi",
+    "text": "Dresden'de bitişik nizam çift garajda çıkan büyük yangın, hemen yanındaki müstakil evi tehdit etti. İtfaiye ekipleri kısa sürede alevleri kontrol altına alarak yangının eve sıçramasını engelledi. Olayda yaralanan olmazken yangının çıkış sebebi araştırılıyor.",
+    "why": "Müstakil ev sahiplerinin garajlarda yanıcı ve parlayıcı madde depolarken yangın güvenliği kurallarına uyması büyük önem taşıyor.",
+    "bullets": [
+     "Dresden'de bir evin hemen yanındaki çift garaj yandı",
+     "Ev sakinlerini ve sokak komşularını ilgilendiriyor",
+     "Garajlarda yangın güvenliği kurallarına titizlikle uyun"
+    ]
+   },
+   "ar": {
+    "title": "فرق الإطفاء في Dresden تنقذ منزلاً بعد امتداد النيران من مرآب مجاور",
+    "text": "شبّ حريق هائل في مرآب مزدوج بمدينة Dresden، مما شكل خطراً مباشراً على منزل سكني مجاور. وتمكنت فرق الإطفاء من محاصرة النيران بسرعة وحالت دون وصول ألسنة اللهب إلى المبنى السكني. ولم ترد تقارير عن وقوع إصابات بين السكان، فيما تتواصل التحقيقات لمعرفة أسباب اندلاع الحريق.",
+    "why": "يُنصح قاطنو المنازل المستقلة بمراعاة قواعد السلامة من الحرائق عند تخزين المواد القابلة للاشتعال في المرائب.",
+    "bullets": [
+     "احتراق مرآب مزدوج ملاصق لمنزل سكني في Dresden",
+     "الحادثة تعني سكان المنزل والجيران في الحي",
+     "ضرورة الالتزام بمعايير الوقاية من الحرائق داخل المرائب"
+    ]
+   },
+   "pl": {
+    "title": "Strażacy w Dreźnie uratowali dom przed ogniem z płonącego garażu",
+    "text": "W Dreźnie doszło do groźnego pożaru podwójnego garażu, który bezpośrednio zagroził sąsiadującemu z nim domowi mieszkalnemu. Straż pożarna szybko opanowała żywioł i zapobiegła rozprzestrzenieniu się płomieni na budynek. Nie ma informacji o osobach poszkodowanych, a przyczyny pojawienia się ognia są ustalane.",
+    "why": "Właściciele domów powinni pamiętać o zasadach bezpieczeństwa pożarowego przy przechowywaniu łatwopalnych materiałów w garażach.",
+    "bullets": [
+     "W Dreźnie spłonął podwójny garaż przylegający do domu",
+     "Sprawa dotyczy mieszkańców budynku i najbliższych sąsiadów",
+     "Należy bezwzględnie przestrzegać zasad ochrony przeciwpożarowej w garażach"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "4f1ad13dcca1ccbb",
+  "city": "leipzig",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-okolo-sta-chelovek-zastryali-na-kolese-obozreniya-na-rozhdestvenskoy-y-4f1a",
+  "source": "Yahoo Nachrichten",
+  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGxScWlSQWFONGVjUlhDcE5pakFyT2ZUNlF6TTMzNHY0X2xjNzJ0UUcxcmNabzhSU21vMklZZHFsVlFfaklkcVZ5YnNTRlFFQjQ1Ql93UmZOeWROTnFkZFpEUndVTnFfdnFsaG9TSUtCSXY4MnlHQlRfUWJlOFpNeEJTQUIzSWxsQnF1c21zQkROa2tHRkxEeA?oc=5",
+  "tags": [
+   "события",
+   "безопасность",
+   "город"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Weihnachtsmarkt in Leipzig: Rund hundert Menschen auf defektem Riesenrad - Yahoo Nachrichten",
+  "tr": {
+   "ru": {
+    "title": "Около ста человек застряли на колесе обозрения на рождественской ярмарке в Лейпциге",
+    "text": "На рождественском базаре в Лейпциге остановилось колесо обозрения из-за технической неисправности. В кабинах аттракциона на высоте оказались заблокированы около ста посетителей ярмарки. Спасательные службы и технический персонал оперативно организовали эвакуацию людей.",
+    "why": "Посетителям рождественской ярмарки следует быть готовыми к временным проверкам и ограничениям в работе аттракционов.",
+    "bullets": [
+     "Колесо обозрения сломалось во время работы ярмарки",
+     "Затронуло около 100 посетителей на аттракционе",
+     "Учитывайте возможные проверки техники при визите на ярмарку"
+    ]
+   },
+   "uk": {
+    "title": "Близько ста людей застрягли на оглядовому колесі на різдвяному ярмарку в Лейпцигу",
+    "text": "На різдвяному ярмарку в Лейпцигу через технічну несправність зупинилося оглядове колесо. У кабінках атракціону на висоті застрягли близько ста відвідувачів. Рятувальники разом із технічним персоналом організували безпечну евакуацію людей.",
+    "why": "Відвідувачам святкових ярмарків слід зважати на можливі тимчасові перевірки та зупинки атракціонів.",
+    "bullets": [
+     "Оглядове колесо зупинилося під час роботи ярмарку",
+     "Інцидент зачепив близько 100 людей на висоті",
+     "Зважайте на можливі технічні перевірки під час візиту на ярмарок"
+    ]
+   },
+   "de": {
+    "title": "Rund 100 Menschen sitzen auf Riesenrad am Leipziger Weihnachtsmarkt fest",
+    "text": "Auf dem Leipziger Weihnachtsmarkt ist ein Riesenrad wegen eines technischen Defekts plötzlich zum Stillstand gekommen. Rund 100 Fahrgäste saßen über längere Zeit in den Gondeln in der Höhe fest. Einsatzkräfte der Feuerwehr und Techniker evakuierten die Besucher Schritt für Schritt aus den Kabinen.",
+    "why": "Besucher von Weihnachtsmärkten müssen bei Fahrgeschäften gelegentlich mit temporären Ausfällen und Sicherheitschecks rechnen.",
+    "bullets": [
+     "Technischer Defekt stoppt Riesenrad auf dem Weihnachtsmarkt",
+     "Rund 100 Fahrgäste saßen in den Gondeln fest",
+     "Mögliche Sicherheitsüberprüfungen bei Fahrgeschäften einplanen"
+    ]
+   },
+   "en": {
+    "title": "Around 100 people trapped on Ferris wheel at Leipzig Christmas market",
+    "text": "A Ferris wheel at Leipzig's Christmas market suffered a technical fault and ground to a sudden halt, stranding around 100 visitors in mid-air gondolas. Emergency crews and ride operators coordinated an orderly evacuation to safely bring everyone down.",
+    "why": "Holiday market visitors should anticipate occasional safety checks and ride downtimes.",
+    "bullets": [
+     "Ferris wheel stalled mid-operation at Leipzig holiday fair",
+     "Roughly 100 riders stranded inside gondolas",
+     "Account for potential equipment inspections when visiting festive markets"
+    ]
+   },
+   "tr": {
+    "title": "Leipzig'deki Noel pazarında yaklaşık yüz kişi dönme dolapta mahsur kaldı",
+    "text": "Leipzig Noel pazarındaki dönme dolap, meydana gelen teknik bir arıza nedeniyle aniden durdu. Yaklaşık yüz ziyaretçi yerden metrelerce yükseklikteki kabinlerde mahsur kaldı. Kurtarma ekipleri ve teknik personel, mahsur kalan kişilerin tahliyesini hızla organize etti.",
+    "why": "Noel pazarını ziyaret edeceklerin dönme dolap ve benzeri eğlence araçlarındaki olası güvenlik kontrollerine ve geçici kısıtlamalara hazırlıklı olması öneriliyor.",
+    "bullets": [
+     "Noel pazarındaki dönme dolap işletme sırasında arızalandı",
+     "Kabinlerde mahsur kalan yaklaşık 100 ziyaretçiyi etkiledi",
+     "Pazara gitmeden önce eğlence araçlarındaki olası denetimleri göz önünde bulundurun"
+    ]
+   },
+   "ar": {
+    "title": "احتجاز نحو مئة شخص على عجلة الملاهي في سوق أعياد الميلاد بمدينة Leipzig",
+    "text": "توقفت عجلة الملاهي الدوارة في سوق عيد الميلاد بمدينة Leipzig فجأة جراء عطل فني، مما أدى إلى احتجاز نحو مئة من رواد السوق داخل المقصورات على ارتفاع كبير. وتدخلت فرق الإنقاذ والطواقم الفنية على الفور لتنظيم عملية إجلاء العالقين بسلام.",
+    "why": "يُرجى من زوار أسواق عيد الميلاد توقع إجراء فحوصات فنية دورية أو قيود مؤقتة على تشغيل بعض الألعاب.",
+    "bullets": [
+     "توقف عجلة الملاهي الدوارة إثر عطل فني أثناء عمل السوق",
+     "الحادث طال نحو 100 شخص من ركاب العجلة",
+     "يُفضل أخذ احتمالات التفتيش الفني بالحسبان عند زيارة ألعاب السوق"
+    ]
+   },
+   "pl": {
+    "title": "Około stu osób utknęło na diabelskim młynie na jarmarku bożonarodzeniowym w Lipsku",
+    "text": "Na jarmarku bożonarodzeniowym w Lipsku doszło do awarii technicznej diabelskiego młyna, w wyniku czego karuzela zatrzymała się. W gondolach na znacznej wysokości uwięzionych zostało około stu gości jarmarku. Służby ratunkowe i pracownicy techniczni sprawnie przeprowadzili ewakuację pasażerów.",
+    "why": "Odwiedzający jarmarki świąteczne powinni brać pod uwagę możliwe kontrole techniczne i czasowe wyłączenia atrakcji z użytku.",
+    "bullets": [
+     "Diabelski młyn uległ awarii w trakcie trwania jarmarku",
+     "Zdarzenie dotknęło około 100 pasażerów uwięzionych na wysokości",
+     "Warto liczyć się z inspekcjami technicznymi urządzeń podczas wizyty na jarmarku"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "681f914cc4c5292f",
+  "city": "leipzig",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-set-s-bahn-mitteldeutschland-razdelyat-mezhdu-dvumya-zheleznodorozhnym-681f",
+  "source": "schiene.de",
+  "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVTVNOGVTSEpoRzlEcXlUamg4ZXZnQjQ2RzI4Q2FHUm82M2hVQ2xWMFVmbXMyOWVOb0VyMTRrNldkYk13bEdmRDBSRC1tWk1adnNXUWZwNTE2SjM4ZV9KOU9Gc0NmcThTRzJKLTJEcWNtaXJ3Q2VzaXN5TnNRdHJ4NnZMcnFoZDYtNnRtUlY2aHpWMTZVeWNKNWhB?oc=5",
+  "tags": [
+   "транспорт",
+   "поезда",
+   "город"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Zwei Bahnunternehmen betreiben S-Bahn-Mitteldeutschland - schiene.de",
+  "tr": {
+   "ru": {
+    "title": "Сеть S-Bahn Mitteldeutschland разделят между двумя железнодорожными операторами",
+    "text": "Две железнодорожные компании будут совместно обслуживать маршруты городской электрички S-Bahn Mitteldeutschland. Пассажирские перевозки в регионе распределили между перевозчиками в рамках нового контракта. Изменения затронут сообщение Лейпцига с соседними городами и маршрутную сеть в Центральной Германии.",
+    "why": "Пассажирам стоит ожидать обновления подвижного состава и возможных изменений в расписании электричек.",
+    "bullets": [
+     "Маршруты S-Bahn Mitteldeutschland будут обслуживать два оператора",
+     "Касается жителей Лейпцига и пригородных пассажиров",
+     "Следите за расписанием и возможной сменой составов на линиях"
+    ]
+   },
+   "uk": {
+    "title": "Мережу S-Bahn Mitteldeutschland розділять між двома операторами",
+    "text": "Дві залізничні компанії спільно обслуговуватимуть маршрути міської електрички S-Bahn Mitteldeutschland. Пасажирські перевезення в регіоні розподілили між перевізниками в межах нового контракту. Зміни вплинуть на сполучення Лейпцига із сусідніми містами та всю маршрутну мережу в Центральній Німеччині.",
+    "why": "Пасажирам варто очікувати на оновлення рухомого складу та можливі коригування в розкладі руху.",
+    "bullets": [
+     "Маршрути S-Bahn Mitteldeutschland розподілять між двома операторами",
+     "Стосується жителів Лейпцига та приміських пасажирів",
+     "Стежте за розкладом і зміною поїздів на лініях"
+    ]
+   },
+   "de": {
+    "title": "Netz der S-Bahn Mitteldeutschland wird künftig zweigeteilt",
+    "text": "Zwei Eisenbahnunternehmen teilen sich künftig den Betrieb im Netz der S-Bahn Mitteldeutschland. Die Verkehrsleistungen wurden im Rahmen einer Neuvergabe auf zwei Betreiber aufgeteilt. Der Wechsel hat unmittelbare Auswirkungen auf die Verbindungen von Leipzig ins Umland sowie auf das gesamte Streckennetz in Mitteldeutschland.",
+    "why": "Fahrgäste müssen sich auf neue Fahrzeugtypen und künftige Fahrplananpassungen einstellen.",
+    "bullets": [
+     "S-Bahn Mitteldeutschland künftig von zwei Betreibern bedient",
+     "Betrifft Leipziger Pendler und den mitteldeutschen Nahverkehr",
+     "Fahrplanaushänge und eingesetztes Wagenmaterial im Auge behalten"
+    ]
+   },
+   "en": {
+    "title": "S-Bahn Mitteldeutschland network to be split between two operators",
+    "text": "Two rail companies will jointly run passenger services on the S-Bahn Mitteldeutschland commuter network under a newly awarded operating contract. The split directly affects regional connections linking Leipzig to surrounding cities and the wider central German transit network.",
+    "why": "Commuters should prepare for newly introduced train models and prospective timetable adjustments.",
+    "bullets": [
+     "S-Bahn Mitteldeutschland network split between two rail operators",
+     "Relevant for Leipzig commuters and regional transit passengers",
+     "Keep an eye on timetables and changing fleet deployments"
+    ]
+   },
+   "tr": {
+    "title": "S-Bahn Mitteldeutschland ağı iki ayrı demiryolu işletmecisine devrediliyor",
+    "text": "S-Bahn Mitteldeutschland banliyö treni ağındaki hatlar, imzalanan yeni sözleşme kapsamında iki ayrı demiryolu şirketi tarafından ortaklaşa işletilecek. Bölgedeki yolcu taşımacılığı operatörler arasında paylaştırıldı. Bu düzenleme, Leipzig'in çevre kentlerle bağlantısını ve Orta Almanya'daki genel ulaşım ağını doğrudan etkileyecek.",
+    "why": "Yolcuların yeni tren setlerine ve sefer saatlerinde yapılabilecek olası güncellemelere hazırlıklı olmaları gerekiyor.",
+    "bullets": [
+     "S-Bahn Mitteldeutschland hatlarını iki farklı operatör işletecek",
+     "Leipzig sakinlerini ve banliyö hattını kullanan yolcuları ilgilendiriyor",
+     "Yeni sefer saatlerini ve hatlardaki olası tren değişikliklerini takip edin"
+    ]
+   },
+   "ar": {
+    "title": "تقسيم شبكة قطارات S-Bahn Mitteldeutschland بين مشغّلين للسكك الحديدية",
+    "text": "ستتولى شركتان للسكك الحديدية تشغيل مسارات شبكة قطارات الضواحي S-Bahn Mitteldeutschland بصورة مشتركة، وذلك بعد توزيع خدمات نقل الركاب في المنطقة بموجب عقد جديد. وسينعكس هذا التغيير على خطوط الربط بين مدينة Leipzig والمدن المجاورة، فضلاً عن شبكة النقل بالقطارات في منطقة وسط ألمانيا عموماً.",
+    "why": "من المتوقع أن تشهد خطوط الضواحي تحديثاً لأسطول القطارات مع احتمال تعديل بعض جداول الرحلات.",
+    "bullets": [
+     "مشغّلان يتوليان إدارة مسارات S-Bahn Mitteldeutschland",
+     "الأمر يهم سكان Leipzig وركاب قطارات الضواحي",
+     "يُرجى متابعة جداول المواعيد واحتمال تبديل القطارات على الخطوط"
+    ]
+   },
+   "pl": {
+    "title": "Sieć S-Bahn Mitteldeutschland zostanie podzielona między dwóch przewoźników",
+    "text": "Dwie spółki kolejowe będą wspólnie obsługiwać linie szybkiej kolei miejskiej S-Bahn Mitteldeutschland. Przewozy pasażerskie w regionie podzielono między przewoźników w ramach nowego kontraktu. Zmiany obejmą połączenia Lipska z sąsiednimi miejscowościami oraz całą siatkę połączeń w Niemczech Środkowych.",
+    "why": "Pasażerowie powinni przygotować się na pojawienie się nowego taboru oraz możliwe korekty w rozkładach jazdy.",
+    "bullets": [
+     "Trasy S-Bahn Mitteldeutschland będą obsługiwane przez dwóch operatorów",
+     "Sprawa dotyczy mieszkańców Lipska i osób dojeżdżających z przedmieść",
+     "Warto śledzić rozkłady jazdy i możliwe zmiany składów na trasach"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "81c068d23919da6a",
+  "city": "nuernberg",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-nyurnberge-otmetili-vklad-bolee-100-tysyach-gorodskih-volonterov-81c0",
+  "source": "NN.de",
+  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNREhXdW9UWDF0di0tWURwN0F0aklwZklYUThObDBTQUlsZ1NBMi1vbUpEVkN2OWxxNVZoZGJGNXo1TlVBLXN3RllCcHZLeU9rV3ZWVGw2MFpvUUMzelhJd0NRQVlNeE9reHYyVi1hOWhuZmV6MktDaVdNREF2UGxnUTZZZ0lSbjlldlNLRXFVdDRteHdoRk1iR1RpUV9feS1VajBYc0xSQW5fRFZiYjMxWlBMckdicGhTaE9TSUVpT3VoNzktNFcw?oc=5",
+  "tags": [
+   "общество",
+   "события"
+  ],
+  "cat": "obshchestvo",
+  "rank": 2,
+  "district": "",
+  "src_title": "Festakt würdigt Ehrenamtliche: Über 100 000 Menschen prägen das Zusammenleben in der Stadt - NN.de",
+  "tr": {
+   "ru": {
+    "title": "В Нюрнберге отметили вклад более 100 тысяч городских волонтеров",
+    "text": "Власти Нюрнберга провели официальную церемонию награждения добровольцев за вклад в жизнь городского сообщества. По подсчетам мэрии, свыше 100 000 жителей регулярно участвуют в благотворительных и социальных инициативах. Представители администрации подчеркнули роль активистов в поддержке уязвимых групп населения.",
+    "why": "Горожане могут найти поддержку или присоединиться к волонтерским проектам.",
+    "bullets": [
+     "В Нюрнберге прошла торжественная встреча в честь добровольцев",
+     "Более 100 тысяч горожан задействованы в волонтерской деятельности",
+     "Информация о социальных проектах доступна на портале города"
+    ]
+   },
+   "uk": {
+    "title": "У Нюрнберзі відзначили внесок понад 100 тисяч міських волонтерів",
+    "text": "Влада Нюрнберга провела урочисту церемонію нагородження волонтерів за їхній внесок у розвиток міської громади. За даними мерії, понад 100 000 жителів регулярно беруть участь у благодійних та соціальних проєктах. Представники міської адміністрації наголосили на ключовій ролі добровольців у підтримці вразливих верств населення.",
+    "why": "Містяни можуть отримати необхідну допомогу або самі приєднатися до волонтерських ініціатив.",
+    "bullets": [
+     "У Нюрнберзі вшанували міських волонтерів",
+     "Понад 100 тисяч жителів залучені до волонтерської діяльності",
+     "Інформація про соціальні проєкти доступна на міському порталі"
+    ]
+   },
+   "de": {
+    "title": "Nürnberg ehrt Einsatz von über 100.000 Ehrenamtlichen",
+    "text": "Die Stadt Nürnberg hat bürgerschaftliches Engagement im Rahmen eines offiziellen Festakts gewürdigt. Nach Angaben der Verwaltung engagieren sich mehr als 100.000 Nürnbergerinnen und Nürnberger regelmäßig in gemeinnützigen und sozialen Projekten. Vertreter der Stadtspitze betonten die zentrale Rolle freiwilliger Helfer bei der Unterstützung hilfsbedürftiger Menschen.",
+    "why": "Bürger können bei Bedarf Unterstützung finden oder sich selbst in städtischen Initiativen einbringen.",
+    "bullets": [
+     "Stadt Nürnberg richtet Feierstunde für Ehrenamtliche aus",
+     "Über 100.000 Menschen engagieren sich in der Stadt",
+     "Informationen zu Angeboten und Mitwirkung über das Stadtportal"
+    ]
+   },
+   "en": {
+    "title": "Nuremberg honors dedication of over 100,000 volunteers",
+    "text": "The city of Nuremberg recognized its civic volunteers at an official ceremony celebrating their contribution to community life. According to municipal estimates, more than 100,000 residents regularly volunteer in charitable and social initiatives. City officials underscored the indispensable role volunteers play in supporting vulnerable community members.",
+    "why": "Residents can access volunteer services or get involved in community initiatives themselves.",
+    "bullets": [
+     "Nuremberg holds tribute for active civic volunteers",
+     "Over 100,000 locals participate in volunteer initiatives",
+     "Project and sign-up details are available on the city portal"
+    ]
+   },
+   "tr": {
+    "title": "Nürnberg'de 100 bini aşkın gönüllünün topluma katkısı onurlandırıldı",
+    "text": "Nürnberg Belediyesi, kent yaşamına sundukları değerli katkılardan ötürü gönüllülere yönelik resmi bir ödül töreni düzenledi. Belediye verilerine göre 100.000'den fazla Nürnbergli, sosyal ve hayırsever projelere düzenli olarak destek veriyor. Belediye yetkilileri, gönüllülerin özellikle dezavantajlı kesimlerin desteklenmesindeki rolüne dikkat çekti.",
+    "why": "Şehir sakinleri ihtiyaç duyduklarında bu yardım ağlarından destek alabilir veya gönüllü projelere bizzat katılabilir.",
+    "bullets": [
+     "Nürnberg'de gönüllüler onuruna resmi bir tören düzenlendi",
+     "100 binden fazla kent sakini gönüllülük faaliyetlerinde aktif yer alıyor",
+     "Sosyal projelere ilişkin detaylara kentin resmi portalından ulaşılabilir"
+    ]
+   },
+   "ar": {
+    "title": "مدينة Nürnberg تحتفي بجهود أكثر من 100 ألف متطوع",
+    "text": "أقامت سلطات مدينة Nürnberg حفلاً رسمياً لتكريم المتطوعين تقديراً لعطائهم الفاعل في خدمة المجتمع المحلي. وبحسب إحصاءات البلدية، يشارك أكثر من 100 ألف من سكان المدينة بانتظام في المبادرات الخيرية والاجتماعية. وأكد مسؤولو الإدارة المحلية على الدور الحيوي الذي يلعبه هؤلاء الناشطون في مساندة الفئات الأكثر هشاشة.",
+    "why": "يتيح ذلك للسكان إمكانية الحصول على الدعم المجتمعي أو الانضمام إلى المشاريع التطوعية في المدينة.",
+    "bullets": [
+     "إقامة حفل تكريم رسمي للمتطوعين في Nürnberg",
+     "أكثر من 100 ألف مواطن يشاركون في الأنشطة التطوعية",
+     "المعلومات حول المشاريع الاجتماعية متاحة عبر بوابة المدينة الإلكترونية"
+    ]
+   },
+   "pl": {
+    "title": "W Norymberdze wyróżniono ponad 100 tysięcy miejskich wolontariuszy",
+    "text": "Władze Norymbergi zorganizowały oficjalną uroczystość, by uhonorować wolontariuszy za ich wkład w życie lokalnej społeczności. Według danych magistratu ponad 100 000 mieszkańców regularnie angażuje się w inicjatywy charytatywne i społeczne. Przedstawiciele administracji miejskiej podkreślili kluczową rolę społeczników we wspieraniu grup najbardziej potrzebujących.",
+    "why": "Mieszkańcy mogą skorzystać z dostępnego wsparcia lub sami włączyć się w miejskie projekty wolontariackie.",
+    "bullets": [
+     "W Norymberdze odbyła się uroczysta gala na cześć wolontariuszy",
+     "Ponad 100 tysięcy mieszkańców działa w wolontariacie",
+     "Informacje o inicjatywach społecznych są dostępne na miejskim portalu"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "03bd7532102f9cc2",
+  "city": "nuernberg",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-byvshem-zdanii-univermaga-kaufhof-v-nyurnberge-mogut-sozdat-zhile-03bd",
+  "source": "NN.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2kzOXZZWjV5aGhjRW9raG5pOGM4eVFTWG10U213RE14d2QwMkhYNUR4UmE4TnJrUU1hWG1KNDJnVEdiYmd5dE5ReExCX0RvLWdsOVBvNWFOUFZOd3VSQklLNmJnN3BjeVJqZXRYN09nSEFtX2dZOTBDQlFacTFfb2lGV3h1aHhRNDhMNkE4TEh2d3JiTE8yQk1Uakh2akhSZm9TSlgyeHM0NGZMMFpHckpLaFc3eGJWb0hKaVdlX3R0dw?oc=5",
+  "tags": [
+   "город",
+   "жильё"
+  ],
+  "cat": "zhilye",
+  "rank": 3,
+  "district": "",
+  "src_title": "Wohnen im früheren Konsumtempel? Stadt Nürnberg stellt erste Ideen für den Kaufhof vor - NN.de",
+  "tr": {
+   "ru": {
+    "title": "В бывшем здании универмага Kaufhof в Нюрнберге могут создать жилье",
+    "text": "Администрация Нюрнберга представила первые концепции перепланировки закрытого универмага Kaufhof в центре города. Одним из основных предложений стало размещение жилых апартаментов и общественных пространств в бывших торговых залах. Муниципалитет рассчитывает за счет проекта оживить пустующую коммерческую недвижимость.",
+    "why": "В историческом центре Нюрнберга могут появиться новые квартиры и зоны отдыха.",
+    "bullets": [
+     "Власти Нюрнберга обсудили варианты переустройства здания Kaufhof",
+     "Проект предполагает создание квартир и общественных площадей",
+     "Концепция проходит дальнейшие согласования в городском совете"
+    ]
+   },
+   "uk": {
+    "title": "У колишній будівлі універмагу Kaufhof у Нюрнберзі можуть облаштувати житло",
+    "text": "Адміністрація Нюрнберга представила перші концепції перепланування закритого універмагу Kaufhof у центрі міста. Однією з головних пропозицій стало розміщення житлових апартаментів та громадських просторів у колишніх торгових залах. Завдяки проєкту муніципалітет розраховує оживити порожню комерційну нерухомість.",
+    "why": "В історичному центрі Нюрнберга можуть з'явитися нові квартири та зони відпочинку.",
+    "bullets": [
+     "Влада Нюрнберга обговорила варіанти перебудови будівлі Kaufhof",
+     "Проєкт передбачає створення квартир та громадських просторів",
+     "Концепція проходить подальше узгодження в міській раді"
+    ]
+   },
+   "de": {
+    "title": "Ehemaliges Kaufhof-Gebäude in Nürnberg könnte zu Wohnraum werden",
+    "text": "Die Nürnberger Stadtverwaltung hat erste Entwürfe für den Umbau des geschlossenen Kaufhof-Warenhauses in der Innenstadt vorgestellt. Ein zentraler Vorschlag sieht vor, in den einstigen Verkaufsflächen Wohnungen und öffentliche Räume einzurichten. Mit diesem Vorhaben möchte die Stadt die leerstehende Gewerbeimmobilie wiederbeleben.",
+    "why": "In der Nürnberger Altstadt könnten neue Wohnungen und Aufenthaltsbereiche entstehen.",
+    "bullets": [
+     "Nürnberger Stadtspitze berät über Nachnutzung des Kaufhof-Gebäudes",
+     "Pläne sehen Wohnraum und Gemeinschaftsflächen vor",
+     "Konzept wird nun im Stadtrat weiter abgestimmt"
+    ]
+   },
+   "en": {
+    "title": "Former Kaufhof department store in Nuremberg could be converted into housing",
+    "text": "The Nuremberg city administration has presented initial concepts for redeveloping the vacant Kaufhof department store in the city center. One of the main proposals involves transforming the former sales floors into residential apartments and public community spaces. The municipality hopes the project will revitalize the empty commercial property.",
+    "why": "New apartments and recreation areas could emerge in Nuremberg's historic city center.",
+    "bullets": [
+     "Nuremberg authorities discussed redevelopment options for the Kaufhof building",
+     "The project includes apartments and public spaces",
+     "The concept is undergoing further approval by the city council"
+    ]
+   },
+   "tr": {
+    "title": "Nürnberg'deki eski Kaufhof mağazası konut projesine dönüştürülebilir",
+    "text": "Nürnberg Belediyesi, şehir merkezindeki kapalı Kaufhof mağazasının dönüştürülmesine ilişkin ilk konseptleri paylaştı. Öne çıkan önerilerden biri, eski satış alanlarının konut ve kamusal yaşam alanlarına çevrilmesi oldu. Belediye, bu projeyle boş kalan ticari alanı yeniden canlandırmayı hedefliyor.",
+    "why": "Nürnberg'in tarihi merkezinde yeni konutlar ve dinlenme alanları açılabilir.",
+    "bullets": [
+     "Nürnberg yetkilileri Kaufhof binasının dönüşüm alternatiflerini değerlendirdi",
+     "Proje, konut ve kamusal alanların inşasını öngörüyor",
+     "Tasarının şehir meclisindeki onay süreci devam ediyor"
+    ]
+   },
+   "ar": {
+    "title": "مبنى متجر Kaufhof السابق في نورنبرغ قد يتحول إلى مجمع سكني",
+    "text": "قدمت بلدية نورنبرغ المقترحات الأولية لإعادة تأهيل مبنى متجر Kaufhof المغلق في وسط المدينة. وكان من أبرز المقترحات تحويل صالات العرض السابقة إلى شقق سكنية ومساحات مجتمعية عامة. وتأمل البلدية من خلال هذا المشروع في بث الحياة مجدداً في هذا العقار التجاري المهجور.",
+    "why": "المركز التاريخي لمدينة نورنبرغ قد يشهد توفير شقق جديدة ومناطق ترفيهية.",
+    "bullets": [
+     "سلطات نورنبرغ ناقشت خيارات إعادة استغلال مبنى Kaufhof",
+     "المشروع يتضمن إنشاء شقق سكنية ومساحات عامة",
+     "المخطط قيد المراجعة والاعتماد في مجلس المدينة"
+    ]
+   },
+   "pl": {
+    "title": "Dawny dom towarowy Kaufhof w Norymberdze może zyskać funkcję mieszkalną",
+    "text": "Władze Norymbergi przedstawiły wstępne koncepcje zagospodarowania zamkniętego domu towarowego Kaufhof w centrum miasta. Wśród głównych propozycji znalazło się przekształcenie dawnych hal handlowych w mieszkania oraz przestrzenie publiczne. Magistrat liczy na to, że projekt ożywi opuszczoną nieruchomość komercyjną.",
+    "why": "W historycznym centrum Norymbergi mogą powstać nowe lokale mieszkalne i strefy rekreacyjne.",
+    "bullets": [
+     "Władze Norymbergi omówiły warianty przebudowy gmachu Kaufhof",
+     "Projekt zakłada stworzenie mieszkań i przestrzeni publicznych",
+     "Koncepcja czeka na dalsze decyzje rady miasta"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "b02614626c491a81",
+  "city": "hannover",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-na-detskoy-ploschadke-v-garbsene-proizoshlo-napadenie-na-14-letnyuyu-d-b026",
+  "source": "Spiegel",
+  "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcGpjNlJfNE1CVUpfNG10VHdqRTIzVE9hVU13REJobWw1MHNZNGJVQWUtSThtblNMT196TnlaRFQ0R09DOWlIWEYtS1lGQ2xabVhDSjVPR3pKZzhXcDhzSmtMbzFmaXJ1aktZNUh3NlVteVRpNW5HR2xRcDZpZV9lWlZqQXVvenVqbW96Zl81V1dLajdNb1RkV1VBUHZETUd4dEh6QVUtM0FGcU9SN1JzZFEtMlpLRTA5dVp6MXVhZFBFNlhZbENkekJHR3MzTjl5bjRNR0UwLUp2QW1JcExfd19wdUtjY1RXcTltbFRCdw?oc=5",
+  "tags": [
+   "безопасность",
+   "дети"
+  ],
+  "cat": "bezopasnost",
+  "rank": 2,
+  "district": "",
+  "src_title": "Garbsen bei Hannover: 14-Jährige verliert bei Angriff auf Spielplatz Bewusstsein - Spiegel",
+  "tr": {
+   "ru": {
+    "title": "На детской площадке в Гарбсене произошло нападение на 14-летнюю девочку",
+    "text": "В пригороде Ганновера Garbsen 14-летняя девочка потеряла сознание в результате нападения на детской площадке. Пострадавшей потребовалась медицинская помощь после полученных травм. Правоохранительные органы проводят расследование и устанавливают личности нападавших.",
+    "why": "Родителям и подросткам в районе рекомендуется проявлять осторожность.",
+    "bullets": [
+     "Подросток потеряла сознание после конфликта на площадке в Garbsen",
+     "Пострадавшую передали бригаде скорой помощи",
+     "Полиция разыскивает участников нападения и опрашивает очевидцев"
+    ]
+   },
+   "uk": {
+    "title": "На дитячому майданчику в Гарбсені скоєно напад на 14-річну дівчинку",
+    "text": "У передмісті Ганновера Garbsen 14-річна дівчинка знепритомніла внаслідок нападу на дитячому майданчику. Постраждалій через отримані травми знадобилася медична допомога. Правоохоронці розслідують інцидент та встановлюють особи нападників.",
+    "why": "Батькам і підліткам у цьому районі радять бути обачними.",
+    "bullets": [
+     "Підліток знепритомніла після сутички на майданчику в Garbsen",
+     "Постраждалу передали бригаді швидкої допомоги",
+     "Поліція розшукує нападників та опитує свідків"
+    ]
+   },
+   "de": {
+    "title": "Angriff auf Spielplatz in Garbsen: 14-Jährige verliert das Bewusstsein",
+    "text": "Im hannoverschen Vorort Garbsen ist ein 14-jähriges Mädchen nach einem Angriff auf einem Spielplatz ohnmächtig geworden. Die Jugendliche erlitt Verletzungen und musste medizinisch versorgt werden. Die Polizei hat die Ermittlungen aufgenommen und arbeitet an der Identifizierung der Täter.",
+    "why": "Eltern und Jugendlichen in der Umgebung wird zur Vorsicht geraten.",
+    "bullets": [
+     "Teenager verliert nach Vorfall auf Spielplatz in Garbsen das Bewusstsein",
+     "Verletzte vom Rettungsdienst versorgt",
+     "Polizei fahndet nach Beteiligten und sucht Zeugen"
+    ]
+   },
+   "en": {
+    "title": "14-year-old girl attacked on a playground in Garbsen",
+    "text": "In the Hanover suburb of Garbsen, a 14-year-old girl was left unconscious following an assault on a playground. The victim required medical treatment for her injuries. Law enforcement authorities are investigating the incident and working to identify the attackers.",
+    "why": "Parents and teenagers in the area are advised to exercise caution.",
+    "bullets": [
+     "Teenager knocked unconscious after conflict on a playground in Garbsen",
+     "The victim was treated by paramedics",
+     "Police are searching for suspects and interviewing witnesses"
+    ]
+   },
+   "tr": {
+    "title": "Garbsen'deki çocuk parkında 14 yaşındaki kıza saldırı",
+    "text": "Hannover yakınlarındaki Garbsen'de, çocuk parkında saldırıya uğrayan 14 yaşındaki bir kız çocuğu bilincini kaybetti. Yaralanan çocuğa olay yerine gelen sağlık ekipleri müdahale etti. Polis olayla ilgili soruşturma başlatırken saldırganların kimliğini tespit etmeye çalışıyor.",
+    "why": "Bölgedeki ebeveynlerin ve gençlerin dikkatli olmaları öneriliyor.",
+    "bullets": [
+     "Garbsen'deki parkta çıkan tartışmada bayılan genç kız hastaneye kaldırıldı",
+     "Yaralı çocuk sağlık ekiplerine teslim edildi",
+     "Polis saldırganları arıyor ve görgü tanıklarını dinliyor"
+    ]
+   },
+   "ar": {
+    "title": "الاعتداء على فتاة تبلغ 14 عاماً في حديقة ألعاب في غاربسن",
+    "text": "فقدت فتاة تبلغ من العمر 14 عاماً وعيها إثر تعرضها لاعتداء في حديقة ألعاب ببلدة Garbsen قرب هانوفر. وتطلبت الإصابات التي لحقت بها تدخلاً طبياً عاجلاً. وتباشر الأجهزة الأمنية التحقيق لتحديد هويات المعتدين وملاحقتهم.",
+    "why": "يُنصح أولياء الأمور واليافعون في المنطقة بتوخي الحيطة والحذر.",
+    "bullets": [
+     "إغماء فتاة إثر شجار داخل حديقة في Garbsen",
+     "نقل المصابة إلى طاقم الإسعاف لتلقي الرعاية الطبية",
+     "الشرطة تبحث عن المتورطين وتستجوب شهود العيان"
+    ]
+   },
+   "pl": {
+    "title": "Napaść na 14-latkę na placu zabaw w Garbsen",
+    "text": "Na placu zabaw w Garbsen pod Hanowerem 14-letnia dziewczynka straciła przytomność w wyniku napaści. Poszkodowana wymagała natychmiastowej pomocy medycznej z powodu odniesionych obrażeń. Policja prowadzi śledztwo i ustala tożsamość sprawców.",
+    "why": "Rodzicom i młodzieży w tej okolicy zaleca się zachowanie ostrożności.",
+    "bullets": [
+     "Nastolatka straciła przytomność po incydencie na placu zabaw w Garbsen",
+     "Poszkodowaną zaopiekował się zespół ratownictwa medycznego",
+     "Policja poszukuje sprawców i przesłuchuje świadków zdarzenia"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "3edd9b7e60d139fa",
+  "city": "stuttgart",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-futbolnye-bolelschiki-perekryli-ulitsu-v-shtutgarte-iz-za-translyatsii-3edd",
+  "source": "SWR",
+  "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmVWYktwQno2d2xNYUl2X0FUelRuWVpwb3dIbGNIbHg4UG1lUFdqNFJzVkFnUlpnNUVhdG85Tk1CZ3kxQjZES0RzVUFTa2hzcjZVYmVXT09ITkxqMndobnIyNlluRXRwZXFfUF9rN09WNEN3R0xlai1DYlFNMkc2ZndoVTlnR1owZ0NabDY1YVZNVXVRRWIyQXBkcVdMLTJFTGZzbTdn?oc=5",
+  "tags": [
+   "транспорт",
+   "безопасность"
+  ],
+  "cat": "transport",
+  "rank": 2,
+  "district": "",
+  "src_title": "Stuttgart: WM-Fans blockieren Straße wegen Public Viewing - SWR",
+  "tr": {
+   "ru": {
+    "title": "Футбольные болельщики перекрыли улицу в Штутгарте из-за трансляции",
+    "text": "В Штутгарте группа футбольных болельщиков заблокировала проезжую часть во время массового просмотра матча. Спонтанное скопление людей привело к временной остановке дорожного движения на прилегающей улице. На место прибыли наряды полиции для освобождения дороги и восстановления нормального движения.",
+    "why": "Водителям и пассажирам транспорта стоит учитывать заторы рядом с фан-зонами.",
+    "bullets": [
+     "Фанаты перекрыли улицу во время открытой трансляции матча",
+     "Инцидент временно парализовал движение транспорта на участке",
+     "Выбирайте пути объезда мест массовых просмотров в дни игр"
+    ]
+   },
+   "uk": {
+    "title": "У Штутгарті футбольні вболівальники перекрили вулицю через трансляцію",
+    "text": "У Штутгарті група футбольних фанатів заблокувала проїжджу частину під час масового перегляду матчу. Спонтанний натовп спричинив тимчасову зупинку руху транспорту на прилеглій вулиці. На місце прибули патрулі поліції, щоб звільнити дорогу та відновити безпечний рух.",
+    "why": "Водіям та пасажирам громадського транспорту варто враховувати можливі затори біля фан-зон.",
+    "bullets": [
+     "Фани перекрили вулицю під час публічної трансляції матчу",
+     "Інцидент тимчасово заблокував дорожній рух на ділянці",
+     "Обирайте шляхи об'їзду локацій масового перегляду у дні ігор"
+    ]
+   },
+   "de": {
+    "title": "Fußballfans blockieren Straße in Stuttgart während Live-Übertragung",
+    "text": "In Stuttgart hat eine Gruppe von Fußballfans während eines Public Viewings die Fahrbahn blockiert. Die spontane Menschenansammlung legte den Verkehr in der angrenzenden Straße zeitweise lahm. Die Polizei rückte an, um die Fahrbahn zu räumen und den Verkehr wieder in Gang zu bringen.",
+    "why": "Autofahrer und Fahrgäste sollten Staus im Umfeld von Fanmeilen einplanen.",
+    "bullets": [
+     "Fans blockieren Fahrbahn bei Spielübertragung",
+     "Verkehr auf dem betroffenen Abschnitt vorübergehend lahmgelegt",
+     "An Spieltagen sollten Bereiche rund um Public Viewings umfahren werden"
+    ]
+   },
+   "en": {
+    "title": "Football fans block street in Stuttgart during public viewing",
+    "text": "In Stuttgart, a crowd of football fans blocked the roadway during a mass screening of a match. The spontaneous gathering caused a temporary halt to traffic on the adjacent street. Police units were deployed to clear the road and restore normal traffic flow.",
+    "why": "Drivers and public transit passengers should expect congestion near fan zones.",
+    "bullets": [
+     "Fans blocked the street during a public screening of the match",
+     "The incident temporarily halted road traffic in the area",
+     "Consider alternate routes around screening venues on match days"
+    ]
+   },
+   "tr": {
+    "title": "Stuttgart'ta futbol taraftarları maç yayını nedeniyle caddeyi kapattı",
+    "text": "Stuttgart'ta maç izlemek için toplanan futbol taraftarları trafiğin aktığı yolu kapattı. Kalabalığın aniden birikmesi çevre caddelerde araç trafiğinin durmasına neden oldu. Olay yerine gelen polis ekipleri yolu açarak trafiği yeniden normale döndürdü.",
+    "why": "Sürücülerin ve yolcuların taraftar alanları yakınındaki yoğunluğu göz önünde bulundurması gerekiyor.",
+    "bullets": [
+     "Taraftarlar açık hava maç yayını sırasında caddeyi trafiğe kapattı",
+     "Olay nedeniyle bölgedeki trafik bir süreliğine kilitlendi",
+     "Maç günlerinde toplu izleme alanlarının etrafındaki alternatif güzergâhları tercih edin"
+    ]
+   },
+   "ar": {
+    "title": "جماهير كرة القدم تغلق شارعاً في شتوتغارت أثناء متابعة مباراة",
+    "text": "أغلقت مجموعة من مشجعي كرة القدم طريقاً رئيسياً في شتوتغارت أثناء تجمعهم لمشاهدة مباراة. وتسبب التجمهر العفوي في توقف مؤقت لحركة السير في الشارع المحيط. وتدخلت دوريات الشرطة في الموقع لإخلاء الطريق وإعادة فتح حركة المرور كالمعتاد.",
+    "why": "ينبغي للسائقين وركاب النقل العام مراعاة الازدحام بالقرب من مناطق المشجعين.",
+    "bullets": [
+     "المشجعون يقطعون الشارع أثناء بث علني للمباراة",
+     "الحادث تسبب في شلل مؤقت لحركة المرور بالمنطقة",
+     "يُفضل اختيار طرق بديلة لتفادي مناطق التجمعات في أيام المباريات"
+    ]
+   },
+   "pl": {
+    "title": "Kibice zablokowali ulicę w Stuttgarcie podczas transmisji meczu",
+    "text": "W Stuttgarcie grupa kibiców zablokowała jezdnię podczas wspólnego oglądania meczu. Spontaniczne zgromadzenie doprowadziło do chwilowego wstrzymania ruchu na sąsiedniej ulicy. Na miejsce przybyły patrole policji, które odblokowały przejazd i przywróciły płynność komunikacji.",
+    "why": "Kierowcy i pasażerowie powinni liczyć się z utrudnieniami w pobliżu stref kibica.",
+    "bullets": [
+     "Kibice zablokowali ulicę podczas publicznego pokazu meczu",
+     "Incydent tymczasowo sparaliżował ruch kołowy na tym odcinku",
+     "W dni meczowe warto wybierać trasy omijające miejsca masowych transmisji"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "b23c1245bcdd96a0",
+  "city": "duesseldorf",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-tysyachi-zhiteley-dyusseldorfa-vyshli-na-aktsiyu-protesta-protiv-afd-b23c",
+  "source": "NRZ",
+  "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVG5xeW54WnpLZk9jWDFsLXVlOUQwZlhNTG9SR2Z4UktwY0Y1OWhvNkRoTDZ4VnlGT1YzZDNEekJyOGhqalpSNV9COVRGT2h5cHV3ekRaX2g4bXlIYXpXeUtSZnpsYy1BYS1URGVLMVRKcThlSnBSbFRiSEtsY01PVEhjbjVhZHprZVdtTWlYa3lESnZ1bVljamdIQngtYW93ZlV3Y3hnS3pMTU83M0Z5ZTBEVHBDWW1va0VWbTNJR0tObFNLMEk4X05UWXZFQ3F1VUV2eTREXzE?oc=5",
+  "tags": [
+   "общество",
+   "митинг"
+  ],
+  "cat": "obshchestvo",
+  "rank": 3,
+  "district": "",
+  "src_title": "Großer Andrang bei Anti-AfD-Demonstration in Düsseldorf – \"Dürfen nicht wegsehen“ - NRZ",
+  "tr": {
+   "ru": {
+    "title": "Тысячи жителей Дюссельдорфа вышли на акцию протеста против AfD",
+    "text": "В центре Дюссельдорфа состоялась масштабная демонстрация против партии AfD под девизом гражданской солидарности. Участники шествия призвали общество не игнорировать радикализацию настроений в стране. На акцию собрались многочисленные горожане, представители профсоюзов и общественных объединений.",
+    "why": "Событие отражает общественные настроения и вызвало временные заторы в центре.",
+    "bullets": [
+     "В Дюссельдорфе прошла многолюдная акция протеста против AfD",
+     "В шествии приняли участие горожане и общественные активисты",
+     "Во время подобных шествий в центре возможны ограничения движения"
+    ]
+   },
+   "uk": {
+    "title": "Тисячі мешканців Дюссельдорфа вийшли на протест проти AfD",
+    "text": "У центрі Дюссельдорфа пройшла масштабна демонстрація проти партії AfD під гаслом громадянської солідарності. Учасники ходи закликали суспільство не ігнорувати радикалізацію настроїв у країні. До акції долучилися численні містяни, представники профспілок та громадських об'єднань.",
+    "why": "Подія свідчить про суспільні настрої та спричинила тимчасові затори в центрі міста.",
+    "bullets": [
+     "У Дюссельдорфі відбулася велелюдна акція протесту проти AfD",
+     "До ходи приєдналися містяни та громадські активісти",
+     "Під час таких демонстрацій можливі обмеження руху в центрі міста"
+    ]
+   },
+   "de": {
+    "title": "Tausende demonstrieren in Düsseldorf gegen die AfD",
+    "text": "In der Düsseldorfer Innenstadt haben Tausende Menschen im Zeichen bürgerschaftlicher Solidarität gegen die Partei AfD demonstriert. Die Teilnehmenden appellierten an die Gesellschaft, die fortschreitende Radikalisierung nicht hinzunehmen. Aufgerufen hatten zahlreiche Bürger, Gewerkschaften und zivilgesellschaftliche Bündnisse.",
+    "why": "Die Demonstration zeigt die politische Stimmung und führte zu zeitweisen Behinderungen im Zentrum.",
+    "bullets": [
+     "Großprotest gegen die AfD in Düsseldorf",
+     "Bürger und Aktivisten beteiligen sich am Demonstrationszug",
+     "Verkehrseinschränkungen im Innenstadtbereich möglich"
+    ]
+   },
+   "en": {
+    "title": "Thousands demonstrate in Düsseldorf against the AfD",
+    "text": "A large-scale demonstration against the AfD party took place in central Düsseldorf under the banner of civic solidarity. Protesters urged society not to ignore the growing radicalization in the country. The march drew numerous local residents, trade unionists, and civil society groups.",
+    "why": "The event reflects widespread public sentiment and caused temporary traffic disruptions downtown.",
+    "bullets": [
+     "Mass protest against the AfD held in Düsseldorf",
+     "Residents and community activists took part in the march",
+     "Traffic restrictions may occur in the city center during such marches"
+    ]
+   },
+   "tr": {
+    "title": "Düsseldorf'ta binlerce kişi AfD'ye karşı sokaklara döküldü",
+    "text": "Düsseldorf şehir merkezinde, toplumsal dayanışma vurgusuyla AfD partisine karşı geniş katılımlı bir protesto yürüyüşü düzenlendi. Göstericiler, toplumun radikalleşmeye karşı duyarsız kalmaması çağrısında bulundu. Eyleme çok sayıda vatandaşın yanı sıra sendikalar ve sivil toplum kuruluşları katıldı.",
+    "why": "Toplumsal tepkiyi yansıtan gösteri, merkezde geçici trafik aksamalarına yol açtı.",
+    "bullets": [
+     "Düsseldorf'ta AfD karşıtı kitlesel bir protesto yürüyüşü yapıldı",
+     "Yürüyüşe kent sakinleri ve sivil toplum temsilcileri yoğun ilgi gösterdi",
+     "Şehir merkezindeki bu tür gösteriler sırasında trafik kısıtlamaları yaşanabilir"
+    ]
+   },
+   "ar": {
+    "title": "آلاف المتظاهرين في دوسلدورف يحتجون ضد حزب AfD",
+    "text": "شهد وسط مدينة دوسلدورف مظاهرة حاشدة ضد حزب AfD تحت شعار التضامن المدني. ودعا المشاركون في المسيرة المجتمع إلى عدم التغاضي عن تصاعد التطرف في البلاد. وشهدت الفعالية مشاركة واسعة من سكان المدينة وممثلي النقابات والجمعيات الأهلية.",
+    "why": "يعكس الحدث المزاج العام وأدى إلى اختناقات مرورية مؤقتة في وسط المدينة.",
+    "bullets": [
+     "خروج مظاهرة احتجاجية حاشدة ضد حزب AfD في دوسلدورف",
+     "مشاركة واسعة من الأهالي والناشطين المدنيين في المسيرة",
+     "احتمال فرض قيود على حركة المرور في المركز أثناء هذه التظاهرات"
+    ]
+   },
+   "pl": {
+    "title": "Tysiące mieszkańców Düsseldorfu wyszło na ulice w proteście przeciwko AfD",
+    "text": "W centrum Düsseldorfu odbyła się wielotysięczna demonstracja przeciwko partii AfD pod hasłem solidarności obywatelskiej. Uczestnicy marszu zaapelowali, aby społeczeństwo nie ignorowało rosnącej radykalizacji nastrojów w kraju. Na zgromadzeniu pojawili się liczni mieszkańcy, przedstawiciele związków zawodowych oraz organizacji społecznych.",
+    "why": "Wydarzenie to odzwierciedla nastroje społeczne i wywołało chwilowe utrudnienia w centrum miasta.",
+    "bullets": [
+     "W Düsseldorfie przeszedł liczny marsz protestacyjny przeciwko AfD",
+     "W demonstracji wzięli udział mieszkańcy oraz aktywiści społeczni",
+     "Podczas tego typu marszów w centrum należy liczyć się z ograniczeniami w ruchu"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "23ab26d58e3a0d52",
+  "city": "duesseldorf",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-rayone-loerick-otkryli-126-apartamentov-dlya-vremennogo-prozhivaniya-23ab",
+  "source": "RP Online",
+  "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV0s5ZnNrMDhqa3g4NVgwNGVvZTVuYi1FN21RX0lVeWh2alVDM2N6UXNScE4zU2ZkR2MtRVJBdVNGcUUwMTM0ZnFlZ1FQaVhkdEpTd2ZDUXhGdTZLOTMwcVFCaHZwNFRiVWNUX0wycVA5Rmljc0t1elZRVlREdjlnTU1oRVhOZTVHb1k0bVpJMjNxbzFSZG9WakhUeVZrMWh2OGZrYVpHQkVObFBOZXdLRFhObk9uYmlXTTJkZ3dHOUw5WG9rN3VzeXlaWQ?oc=5",
+  "tags": [
+   "жильё",
+   "аренда"
+  ],
+  "cat": "zhilye",
+  "rank": 3,
+  "district": "",
+  "src_title": "In früheren Büros der Targobank: Wohnen auf Zeit – Anbieter eröffnet 126 Apartments in Lörick - RP Online",
+  "tr": {
+   "ru": {
+    "title": "В районе Lörick открыли 126 апартаментов для временного проживания",
+    "text": "В Дюссельдорфе бывшее офисное здание Targobank в районе Lörick переоборудовали под жилой комплекс на 126 квартир. Проект ориентирован на формат временного проживания для командированных специалистов и гостей города. Апартаменты полностью меблированы и подготовлены к сдаче в аренду.",
+    "why": "В Дюссельдорфе появились новые варианты для среднесрочной аренды жилья.",
+    "bullets": [
+     "Бывший офис Targobank в Lörick переделали в 126 апартаментов",
+     "Формат рассчитан на временное проживание специалистов и гостей",
+     "Условия аренды и бронирование доступны у компании-оператора"
+    ]
+   },
+   "uk": {
+    "title": "У районі Lörick відкрили 126 апартаментів для тимчасового проживання",
+    "text": "У Дюссельдорфі колишню офісну будівлю Targobank у районі Lörick переобладнали на житловий комплекс на 126 квартир. Проєкт орієнтований на тимчасове розміщення відряджених фахівців та гостей міста. Апартаменти повністю мебльовані й готові до оренди.",
+    "why": "У Дюссельдорфі з'явилися нові варіанти для середньострокової оренди житла.",
+    "bullets": [
+     "Колишній офіс Targobank у Lörick перетворили на 126 апартаментів",
+     "Формат розрахований на фахівців у відрядженнях і гостей міста",
+     "Умови оренди та бронювання доступні в компанії-оператора"
+    ]
+   },
+   "de": {
+    "title": "126 Serviced Apartments im Düsseldorfer Stadtteil Lörick eröffnet",
+    "text": "In Düsseldorf wurde ein ehemaliges Bürogebäude der Targobank im Stadtteil Lörick zu einer Wohnanlage mit 126 Apartments umgebaut. Das Projekt richtet sich an Geschäftsreisende, Expats und Besucher, die vorübergehend in der Stadt wohnen. Die Wohnungen sind voll möbliert und bezugsfertig.",
+    "why": "In Düsseldorf entstehen neue Optionen für mittelfristiges Wohnen.",
+    "bullets": [
+     "Ehemaliger Targobank-Komplex in Lörick zu 126 Apartments umgestaltet",
+     "Konzept zielt auf Fachkräfte und Gäste der Stadt ab",
+     "Mietkonditionen und Buchungen direkt über den Betreiber"
+    ]
+   },
+   "en": {
+    "title": "126 serviced apartments opened in Düsseldorf's Lörick district",
+    "text": "In Düsseldorf, a former Targobank office building in the Lörick district has been converted into a residential complex with 126 units. The development focuses on temporary accommodation for business travelers, professionals on assignment, and visitors. The apartments are fully furnished and ready for rent.",
+    "why": "Düsseldorf gains new options for medium-term housing rentals.",
+    "bullets": [
+     "Former Targobank office in Lörick converted into 126 apartments",
+     "Aimed at visiting professionals and short-to-medium-term guests",
+     "Rental terms and bookings are managed by the operator"
+    ]
+   },
+   "tr": {
+    "title": "Lörick semtinde geçici konaklama için 126 daire hizmete girdi",
+    "text": "Düsseldorf'un Lörick semtindeki eski Targobank ofis binası, 126 dairelik bir yaşam alanına dönüştürüldü. Proje, iş seyahatine çıkan uzmanlar ve şehre gelen misafirler için geçici konaklama konseptiyle tasarlandı. Dairelerin tamamı mobilyalı şekilde kiralamaya hazır hale getirildi.",
+    "why": "Düsseldorf'ta orta vadeli ev kiralama arayışında olanlar için yeni seçenekler oluştu.",
+    "bullets": [
+     "Lörick'teki eski Targobank ofisi 126 dairelik konut kompleksine çevrildi",
+     "Konsept, uzmanların ve ziyaretçilerin geçici konaklamasını hedefliyor",
+     "Kiralama ve rezervasyon şartlarına işletmeci şirket üzerinden ulaşılabiliyor"
+    ]
+   },
+   "ar": {
+    "title": "افتتاح 126 شقة للإقامة المؤقتة في حي Lörick",
+    "text": "تحول مبنى المكاتب السابق التابع لمصرف Targobank في حي Lörick بمدينة دوسلدورف إلى مجمع يضم 126 شقة سكنية. ويستهدف المشروع نمط الإقامة المؤقتة للمتخصصين في مهام عمل وزوار المدينة. وقد تم تجهيز الشقق بالكامل بالأثاث وهي معدة للإيجار.",
+    "why": "توفير خيارات جديدة للإيجار متوسط الأجل في دوسلدورف.",
+    "bullets": [
+     "تحويل مقر Targobank السابق في Lörick إلى 126 شقة سكنية",
+     "المشروع مخصص للإقامة المؤقتة للمهنيين والضيوف",
+     "شروط الإيجار والحجز متاحة لدى الشركة المشغلة"
+    ]
+   },
+   "pl": {
+    "title": "W dzielnicy Lörick otwarto 126 apartamentów na pobyt czasowy",
+    "text": "W Düsseldorfie dawny biurowiec Targobank w dzielnicy Lörick zaadaptowano na kompleks mieszkalny ze 126 lokalami. Inwestycja powstała z myślą o pobytach czasowych dla specjalistów na kontraktach oraz gości odwiedzających miasto. Apartamenty zostały w pełni umeblowane i przygotowane pod wynajem.",
+    "why": "W Düsseldorfie pojawiły się nowe opcje najmu średnioterminowego.",
+    "bullets": [
+     "Dawny biurowiec Targobank w Lörick przekształcono w 126 mieszkań",
+     "Oferta skierowana jest do pracowników w delegacjach i gości miasta",
+     "Szczegóły wynajmu i rezerwacji prowadzi firma zarządzająca kompleksem"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "240977f14d5ce455",
+  "city": "frankfurt",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-basketbolnyy-klub-skyliners-vyshel-v-final-chetyreh-kubka-germanii-2409",
+  "source": "hessenschau.de",
+  "source_url": "https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/skyliners-kroenen-lauf-mit-chance-zur-kroenung-im-final-four-v1,skyliners-im-final-four-100.html",
+  "tags": [
+   "спорт",
+   "баскетбол"
+  ],
+  "cat": "sport",
+  "rank": 2,
+  "district": "",
+  "src_title": "Skyliners krönen Lauf mit Chance zur Krönung im Final Four",
+  "tr": {
+   "ru": {
+    "title": "Баскетбольный клуб Skyliners вышел в «Финал четырех» Кубка Германии",
+    "text": "Франкфуртский клуб Skyliners пробился в «Финал четырех» Кубка BBL после победы в гостевом матче в Бонне. Успешная игра на выезде укрепила победную серию команды и дала шанс побороться за национальный трофей. Главный тренер коллектива Клаус Первас подчеркнул рабочий настрой игроков перед решающими матчами сезона.",
+    "why": "Городской баскетбольный клуб поборется за престижный кубок страны.",
+    "bullets": [
+     "Skyliners обыграли соперников в Бонне и вышли в полуфинал кубка",
+     "Болельщики команды смогут поддержать клуб в решающей стадии турнира",
+     "Расписание матчей Final Four определится в ближайшее время"
+    ]
+   },
+   "uk": {
+    "title": "Баскетбольний клуб Skyliners вийшов до «Фіналу чотирьох» Кубка Німеччини",
+    "text": "Франкфуртський клуб Skyliners пробився до «Фіналу чотирьох» Кубка BBL після перемоги у виїзному поєдинку в Бонні. Успіх на чужому майданчику продовжив переможну серію команди та дав шанс поборотися за національний трофей. Головний тренер Клаус Первас відзначив бойовий настрій гравців перед вирішальними матчами сезону.",
+    "why": "Баскетбольний клуб із Франкфурта змагатиметься за престижний національний кубок.",
+    "bullets": [
+     "Skyliners переграли суперників у Бонні та вийшли до півфіналу кубка",
+     "Уболівальники зможуть підтримати команду у вирішальній стадії турніру",
+     "Розклад матчів Final Four визначиться найближчим часом"
+    ]
+   },
+   "de": {
+    "title": "Skyliners Frankfurt ziehen ins TOP FOUR des BBL-Pokals ein",
+    "text": "Die Frankfurter Skyliners haben sich mit einem Auswärtssieg in Bonn einen Platz im TOP FOUR des BBL-Pokals gesichert. Der Erfolg festigte die jüngste Siegesserie des Teams und eröffnet die Chance auf den nationalen Titel. Headcoach Klaus Perwas hob vor den entscheidenden Saisonspielen die geschlossene Teamleistung hervor.",
+    "why": "Das Frankfurter Team kämpft um eine der renommiertesten Trophäen des deutschen Basketballs.",
+    "bullets": [
+     "Skyliners triumphieren in Bonn und stehen im Halbfinale",
+     "Fans können ihre Mannschaft in der Endrunde anfeuern",
+     "Der finale Spielplan für das TOP FOUR steht in Kürze fest"
+    ]
+   },
+   "en": {
+    "title": "Skyliners reach the German BBL Cup Final Four",
+    "text": "Frankfurt's Skyliners have advanced to the BBL Cup Final Four following an away victory in Bonn. The road win extended the team's winning streak and gives them a shot at a national trophy. Head coach Klaus Perwas praised the team's focus and determination ahead of the season's crucial games.",
+    "why": "The Frankfurt basketball club will compete for a prestigious national trophy.",
+    "bullets": [
+     "Skyliners beat Bonn on the road to reach the cup semi-finals",
+     "Fans will be able to support the team in the tournament's final stage",
+     "The Final Four schedule will be announced shortly"
+    ]
+   },
+   "tr": {
+    "title": "Skyliners basketbol takımı Almanya Kupası Dörtlü Finali'ne yükseldi",
+    "text": "Frankfurt temsilcisi Skyliners, Bonn deplasmanında elde ettiği galibiyetle BBL Kupası Dörtlü Finali'ne (Final Four) adını yazdırdı. Dış sahadaki bu başarı takımın galibiyet serisini perçinlerken kupa mücadelesinde iddialı konuma getirdi. Başantrenör Klaus Perwas, oyuncuların kritik maçlar öncesindeki yüksek konsantrasyonuna dikkat çekti.",
+    "why": "Şehrin basketbol takımı prestijli ulusal kupa için parkeye çıkacak.",
+    "bullets": [
+     "Skyliners, Bonn'u mağlup ederek kupa yarı finaline adını yazdırdı",
+     "Taraftarlar turnuvanın final aşamasında takımlarını destekleyebilecek",
+     "Final Four maç takvimi önümüzdeki günlerde netleşecek"
+    ]
+   },
+   "ar": {
+    "title": "فريق Skyliners لكرة السلة يتأهل إلى المربع الذهبي لكأس ألمانيا",
+    "text": "حجز نادي Skyliners من فرانكفورت مقعده في المربع الذهبي Final Four لكأس BBL بعد فوزه خارج أرضه على بون. وعزز هذا الانتصار الخارجي سلسلة انتصارات الفريق، مانحاً إياه فرصة المنافسة على اللقب المحلي. وأكد المدرب كلاوس بيرفاس Klaus Perwas على الجاهزية العالية والتركيز لدى لاعبيه قبل خوض المواجهات الحاسمة.",
+    "why": "نادي المدينة لكرة السلة ينافس على لقب محلي مرموق.",
+    "bullets": [
+     "فوز Skyliners على بون وحسم بطاقة التأهل لنصف النهائي",
+     "جماهير الفريق تستعد لمؤازرته في المرحلة الحاسمة من البطولة",
+     "تحديد جدول مباريات Final Four سيتم في الفترة القريبة المقبلة"
+    ]
+   },
+   "pl": {
+    "title": "Koszykarze Skyliners awansowali do Final Four Pucharu Niemiec",
+    "text": "Klub Skyliners z Frankfurtu awansował do turnieju Final Four Pucharu BBL po wyjazdowym zwycięstwie w Bonn. Wygrana na trudnym terenie przedłużyła zwycięską passę zespołu i dała szansę na zdobycie krajowego trofeum. Trener Klaus Perwas podkreślił bojowe nastawienie swoich zawodników przed decydującą fazą rozgrywek.",
+    "why": "Frankfurcki klub powalczy o prestiżowe trofeum krajowe.",
+    "bullets": [
+     "Skyliners pokonali rywali w Bonn i awansowali do półfinału pucharu",
+     "Kibice drużyny będą mogli wesprzeć zespół w fazie finałowej",
+     "Terminarz meczów Final Four zostanie ogłoszony wkrótce"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "a27e21891d60dad9",
+  "city": "koeln",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-karl-lauterbah-iz-kelna-mozhet-stat-sopredsedatelem-sdpg-a27e",
+  "source": "wdr.de",
+  "source_url": "https://www1.wdr.de/politik/spd-vorsitz-suche-lauterbach-jung-schwesig-100.html",
+  "tags": [
+   "политика",
+   "выборы",
+   "кёльн"
+  ],
+  "cat": "obshchestvo",
+  "rank": 2,
+  "district": "",
+  "src_title": "Neuer SPD-Co-Chef: Karl Lauterbach oder Burkhard Jung?",
+  "tr": {
+   "ru": {
+    "title": "Карл Лаутербах из Кёльна может стать сопредседателем СДПГ",
+    "text": "Социал-демократическая партия Германии SPD ведет консультации по избранию нового руководства. Бывший федеральный министр здравоохранения Карл Лаутербах, представляющий кёльнское отделение партии, рассматривается в качестве одного из претендентов на должность сопредседателя. Его возможным партнером во главе партии называют Мануэлу Швезиг. Окончательное решение о новом руководстве будет принято в ходе общепартийных процедур.",
+    "why": "Назначение политика из Кёльна может усилить позиции регионального отделения в федеральной повестке.",
+    "bullets": [
+     "Карл Лаутербах претендует на пост сопредседателя партии СДПГ",
+     "Касается партийных структур и сторонников СДПГ в регионе",
+     "Следить за результатами партийного голосования в новостях"
+    ]
+   },
+   "uk": {
+    "title": "Карл Лаутербах із Кельна може стати співголовою СДПН",
+    "text": "Соціал-демократична партія Німеччини SPD проводить консультації щодо обрання нового керівництва. Колишній федеральний міністр охорони здоров'я Карл Лаутербах, який представляє кельнський осередок партії, розглядається як один із претендентів на посаду співголови. Його потенційною партнеркою на чолі політсили називають Мануелу Швезіг. Остаточне рішення буде ухвалено під час внутрішньопартійних процедур.",
+    "why": "Призначення політика з Кельна може посилити позиції регіонального відділення на федеральному рівні.",
+    "bullets": [
+     "Карл Лаутербах претендує на посаду співголови партії СДПН",
+     "Інформація важлива для партійних структур та прихильників SPD у регіоні",
+     "Стежте за результатами партійного голосування в новинах"
+    ]
+   },
+   "de": {
+    "title": "Kölner Karl Lauterbach als möglicher SPD-Bundesvorsitzender gehandelt",
+    "text": "Die SPD berät derzeit über ihre künftige Führungsspitze. Der frühere Bundesgesundheitsminister Karl Lauterbach aus dem Kölner Parteiverband gilt als möglicher Kandidat für den Parteivorsitz im Spitzenduo mit Manuela Schwesig. Die endgültige Entscheidung über das neue Führungsteam fällt im Rahmen der parteiinternen Gremienbeschlüsse.",
+    "why": "Ein Kölner an der Parteispitze könnte die Bedeutung des regionalen Verbands auf Bundesebene stärken.",
+    "bullets": [
+     "Karl Lauterbach für den SPD-Parteivorsitz im Gespräch",
+     "Entscheidung relevant für Parteibasis und Unterstützer in der Region",
+     "Ergebnisse des internen Verfahrens in den Medien verfolgen"
+    ]
+   },
+   "en": {
+    "title": "Cologne's Karl Lauterbach in running for SPD co-chair",
+    "text": "Germany's Social Democratic Party (SPD) is holding consultations to choose its new leadership. Former Federal Minister of Health Karl Lauterbach, representing the Cologne party chapter, is being considered as a contender for co-chair, potentially alongside Manuela Schwesig. A final decision on the party leadership will be made through internal party procedures.",
+    "why": "The appointment of a Cologne-based politician could strengthen the regional branch's federal profile.",
+    "bullets": [
+     "Karl Lauterbach is a contender for the SPD co-chairmanship",
+     "Relevant for SPD party structures and supporters in the region",
+     "Follow the news for party voting results"
+    ]
+   },
+   "tr": {
+    "title": "Kölnlü Karl Lauterbach SPD eş başkanı olabilir",
+    "text": "Almanya Sosyal Demokrat Partisi (SPD), yeni yönetimini belirlemek üzere istişarelerini sürdürüyor. Partinin Köln teşkilatından eski Federal Sağlık Bakanı Karl Lauterbach, eş başkanlık için öne çıkan adaylar arasında yer alıyor. Lauterbach'ın liderlikteki olası ortağının Manuela Schwesig olabileceği belirtiliyor. Yeni yönetime ilişkin nihai karar parti içi süreçlerin tamamlanmasıyla verilecek.",
+    "why": "Kölnlü bir siyasetçinin seçilmesi, yerel teşkilatın federal siyasetteki ağırlığını artırabilir.",
+    "bullets": [
+     "Karl Lauterbach SPD eş başkanlığına aday gösterilen isimler arasında",
+     "Gelişme, bölgedeki parti örgütünü ve SPD seçmenlerini yakından ilgilendiriyor",
+     "Parti içi oylama sonuçları haber bültenlerinden takip edilebilir"
+    ]
+   },
+   "ar": {
+    "title": "كارل لاوترباخ من كولونيا مرشح لرئاسة مشتركة لحزب SPD",
+    "text": "يجري الحزب الاشتراكي الديمقراطي الألماني SPD مشاورات لاختيار قيادة جديدة. ويُطرح اسم وزير الصحة الاتحادي السابق كارل لاوترباخ Karl Lauterbach، ممثل فرع الحزب في كولونيا، كأحد أبرز المرشحين لمنصب الرئيس المشارك. ويتردد اسم مانويلا شفيسيغ Manuela Schwesig كشريكة محتملة له في قيادة الحزب. وسيُتخذ القرار النهائي عبر الإجراءات الحزبية المعتمدة.",
+    "why": "وصول سياسي من كولونيا إلى القيادة قد يعزز ثقل الفرع المحلي على المستوى الاتحادي.",
+    "bullets": [
+     "Karl Lauterbach مرشح بارز لقيادة حزب SPD المشتركة",
+     "الحدث يهم هياكل الحزب ومؤيدي الاشتراكيين الديمقراطيين في المنطقة",
+     "متابعة نتائج التصويت الداخلي للحزب عبر الأخبار"
+    ]
+   },
+   "pl": {
+    "title": "Karl Lauterbach z Kolonii może zostać współprzewodniczącym SPD",
+    "text": "Niemiecka partia socjaldemokratyczna SPD prowadzi rozmowy w sprawie wyboru nowych władz. Były federalny minister zdrowia Karl Lauterbach, reprezentujący kolońskie struktury ugrupowania, jest wymieniany jako jeden z głównych kandydatów na współprzewodniczącego. Jego potencjalną partnerką na czele partii ma być Manuela Schwesig. Ostateczne decyzje personalne zapadną podczas wewnątrzpartyjnych procedur.",
+    "why": "Wybór polityka z Kolonii może wzmocnić pozycję regionalnych struktur partii w polityce federalnej.",
+    "bullets": [
+     "Karl Lauterbach ubiega się o stanowisko współprzewodniczącego SPD",
+     "Sprawa dotyczy struktur partyjnych i sympatyków SPD w regionie",
+     "Wyniki partyjnego głosowania warto śledzić w doniesieniach medialnych"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "452243633c914802",
+  "city": "koeln",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-kelne-okolo-400-aktivistov-vyshli-na-demonstratsiyu-pokoleniya-z-4522",
+  "source": "Kölnische Rundschau",
+  "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOVFDbUhxY2Z1aFpVMTk0cG9uYVZHcExVbmw4Nk11T1d4MmtEYkxtQmZNSzN0bmJiWkczcnNobi1SUUZzMVZ2RUdMaHl2TmZEdmhWQ1JkY2pCRkxBdWVJNTExZzBlc3lfQmhNZGU0SUpUd3J0RDhSd1dNSVRZMU5jWXVRa3pRS3JIdkhkRi10SUZSY19XNkc4eERMRmlNVHBlSGF0OV9NdnNlUzI1RzFzV0dLMWJIdlZiTjA1Y21ROA?oc=5",
+  "tags": [
+   "демонстрация",
+   "общество",
+   "кёльн"
+  ],
+  "cat": "obshchestvo",
+  "rank": 2,
+  "district": "innenstadt",
+  "src_title": "Gen Z regelt in Köln: Rund 400 Teilnehmer bei Demos – friedlicher Verlauf - Kölnische Rundschau",
+  "tr": {
+   "ru": {
+    "title": "В Кёльне около 400 активистов вышли на демонстрацию поколения Z",
+    "text": "В центре Кёльна прошли акции протеста молодежного движения с участием около 400 человек. Мероприятие состоялось в спокойной обстановке и без серьезных нарушений порядка. Участники выразили свои требования по социальным, климатическим и общественным вопросам. Полиция сопровождала шествие по городским улицам, обеспечивая безопасность участников и прохожих.",
+    "why": "Акция повлияла на пешеходное и автомобильное движение в центре города на короткое время.",
+    "bullets": [
+     "В Кёльне состоялась мирная молодежная демонстрация с 400 участниками",
+     "Коснулось прохожих и водителей в центральной части Кёльна",
+     "Планировать маршруты в дни массовых акций с учетом перекрытий"
+    ]
+   },
+   "uk": {
+    "title": "У Кельні близько 400 активістів вийшли на демонстрацію покоління Z",
+    "text": "У центрі Кельна пройшли протести молодіжного руху за участю близько 400 осіб. Захід відбувся мирно й без серйозних правопорушень. Учасники озвучили вимоги щодо соціальних, кліматичних та суспільних проблем. Поліція супроводжувала колону вулицями міста, забезпечуючи безпеку демонстрантів та перехожих.",
+    "why": "Акція спричинила короткочасні обмеження для пішоходів і транспорту в центрі міста.",
+    "bullets": [
+     "У Кельні відбулася мирна молодіжна демонстрація за участю 400 осіб",
+     "Зачепило перехожих і водіїв у центральній частині міста",
+     "Плануйте маршрути в дні масових акцій з урахуванням перекриттів"
+    ]
+   },
+   "de": {
+    "title": "Rund 400 Aktivisten bei Demo der Generation Z in Köln",
+    "text": "In der Kölner Innenstadt haben sich rund 400 Menschen zu einer Kundgebung einer Jugendbewegung versammelt. Der Protestzug verlief weitgehend friedlich und ohne größere Zwischenfälle. Auf Transparenten und in Reden forderten die Teilnehmer Antworten auf soziale und klimapolitische Fragen. Die Polizei begleitete den Zug und sorgte für geordnete Abläufe.",
+    "why": "Die Demonstration führte kurzzeitig zu Verkehrsbehinderungen in der Innenstadt.",
+    "bullets": [
+     "Rund 400 Teilnehmer bei friedlicher Jugenddemo in Köln",
+     "Beeinträchtigungen für Fußgänger und Autofahrer im Zentrum",
+     "Verkehrswege an Aktionstagen entsprechend anpassen"
+    ]
+   },
+   "en": {
+    "title": "Around 400 activists attend Generation Z rally in Cologne",
+    "text": "A youth movement protest gathered about 400 participants in central Cologne. The demonstration proceeded peacefully without any major incidents. Protesters voiced demands concerning social, climate, and public policy issues. Police escorted the march through the streets to ensure the safety of participants and bystanders.",
+    "why": "The rally briefly affected pedestrian and vehicle traffic in the city center.",
+    "bullets": [
+     "Around 400 people joined a peaceful youth demonstration in Cologne",
+     "Pedestrians and drivers in central Cologne were briefly affected",
+     "Plan routes in advance around street closures on protest days"
+    ]
+   },
+   "tr": {
+    "title": "Köln'de yaklaşık 400 Z kuşağı aktivisti sokağa çıktı",
+    "text": "Köln şehir merkezinde gençlik hareketinin düzenlediği protestolara yaklaşık 400 kişi katıldı. Gösteri olaysız ve sakin bir havada geçti. Eylemciler sosyal adalet, iklim krizi ve toplumsal meselelere dair taleplerini dile getirdi. Polis, cadde boyunca yürüyen grubun ve çevredeki vatandaşların güvenliğini sağladı.",
+    "why": "Eylem, kent merkezindeki yaya ve araç trafiğinde kısa süreli aksamalara neden oldu.",
+    "bullets": [
+     "Köln'de 400 gencin katıldığı barışçıl bir gösteri yapıldı",
+     "Köln merkezindeki yayalar ve sürücüler kısa süreli etkilendi",
+     "Kitlesel eylem günlerinde olası yol kapanmalarını hesaba katarak rota oluşturun"
+    ]
+   },
+   "ar": {
+    "title": "نحو 400 ناشط من الجيل Z يتظاهرون في كولونيا",
+    "text": "شهد وسط كولونيا مسيرة احتجاجية لحراك شبابي شارك فيها قرابة 400 شخص. وجرت الفعالية في أجواء هادئة دون تسجيل حوادث أمنية تذكر. وطرح المتظاهرون مطالب شملت قضايا اجتماعية ومناخية وعامة، فيما رافقت الشرطة المسيرة عبر شوارع المدينة لتأمين سلامة المشاركين والمارة.",
+    "why": "أثرت المظاهرة لفترة وجيزة على حركة المشاة والسيارات في وسط المدينة.",
+    "bullets": [
+     "مظاهرة شبابية سلمية بمشاركة 400 شخص في كولونيا",
+     "تأثر عابر بالمارة والسائقين في منطقة وسط كولونيا",
+     "يُنصح بالتخطيط المسبق لمسارات التنقل في أيام المسيرات لتفادي الإغلاقات"
+    ]
+   },
+   "pl": {
+    "title": "W Kolonii około 400 aktywistów pokolenia Z wzięło udział w demonstracji",
+    "text": "W centrum Kolonii odbyły się protesty ruchu młodzieżowego z udziałem około 400 osób. Wydarzenie przebiegło spokojnie i bez incydentów. Uczestnicy przedstawili swoje postulaty dotyczące kwestii socjalnych, klimatycznych i społecznych. Nad bezpieczeństwem demonstrantów oraz przechodniów na trasie przemarszu czuwała policja.",
+    "why": "Akcja na krótko wpłynęła na ruch pieszy i samochodowy w śródmieściu.",
+    "bullets": [
+     "W Kolonii odbyła się spokojna manifestacja młodzieży z udziałem 400 osób",
+     "Utrudnienia dotknęły przechodniów i kierowców w centrum Kolonii",
+     "W dniach zgromadzeń warto planować trasy z uwzględnieniem zamknięć ulic"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "e4738a24d674060d",
+  "city": "muenchen",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-iz-myunhena-zapustyat-novye-pryamye-poezda-bez-peresadok-s-leta-2027-g-e473",
+  "source": "Abendzeitung München",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTR4aVFCWjRzakhMMzJHTzF0elV0ak84bE5nbGhYd3p0TUY1cW1DMUxRSVVOS2xYQV9GUll5VlJTa1Vjc21wU2YxeUVET1BhZ3B0Z1l6bHZGS2pYUVhDMVU2UFctMm51TU1ESFhrdkprSTVzZmh6b1dqWFhkZEQzaHJkN2lLYW9GQUZ0NG9jcUp6NjV4R1QtQ0pEMzlWbEtpNXhubW8teDZJb29jM21lLXp3OVFrRHRZTmhB?oc=5",
+  "tags": [
+   "поезда",
+   "транспорт",
+   "путешествия"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Ohne Umstieg von München: Neue Zugverbindungen ab Sommer 2027 - Abendzeitung München",
+  "tr": {
+   "ru": {
+    "title": "Из Мюнхена запустят новые прямые поезда без пересадок с лета 2027 года",
+    "text": "С лета 2027 года пассажиры из Мюнхена смогут воспользоваться новыми прямыми железнодорожными маршрутами без необходимости делать пересадки. Железнодорожные операторы планируют связать столицу Баварии с новыми направлениями для повышения комфорта дальних поездок. Обновление расписания призвано сократить время в пути и привлечь больше путешественников к поездкам на поездах вместо самолетов. Подробные графики и маршруты будут опубликованы ближе к запуску сообщения.",
+    "why": "Жители Мюнхена получат более удобные варианты путешествий по Германии и Европе.",
+    "bullets": [
+     "Летом 2027 года появятся новые беспересадочные поезда из Мюнхена",
+     "Касается всех жителей города, планирующих дальние поездки",
+     "Следить за анонсами продажи билетов на сайте Deutsche Bahn"
+    ]
+   },
+   "uk": {
+    "title": "З Мюнхена запустять нові прямі поїзди з літа 2027 року",
+    "text": "З літа 2027 року пасажири з Мюнхена зможуть подорожувати новими прямими залізничними маршрутами без пересадок. Залізничні компанії планують з'єднати столицю Баварії з новими напрямками, підвищуючи комфорт поїздок на далекі відстані. Оновлення графіка має скоротити час у дорозі та спонукати мандрівників частіше обирати поїзди замість літаків. Детальний розклад буде опубліковано ближче до запуску сполучення.",
+    "why": "Жителі Мюнхена отримають зручніші можливості для подорожей Німеччиною та Європою.",
+    "bullets": [
+     "Влітку 2027 року відкриються нові безпересадкові залізничні рейси з Мюнхена",
+     "Стосується всіх мешканців міста, які планують поїздки на далекі відстані",
+     "Стежте за стартом продажу квитків на офіційному сайті Deutsche Bahn"
+    ]
+   },
+   "de": {
+    "title": "Neue Direktzüge ab München ab Sommer 2027 geplant",
+    "text": "Ab Sommer 2027 können Bahnreisende ab München neue umsteigefreie Verbindungen nutzen. Die Bahnunternehmen wollen die bayerische Landeshauptstadt an zusätzliche Fernverkehrsziele anbinden, um den Reisekomfort spürbar zu erhöhen. Die Fahrplanerweiterung soll Reisezeiten verkürzen und eine umweltfreundliche Alternative zum Flugverkehr bieten. Genaue Fahrpläne und Strecken werden rechtzeitig vor dem Betriebsstart bekannt gegeben.",
+    "why": "Münchnerinnen und Münchner profitieren von besseren Verbindungen durch Deutschland und Europa.",
+    "bullets": [
+     "Neue Direktverbindungen ab München ab Sommer 2027",
+     "Relevant für alle Reisenden auf Fernstrecken",
+     "Buchungsstart auf der Website der Deutschen Bahn beachten"
+    ]
+   },
+   "en": {
+    "title": "New direct train services from Munich to launch in summer 2027",
+    "text": "Starting in summer 2027, passengers traveling from Munich will benefit from new direct, transfer-free rail routes. Rail operators aim to connect the Bavarian capital to new destinations to make long-distance travel more seamless. The updated timetable is designed to cut travel times and encourage more passengers to choose trains over flights. Detailed routes and schedules will be published closer to the launch date.",
+    "why": "Munich residents will gain more convenient travel options across Germany and Europe.",
+    "bullets": [
+     "New direct train routes from Munich start in summer 2027",
+     "Relevant for all residents planning long-distance travel",
+     "Watch for booking announcements on the Deutsche Bahn website"
+    ]
+   },
+   "tr": {
+    "title": "Münih'ten 2027 yazında aktarmasız yeni tren seferleri başlayacak",
+    "text": "2027 yazından itibaren Münihli yolcular, aktarma yapmadan seyahat edebilecekleri yeni direkt tren hatlarından faydalanabilecek. Demiryolu işletmecileri, uzun mesafeli yolculukların konforunu artırmak için Bavyera başkentini yeni destinasyonlara bağlamayı hedefliyor. Sefer planlamasındaki yenilik yolculuk sürelerini kısaltmayı ve hava yolu yerine tren kullanımını teşvik etmeyi amaçlıyor. Ayrıntılı hat ve sefer bilgileri açılış tarihine yakın açıklanacak.",
+    "why": "Münih sakinleri Almanya ve Avrupa geneline daha rahat seyahat etme imkânı bulacak.",
+    "bullets": [
+     "2027 yazında Münih kalkışlı yeni aktarmasız tren hatları açılacak",
+     "Uzun yolculuk planlayan tüm kent sakinlerini yakından ilgilendiriyor",
+     "Bilet satış duyuruları Deutsche Bahn web sitesinden takip edilebilir"
+    ]
+   },
+   "ar": {
+    "title": "إطلاق رحلات قطار مباشرة جديدة من ميونخ صيف عام 2027",
+    "text": "سيتمكن المسافرون انطلاقاً من ميونخ اعتباراً من صيف 2027 من الاستفادة من خطوط قطارات مباشرة دون الحاجة إلى تبديل القطارات. وتخطط شركات السكك الحديدية لربط عاصمة بافاريا بوجهات جديدة لتعزيز راحة الرحلات الطويلة. ويهدف تحديث الجداول إلى تقليص زمن السفر وتشجيع التنقل بالقطارات كبديل للطيران. وستُعلن تفاصيل المسارات والمواعيد قبيل موعد الإطلاق.",
+    "why": "سيحظى سكان ميونخ بخيارات تنقل أكثر ملاءمة عبر ألمانيا وأوروبا.",
+    "bullets": [
+     "قطارات مباشرة جديدة تنطلق من ميونخ صيف عام 2027",
+     "الأمر يهم الراغبين في السفر لمسافات طويلة من المدينة",
+     "متابعة إعلانات حجز التذاكر عبر موقع Deutsche Bahn"
+    ]
+   },
+   "pl": {
+    "title": "Z Monachium ruszą nowe bezpośrednie pociągi od lata 2027 roku",
+    "text": "Od lata 2027 roku pasażerowie z Monachium zyskają nowe bezpośrednie połączenia kolejowe bez konieczności przesiadek. Przewoźnicy planują połączyć stolicę Bawarii z nowymi miastami, aby podnieść komfort dalekich podróży. Zmiany w rozkładzie mają skrócić czas przejazdu i zachęcić podróżnych do wyboru kolei zamiast lotów. Szczegółowe trasy i harmonogramy zostaną opublikowane bliżej terminu uruchomienia połączeń.",
+    "why": "Mieszkańcy Monachium zyskają wygodniejsze możliwości podróżowania po Niemczech i Europie.",
+    "bullets": [
+     "Latem 2027 roku wystartują nowe bezpośrednie pociągi z Monachium",
+     "Zmiana istotna dla osób planujących podróże dalekobieżne",
+     "Warto śledzić komunikaty o sprzedaży biletów na stronie Deutsche Bahn"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "6b34b73159192dee",
+  "city": "muenchen",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-myunhene-vyrubayut-sotni-derevev-dlya-prodleniya-tramvaynoy-linii-6b34",
+  "source": "TZ",
+  "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaDlTSXlDUDFaT09jdFBqZTFLUU5YcFNON0I0My1wTThlX3Bxc2hrc1RSdjN3dTd5QUdhZzcxMG9sYXFfSzdFdldhLTlWS0Z4NlVrN3hrUnFBdndMOFV1M0dmWks2WThEUVZQVEFVYS1idVdMeURvMTJaOWp6VmZ0c3VaZWJxLTZva3JqdG1MTncxcTBfbzRuMTZzUzRFYllvaEY2M2NNaWVSTl91cVlibTkwTURpRGRFblpOQ2ViSDQxS1ZoVzVFZWlMMGpOMHRPckl3RjRHVnByeEEwSUdr?oc=5",
+  "tags": [
+   "транспорт",
+   "экология",
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "„Tut besonders weh“: Stadt fällt hunderte Bäume für Tram-Verlängerung – Anwohner entsetzt - TZ",
+  "tr": {
+   "ru": {
+    "title": "В Мюнхене вырубают сотни деревьев для продления трамвайной линии",
+    "text": "Городские службы Мюнхена начали вырубку сотен деревьев для реализации проекта по продлению трамвайного маршрута. Эти работы вызвали бурное недовольство местных жителей и экологов, протестующих против уничтожения зеленых насаждений в жилых кварталах. Муниципалитет обосновывает необходимость спила развитием общественного транспорта и расширением сети. Проект направлен на улучшение связи между районами в долгосрочной перспективе.",
+    "why": "Работы меняют облик микрорайона и могут вызывать временный шум и ограничения движения.",
+    "bullets": [
+     "В Мюнхене спиливают деревья для строительства новой трамвайной ветки",
+     "Касается жителей прилегающих районов и пассажиров общественного транспорта",
+     "Ознакомиться с планами компенсационных высадок на сайте городской администрации"
+    ]
+   },
+   "uk": {
+    "title": "У Мюнхені вирубують сотні дерев для подовження трамвайної лінії",
+    "text": "Комунальні служби Мюнхена розпочали вирубку сотень дерев для реалізації проєкту з продовження трамвайного маршруту. Ці роботи викликали різке невдоволення місцевих мешканців та екологів, які виступають проти знищення зелених насаджень у житлових кварталах. Міська влада обґрунтовує спилювання необхідністю розширення мережі громадського транспорту задля кращого сполучення між районами у довгостроковій перспективі.",
+    "why": "Роботи змінюють вигляд мікрорайону та можуть спричинити тимчасовий шум і перекриття доріг.",
+    "bullets": [
+     "У Мюнхені спилюють дерева заради нової трамвайної колії",
+     "Стосується жителів прилеглих кварталів і користувачів громадського транспорту",
+     "Ознайомтеся з планами компенсаційних висадок на сайті міської адміністрації"
+    ]
+   },
+   "de": {
+    "title": "Hunderte Bäume in München für Trambahn-Ausbau gefällt",
+    "text": "In München haben Rodungsarbeiten für den Ausbau einer Straßenbahnstrecke begonnen, bei denen Hunderte Bäume weichen müssen. Die Fällungen stoßen auf heftige Kritik von Anwohnern und Umweltinitiativen, die den Verlust gewachsener Grünzüge in den Wohnvierteln beklagen. Die Stadt verteidigt die Maßnahme mit dem nötigen Ausbau des Nahverkehrsnetzes, um Stadtteile langfristig besser anzubinden.",
+    "why": "Die Arbeiten verändern das Stadtbild und können vorübergehend Lärm und Verkehrseinschränkungen bringen.",
+    "bullets": [
+     "Baumfällungen in München für neue Tram-Strecke angelaufen",
+     "Betrifft Anwohner und Nutzer des öffentlichen Nahverkehrs",
+     "Informationen zu Ausgleichspflanzungen auf dem Portal der Stadt München"
+    ]
+   },
+   "en": {
+    "title": "Hundreds of trees cleared in Munich for tram line extension",
+    "text": "Munich city crews have begun cutting down hundreds of trees to make way for a tram line extension project. The felling has sparked strong backlash from local residents and environmental groups protesting the loss of urban greenery in residential quarters. The municipality maintains the clearing is necessary to expand public transit and improve cross-district connections in the long term.",
+    "why": "The works alter the neighborhood landscape and may cause temporary noise and traffic disruptions.",
+    "bullets": [
+     "Trees being cleared in Munich for a new tram track",
+     "Affects nearby residents and public transit passengers",
+     "Check the city administration website for replacement planting plans"
+    ]
+   },
+   "tr": {
+    "title": "Münih'te tramvay hattının uzatılması için yüzlerce ağaç kesiliyor",
+    "text": "Münih belediye ekipleri, tramvay hattını uzatma projesi kapsamında yüzlerce ağacı kesmeye başladı. Bu çalışma, yerleşim yerlerindeki yeşil alanların yok edilmesine tepki gösteren mahalle sakinleri ve çevre aktivistlerinin sert eleştirilerine yol açtı. Belediye ise ağaç kesiminin toplu taşıma ağını genişletmek ve semtler arası ulaşımı uzun vadede iyileştirmek için zorunlu olduğunu savunuyor.",
+    "why": "Çalışmalar mahallenin çehresini değiştirirken geçici gürültüye ve trafik kısıtlamalarına neden olabilir.",
+    "bullets": [
+     "Münih'te yeni tramvay hattı inşası için ağaçlar kesiliyor",
+     "Güzergâh çevresinde oturanları ve toplu taşıma yolcularını ilgilendiriyor",
+     "Telafi amaçlı fidan dikim planlarına belediyenin resmi sitesinden ulaşılabilir"
+    ]
+   },
+   "ar": {
+    "title": "قطع مئات الأشجار في ميونخ لتمديد خط الترام",
+    "text": "بدأت الفرق البلدية في ميونخ إزالة مئات الأشجار لتنفيذ مشروع تمديد أحد مسارات الترام. وأثارت هذه الخطوة موجة استياء واسعة بين السكان المحليين ونشطاء البيئة المعترضين على تقليص المساحات الخضراء داخل الأحياء السكنية. وبررت البلدية ذلك بحتمية توسيع شبكة النقل العام وربط المناطق ببعضها على المدى الطويل.",
+    "why": "تغير الأعمال ملامح المنطقة وقد ترافقها ضوضاء وقيود مرورية مؤقتة.",
+    "bullets": [
+     "إزالة أشجار في ميونخ لإفساح المجال لخط الترام الجديد",
+     "الأمر يمس سكان الأحياء المجاورة ومستخدمي النقل العام",
+     "الاطلاع على خطط التعويض البيئي وغرس بدائل عبر موقع البلدية"
+    ]
+   },
+   "pl": {
+    "title": "W Monachium wycinane są setki drzew pod przedłużenie linii tramwajowej",
+    "text": "Służby miejskie Monachium rozpoczęły wycinkę setek drzew pod budowę przedłużenia linii tramwajowej. Prace te wywołały sprzeciw mieszkańców oraz ekologów protestujących przeciwko likwidacji zieleni w kwartałach mieszkalnych. Ratusz tłumaczy konieczność wycinki rozwojem transportu publicznego i rozbudową sieci, co ma w dłuższej perspektywie poprawić połączenia między dzielnicami.",
+    "why": "Inwestycja zmienia krajobraz okolicy i może powodować chwilowy hałas oraz utrudnienia w ruchu.",
+    "bullets": [
+     "W Monachium usuwane są drzewa pod nową trasę tramwajową",
+     "Prace dotyczą mieszkańców sąsiednich osiedli i pasażerów komunikacji miejskiej",
+     "Plany nasadzeń kompensacyjnych można sprawdzić na stronie urzędu miasta"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "89750ae37ea3eb34",
+  "city": "berlin",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-berline-na-kantshtrasse-proizoshla-perestrelka-odin-pogibshiy-i-odin-8975",
+  "source": "rbb24.de",
+  "source_url": "https://www.rbb24.de/panorama/beitrag/2026/12/schuesse-berlin-charlottenburg-kantstrasse.html",
+  "tags": [
+   "криминал",
+   "безопасность",
+   "полиция"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "charlottenburg-wilmersdorf",
+  "src_title": "Schüsse auf Kantstraße: 26-Jähriger stirbt - weiterer Mann verletzt",
+  "tr": {
+   "ru": {
+    "title": "В Берлине на Кантштрассе произошла перестрелка: один погибший и один раненый",
+    "text": "Рано утром в воскресенье на улице Kantstraße в берлинском районе Шарлоттенбург произошла стрельба. В результате полученных огнестрельных ранений скончался 26-летний мужчина, еще один человек был тяжело ранен и доставлен в больницу. Полиция перекрыла место происшествия для сбора улик и проведения следственных действий. Подозреваемому удалось скрыться, правоохранительные органы ведут его розыск.",
+    "why": "Район вокруг места происшествия был временно перекрыт полицией для следственных действий.",
+    "bullets": [
+     "На Kantstraße в Берлине застрелили 26-летнего мужчину, еще один человек ранен",
+     "Касается жителей района Charlottenburg и водителей в районе инцидента",
+     "Учитывайте возможное оцепление улиц и сообщайте данные в полицию"
+    ]
+   },
+   "uk": {
+    "title": "У Берліні на Кантштрассе сталася стрілянина: один загиблий і один поранений",
+    "text": "Рано-вранці в неділю на вулиці Kantstraße в берлінському районі Charlottenburg сталася стрілянина. Від отриманих вогнепальних поранень помер 26-річний чоловік, ще одна людина дістала тяжкі поранення й була госпіталізована. Поліція перекрила місце злочину для збору доказів та слідчих дій. Підозрюваному вдалося втекти, правоохоронці ведуть його розшук.",
+    "why": "Територію біля місця події тимчасово оточила поліція для проведення розслідування.",
+    "bullets": [
+     "На Kantstraße в Берліні застрелили 26-річного чоловіка, ще одна людина поранена",
+     "Стосується мешканців району Charlottenburg і водіїв поблизу інциденту",
+     "Враховуйте можливі перекриття вулиць та повідомляйте відомості поліції"
+    ]
+   },
+   "de": {
+    "title": "Schüsse auf der Kantstraße in Berlin: Ein Toter und ein Schwerverletzter",
+    "text": "Am frühen Sonntagmorgen sind auf der Kantstraße im Berliner Bezirk Charlottenburg Schüsse gefallen. Ein 26-jähriger Mann erlag seinen Schussverletzungen, eine weitere Person wurde schwer verletzt ins Krankenhaus gebracht. Die Polizei sperrte den Tatort zur Spurensicherung und für Ermittlungen weiträumig ab. Der mutmaßliche Schütze ist flüchtig, die Fahndung läuft.",
+    "why": "Der Bereich um den Tatort wurde für die polizeiliche Ermittlungsarbeit temporär abgeriegelt.",
+    "bullets": [
+     "26-Jähriger auf Kantstraße in Berlin getötet, weiterer Mann schwer verletzt",
+     "Betrifft Anwohner in Charlottenburg und den Straßenverkehr im Umfeld",
+     "Mögliche Absperrungen beachten und Hinweise an die Polizei melden"
+    ]
+   },
+   "en": {
+    "title": "Shooting on Berlin's Kantstraße leaves one dead and one injured",
+    "text": "Early Sunday morning, gunfire erupted on Kantstraße in Berlin's Charlottenburg district. A 26-year-old man died of gunshot wounds, and another victim was seriously injured and taken to hospital. Police cordoned off the scene to collect forensic evidence and conduct investigations. The suspect fled the scene and remains at large.",
+    "why": "The area around the scene was temporarily cordoned off by police for forensic investigations.",
+    "bullets": [
+     "26-year-old killed and another injured on Kantstraße in Berlin",
+     "Affects Charlottenburg residents and motorists in the area",
+     "Expect street closures and report any information to the police"
+    ]
+   },
+   "tr": {
+    "title": "Berlin'deki Kantstraße'de silahlı saldırı: bir ölü, bir yaralı",
+    "text": "Pazar sabahı erken saatlerde Berlin'in Charlottenburg semtindeki Kantstraße'de silah sesleri yükseldi. Kurşunların isabet ettiği 26 yaşındaki bir erkek olay yerinde hayatını kaybetti, ağır yaralanan bir kişi ise hastaneye kaldırıldı. Polis, delil toplamak ve inceleme yapmak amacıyla olay yerini kordon altına aldı. Kaçan şüphelinin yakalanması için geniş çaplı arama başlatıldı.",
+    "why": "Olay yeri çevresi polis incelemeleri nedeniyle geçici olarak trafiğe kapatıldı.",
+    "bullets": [
+     "Berlin'de Kantstraße'de 26 yaşındaki bir kişi vurularak öldürüldü, bir kişi ağır yaralandı",
+     "Charlottenburg sakinlerini ve çevredeki sürücüleri ilgilendiriyor",
+     "Güvenlik kordonlarına dikkat edin ve şüpheli durumları polise bildirin"
+    ]
+   },
+   "ar": {
+    "title": "إطلاق نار في شارع Kantstraße ببرلين: قتيل ومصاب بجروح خطيرة",
+    "text": "وقع إطلاق نار في الساعات الأولى من صباح الأحد في شارع Kantstraße بحي Charlottenburg في برلين. وأسفر الحادث عن مقتل شاب يبلغ 26 عاماً متأثراً بإصابته، وإصابة شخص آخر بجروح بالغة نُقل على إثرها إلى المستشفى. وطوقت الشرطة مسرح الجريمة لجمع الأدلة، فيما تمكن المشتبه به من الفرار وتواصل الأجهزة الأمنية ملاحقته.",
+    "why": "أغلقت الشرطة محيط الحادث مؤقتاً لأسباب تتعلق بالتحقيقات الجنائية.",
+    "bullets": [
+     "مقتل شاب عمره 26 عاماً وإصابة آخر بالرصاص في Kantstraße ببرلين",
+     "الإجراءات تمس سكان حي Charlottenburg والسائقين في محيط الموقع",
+     "يُرجى الانتباه للإغلاقات الأمنية وإبلاغ الشرطة بأي معلومات مفيدة"
+    ]
+   },
+   "pl": {
+    "title": "Strzelanina na Kantstraße w Berlinie: jedna osoba nie żyje, jedna ranna",
+    "text": "W niedzielę wcześnie rano na ulicy Kantstraße w berlińskiej dzielnicy Charlottenburg doszło do strzelaniny. W wyniku ran postrzałowych zginął 26-letni mężczyzna, a druga osoba została ciężko ranna i trafiła do szpitala. Policja odgrodziła miejsce zdarzenia w celu zabezpieczenia śladów. Podejrzany uciekł, trwa policyjna obława.",
+    "why": "Rejon miejsca zdarzenia został tymczasowo wyłączony z ruchu przez policję na czas czynności śledczych.",
+    "bullets": [
+     "Na Kantstraße w Berlinie zastrzelono 26-latka, kolejna osoba odniosła ciężkie obrażenia",
+     "Sprawa dotyczy mieszkańców dzielnicy Charlottenburg i kierowców w okolicy",
+     "Należy liczyć się z blokadami ulic i przekazywać wszelkie informacje policji"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "046b919c5dcd479b",
+  "city": "berlin",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-berline-i-okrestnostyah-vypal-sneg-voditeley-preduprezhdayut-o-golol-046b",
+  "source": "Instagram",
+  "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XSEN5MEY0QmRJZ0hWa0FVMC0wMXBfbzN1cmtpYlRiUGRxT3JKRy1YYWVZWHhhOEEwODNXY3d3RjBqaWZQazUtT2lLc3g5ZmpPTFhlM2NB?oc=5",
+  "tags": [
+   "погода",
+   "снег",
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Ein weißer dritter Advent: In Berlin und Brandenburg schneit es. Bis zu fünf Zentimeter Schnee sind laut Deutschen Wetterdienst heute drin - in der Prignitz und in Ostprignitz-Ruppin werden sogar bis zu 10 Zentimeter erwartet. Auf den Straßen ist wegen der Gl - Instagram",
+  "tr": {
+   "ru": {
+    "title": "В Берлине и окрестностях выпал снег: водителей предупреждают о гололедице",
+    "text": "В Берлине и федеральной земле Бранденбург в третье воскресенье Адвента прошел снегопад. Немецкая метеорологическая служба DWD спрогнозировала в столице до 5 сантиметров снежного покрова, а в ряде соседних районов толщина снега может достигнуть 10 сантиметров. На проезжей части и тротуарах образовалась гололедица, что осложнило дорожную обстановку. Коммунальные службы вывели уборочную технику для расчистки ключевых транспортных магистралей.",
+    "why": "Водителям и пешеходам нужно быть осторожнее из-за скользких дорог и тротуаров.",
+    "bullets": [
+     "В Берлине и Бранденбурге выпало до 5-10 см снега, на дорогах гололед",
+     "Касается автомобилистов, велосипедистов и пешеходов",
+     "Соблюдайте дистанцию на дорогах и закладывайте больше времени на путь"
+    ]
+   },
+   "uk": {
+    "title": "У Берліні та околицях випав сніг: водіїв попереджають про ожеледицю",
+    "text": "У Берліні та федеральній землі Бранденбург третьої неділі Адвенту пройшов снігопад. Німецька метеорологічна служба DWD спрогнозувала в столиці до 5 сантиметрів снігового покриву, а в окремих прилеглих районах — до 10 сантиметрів. На дорогах і тротуарах утворилася ожеледиця, що значно ускладнило рух. Комунальні служби вивели спецтехніку для очищення ключових магістралей.",
+    "why": "Водіям і пішоходам слід бути вкрай обережними через слизькі дороги та тротуари.",
+    "bullets": [
+     "У Берліні та Бранденбурзі випало до 5–10 см снігу, на дорогах ожеледиця",
+     "Стосується автомобілістів, велосипедистів і пішоходів",
+     "Дотримуйтесь безпечної дистанції та закладайте більше часу на дорогу"
+    ]
+   },
+   "de": {
+    "title": "Schnee in Berlin und Brandenburg: Warnung vor Glatteis",
+    "text": "Am dritten Advent hat es in Berlin und Brandenburg geschneit. Der Deutsche Wetterdienst DWD meldete für die Hauptstadt bis zu fünf Zentimeter Neuschnee, in Teilen des Umlands sind bis zu zehn Zentimeter möglich. Glätte auf Fahrbahnen und Gehwegen sorgt für Behinderungen im Verkehrsalltag. Die Winterdienste sind mit Räumfahrzeugen auf den Hauptverkehrsachsen im Einsatz.",
+    "why": "Verkehrsteilnehmer müssen sich auf glatte Straßen und Gehwege einstellen.",
+    "bullets": [
+     "Bis zu 5 bis 10 cm Neuschnee in Berlin und Brandenburg, Glättegefahr",
+     "Betrifft Autofahrer, Radfahrende und Fußgänger gleichermaßen",
+     "Sicherheitsabstand einhalten und zusätzliche Fahrzeit einplanen"
+    ]
+   },
+   "en": {
+    "title": "Snow hits Berlin and Brandenburg: drivers warned of icy roads",
+    "text": "Snow blanketed Berlin and the state of Brandenburg on the third Sunday of Advent. The German Meteorological Service (DWD) forecast up to 5 centimeters of snow in the capital, with nearby areas seeing as much as 10 centimeters. Icy patches on roads and sidewalks made traveling hazardous. Municipal road maintenance crews deployed snow-clearing vehicles along major thoroughfares.",
+    "why": "Drivers and pedestrians should exercise caution due to slippery roads and sidewalks.",
+    "bullets": [
+     "Up to 5–10 cm of snow in Berlin and Brandenburg; risk of black ice",
+     "Affects drivers, cyclists, and pedestrians",
+     "Maintain a safe distance and allow extra time for travel"
+    ]
+   },
+   "tr": {
+    "title": "Berlin ve çevresinde kar yağışı: sürücülere buzlanma uyarısı",
+    "text": "Noel öncesi üçüncü Advent pazarında Berlin ve Brandenburg eyaletinde kar yağışı etkili oldu. Alman Meteoroloji Dairesi DWD, başkentte 5 santimetreye, bazı çevre bölgelerde ise 10 santimetreye varan kar örtüsü beklendiğini duyurdu. Yollarda ve kaldırımlarda oluşan buzlanma ulaşımı zorlaştırdı. Belediye ekipleri ana arterleri açık tutmak için kar küreme araçlarını sahaya sürdü.",
+    "why": "Yolların ve kaldırımların kayganlaşması nedeniyle sürücülerin ve yayaların tedbirli olması gerekiyor.",
+    "bullets": [
+     "Berlin ve Brandenburg'da kar kalınlığı 5-10 cm'ye ulaştı, yollarda gizli buzlanma var",
+     "Sürücüler, bisikletliler ve yayalar için dikkat uyarısı yapıldı",
+     "Takip mesafenizi koruyun ve yola çıkarken fazladan zaman ayırın"
+    ]
+   },
+   "ar": {
+    "title": "تساقط الثلوج في برلين وضواحيها: تحذيرات للسائقين من الانزلاق والصقيع",
+    "text": "شهدت برلين وولاية براندنبورغ تساقطاً للثلوج في الأحد الثالث من فترة المجيء Advent. وتوقعت هيئة الأرصاد الجوية الألمانية DWD تراكم الثلوج بسماكة تصل إلى 5 سنتيمترات في العاصمة ونحو 10 سنتيمترات في بعض المناطق المحيطة. وتسبب الصقيع على الطرق والأرصفة في صعوبة التنقل، ما دفع فرق الطوارئ البلدية لنشر كاسحات الثلوج لتنظيف الشرايين المرورية الرئيسية.",
+    "why": "يجب على السائقين والمشاة توخي الحذر الشديد بسبب الانزلاقات على الطرق والأرصفة.",
+    "bullets": [
+     "تراكم الثلوج بين 5 و10 سم في برلين وبراندنبورغ مع تشكل الجليد",
+     "التحذير يهم سائقي السيارات وراكبي الدراجات والمشاة",
+     "الحفاظ على مسافة أمان كافية وتخصيص وقت إضافي للتنقل"
+    ]
+   },
+   "pl": {
+    "title": "Opady śniegu w Berlinie i okolicach: ostrzeżenie przed gołoledzią",
+    "text": "W Berlinie i Brandenburgii w trzecią niedzielę Adwentu wystąpiły intensywne opady śniegu. Niemiecka Służba Meteorologiczna DWD zapowiada do 5 centymetrów pokrywy śnieżnej w stolicy oraz nawet do 10 centymetrów w sąsiadujących powiatach. Na jezdniach i chodnikach powstało oblodzenie, co utrudnia ruch. Służby komunalne wysłały pługopiaskarki na główne arterie komunikacyjne.",
+    "why": "Kierowcy i piesi powinni zachować szczególną ostrożność z powodu śliskiej nawierzchni dróg i chodników.",
+    "bullets": [
+     "W Berlinie i Brandenburgii spadło 5-10 cm śniegu, na drogach jest ślisko",
+     "Ostrzeżenie dotyczy zmotoryzowanych, rowerzystów i pieszych",
+     "Warto zachować większy odstęp na drodze i zaplanować więcej czasu na dojazd"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "cc326b7783e07b73",
+  "city": "hamburg",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-parlament-gamburga-obsuzhdaet-proekt-novogo-gorodskogo-byudzheta-cc32",
+  "source": "WELT",
+  "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdGN2Nk01a2NkbFowMXhYOEMyY0J6Smw5cm1Xb3RiWmNoY0VPUFNlQnFrN2tqTVRpVzQzQkd6ajZjYXpObkJBQ2JSNXFuLUZVWV90RUlzOTZLR002LXNNVTVKc2p4aXRpNFFQNHFhNzR1T0ticEVzYXZVWlNjX0hwdU01ZFJjYzluU0lGUE1UcHduVFQwOWdpX0tjVHlNQUhmbElPQzgtN05QSlJBX1YwOTZqdWd2bE5CUElyNklmd3hsT09SX09LUW5XdGdvZjhnSXg5X21kNGtOVW1hR01reTZEekpMLWhoOGow?oc=5",
+  "tags": [
+   "бюджет",
+   "город",
+   "деньги"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Haushaltsberatungen: Milliarden für den Alltag, Millionen für die kleinen Dinge - WELT",
+  "tr": {
+   "ru": {
+    "title": "Парламент Гамбурга обсуждает проект нового городского бюджета",
+    "text": "В Гамбурге начались парламентские консультации по проекту городского бюджета на ближайшие годы. Власти планируют выделить миллиарды евро на повседневные городские нужды, социальную сферу и инфраструктуру. Одновременно миллионные статьи расходов предусмотрены на поддержку локальных инициатив и районных проектов. Окончательное голосование депутатов определит финансовые приоритеты города на предстоящий период.",
+    "why": "Принятие бюджета определит объем финансирования школ, детсадов и городского транспорта.",
+    "bullets": [
+     "В Гамбурге стартовали дебаты по утверждению нового бюджета города",
+     "Касается всех жителей, социальных учреждений и городских служб",
+     "Следить за отчетами о распределении средств в районных органах власти"
+    ]
+   },
+   "uk": {
+    "title": "Парламент Гамбурга обговорює проєкт нового міського бюджету",
+    "text": "У Гамбурзі розпочалися парламентські слухання щодо проєкту міського бюджету на найближчі роки. Влада планує виділити мільярди євро на щоденні потреби міста, соціальну сферу та інфраструктуру. Окремі мільйонні витрати закладено на підтримку місцевих ініціатив і районних проєктів. Остаточне голосування депутатів визначить фінансові пріоритети міста на наступний період.",
+    "why": "Ухвалення бюджету визначить обсяги фінансування шкіл, дитячих садків і міського транспорту.",
+    "bullets": [
+     "У Гамбурзі стартували дебати щодо затвердження нового міського бюджету",
+     "Стосується всіх жителів, соціальних установ і міських служб",
+     "Стежте за звітами про розподіл коштів у районних органах влади"
+    ]
+   },
+   "de": {
+    "title": "Hamburgische Bürgerschaft debattiert über neuen Haushaltsentwurf",
+    "text": "In Hamburg haben die parlamentarischen Beratungen über den Haushaltsentwurf für die kommenden Jahre begonnen. Der Senat plant Milliardenausgaben für die alltägliche Daseinsvorsorge, den Sozialbereich und die Infrastruktur. Zugleich sind Millionensummen zur Förderung lokaler Initiativen und bezirklicher Projekte vorgesehen. Die abschließende Abstimmung der Bürgerschaft wird die finanziellen Weichen für die Hansestadt stellen.",
+    "why": "Der Beschluss über den Haushalt entscheidet über die künftige Finanzierung von Schulen, Kitas und dem Nahverkehr.",
+    "bullets": [
+     "Haushaltsdebatte in der Hamburgischen Bürgerschaft hat begonnen",
+     "Betrifft alle Bürgerinnen und Bürger, soziale Einrichtungen und städtische Betriebe",
+     "Entscheidungen über Mittelvergaben auf Bezirksebene im Blick behalten"
+    ]
+   },
+   "en": {
+    "title": "Hamburg Parliament debates new city budget draft",
+    "text": "Parliamentary deliberations on Hamburg's budget for the coming years have begun. The city plans to allocate billions of euros to public services, social welfare, and infrastructure. Millions are also earmarked for local community initiatives and district projects. The final vote by lawmakers will set the city's financial priorities for the upcoming period.",
+    "why": "The budget's approval will directly determine funding for schools, daycare centers, and public transit.",
+    "bullets": [
+     "Debates on Hamburg's new municipal budget are underway",
+     "Affects all residents, social institutions, and municipal services",
+     "Keep an eye on district-level updates regarding funding allocations"
+    ]
+   },
+   "tr": {
+    "title": "Hamburg Parlamentosu yeni şehir bütçesi tasarısını görüşüyor",
+    "text": "Hamburg'da önümüzdeki yılların şehir bütçesi tasarısına ilişkin parlamento görüşmeleri başladı. Yetkililer; kentin günlük ihtiyaçları, sosyal hizmetler ve altyapı için milyarlarca avro tahsis etmeyi planlıyor. Bunun yanı sıra yerel girişimleri ve ilçe projelerini desteklemek amacıyla milyonlarca avroluk harcama kalemleri öngörülüyor. Şehrin önümüzdeki döneme ait mali öncelikleri, milletvekillerinin yapacağı nihai oylamayla netleşecek.",
+    "why": "Bütçenin kabul edilmesi; okulların, kreşlerin ve toplu taşımanın alacağı finansman miktarını belirleyecek.",
+    "bullets": [
+     "Hamburg'da yeni şehir bütçesinin onaylanmasına yönelik müzakereler başladı",
+     "Tüm kent sakinlerini, sosyal kurumları ve belediye hizmetlerini ilgilendiriyor",
+     "İlçe yönetimlerindeki bütçe dağılımı raporlarını takip edin"
+    ]
+   },
+   "ar": {
+    "title": "برلمان هامبورغ يناقش مشروع الميزانية الجديدة للمدينة",
+    "text": "بدأت في هامبورغ المشاورات البرلمانية حول مشروع ميزانية المدينة للسنوات المقبلة. وتخطط السلطات لتخصيص مليارات اليورو لتغطية الاحتياجات الحيوية والقطاع الاجتماعي والبنية التحتية. كما رُصدت مخصصات بملايين اليورو لدعم المبادرات المحلية ومشاريع الأحياء. وسيحدد التصويت النهائي للنواب الأولويات المالية للمدينة خلال الفترة القادمة.",
+    "why": "سوف يحدد إقرار الميزانية حجم التمويل المخصص للمدارس ورياض الأطفال ووسائل النقل العام.",
+    "bullets": [
+     "انطلاق المناقشات في هامبورغ لإقرار ميزانية المدينة الجديدة",
+     "الأمر يهم جميع السكان والمؤسسات الاجتماعية والمرافق العامة",
+     "متابعة تقارير توزيع المخصصات المالية في إدارات الأحياء"
+    ]
+   },
+   "pl": {
+    "title": "Parlament Hamburga debatuje nad projektem nowego budżetu miasta",
+    "text": "W Hamburgu rozpoczęły się konsultacje parlamentarne nad projektem budżetu miasta na najbliższe lata. Władze planują przeznaczyć miliardy euro na bieżące funkcjonowanie miasta, sprawy społeczne i infrastrukturę. Jednocześnie zaplanowano wielomilionowe wydatki na wsparcie lokalnych inicjatyw oraz projektów dzielnicowych. Ostateczne głosowanie posłów zdecyduje o priorytetach finansowych Hamburga na nadchodzący okres.",
+    "why": "Przyjęcie budżetu przesądzi o skali finansowania szkół, przedszkoli i komunikacji miejskiej.",
+    "bullets": [
+     "W Hamburgu ruszyła debata nad zatwierdzeniem nowego budżetu miasta",
+     "Sprawa dotyczy wszystkich mieszkańców, instytucji społecznych i służb miejskich",
+     "Warto śledzić komunikaty władz dzielnicowych o podziale środków finansowych"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "a13cd27acc27094f",
+  "city": "hamburg",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-gorodskie-poezda-s2-v-gamburge-snova-kursiruyut-cherez-stantsiyu-dammt-a13c",
+  "source": "n-tv.de",
+  "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRlVKcGpvaUZidWRRc01vanpiVGNBaGFoUHVSTjdENGVTZ2hMN1UzX2hKUmhFUkIydXFaM1JvYmxsWTZZbmJtcUdmM0ZRbUkzMnNnVDdIaEFYVC05VmdGdzF6b2xndy14UHR3NTdpcjIzRXFVU1dia3J2WFE0MmRqU0lEWFMxbTM2dGpDTTBLWlRELV9xY1RGbk5MV2h3ZHlKMUprWGxGeWpLTzhQaEFmMGxZcW9Yb0doMkNDMHlfQ0Z1M0ZDZmx4STRhZVBUUQ?oc=5",
+  "tags": [
+   "транспорт",
+   "поезда",
+   "гамбург"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "mitte",
+  "src_title": "Hamburg & Schleswig-Holstein: Citytunnel wird entlastet - S2 rollt wieder über Dammtor - n-tv.de",
+  "tr": {
+   "ru": {
+    "title": "Городские поезда S2 в Гамбурге снова курсируют через станцию Dammtor",
+    "text": "Линия городской электрички S2 в Гамбурге возобновила движение по маршруту через вокзал Dammtor. Это решение призвано разгрузить центральный тоннель Citytunnel, через который проходит основной пассажиропоток. Изменение маршрута позволит распределить транспортную нагрузку и снизить число задержек в часы пик. Пассажирам рекомендуется обратить внимание на обновленный график движения на станциях и в приложении HVV.",
+    "why": "Поездки между восточной частью города и центром станут быстрее для многих пассажиров.",
+    "bullets": [
+     "Поезда линии S2 снова следуют через Dammtor в обход Citytunnel",
+     "Касается пассажиров городской электрички в Гамбурге",
+     "Сверяйтесь с расписанием в приложении HVV перед поездкой"
+    ]
+   },
+   "uk": {
+    "title": "Міські поїзди S2 у Гамбурзі знову курсують через станцію Dammtor",
+    "text": "У Гамбурзі міська електричка S2 повернулася на маршрут через вокзал Dammtor. Це рішення має розвантажити центральний тунель Citytunnel, через який проходить основний пасажиропотік. Зміна маршруту дозволить збалансувати навантаження на колії та зменшити затримки в години пік. Пасажирам радять перевіряти оновлений розклад на станціях і в додатку HVV.",
+    "why": "Поїздки між східними районами міста та центром стануть швидшими для багатьох пасажирів.",
+    "bullets": [
+     "Поїзди S2 знову їздять через Dammtor в обхід Citytunnel",
+     "Стосується пасажирів міської електрички в Гамбурзі",
+     "Звіряйтеся з розкладом у додатку HVV перед поїздкою"
+    ]
+   },
+   "de": {
+    "title": "Hamburger S-Bahn-Linie S2 fährt wieder über Dammtor",
+    "text": "Die Hamburger S2 bedient wieder den Linienweg über den Bahnhof Dammtor. Die Maßnahme soll den stark frequentierten Citytunnel entlasten, über den ein Großteil des Verkehrs abgewickelt wird. Durch die Umleitung werden die Fahrgastströme besser verteilt und Verspätungen im Berufsverkehr verringert. Fahrgästen wird empfohlen, die aktuellen Fahrzeiten an den Bahnhöfen und in der HVV-App zu prüfen.",
+    "why": "Fahrten zwischen dem Hamburger Osten und dem Stadtzentrum werden für viele Pendler schneller.",
+    "bullets": [
+     "S2 fährt wieder über Dammtor statt durch den Citytunnel",
+     "Betrifft S-Bahn-Fahrgäste in Hamburg",
+     "Fahrpläne vor Fahrtantritt in der HVV-App überprüfen"
+    ]
+   },
+   "en": {
+    "title": "Hamburg's S2 suburban trains resume route via Dammtor",
+    "text": "Hamburg's S2 line has resumed operations via the Dammtor station. The move is designed to relieve congestion in the central Citytunnel, which handles the bulk of commuter traffic. Rerouting trains will help balance network capacity and cut down on peak-hour delays. Commuters are advised to check updated timetables at stations and in the HVV app.",
+    "why": "Commutes between the city's eastern districts and the city center will be faster for many riders.",
+    "bullets": [
+     "S2 trains run via Dammtor again, bypassing the Citytunnel",
+     "Affects S-Bahn passengers in Hamburg",
+     "Check departures in the HVV app before traveling"
+    ]
+   },
+   "tr": {
+    "title": "Hamburg'da S2 banliyö trenleri yeniden Dammtor istasyonundan geçiyor",
+    "text": "Hamburg'daki S2 banliyö tren hattı, seferlerine yeniden Dammtor istasyonu üzerinden devam etmeye başladı. Bu adım, yolcu trafiğinin büyük kısmını taşıyan Citytunnel merkez tünelinin yükünü hafifletmeyi amaçlıyor. Güzergâh değişikliği sayesinde ulaşım yoğunluğu dengelenecek ve yoğun saatlerde yaşanan gecikmeler azalacak. Yolcuların istasyonlardaki ve HVV uygulamasındaki güncel sefer saatlerini kontrol etmeleri öneriliyor.",
+    "why": "Kentin doğusu ile merkezi arasındaki yolculuklar birçok yolcu için daha hızlı hale gelecek.",
+    "bullets": [
+     "S2 hattı trenleri, Citytunnel'ı baypas ederek yeniden Dammtor üzerinden sefer yapıyor",
+     "Hamburg'daki banliyö treni yolcularını ilgilendiriyor",
+     "Yola çıkmadan önce HVV uygulamasındaki hareket saatlerini kontrol edin"
+    ]
+   },
+   "ar": {
+    "title": "قطارات S2 في هامبورغ تعود للعمل عبر محطة Dammtor",
+    "text": "استأنف خط قطارات الضواحي S2 في هامبورغ مساره عبر محطة Dammtor. ويهدف هذا الإجراء إلى تخفيف العبء عن نفق Citytunnel المركزي الذي يستوعب الجزء الأكبر من حركة الركاب. وسيتيح تغيير المسار توزيع الكثافة المرورية وتقليص التأخيرات في ساعات الذروة. ويُنصح الركاب بالاطلاع على مواعيد الرحلات المحدثة في المحطات وعبر تطبيق HVV.",
+    "why": "ستصبح الرحلات بين الجزء الشرقي من المدينة ووسطها أسرع لكثير من الركاب.",
+    "bullets": [
+     "قطارات خط S2 تعاود المرور عبر Dammtor متفادية نفق Citytunnel",
+     "الأمر يعني ركاب قطارات الضواحي في هامبورغ",
+     "يُرجى التحقق من جدول المواعيد عبر تطبيق HVV قبل الانطلاق"
+    ]
+   },
+   "pl": {
+    "title": "Kolej miejska S2 w Hamburgu ponownie kursuje przez stację Dammtor",
+    "text": "Pociągi hamburskiej linii S-Bahn S2 wróciły na trasę prowadzącą przez dworzec Dammtor. Rozwiązanie to ma odciążyć tunel średnicowy Citytunnel, przez który przetacza się główny potok pasażerów. Zmiana trasy pozwoli lepiej rozłożyć ruch i zminimalizować opóźnienia w godzinach szczytu. Pasażerom zaleca się sprawdzenie zaktualizowanego rozkładu jazdy na stacjach oraz w aplikacji HVV.",
+    "why": "Dla wielu pasażerów podróż między wschodnią częścią miasta a centrum stanie się szybsza.",
+    "bullets": [
+     "Pociągi linii S2 znów kursują przez Dammtor z ominięciem tunelu Citytunnel",
+     "Zmiana dotyczy pasażerów kolei miejskiej w Hamburgu",
+     "Przed podróżą warto sprawdzić rozkład jazdy w aplikacji HVV"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c394274c214a7ba0",
+  "city": "germany",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-v-germanii-perevernulsya-mezhdugorodniy-avtobus-flixbus-na-avtobane-c394",
+  "source": "Watson",
+  "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcTJ2VGs3UXJic3FycWFncFpMUEtNNXhpaGtMSzRxaFZWWE5VWnZ5ZFhRRmhSck1ROTBpS1hVa0FOQVMwdVFnTUIyajNweXlqZFE2OTZwSWdMYXBCNWt3RUYycnJxV0J1R3BLYTkyLVI0dTJjVzNrUmlWN0t0SUM1RkF0TnM1UlFsUTd1MzFzMG9Ua2VkY1ZWbXZiTVFENEtwWU1JTi1KbS1Zb2cycGlxeHN5dkxiVlRPcXJ1LVBn?oc=5",
+  "tags": [
+   "авария",
+   "транспорт",
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Flixbus verunglückt auf Autobahn in Deutschland – mehrere Personen sterben - Watson",
+  "tr": {
+   "ru": {
+    "title": "В Германии перевернулся междугородний автобус Flixbus на автобане",
+    "text": "На немецком автобане произошла тяжелая авария с участием междугороднего автобуса Flixbus, в результате которой погибли несколько человек. Транспортное средство съехало с проезжей части и опрокинулось на бок. Экстренные службы оперативно оцепили участок трассы и организовали эвакуацию пострадавших пассажиров. Движение на данном направлении было временно заблокировано для спасательных работ и расследования причин ДТП.",
+    "why": "Пассажирам междугородних автобусов и водителям на маршруте следует ожидать задержек в пути.",
+    "bullets": [
+     "Автобус Flixbus попал в крупную аварию на трассе в Германии, есть погибшие",
+     "Касается пассажиров рейса и водителей, проезжающих данный участок шоссе",
+     "Проверять статус поездок на сайте перевозчика и сообщения спасательных служб"
+    ]
+   },
+   "uk": {
+    "title": "У Німеччині на автобані перекинувся міжміський автобус Flixbus",
+    "text": "На німецькому автобані сталася важка аварія за участю міжміського автобуса Flixbus, унаслідок якої є загиблі. Автобус з'їхав з проїжджої частини та перекинувся на бік. Екстрені служби оперативно оточили ділянку траси й розпочали евакуацію постраждалих пасажирів. Рух у цьому напрямку тимчасово заблокували для проведення рятувальних робіт і розслідування обставин ДТП.",
+    "why": "Пасажирам міжміських автобусів і водіям на цьому маршруті слід бути готовими до значних затримок.",
+    "bullets": [
+     "Автобус Flixbus потрапив у тяжку ДТП на автобані в Німеччині, є загиблі",
+     "Стосується пасажирів рейсу та водіїв на цій ділянці автомагістралі",
+     "Перевіряйте статус рейсів на сайті перевізника та стежте за повідомленнями рятувальних служб"
+    ]
+   },
+   "de": {
+    "title": "Schwerer Flixbus-Unfall auf deutscher Autobahn: Mehrere Tote",
+    "text": "Auf einer deutschen Autobahn ist es zu einem schweren Unfall mit einem Flixbus-Fernbus gekommen, bei dem mehrere Menschen ums Leben kamen. Der Bus kam von der Fahrbahn ab und kippte auf die Seite. Die Rettungskräfte sperrten den betroffenen Autobahnabschnitt weiträumig ab und evakuierten die Verletzten. Für die Bergungsarbeiten und die Unfallaufnahme wurde die Strecke vorübergehend voll gesperrt.",
+    "why": "Fahrgäste von Fernbussen und Autofahrer auf dieser Strecke müssen mit erheblichen Verzögerungen rechnen.",
+    "bullets": [
+     "Tödlicher Unfall mit einem Flixbus auf deutscher Autobahn",
+     "Betrifft Fahrgäste des Busses und Autofahrer auf dem betroffenen Streckenabschnitt",
+     "Fahrstatus beim Anbieter prüfen und Verkehrsmeldungen der Rettungskräfte beachten"
+    ]
+   },
+   "en": {
+    "title": "Flixbus overturns on German autobahn, leaving several dead",
+    "text": "A severe crash involving a long-distance Flixbus has left several people dead on a German autobahn. The coach veered off the road and rolled onto its side. Emergency services promptly cordoned off the scene and evacuated injured passengers. The roadway was temporarily shut down in that direction to accommodate rescue efforts and the accident investigation.",
+    "why": "Intercity bus passengers and drivers along the route should prepare for significant travel delays.",
+    "bullets": [
+     "Flixbus involved in fatal crash on German motorway",
+     "Affects bus passengers and drivers traveling through the affected corridor",
+     "Check trip status on the carrier's website and follow official traffic alerts"
+    ]
+   },
+   "tr": {
+    "title": "Almanya'da otoyolda Flixbus yolcu otobüsü devrildi",
+    "text": "Almanya'daki bir otoyolda Flixbus firmasına ait şehirlerarası otobüsün karıştığı ağır bir trafik kazası meydana geldi, olayda hayatını kaybedenler oldu. Araç yoldan çıkarak yan yattı. Acil servis ekipleri otoyol kesimini hızla güvenlik çemberine alarak yaralı yolcuların tahliyesini gerçekleştirdi. Kurtarma çalışmaları ve kazanın nedenini belirlemeye yönelik incelemeler nedeniyle yol bu istikamette geçici olarak trafiğe kapatıldı.",
+    "why": "Güzergâhtaki şehirlerarası otobüs yolcuları ve sürücülerin gecikmelere hazırlıklı olması gerekiyor.",
+    "bullets": [
+     "Almanya'da otoyolda kaza yapan Flixbus otobüsünde can kayıpları var",
+     "Seferdeki yolcuları ve bu güzergâhtan geçen sürücüleri etkiliyor",
+     "Seyahat durumunu firmanın sitesinden ve acil durum ekiplerinin duyurularından kontrol edin"
+    ]
+   },
+   "ar": {
+    "title": "انقلاب حافلة Flixbus على طريق سريع في ألمانيا",
+    "text": "وقع حادث مأساوي على طريق سريع في ألمانيا إثر انقلاب حافلة ركاب تابعة لشركة Flixbus، ما أسفر عن سقوط عدد من الوفيات. وانحرفت الحافلة عن مسارها لتنقلب على جانبها، بينما فرضت فرق الطوارئ طوقاً أمنياً سريعاً وبدأت إجلاء الركاب المصابين. وأُغلق السير في هذا الاتجاه مؤقتاً لتسهيل عمليات الإنقاذ والتحقيق في ملابسات الحادث.",
+    "why": "يتعين على ركاب حافلات السفر وسائقي السيارات على هذا المسار توقع حدوث تأخيرات.",
+    "bullets": [
+     "حادث مروع لحافلة Flixbus على طريق سريع في ألمانيا ووقوع ضحايا",
+     "الأمر يعني ركاب الرحلة وسائقي المركبات المارين بهذا المقطع من الطريق",
+     "يُرجى متابعة حالة الرحلات عبر موقع الشركة وبيانات فرق الإنقاذ"
+    ]
+   },
+   "pl": {
+    "title": "W Niemczech na autostradzie przewrócił się autokar Flixbus",
+    "text": "Na niemieckiej autostradzie doszło do tragicznego wypadku z udziałem autokaru dalekobieżnego Flixbus, w którym zginęło kilka osób. Pojazd zjechał z jezdni i przewrócił się na bok. Służby ratunkowe natychmiast zabezpieczyły odcinek trasy i zorganizowały ewakuację poszkodowanych pasażerów. Ruch w tym kierunku został tymczasowo zablokowany na czas akcji ratowniczej oraz ustalania przyczyn wypadku.",
+    "why": "Pasażerowie autokarów i kierowcy podróżujący tą trasą muszą liczyć się z dużymi opóźnieniami.",
+    "bullets": [
+     "Autokar Flixbus uległ poważnemu wypadkowi na niemieckiej trasie, są ofiary śmiertelne",
+     "Zdarzenie dotyczy pasażerów kursu oraz kierowców przejeżdżających tym odcinkiem autostrady",
+     "Warto monitorować status połączeń na stronie przewoźnika i komunikaty służb ratunkowych"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "e5f925f980f4abc8",
+  "city": "germany",
+  "date": "2026-12-13T13:17+00:00",
+  "slug": "2026-12-13-novaya-formula-rascheta-pensiy-v-germanii-zatronet-i-nyneshnih-pension-e5f9",
+  "source": "Gegen-Hartz",
+  "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWWYzUG1PdlhiNl9LbnJMWmhRSDhwMmNZUWFYNUNEeTVwWDQxMU9rTmFpdmlBMWtCY29Dc1NCWHlja3FpbTRMblNfOWtWVWJ1UFc2Mk5zQ0xMVFdjbWNHb1lzOFlJTHRPb1B2cmF4RThCZmRONWZNcHVrR0oxTC1UYzlEYzVJdjVmTU1KTkpDRWJOYkxsR1lKbzBCYlhmZGl6TTRkNC0zTWpWNUc0?oc=5",
+  "tags": [
+   "пенсии",
+   "деньги",
+   "законы"
+  ],
+  "cat": "dengi",
+  "rank": 4,
+  "district": "",
+  "src_title": "Rentenreform: Neue Formel bei der Rente soll auch für Bestandsrentner gelten - Gegen-Hartz",
+  "tr": {
+   "ru": {
+    "title": "Новая формула расчета пенсий в Германии затронет и нынешних пенсионеров",
+    "text": "Планируемая пенсионная реформа в Германии предусматривает применение новой расчетной формулы не только для будущих, но и для действующих пенсионеров. Обсуждаемые изменения направлены на стабилизацию пенсионной системы в условиях растущей финансовой нагрузки. Эксперты и социальные организации следят за ходом дебатов о том, как нововведения повлияют на ежегодную индексацию выплат. Пока законопроект находится на стадии согласования в Бундестаге.",
+    "why": "Изменения могут напрямую повлиять на размер будущих прибавок к пенсии для миллионов пожилых людей.",
+    "bullets": [
+     "В Германии обсуждают применение новой пенсионной формулы для пенсионеров",
+     "Нововведение коснется миллионов людей, уже вышедших на пенсию",
+     "Следить за официальными публикациями решений федерального правительства"
+    ]
+   },
+   "uk": {
+    "title": "Нова формула нарахування пенсій у Німеччині торкнеться і нинішніх пенсіонерів",
+    "text": "Запланована пенсійна реформа в Німеччині передбачає запровадження нової формули розрахунку не лише для майбутніх, а й для теперішніх пенсіонерів. Запропоновані зміни покликані стабілізувати пенсійну систему в умовах дедалі більшого фінансового навантаження. Експерти та громадські організації уважно стежать за дискусією про те, як реформа позначиться на щорічній індексації виплат. Наразі законопроєкт перебуває на стадії узгодження в Бундестазі.",
+    "why": "Зміни можуть безпосередньо вплинути на розмір наступних підвищень пенсій для мільйонів літніх людей.",
+    "bullets": [
+     "У Німеччині планують застосувати нову формулу розрахунку до нинішніх пенсіонерів",
+     "Нововведення зачепить мільйони людей, які вже вийшли на пенсію",
+     "Стежте за офіційними повідомленнями федерального уряду"
+    ]
+   },
+   "de": {
+    "title": "Neue Rentenformel soll auch für Bestandsrentner gelten",
+    "text": "Die geplante Rentenreform in Deutschland sieht vor, eine neue Berechnungsformel nicht nur für künftige, sondern auch für heutige Rentnerinnen und Rentner anzuwenden. Ziel der Reform ist es, das Rentensystem angesichts wachsender finanzieller Belastungen zu stabilisieren. Fachleute und Sozialverbände beobachten die Debatte darüber, wie sich die Neuregelung auf die jährlichen Rentenanpassungen auswirken wird. Der Gesetzentwurf wird derzeit im Bundestag abgestimmt.",
+    "why": "Die Anpassungen könnten sich unmittelbar auf die künftigen Rentenerhöhungen von Millionen Ruheständlern auswirken.",
+    "bullets": [
+     "Neue Berechnungsformel soll auch für Bestandsrenten gelten",
+     "Millionen Menschen im Ruhestand von den Plänen betroffen",
+     "Offizielle Beschlüsse der Bundesregierung verfolgen"
+    ]
+   },
+   "en": {
+    "title": "Germany's new pension formula to affect existing retirees",
+    "text": "A planned pension reform in Germany will apply a new calculation formula to existing pensioners as well as future retirees. The proposed changes aim to stabilize the pension system amid growing fiscal pressures. Experts and social welfare groups are closely watching how the measure will affect annual pension adjustments. The draft legislation is currently working its way through the Bundestag.",
+    "why": "The changes could directly impact future benefit increases for millions of retirees.",
+    "bullets": [
+     "New pension calculation formula being considered for current retirees in Germany",
+     "The move affects millions of people already drawing a pension",
+     "Follow official government announcements for legislative updates"
+    ]
+   },
+   "tr": {
+    "title": "Almanya'daki yeni emekli maaşı hesaplama formülü mevcut emeklileri de kapsayacak",
+    "text": "Almanya'da planlanan emeklilik reformu, yeni hesaplama formülünün yalnızca gelecekteki değil, mevcut emekliler için de uygulanmasını öngörüyor. Gündemdeki değişiklikler, artan mali yük karşısında emeklilik sistemine istikrar kazandırmayı hedefliyor. Uzmanlar ve sivil toplum kuruluşları, yeni düzenlemelerin yıllık maaş artışlarına nasıl yansıyacağını yakından takip ediyor. Yasa tasarısı şu anda Federal Meclis'te (Bundestag) müzakere aşamasında bulunuyor.",
+    "why": "Değişiklikler, milyonlarca emeklinin ileride alacağı zam oranlarını doğrudan etkileyebilir.",
+    "bullets": [
+     "Almanya'da mevcut emeklileri de kapsayan yeni emeklilik formülü tartışılıyor",
+     "Düzenleme halihazırda emekli olan milyonlarca kişiyi etkileyecek",
+     "Federal hükümetin alacağı kararlara ilişkin resmi duyuruları takip edin"
+    ]
+   },
+   "ar": {
+    "title": "صيغة احتساب المعاشات التقاعدية الجديدة في ألمانيا ستشمل المتقاعدين الحاليين",
+    "text": "ينص إصلاح نظام التقاعد المرتقب في ألمانيا على تطبيق صيغة حسابية جديدة لا تقتصر على المتقاعدين الجدد فحسب، بل تمتد لتشمل الحاليين منهم. وتهدف هذه التعديلات إلى تحقيق استقرار صندوق التقاعد في ظل تزايد الأعباء المالية. ويترقب خبراء ومنظمات اجتماعية مسار النقاشات لمعرفة مدى تأثير هذه الإجراءات على الزيادات السنوية في المعاشات، بينما لا يزال مشروع القانون قيد المناقشة في البرلمان الألماني (Bundestag).",
+    "why": "قد تؤثر هذه التعديلات بصورة مباشرة على حجم الزيادات المستقبلية لمعاشات ملايين المتقاعدين.",
+    "bullets": [
+     "مناقشات في ألمانيا حول اعتماد صيغة تقاعد جديدة تشمل المتقاعدين الحاليين",
+     "الإجراء سيمس ملايين الأفراد الذين أحيلوا بالفعل إلى التقاعد",
+     "متابعة البيانات الرسمية الصادرة عن الحكومة الاتحادية بشأن القرارات المرتقبة"
+    ]
+   },
+   "pl": {
+    "title": "Nowy wzór wyliczania emerytur w Niemczech obejmie także obecnych seniorów",
+    "text": "Planowana w Niemczech reforma emerytalna zakłada zastosowanie nowej formuły naliczania świadczeń nie tylko wobec przyszłych, ale i obecnych emerytów. Dyskutowane zmiany mają na celu ustabilizowanie systemu emerytalnego w warunkach rosnących obciążeń finansowych. Eksperci i organizacje społeczne z uwagą przyglądają się debacie, analizując wpływ nowelizacji na coroczną waloryzację wypłat. Projekt ustawy znajduje się obecnie na etapie uzgodnień w Bundestagu.",
+    "why": "Zmiany mogą bezpośrednio wpłynąć na wysokość przyszłych waloryzacji emerytur dla milionów seniorów.",
+    "bullets": [
+     "W Niemczech trwają dyskusje nad wprowadzeniem nowej formuły emerytalnej także dla obecnych seniorów",
+     "Nowe przepisy wpłyną na sytuację milionów osób pobierających już świadczenia",
+     "Warto śledzić oficjalne komunikaty dotyczące decyzji rządu federalnego"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "2dfd2aefea28266e",
   "city": "germany",
   "date": "2026-12-13T12:29+00:00",
