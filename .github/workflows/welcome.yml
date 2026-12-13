@@ -1,0 +1,38 @@
+name: Приветствие в чатах
+
+# Раз в 15 минут бот приветствует новичков в чатах сети и отвечает на /start.
+# Ничего не коммитит (состояние хранится в кэше Actions), поэтому не мешает workflow «Новости».
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: welcome
+  cancel-in-progress: false
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      SITE_URL: ${{ vars.SITE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/welcome_state.json
+          key: welcome-${{ github.run_id }}
+          restore-keys: welcome-
+      - name: Адрес сайта
+        run: |
+          OWNER=$(echo "${GITHUB_REPOSITORY%%/*}" | tr 'A-Z' 'a-z')
+          echo "SITE_URL=${SITE_URL:-https://$OWNER.github.io/${GITHUB_REPOSITORY#*/}}" >> "$GITHUB_ENV"
+      - name: Приветствия
+        run: python promo.py welcome
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: data/welcome_state.json
+          key: welcome-${{ github.run_id }}

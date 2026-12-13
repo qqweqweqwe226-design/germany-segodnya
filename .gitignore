@@ -1,0 +1,12 @@
+_site/
+__pycache__/
+*.tmp
+data/welcome_state.json
+
+*.session
+*.session-journal
+gemini_key.txt
+bot_token.txt
+api_hash.txt
+state.json
+

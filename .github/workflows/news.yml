@@ -1,0 +1,84 @@
+name: Новости
+
+on:
+  schedule:
+    - cron: "15 5 * * *"    # 06:15 по Берлину (утро + погода)
+    - cron: "15 9 * * *"    # 10:15
+    - cron: "15 13 * * *"   # 14:15
+    - cron: "15 17 * * *"   # 18:15
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      GOOGLE_VERIFICATION: ${{ vars.GOOGLE_VERIFICATION }}
+      SITE_CONTACT: ${{ vars.SITE_CONTACT }}
+      SITE_IMPRESSUM: ${{ vars.SITE_IMPRESSUM }}
+      TANKERKOENIG_KEY: ${{ secrets.TANKERKOENIG_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Адрес сайта
+        run: echo "SITE_URL=${{ vars.SITE_URL || steps.pages.outputs.base_url }}" >> "$GITHUB_ENV"
+
+      - name: Собрать и пересказать новости
+        run: python bot.py collect
+
+      - name: Собрать сайт
+        run: python build_site.py
+
+      - name: Сохранить данные
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Новости $(date -u +%F\ %H:%M)" || echo "нет изменений"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Опубликовать в Telegram
+        run: |
+          sleep 60
+          python bot.py post
+
+      - name: Продвижение (подборки, соседи, соцсети, IndexNow)
+        continue-on-error: true
+        env:
+          BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          MASTODON_URL: ${{ vars.MASTODON_URL }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+        run: python promo.py all
+
+      - name: Отметить опубликованное
+        if: always()
+        run: |
+          git add data
+          git commit -m "Опубликовано в Telegram" || echo "нет изменений"
+          git push
