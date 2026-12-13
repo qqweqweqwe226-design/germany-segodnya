@@ -612,7 +612,7 @@ def cmd_welcome():
             except Exception:
                 pass
         try:
-            st.setdefault("last", {})[str(cid)] = send(cid, txt, mk, photo=False)
+            st.setdefault("last", {})[str(cid)] = send(cid, txt, mk)
         except Exception as e:
             log("  ! приветствие", by_group[cid], e)
     for cid, m in invites:
