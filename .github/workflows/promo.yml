@@ -44,6 +44,6 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          for f in data/promo_state.json data/guides.json data/budget.json; do [ -f "$f" ] && git add "$f"; done
+          for f in data/promo_state.json data/guides.json data/budget.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git commit -m "Продвижение $(date -u +%F\ %H:%M)" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done
