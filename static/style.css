@@ -60,7 +60,23 @@ time,.meta,.lw b,.ct{font-variant-numeric:tabular-nums}
 .cities a,.cats a{font-size:14px;font-weight:600;padding:11px 9px;white-space:nowrap;border-bottom:2px solid transparent}
 .cities a:hover,.cats a:hover{text-decoration:none;border-color:var(--ink)}.cities a[aria-current]{border-color:var(--red);color:var(--red)}
 .cats a{color:var(--mute);font-weight:500}
-@media (max-width:1100px){.cats{display:none}}
+.cats a[aria-current]{color:var(--red);border-color:var(--red)}
+/* Темы: колонка справа на ПК, полоса под шапкой на телефоне */
+.page{display:flex;flex-direction:column}
+.rail h2{display:none}
+.rail .cats{padding-inline:max(16px,env(safe-area-inset-left));border-bottom:1px solid var(--line)}
+@media (min-width:1101px){
+ .page{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:28px;max-width:1500px;margin:0 auto;padding-right:max(16px,env(safe-area-inset-right))}
+ .page>main.wrap{max-width:1280px;width:100%;margin:0 0 0 auto}
+ .rail{position:sticky;top:64px;align-self:start;margin-top:24px;max-height:calc(100vh - 88px);overflow:auto;scrollbar-width:thin}
+ .rail h2{display:block;font:700 12px/1 var(--sans,inherit);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 10px;padding-left:12px}
+ .rail .cats{flex-direction:column;overflow:visible;gap:0;padding:0;border:0;border-left:1px solid var(--line)}
+ .rail .cats a{padding:8px 12px;border-bottom:0;border-left:2px solid transparent;margin-left:-1px;white-space:normal}
+ .rail .cats a:hover{border-color:var(--ink);color:var(--ink)}
+ .rail .cats a[aria-current]{border-color:var(--red)}
+ .rail .cats a.sec{color:var(--ink);font-weight:600}
+}
+@media (max-width:1100px){.rail{order:-1}}
 @media (max-width:760px){.mast-in{grid-template-columns:1fr auto;padding-block:12px}.dateline{display:none}.logo.big{justify-self:start;font-size:24px}.btn-tg span{display:none}.btn-tg{padding:8px}.ql a{padding:6px 7px}}
 /* layout */
 main{padding-block:22px 64px;min-height:60vh}

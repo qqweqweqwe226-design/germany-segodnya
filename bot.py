@@ -3,7 +3,7 @@
   python bot.py collect   — собрать свежие новости, пересказать через Gemini, перевести, сохранить в data/
   python bot.py post      — отправить неопубликованное в Telegram-каналы
   python bot.py selftest  — проверить ленты (без Gemini и Telegram)
-Ключи берутся из переменных окружения: GEMINI_API_KEY, TELEGRAM_BOT_TOKEN, SITE_URL.
+Ключи берутся из переменных окружения: GEMINI_API_KEY и/или GEMINI_API_KEYS (несколько ключей по кругу), TELEGRAM_BOT_TOKEN, SITE_URL.
 Только стандартная библиотека Python."""
 import datetime as dt
 import hashlib
@@ -190,7 +190,7 @@ class Budget:
         self.st = load("budget.json", {})
         if self.st.get("day") != TODAY:
             self.st = {"day": TODAY, "calls": 0}
-        self.limit = int(os.environ.get("GEMINI_DAILY_LIMIT", "40"))
+        self.limit = int(os.environ.get("GEMINI_DAILY_LIMIT", "40")) * max(1, len(gemini_keys()))
 
     def ok(self):
         return self.st["calls"] < self.limit
@@ -203,9 +203,30 @@ class Budget:
 BUDGET = None
 
 
+_keys = None
+_dead_keys = set()   # ключи, которые не работают (401/403)
+_spent = set()       # (ключ, модель), у которых кончился дневной лимит
+_turn = 0
+
+
+def gemini_keys():
+    """Все ключи Gemini: GEMINI_API_KEYS (через запятую или с новой строки) и GEMINI_API_KEY."""
+    global _keys
+    if _keys is None:
+        raw = (os.environ.get("GEMINI_API_KEYS", "") + "\n" + os.environ.get("GEMINI_API_KEY", "")).replace("\ufeff", "")
+        _keys = list(dict.fromkeys(k.strip() for k in re.split(r"[\s,;]+", raw) if k.strip()))
+    return _keys
+
+
+def live_key():
+    """Первый рабочий ключ (для эмбеддингов)."""
+    return next((k for k in gemini_keys() if k not in _dead_keys), None)
+
+
 def gemini(prompt, max_tokens=16000):
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
+    global _turn
+    keys = gemini_keys()
+    if not keys:
         raise RuntimeError("нет GEMINI_API_KEY")
     body = json.dumps({
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -213,42 +234,57 @@ def gemini(prompt, max_tokens=16000):
                              "responseMimeType": "application/json"},
     }).encode()
     last = None
+    _turn += 1
     for model in MODELS:
         if model in _dead_models:
             continue
-        if not BUDGET.ok():
-            raise RuntimeError("дневной лимит запросов к Gemini исчерпан")
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(2):
-            try:
-                BUDGET.spend()
-                raw = http(url, data=body, timeout=180, headers={"Content-Type": "application/json", "x-goog-api-key": key})
-                res = json.loads(raw)
-                text = "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"])
-                time.sleep(6)  # бережём лимит «запросов в минуту»
-                return json.loads(text)
-            except urllib.error.HTTPError as e:
-                msg = e.read().decode(errors="ignore")[:300]
-                last = f"{model}: HTTP {e.code} {msg}"
-                log("  ! Gemini", last)
-                if e.code in (404, 400):
-                    _dead_models.add(model)
-                    break
-                if e.code == 429:
-                    if "PerDay" in msg or "per day" in msg.lower() or attempt == 1:
+        # ключи по кругу: каждый запрос начинает со следующего, при лимите переходим к другому ключу
+        for i in range(len(keys)):
+            key = keys[(_turn + i) % len(keys)]
+            if key in _dead_keys or (key, model) in _spent:
+                continue
+            if not BUDGET.ok():
+                raise RuntimeError("дневной лимит запросов к Gemini исчерпан")
+            n = (_turn + i) % len(keys) + 1
+            for attempt in range(2):
+                try:
+                    BUDGET.spend()
+                    raw = http(url, data=body, timeout=180, headers={"Content-Type": "application/json", "x-goog-api-key": key})
+                    res = json.loads(raw)
+                    text = "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"])
+                    time.sleep(6 / len(keys))  # бережём лимит «запросов в минуту»
+                    return json.loads(text)
+                except urllib.error.HTTPError as e:
+                    msg = e.read().decode(errors="ignore")[:300]
+                    last = f"{model} (ключ {n}): HTTP {e.code} {msg}"
+                    log("  ! Gemini", last)
+                    if e.code in (401, 403):
+                        _dead_keys.add(key)
+                        break
+                    if e.code in (404, 400) and "API_KEY" not in msg and "API key" not in msg:
                         _dead_models.add(model)
                         break
-                    time.sleep(40)
-                    continue
-                time.sleep(10)
-            except (KeyError, IndexError, json.JSONDecodeError) as e:
-                last = f"{model}: плохой ответ {e}"
-                log("  !", last)
-                time.sleep(5)
-            except Exception as e:
-                last = f"{model}: {e}"
-                log("  !", last)
-                time.sleep(10)
+                    if e.code == 400:
+                        _dead_keys.add(key)
+                        break
+                    if e.code == 429:
+                        if "PerDay" in msg or "per day" in msg.lower() or attempt == 1:
+                            _spent.add((key, model))
+                            break
+                        time.sleep(40 if len(keys) == 1 else 5)
+                        if len(keys) > 1:
+                            break
+                        continue
+                    time.sleep(10)
+                except (KeyError, IndexError, json.JSONDecodeError) as e:
+                    last = f"{model}: плохой ответ {e}"
+                    log("  !", last)
+                    time.sleep(5)
+                except Exception as e:
+                    last = f"{model}: {e}"
+                    log("  !", last)
+                    time.sleep(10)
     raise RuntimeError(f"Gemini не ответил: {last}")
 
 
@@ -521,7 +557,7 @@ def send(chat, text, preview_url=None):
 
 # ---------------- Дедупликация по смыслу (эмбеддинги Gemini, 1 запрос за запуск) ----------------
 def embed(texts):
-    key = os.environ.get("GEMINI_API_KEY")
+    key = live_key()
     model = os.environ.get("GEMINI_EMBED_MODEL", "gemini-embedding-001")
     body = json.dumps({"requests": [{"model": f"models/{model}", "content": {"parts": [{"text": t[:500]}]},
                                      "outputDimensionality": 256} for t in texts]}).encode()
@@ -534,7 +570,7 @@ def embed(texts):
 def semantic_dedupe(cands, articles):
     """Убирает кандидатов, которые по смыслу повторяют друг друга или уже вышедшие за 3 дня новости того же города."""
     flat = [it for lst in cands.values() for it in lst]
-    if not flat or not os.environ.get("GEMINI_API_KEY") or not BUDGET.ok():
+    if not flat or not live_key() or not BUDGET.ok():
         return cands
     since = (NOW - dt.timedelta(days=3)).isoformat()
     recent = [a for a in articles if a["date"] >= since][:150]

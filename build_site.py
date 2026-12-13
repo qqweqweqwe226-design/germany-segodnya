@@ -319,7 +319,9 @@ def shell(lang, title, desc, canon, body, ctx, *, alternates=None, image=None, g
     info = ctx["info"]
     nav = "".join(f'<a href="{url(lang, k)}"{" aria-current=page" if k == city else ""}>{E(C.city_name(k, lang) if k != "germany" else tt(lang, "germany_all"))}</a>' for k, *_ in C.CITIES)
     _sec = list(getattr(C, "SECTIONS", {}))
-    cats = "".join(f'<a href="{url(lang, "tema", c)}"{" class=sec" if c in _sec else ""}>{E(C.cat_name(c, lang))}</a>' for c in (_sec + [c for c in C.CATS if c not in _sec][:7]))
+    cats = "".join(f'<a href="{url(lang, "tema", c)}"{" class=sec" if c in _sec else ""}'
+                   f'{" aria-current=page" if canon.startswith(url(lang, "tema", c)) else ""}>{E(C.cat_name(c, lang))}</a>'
+                   for c in (_sec + [c for c in C.CATS if c not in _sec]))
     ch = info.get(city or "germany", {})
     sticky = ""
     if ch.get("channel_link"):
@@ -364,9 +366,10 @@ def shell(lang, title, desc, canon, body, ctx, *, alternates=None, image=None, g
 <a class="ib" href="{url(lang, 'poisk')}" aria-label="{E(C.t(lang, 'search'))}">{ic('search')}</a>
 <a class="btn-tg" href="{url(lang, 'telegram')}">{ic('tg')}<span>Telegram</span></a>
 </div></div>
-<nav class="sections" aria-label="{E(ui(lang, 5))}"><div class="wrap sec-in"><div class="cities">{nav}</div><div class="cats">{cats}</div></div></nav>
+<nav class="sections" aria-label="{E(ui(lang, 5))}"><div class="wrap sec-in"><div class="cities">{nav}</div></div></nav>
 </header>
-<main id="main" class="wrap">{body}</main>
+<div class="page"><main id="main" class="wrap">{body}</main>
+<nav class="rail" aria-label="{E(C.t(lang, 'topics'))}"><h2>{E(C.t(lang, 'topics'))}</h2><div class="cats">{cats}</div></nav></div>
 <footer class="foot"><div class="wrap foot-in">
 <div>{logo(lang)}<p>{E(C.t(lang, 'news_of_desc').format(g=C.city_gen('germany', lang)))}</p>
 <a class="btn-tg" href="{url(lang, 'telegram')}">{ic('tg')}{E(C.t(lang, 'network'))}</a></div>

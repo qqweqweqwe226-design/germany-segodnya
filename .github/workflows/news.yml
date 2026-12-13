@@ -26,6 +26,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       GOOGLE_VERIFICATION: ${{ vars.GOOGLE_VERIFICATION }}
       SITE_CONTACT: ${{ vars.SITE_CONTACT }}
