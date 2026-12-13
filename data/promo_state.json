@@ -1,4 +1,10 @@
 {
- "done": {},
- "indexnow_at": "2026-12-13T13:33+00:00"
+ "done": {
+  "launch": "v1",
+  "magnet": "v1",
+  "holidays": "2027",
+  "owner_tip": "2026-12-13"
+ },
+ "indexnow_at": "2026-12-13T13:33+00:00",
+ "guides_start": "2026-12-13"
 }
