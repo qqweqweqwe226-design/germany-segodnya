@@ -203,6 +203,25 @@ def city_gen(key, lang):
     return GEN[key] if lang == MAIN_LANG else city_name(key, lang)
 
 
+_LOCAL = {
+    "tr": "Almanya Hamburg Berlin Münih Köln Frankfurt Düsseldorf Stuttgart Hannover Nürnberg Leipzig Dresden Bremen Dortmund Essen",
+    "pl": "Niemcy|Hamburg|Berlin|Monachium|Kolonia|Frankfurt nad Menem|Düsseldorf|Stuttgart|Hanower|Norymberga|Lipsk|Drezno|Brema|Dortmund|Essen",
+    "ro": "Germania Hamburg Berlin München Köln Frankfurt Düsseldorf Stuttgart Hanovra Nürnberg Leipzig Dresda Bremen Dortmund Essen",
+    "es": "Alemania Hamburgo Berlín Múnich Colonia Fráncfort Düsseldorf Stuttgart Hannover Núremberg Leipzig Dresde Bremen Dortmund Essen",
+    "it": "Germania|Amburgo|Berlino|Monaco di Baviera|Colonia|Francoforte|Düsseldorf|Stoccarda|Hannover|Norimberga|Lipsia|Dresda|Brema|Dortmund|Essen",
+    "vi": "Đức Hamburg Berlin München Köln Frankfurt Düsseldorf Stuttgart Hannover Nürnberg Leipzig Dresden Bremen Dortmund Essen",
+    "hr": "Njemačka Hamburg Berlin München Köln Frankfurt Düsseldorf Stuttgart Hannover Nürnberg Leipzig Dresden Bremen Dortmund Essen",
+    "sr": "Nemačka Hamburg Berlin Minhen Keln Frankfurt Diseldorf Štutgart Hanover Nirnberg Lajpcig Drezden Bremen Dortmund Esen",
+    "fr": "Allemagne Hambourg Berlin Munich Cologne Francfort Düsseldorf Stuttgart Hanovre Nuremberg Leipzig Dresde Brême Dortmund Essen",
+    "ku": "Almanya Hamburg Berlîn München Köln Frankfurt Düsseldorf Stuttgart Hannover Nürnberg Leipzig Dresden Bremen Dortmund Essen",
+}
+for _l, _s in _LOCAL.items():
+    _names = _s.split("|") if "|" in _s else _s.split()
+    CITY_NAMES[_l] = dict(zip([c[0] for c in CITIES], _names))
+CITY_NAMES["de"] = {c[0]: c[3] for c in CITIES}
+CITY_NAMES.setdefault("en", {})["germany"] = "Germany"
+
+
 def city_name(key, lang):
     if lang == MAIN_LANG:
         return CITY[key][1]
