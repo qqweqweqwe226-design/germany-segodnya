@@ -1,1 +1,77 @@
-{}
+{
+ "germany": {
+  "chat_id": "@germany_segodnya",
+  "channel_link": "https://t.me/germany_segodnya",
+  "chat": "https://t.me/+-sm6cXGnYklmNGZi"
+ },
+ "hamburg": {
+  "chat_id": "@hamburg_segodnya",
+  "channel_link": "https://t.me/hamburg_segodnya",
+  "chat": "https://t.me/+NLZ0VACYUE9hNGMy"
+ },
+ "berlin": {
+  "chat_id": "@berlin_segodnya",
+  "channel_link": "https://t.me/berlin_segodnya",
+  "chat": "https://t.me/+mGljkqeAQQo4Nzky"
+ },
+ "muenchen": {
+  "chat_id": "@muenchen_segodnya",
+  "channel_link": "https://t.me/muenchen_segodnya",
+  "chat": "https://t.me/+laU1SWiTaUxlMGVi"
+ },
+ "koeln": {
+  "chat_id": "@koeln_segodnya",
+  "channel_link": "https://t.me/koeln_segodnya",
+  "chat": "https://t.me/+GsM0w6GSp4BjN2Uy"
+ },
+ "frankfurt": {
+  "chat_id": "@frankfurt_segodnya",
+  "channel_link": "https://t.me/frankfurt_segodnya",
+  "chat": "https://t.me/+smN89HbtRdcyNGIy"
+ },
+ "duesseldorf": {
+  "chat_id": "@duesseldorf_segodnya",
+  "channel_link": "https://t.me/duesseldorf_segodnya",
+  "chat": "https://t.me/+x1741JLaLXcyNjcy"
+ },
+ "stuttgart": {
+  "chat_id": "@stuttgart_segodnya",
+  "channel_link": "https://t.me/stuttgart_segodnya",
+  "chat": "https://t.me/+EKtlDvHu3P0wNzMy"
+ },
+ "hannover": {
+  "chat_id": "@hannover_segodnya",
+  "channel_link": "https://t.me/hannover_segodnya",
+  "chat": "https://t.me/+zW2fuyNqzpRjZmEy"
+ },
+ "nuernberg": {
+  "chat_id": "-1005695901453",
+  "channel_link": "https://t.me/+OdBg5t78snkzOTUy",
+  "chat": "https://t.me/+xvLeIaXYWPQ0Mjdi"
+ },
+ "leipzig": {
+  "chat_id": "-1005641845966",
+  "channel_link": "https://t.me/+8EGrBezCbNY5MDcy",
+  "chat": "https://t.me/+ZyTTGImSRXA4N2U6"
+ },
+ "dresden": {
+  "chat_id": "-1005790864966",
+  "channel_link": "https://t.me/+6zXtDu7hh_5kMzVi",
+  "chat": "https://t.me/+-FUc2BiT6bQ4MGMy"
+ },
+ "bremen": {
+  "chat_id": "-1005765302732",
+  "channel_link": "https://t.me/+RPAT19h_yIFiNDdi",
+  "chat": "https://t.me/+9S1i0mqtisNjNDYy"
+ },
+ "dortmund": {
+  "chat_id": "-1005684237172",
+  "channel_link": "https://t.me/+D_EDik76pCljN2Zi",
+  "chat": "https://t.me/+f2_S2LCBr0JlYmMy"
+ },
+ "essen": {
+  "chat_id": "-1005726309501",
+  "channel_link": "https://t.me/+M8RPWZqg56tjZTUy",
+  "chat": "https://t.me/+KETS72haZyMyNDhi"
+ }
+}
