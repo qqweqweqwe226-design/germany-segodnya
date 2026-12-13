@@ -382,6 +382,7 @@ def shell(lang, title, desc, canon, body, ctx, *, alternates=None, image=None, g
 <div><h3>{E(C.t(lang, 'topics'))}</h3><ul>{"".join(f'<li><a href="{url(lang, "tema", c)}">{E(C.cat_name(c, lang))}</a></li>' for c in C.CATS)}</ul></div>
 <div><h3>{E(ui(lang, 5))}</h3><ul>{"".join(f'<li><a href="{url(lang, k)}">{E(C.city_name(k, lang))}</a></li>' for k, *_ in C.CITIES)}</ul></div>
 <div><h3>{E(ui(lang, 1))}</h3><ul><li><a href="{url(C.MAIN_LANG, 'o-proekte')}">{E(C.t(lang, 'about'))}</a></li>
+<li><a href="{url(C.MAIN_LANG, 'gid')}" hreflang="{C.MAIN_LANG}">Гайды и чек-листы</a></li>
 <li><a href="{url(C.MAIN_LANG, 'o-proekte')}#impressum">Impressum</a></li><li><a href="{url(lang, 'poisk')}">{E(C.t(lang, 'search'))}</a></li>
 <li><a href="{url(lang, 'germany')}rss.xml">RSS</a></li></ul></div>
 </div></footer>
@@ -698,6 +699,7 @@ def build():
                     + f'<aside class="chron-col">{weather_card(lang, key, ctx["weather"])}{transport_box(lang, arts, key)}</aside></div>'
                     + f'<div class="art-grid"><div>{chips(lang, ca)}{by_day([a for a in ca if a is not top][:60], lang, key == "germany")}'
                     + ("<p class=empty>…</p>" if not ca else "") + "</div><aside class=side>"
+                    + (f'<section class="box"><h2>Гайды</h2><p><a href="{url(lang, "gid")}#{key}">📋 Чек-лист переезда и гайды: Anmeldung, квартира, врач</a></p></section>' if lang == C.MAIN_LANG else "")
                     + (f'<section class="box"><h2>{E(tt(lang, "districts"))}</h2><div class="links">{dist_html}</div></section>' if dist_html else "")
                     + (f'<section class="box"><h2>{E(C.t(lang, "archive"))}</h2><div class="links">{arch}</div></section>' if arch else "")
                     + pulse_box(lang, ctx, [key] + [k for k in C.PULSE if k != key][:3])
@@ -819,8 +821,58 @@ def build():
                                                 f'<div id="res" class="feed"></div>', noindex=True))
         sitemaps[lang] = urls
 
-    # --- о проекте ---
+    # --- гайды и чек-листы (вечные страницы под поисковые запросы «Anmeldung в Гамбурге» и т. п.) ---
     ctx = dict(ctx0, arts=articles)
+    L = C.MAIN_LANG
+    guides = load("guides.json", [])
+    gid = url(L, "gid")
+    for g in guides:
+        key = g["city"]
+        canon = url(L, "gid", key, g["topic"])
+        secs = "".join(f'<h2>{E(s["h"])}</h2><ul>{"".join(f"<li>{E(str(i))}</li>" for i in s.get("items", [])[:8])}</ul>' for s in g.get("sections", [])[:6])
+        tips = f'<h2>Советы из жизни</h2><ul>{"".join(f"<li>{E(str(t))}</li>" for t in g["tips"][:5])}</ul>' if g.get("tips") else ""
+        faq = "".join(f'<h3>{E(f["q"])}</h3><p>{E(f["a"])}</p>' for f in g.get("faq", [])[:5])
+        faq = f'<h2>Частые вопросы</h2>{faq}' if faq else ""
+        links = "".join(f'<li><a href="{E(l["url"])}" rel="noopener" target="_blank">{E(l["text"])}</a></li>' for l in g.get("links", [])[:6])
+        links = f'<h2>Официальные источники</h2><ul>{links}</ul>' if links else ""
+        more = "".join(f'<li><a href="{url(L, "gid", o["city"], o["topic"])}">{E(o["title"])}</a></li>'
+                       for o in guides if o["city"] == key and o["id"] != g["id"])
+        pdf = asset(f"checklist/pereezd-{key}.pdf")
+        cr = [(ui(L, 1), url(L)), ("Гайды", gid), (C.city_name(key, L), gid + f"#{key}")]
+        body = (crumbs_html(cr) + '<div class="art-grid"><article class="art prose" id="art">'
+                + f'<h1>{E(g["title"])}</h1><p class="standfirst">{E(g.get("lead", ""))}</p>'
+                + f'<p class="upd">Обновлено: {time_tag(g["date"], L, True, rel=False)}</p>' + secs + tips + faq + links
+                + '<p><small>Правила меняются, перед визитом в ведомство сверяйтесь с официальным сайтом.</small></p>'
+                + tg_insert(L, key, ctx) + "</article><aside class=side>"
+                + f'<section class="box"><h2>Чек-лист переезда</h2><p><a href="{pdf}">📋 PDF: первые недели в {E("Германии" if key == "germany" else C.city_name(key, L))}</a></p></section>'
+                + (f'<section class="box"><h2>Ещё гайды</h2><ul class="hl">{more}</ul></section>' if more else "") + "</aside></div>")
+        graph = [org(L), crumbs(cr + [(g["title"], canon)]),
+                 {"@type": "Article", "@id": canon + "#article", "headline": g["title"][:110], "description": g.get("lead", "")[:300],
+                  "inLanguage": L, "datePublished": g["date"], "dateModified": g["date"], "mainEntityOfPage": canon,
+                  "image": asset(f"img/og_{key}.png"), "author": {"@id": f"{site_url()}/#org"}, "publisher": {"@id": f"{site_url()}/#org"},
+                  "about": {"@type": "Place", "name": C.CITY[key][3]}}]
+        if g.get("faq"):
+            graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}}
+                                                            for f in g["faq"][:5]]})
+        write(f'/gid/{key}/{g["topic"]}/index.html',
+              shell(L, f'{g["title"]} | {ui(L, 1)}', g.get("lead", ""), canon, body, ctx, graph=graph, og_type="article", city=key,
+                    extra_head=f'<meta property="article:published_time" content="{g["date"]}">'))
+        sitemaps[L].append((canon, g["date"]))
+    rows = ""
+    for key, *_ in C.CITIES:
+        nm = "Германию" if key == "germany" else C.city_name(key, L)
+        gl = "".join(f'<li><a href="{url(L, "gid", g["city"], g["topic"])}">{E(g["title"])}</a></li>' for g in guides if g["city"] == key)
+        rows += (f'<section class="box" id="{key}"><h2>{E(C.city_name(key, L) if key != "germany" else "Вся Германия")}</h2>'
+                 f'<p><a href="{asset(f"checklist/pereezd-{key}.pdf")}">📋 Чек-лист «Переезд в {E(nm)}» (PDF)</a></p>'
+                 + (f'<ul class="hl">{gl}</ul>' if gl else "") + "</section>")
+    write("/gid/index.html", shell(L, f"Гайды для жизни в Германии: Anmeldung, квартира, врач, Kita | {ui(L, 1)}",
+                                   "Практичные гайды и чек-листы переезда по городам Германии: Anmeldung, поиск квартиры, врач, Kita, Ausländerbehörde, работа.",
+                                   gid, f'<h1>Гайды и чек-листы для жизни в Германии</h1><div class="grid4">{rows}</div>', ctx,
+                                   graph=[org(L), crumbs([(ui(L, 1), url(L)), ("Гайды", gid)]),
+                                          {"@type": "CollectionPage", "@id": gid, "name": "Гайды для жизни в Германии", "inLanguage": L}]))
+    sitemaps[L].append((gid, guides[-1]["date"] if guides else updated))
+
+    # --- о проекте ---
     contact = f"<p>Связь и реклама: {E(CONTACT)}</p>" if CONTACT else ""
     about = (f'<h1>О проекте</h1><div class="prose"><p class="standfirst">«{E(ui(C.MAIN_LANG, 1))}» — сеть новостей о жизни в городах Германии: '
              f'короткие понятные пересказы главных городских новостей, погода, транспорт, события и изменения в законах.</p>'
@@ -855,6 +907,8 @@ def build():
     llms = [f"# {ui(C.MAIN_LANG, 1)}", "", "> Новости городов Германии: короткие пересказы со ссылкой на первоисточник, «Суть за 30 секунд», погода, транспорт, события. Обновляется 4 раза в день.", "",
             "## Города"] + [f"- [{C.t(C.MAIN_LANG, 'news_of').format(g=C.GEN[k])}]({url(C.MAIN_LANG, k)}): RSS {url(C.MAIN_LANG, k)}rss.xml" for k, *_ in C.CITIES]
     llms += ["", "## Ключевые цифры (с источниками)"] + [f"- {f['label']['ru']}: {f['value']} {f['unit']['ru']} (было {f['prev']}). Источник: {f['src']}" for f in getattr(C, "FACTS", [])]
+    llms += ["", "## Гайды и чек-листы", f"- [Все гайды и чек-листы переезда]({gid})"] + \
+            [f"- [{g['title']}]({url(L, 'gid', g['city'], g['topic'])})" for g in guides]
     llms += ["", "## О проекте", f"- [Правила и Impressum]({url(C.MAIN_LANG, 'o-proekte')})", f"- [Telegram-каналы]({url(C.MAIN_LANG, 'telegram')})"]
     write("llms.txt", "\n".join(llms) + "\n")
     write("404.html", shell(C.MAIN_LANG, "404", "", url(C.MAIN_LANG), f'<h1>404</h1><p><a href="{url(C.MAIN_LANG)}">{E(ui(C.MAIN_LANG, 1))}</a></p>', ctx, noindex=True))

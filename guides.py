@@ -132,7 +132,7 @@ def nodes(g, key, info, site):
     if ch:
         tail += ["Новости и полезное каждый день: ", {"tag": "a", "attrs": {"href": ch}, "children": [f"{C.CITY[key][1]} сегодня"]}]
     if site:
-        tail += [" · ", {"tag": "a", "attrs": {"href": site + "/"}, "children": ["сайт"]}]
+        tail += [" · ", {"tag": "a", "attrs": {"href": g.get("_page") or site + "/"}, "children": ["этот гайд на сайте"]}]
     n += [{"tag": "hr"}, {"tag": "p", "children": tail}]
     return n
 
@@ -155,6 +155,7 @@ def write_one(st, info):
     if not g.get("title") or not g.get("sections"):
         raise RuntimeError("пустой гайд")
     g["title"] = re.sub(r"\s+", " ", g["title"]).strip()[:120]
+    g["_page"] = f"{B.site_url()}/gid/{key}/{slug}/" if B.site_url() else None
     page = tgraph("createPage", {
         "access_token": tgraph_token(st), "title": g["title"], "author_name": f"{C.CITY[key][1]} сегодня",
         "author_url": info[key].get("channel_link", ""),
