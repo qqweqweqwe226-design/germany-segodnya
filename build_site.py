@@ -15,6 +15,7 @@ import shutil
 from urllib.parse import quote
 
 import config as C
+import photos
 from bot import load, channels, site_url, ROOT
 
 OUT = os.path.join(ROOT, "_site")
@@ -233,7 +234,10 @@ _plates = set()
 
 
 def plate(a, lang):
-    """Иллюстрация для сайта: город + рубрика (без повтора заголовка)."""
+    """Иллюстрация для сайта: свободное фото из библиотеки, иначе заставка «город + рубрика»."""
+    ph = photos.pick(a)
+    if ph:
+        return asset("photos/" + ph["file"])
     l = lang if lang in COVER_LANGS else "en"
     _plates.add((a["city"], a.get("cat", "gorod"), l))
     return asset(f"plate/{a['city']}-{a.get('cat', 'gorod')}-{l}.jpg")
@@ -249,7 +253,9 @@ def make_covers(by_id):
     for aid, l in _covers:
         a = by_id[aid]
         brand.cover(tr(a, l)["title"], C.cat_name(a.get("cat", "gorod"), l), C.city_name(a["city"], C.MAIN_LANG),
-                    os.path.join(OUT, "cover", f"{aid}-{l}.jpg"))
+                    os.path.join(OUT, "cover", f"{aid}-{l}.jpg"), a.get("cat", "gorod"),
+                    long_date(local(a["date"]).date().isoformat(), l, False),
+                    *((ph["path"], photos.credit(ph, l)) if (ph := photos.pick(a)) else ()))
     os.makedirs(os.path.join(OUT, "plate"), exist_ok=True)
     for city, cat, l in _plates:
         brand.plate(C.city_name(city, l), C.cat_name(cat, l), cat, os.path.join(OUT, "plate", f"{city}-{cat}-{l}.jpg"))
@@ -415,7 +421,8 @@ def listen_btn(lang, target):
 
 def timeline(a, lang, arts, n=5):
     since = (dt.datetime.fromisoformat(a["date"]) - dt.timedelta(hours=36)).isoformat()
-    rel = [b for b in arts if b["city"] == a["city"] and b["id"] != a["id"] and b["date"] >= since][:n]
+    rel = [b for b in arts if b["city"] == a["city"] and b["id"] != a["id"] and b["date"] >= since
+           and b.get("cat") == a.get("cat")][:n]  # только та же тема, иначе это не «развитие событий»
     if not rel:
         return ""
     rows = "".join(f'<li{" class=cur" if b is a else ""}>{time_tag(b["date"], lang, rel=False)}<a href="{tlink(b, lang)}" data-quick>{E(tr(b, lang)["title"])}</a></li>'
@@ -462,8 +469,19 @@ def headline(a, lang, show_city=True):
     return f'<li>{city}<a href="{tlink(a, lang)}" data-quick>{E(tr(a, lang)["title"])}</a>{time_tag(a["date"], lang)}</li>'
 
 
+def art_figure(a, lang):
+    """Свободное фото (Wikimedia Commons) с подписью автора и лицензии; если библиотеки нет, фирменная заставка."""
+    ph = photos.pick(a)
+    alt = f'{C.city_name(a["city"], lang)}: {C.cat_name(a.get("cat", "gorod"), lang)}'
+    if not ph:
+        return f'<figure class="art-img"><img src="{plate(a, lang)}" alt="{E(alt)}" width="1200" height="675" fetchpriority="high"></figure>'
+    lic = f'<a href="{E(ph["license_url"])}" rel="license nofollow">{E(ph["license"])}</a>' if ph.get("license_url") else E(ph["license"])
+    return (f'<figure class="art-img photo"><img src="{asset("photos/" + ph["file"])}" alt="{E(alt)}" width="1600" height="900" fetchpriority="high">'
+            f'<figcaption>{E(photos.credit(ph, lang).split(":")[0])}: <a href="{E(ph["page"])}" rel="nofollow">{E(ph["author"])}</a>, {lic}, Wikimedia Commons</figcaption></figure>')
+
+
 def subs_fmt(n, lang):
-    if not n:
+    if not n or n < 1000:  # маленькие числа отпугивают, показываем только от 1000
         return ""
     s = (f"{n / 1000:.1f}".rstrip("0").rstrip(".") + "K") if n >= 1000 else str(n)
     return f"{s} {tt(lang, 'subs')}"
@@ -642,15 +660,16 @@ def build():
                     + f'<h1>{E(t["title"])}</h1><p class="standfirst">{E(lead)}</p>'
                     + f'<div class="byline"><span class="meta">{time_tag(a["date"], lang, True, rel=False)} · {E(C.city_name(a["city"], lang))}{dlink} · '
                     + f'{E(ui(lang, 3))}: {E(a["source"])} · {read_min(a, lang)} {E(tt(lang, "read_min"))}</span>{listen_btn(lang, "art")}</div>'
-                    + f'<figure class="art-img"><img src="{plate(a, lang)}" alt="{E(C.city_name(a["city"], lang))}: {E(C.cat_name(a.get("cat", "gorod"), lang))}" width="1200" height="675" fetchpriority="high"></figure>'
-                    + sut_box(a, lang) + (f'<p class="body">{E(rest)}</p>' if rest else "") + why
+                    + art_figure(a, lang)
+                    + (sut_box(a, lang) if len(t["text"]) > 700 else "") + (f'<p class="body">{E(rest)}</p>' if rest else "") + why
                     + f'<a class="src" href="{E(a["source_url"])}" rel="nofollow noopener" target="_blank">{E(ui(lang, 4))}: {E(a["source"])}{ic("out")}</a>'
                     + tg_insert(lang, a["city"], ctx) + share_row(a, lang) + timeline(a, lang, arts, 6) + "</article>"
-                    + f'<aside class="side">{weather_card(lang, a["city"], ctx["weather"])}'
+                    + '<aside class="side">'
                     + (f'<section class="box"><h2>{E(C.t(lang, "news_of").format(g=C.city_gen(a["city"], lang)))}</h2><ul class="hl">{"".join(headline(b, lang, False) for b in city_arts[:6])}</ul>'
                        f'<a class="more" href="{url(lang, a["city"])}">{E(C.t(lang, "more"))} →</a></section>' if city_arts else "")
+
                     + (f'<section class="box"><h2>{E(C.cat_name(a.get("cat", "gorod"), lang))}</h2><ul class="hl">{"".join(headline(b, lang) for b in same_cat)}</ul></section>' if same_cat else "")
-                    + pulse_box(lang, ctx, [a["city"], "germany"] if a["city"] != "germany" else ["germany", "hamburg", "berlin"]) + "</aside></div>")
+                    + "</aside></div>")
             graph = [org(lang), crumbs(cr + [(t["title"], canon)]), news_ld(a, lang, canon)]
             write(f'{pre(lang)}/{a["city"]}/{a["slug"]}/index.html',
                   S(f'{t["title"]} | {C.city_name(a["city"], lang)} | {ui(lang, 1)}', t["text"][:158], canon, body,

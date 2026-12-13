@@ -1,0 +1,1086 @@
+{
+ "germany": [
+  {
+   "file": "germany-1.jpg",
+   "author": "Daniel Schwen",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Reichstag_pano.jpg"
+  },
+  {
+   "file": "germany-2.jpg",
+   "author": "Ansgar Koreng",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_und_Paul-L%C3%B6be-Haus,_Berlin-Mitte,_170327,_ako.jpg"
+  },
+  {
+   "file": "germany-3.jpg",
+   "author": "Ansgar Koreng",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Regierungsviertel,_Berlin-Mitte,_170325,_ako.jpg"
+  },
+  {
+   "file": "germany-4.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_nachts.jpg"
+  },
+  {
+   "file": "germany-5.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg"
+  },
+  {
+   "file": "germany-6.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_nachts_2012-07.jpg"
+  },
+  {
+   "file": "germany-7.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmerich_am_Rhein,_Rhein_--_2016_--_2324.jpg"
+  },
+  {
+   "file": "germany-8.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmerich_am_Rhein,_Rhein_--_2016_--_2321.jpg"
+  }
+ ],
+ "hamburg": [
+  {
+   "file": "hamburg-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Block_P_--_2016_--_3330-6.jpg"
+  },
+  {
+   "file": "hamburg-2.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Wasserschloss_--_2016_--_3265-71.jpg"
+  },
+  {
+   "file": "hamburg-3.jpg",
+   "author": "Frank Schulenburg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_den_Brooksfleet_auf_die_Speicher_am_Brook-1000288.jpg"
+  },
+  {
+   "file": "hamburg-4.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_HafenCity,_Elbphilharmonie_--_2016_--_3062_(bw).jpg"
+  },
+  {
+   "file": "hamburg-5.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Elbphilharmonie_--_2023_--_6569_(bw).jpg"
+  },
+  {
+   "file": "hamburg-6.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Elbphilharmonie_--_2023_--_6569.jpg"
+  },
+  {
+   "file": "hamburg-7.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Schiffe_auf_der_Binnenalster_--_2016_--_4185.jpg"
+  },
+  {
+   "file": "hamburg-8.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Europa-Passage_--_2016_--_4184.jpg"
+  }
+ ],
+ "berlin": [
+  {
+   "file": "berlin-1.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernsehturm,_Berl%C3%ADn,_Alemania,_2016-04-21,_DD_40-42_HDR.jpg"
+  },
+  {
+   "file": "berlin-2.jpg",
+   "author": "ArildV",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Berlin_Mitte_June_2023_01.jpg"
+  },
+  {
+   "file": "berlin-3.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Museo_Bode,_Berl%C3%ADn,_Alemania,_2016-04-22,_DD_30.jpg"
+  },
+  {
+   "file": "berlin-4.jpg",
+   "author": "Christian Wolf (www.c-w-design.de)",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Bahnhof_Berlin_Friedrichstra%C3%9Fe_-_Detailansicht.jpg"
+  },
+  {
+   "file": "berlin-5.jpg",
+   "author": "Christian Wolf (www.c-w-design.de)",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Bahnhof_Berlin_Friedrichstra%C3%9Fe_-_%C3%9Cberblick.jpg"
+  },
+  {
+   "file": "berlin-6.jpg",
+   "author": "Ввласенко",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Gendarmenmarkt_and_Deutscher_Dom_(German_Cathedral)_from_the_Top_of_Franz%C3%B6sischer_Dom_(French_Cathedral).JPG"
+  },
+  {
+   "file": "berlin-7.jpg",
+   "author": "Ansgar Koreng",
+   "license": "CC BY 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:150524_Konzerthaus_Berlin_(Nacht)_-_clone.jpg"
+  },
+  {
+   "file": "berlin-8.jpg",
+   "author": "Ansgar Koreng",
+   "license": "CC BY 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Konzerthaus,_Gendarmenmarkt,_Berlin_(Blaue_Stunde).jpg"
+  }
+ ],
+ "muenchen": [
+  {
+   "file": "muenchen-1.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fischbrunnen_im_Marienplatz,_M%C3%BCnchen,_Deutschland10.JPG"
+  },
+  {
+   "file": "muenchen-2.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen,_Rathaus_--_2011_--_1269.jpg"
+  },
+  {
+   "file": "muenchen-3.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen,_Rathaus_--_2011_--_1262.jpg"
+  },
+  {
+   "file": "muenchen-4.jpg",
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich,_March_2018.jpg"
+  },
+  {
+   "file": "muenchen-5.jpg",
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_March_2013.JPG"
+  },
+  {
+   "file": "muenchen-6.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_M%C3%BCnchen_abends.jpg"
+  },
+  {
+   "file": "muenchen-7.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Monopteros,_Englischer_Garten,_Munich,_20251110_0835_6028.jpg"
+  },
+  {
+   "file": "muenchen-8.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Monopteros,_Englischer_Garten,_Munich,_20251110_0842_6041.jpg"
+  }
+ ],
+ "koeln": [
+  {
+   "file": "koeln-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_Deutzer_Br%C3%BCcke_--_2014_--_1850.jpg"
+  },
+  {
+   "file": "koeln-2.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_Stadtpanorama_--_2014_--_1857.jpg"
+  },
+  {
+   "file": "koeln-3.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_Hohenzollernbr%C3%BCcke_--_2014_--_1870.jpg"
+  },
+  {
+   "file": "koeln-4.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_Hohenzollernbr%C3%BCcke_--_2014_--_1890.jpg"
+  },
+  {
+   "file": "koeln-5.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_Hohenzollernbr%C3%BCcke_--_2014_--_1809.jpg"
+  },
+  {
+   "file": "koeln-6.jpg",
+   "author": "Thomas Wolf (Der Wolf im Wald)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hohenzollernbr%C3%BCcke_K%C3%B6ln.jpg"
+  }
+ ],
+ "frankfurt": [
+  {
+   "file": "frankfurt-1.jpg",
+   "author": "Christian Wolf (www.c-w-design.de)",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_Frankfurt_am_Main_2015.jpg"
+  },
+  {
+   "file": "frankfurt-2.jpg",
+   "author": "Nicolas Scheuer",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_Frankfurt_am_Main.jpg"
+  },
+  {
+   "file": "frankfurt-3.jpg",
+   "author": "Thomas Wolf (Der Wolf im Wald)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_Frankfurt_2011-01.jpg"
+  },
+  {
+   "file": "frankfurt-4.jpg",
+   "author": "Thomas Wolf (Der Wolf im Wald)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6merberg_Frankfurt_abends.jpg"
+  },
+  {
+   "file": "frankfurt-5.jpg",
+   "author": "Thomas Wolf (Der Wolf im Wald)",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6merberg_Schnee.jpg"
+  },
+  {
+   "file": "frankfurt-6.jpg",
+   "author": "Thomas Wolf (Der Wolf im Wald)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6merberg_Weihnachten.jpg"
+  },
+  {
+   "file": "frankfurt-7.jpg",
+   "author": "DXR",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiserner_Steg,_Frankfurt,_South_view_20211016_1.jpg"
+  },
+  {
+   "file": "frankfurt-8.jpg",
+   "author": "This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reu",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiserner_Steg_in_3D_2.jpg"
+  }
+ ],
+ "duesseldorf": [
+  {
+   "file": "duesseldorf-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Medienhafen_--_2015_--_8154.jpg"
+  },
+  {
+   "file": "duesseldorf-2.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Medienhafen_--_2015_--_8161.jpg"
+  },
+  {
+   "file": "duesseldorf-3.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Medienhafen_--_2015_--_8173-4.jpg"
+  },
+  {
+   "file": "duesseldorf-4.jpg",
+   "author": "kallerna",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ko_Kai_%26_Ko_Tub_12.jpg"
+  },
+  {
+   "file": "duesseldorf-5.jpg",
+   "author": "kallerna",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hin_Tha_Toh_Ko_Tao_4.jpg"
+  },
+  {
+   "file": "duesseldorf-6.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Maya,_Ko_Phi_Phi,_Tailandia,_2013-08-19,_DD_13.JPG"
+  }
+ ],
+ "cat-bezopasnost": [
+  {
+   "file": "cat-bezopasnost-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eckernf%C3%B6rde,_Feuerwehrfahrzeug_--_2023_--_1067.jpg"
+  }
+ ],
+ "cat-zdorovye": [
+  {
+   "file": "cat-zdorovye-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lengerich,_LWL-Klinik_--_2014_--_9810_--_Ausschnitt.jpg"
+  },
+  {
+   "file": "cat-zdorovye-2.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Alte_Sparkasse_--_2012_--_3591.jpg"
+  },
+  {
+   "file": "cat-zdorovye-3.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kapelle_des_Franz-Hospitals_--_2012_--_8117.jpg"
+  },
+  {
+   "file": "cat-zdorovye-4.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Albert-Schweitzer-Campus,_Universit%C3%A4tsklinikum_--_2018_--_1180.jpg"
+  },
+  {
+   "file": "cat-zdorovye-5.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Albert-Schweitzer-Campus,_Universit%C3%A4tsklinikum_--_2018_--_1191.jpg"
+  },
+  {
+   "file": "cat-zdorovye-6.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Norderney,_Kur-Apotheke_--_2025_--_9417.jpg"
+  },
+  {
+   "file": "cat-zdorovye-7.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Rothenburg,_L%C3%B6wen-Apotheke_--_2019_--_3555.jpg"
+  },
+  {
+   "file": "cat-zdorovye-8.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Rothenburg,_L%C3%B6wen-Apotheke_--_2019_--_3554.jpg"
+  }
+ ],
+ "cat-sport": [
+  {
+   "file": "cat-sport-1.jpg",
+   "author": "Richard Bartz, Munich aka Makro Freak",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Allianz_arena_daylight_Richard_Bartz.jpg"
+  },
+  {
+   "file": "cat-sport-2.jpg",
+   "author": "Richard Bartz, Munich aka Makro Freak",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Allianz_arena_golden_hour_Richard_Bartz.jpg"
+  },
+  {
+   "file": "cat-sport-3.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Santa_Cruz,_M%C3%BAnich,_Alemania,_2013-02-11,_DD_03.JPG"
+  },
+  {
+   "file": "cat-sport-4.jpg",
+   "author": "Richard Bartz, Munich aka Makro Freak",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Allianz_arena_at_night_Richard_Bartz.jpg"
+  },
+  {
+   "file": "cat-sport-5.jpg",
+   "author": "Tobias Alt, Tobi 87",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Allianz-Arena-M%C3%BCnchen.jpg"
+  }
+ ],
+ "cat-sobytiya": [
+  {
+   "file": "cat-sobytiya-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Marktstra%C3%9Fe,_Weihnachtsmarkt_--_2013_--_5370.jpg"
+  },
+  {
+   "file": "cat-sobytiya-2.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Marktplatz,_Weihnachtsmarkt_--_2013_--_5355.jpg"
+  },
+  {
+   "file": "cat-sobytiya-3.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Marktplatz,_Weihnachtsmarkt_--_2013_--_5356.jpg"
+  },
+  {
+   "file": "cat-sobytiya-4.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Marktstra%C3%9Fe,_Weihnachtsmarkt_--_2013_--_5367.jpg"
+  },
+  {
+   "file": "cat-sobytiya-5.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Marktplatz,_Weihnachtsmarkt_--_2013_--_5362-3.jpg"
+  },
+  {
+   "file": "cat-sobytiya-6.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9316-18.jpg"
+  },
+  {
+   "file": "cat-sobytiya-7.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9701-3.jpg"
+  }
+ ],
+ "stuttgart": [
+  {
+   "file": "stuttgart-1.jpg",
+   "author": "Julian Herzog (Website)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_02.jpg"
+  },
+  {
+   "file": "stuttgart-2.jpg",
+   "author": "Julian Herzog (Website)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Schlossplatzspringbrunnen_Schlossplatz_Stuttgart_2015_01.jpg"
+  },
+  {
+   "file": "stuttgart-3.jpg",
+   "author": "Julian Herzog (Website)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Schlossplatzspringbrunnen_Schlossplatz_Stuttgart_2015_03.jpg"
+  },
+  {
+   "file": "stuttgart-4.jpg",
+   "author": "Julian Herzog (Website)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatz_Stuttgart_2015_02.jpg"
+  },
+  {
+   "file": "stuttgart-5.jpg",
+   "author": "Julian Herzog (Website)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatz_Stuttgart_2015_03.jpg"
+  },
+  {
+   "file": "stuttgart-6.jpg",
+   "author": "Jörg Braukmann",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rechberg_von_Westen.jpg"
+  },
+  {
+   "file": "stuttgart-7.jpg",
+   "author": "Jörg Braukmann",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Winzingen_vom_Messelstein.jpg"
+  },
+  {
+   "file": "stuttgart-8.jpg",
+   "author": "Jörg Braukmann",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rechberg_und_Stuifen.jpg"
+  }
+ ],
+ "hannover": [
+  {
+   "file": "hannover-1.jpg",
+   "author": "Raycer",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_Hannover,_Innenansicht.jpg"
+  },
+  {
+   "file": "hannover-2.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_Hannover_2013.jpg"
+  },
+  {
+   "file": "hannover-3.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_Hannover_abends.jpg"
+  },
+  {
+   "file": "hannover-4.jpg",
+   "author": "Flocci Nivis",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20230320_Courtyard_by_Marriott_Hannover_Maschsee.jpg"
+  },
+  {
+   "file": "hannover-5.jpg",
+   "author": "Michielverbeek",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hannover,_de_Maschsee_vanaf_de_Karl_Thiele_Weg_IMG_4534_2018-07-01_14.20.jpg"
+  },
+  {
+   "file": "hannover-6.jpg",
+   "author": "Flocci Nivis",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20230320_L%C3%B6wenbastion_am_Maschsee_01.jpg"
+  },
+  {
+   "file": "hannover-7.jpg",
+   "author": "Carsten Steger",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Herrenhausen_Gardens.jpg"
+  },
+  {
+   "file": "hannover-8.jpg",
+   "author": "Misburg3014",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hannover-Herrenhausen-Gro%C3%9Fer-Garten-Galeriegeb%C3%A4ude-Panorama.jpg"
+  }
+ ],
+ "nuernberg": [
+  {
+   "file": "nuernberg-1.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Kaiserburg_obere_Kapelle_Schreinfiguren_01.jpg"
+  },
+  {
+   "file": "nuernberg-2.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Kaiserburg_obere_Kapelle_01.jpg"
+  },
+  {
+   "file": "nuernberg-3.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Sinwellturm_Aussicht_West_01.jpg"
+  },
+  {
+   "file": "nuernberg-4.jpg",
+   "author": "Flocci Nivis",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20230107_Hauptmarkt_Nuremberg_HDR.jpg"
+  },
+  {
+   "file": "nuernberg-5.jpg",
+   "author": "Hubertl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nuremberg,_Hauptmarkt_and_St._Sebald_church_4642.jpg"
+  },
+  {
+   "file": "nuernberg-6.jpg",
+   "author": "Hubertl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nuremberg,_Hauptmarkt_and_Frauenkirche_4648.jpg"
+  }
+ ],
+ "leipzig": [
+  {
+   "file": "leipzig-1.jpg",
+   "author": "Flocci Nivis",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20200912_Krochhochhaus_01.jpg"
+  },
+  {
+   "file": "leipzig-2.jpg",
+   "author": "Michielverbeek",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Leipzig,_Agyptisches_Museum_der_Universitat_Leipzig_Dm_IMG_6859_2025-05-11_09.58.jpg"
+  },
+  {
+   "file": "leipzig-3.jpg",
+   "author": "Flocci Nivis",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20200912_Krochhochhaus_02.jpg"
+  },
+  {
+   "file": "leipzig-4.jpg",
+   "author": "Falk2",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:L01_542_Bf_Leipzig_Hbf,_ex_Stw_1.jpg"
+  },
+  {
+   "file": "leipzig-5.jpg",
+   "author": "Falk2",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:L01_573_Bf_Leipzig_Hbf,_Tunnelrampe_Ostseite.jpg"
+  },
+  {
+   "file": "leipzig-6.jpg",
+   "author": "Falk2",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bf_Leipzig_Hbf,_DABbuzf_777.jpg"
+  }
+ ],
+ "dresden": [
+  {
+   "file": "dresden-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dresden,_Frauenkirche_--_2023_--_9387.jpg"
+  },
+  {
+   "file": "dresden-2.jpg",
+   "author": "Romzig",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_(Mai_2026)_1.jpg"
+  },
+  {
+   "file": "dresden-3.jpg",
+   "author": "Romzig",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_(Mai_2026)_2.jpg"
+  },
+  {
+   "file": "dresden-4.jpg",
+   "author": "Adiel lo",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zwinger_gardens.jpg"
+  },
+  {
+   "file": "dresden-5.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dresden,_Zwinger,_Bogengalerie_--_2023_--_9327.jpg"
+  },
+  {
+   "file": "dresden-6.jpg",
+   "author": "Michielverbeek",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dresden,_der_Zwinger_Dm_vanaf_het_Theaterplatz_IMG_8250_2018-08-15_09.39.jpg"
+  }
+ ],
+ "bremen": [
+  {
+   "file": "bremen-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bremen,_Rathaus_--_2021_--_6357.jpg"
+  },
+  {
+   "file": "bremen-2.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bremen,_Rathaus_--_2021_--_6356.jpg"
+  },
+  {
+   "file": "bremen-3.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bremen,_Roland_--_2021_--_6381.jpg"
+  },
+  {
+   "file": "bremen-4.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bremen,_Schnoorviertel,_Schnoor_--_2021_--_6442.jpg"
+  },
+  {
+   "file": "bremen-5.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bremen,_Schnoorviertel,_Schnoor_--_2021_--_6443.jpg"
+  },
+  {
+   "file": "bremen-6.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bremen,_Schnoorviertel,_Schnoor_--_2021_--_6451.jpg"
+  },
+  {
+   "file": "bremen-7.jpg",
+   "author": "Jürgen Howaldt",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:BremenSchlachte-02.jpg"
+  }
+ ],
+ "dortmund": [
+  {
+   "file": "dortmund-1.jpg",
+   "author": "Michielverbeek",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dortmund,_sculpturen_tegenover_Hauptbahnhof_foto10_2017-06-05_17.01.jpg"
+  },
+  {
+   "file": "dortmund-2.jpg",
+   "author": "Michielverbeek",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dortmund,_parkeergarage_aan_de_Silberstrasse_foto11_2017-06-05_17.17.jpg"
+  },
+  {
+   "file": "dortmund-3.jpg",
+   "author": "Mbdortmund",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Ostenfriedhof-Dortmund-2009-0145.JPG"
+  }
+ ],
+ "essen": [
+  {
+   "file": "essen-1.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Zeche_Zollverein_abends.jpg"
+  },
+  {
+   "file": "essen-2.jpg",
+   "author": "Anil Öztas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Essen_(DE),_Zeche_Zollverein_--_2022_--_0020.jpg"
+  },
+  {
+   "file": "essen-3.jpg",
+   "author": "Anil Öztas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Essen_(DE),_Zeche_Zollverein,_Schacht_XII_--_2022_--_0026.jpg"
+  },
+  {
+   "file": "essen-4.jpg",
+   "author": "Michielverbeek",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Essen-Heisingen,_zicht_op_de_Baldeney_See_foto9_2016-08-14_15.21.jpg"
+  },
+  {
+   "file": "essen-5.jpg",
+   "author": "Tuxyso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_Innenstadt_Essen_Blickrichtung_West_2014.jpg"
+  }
+ ],
+ "cat-transport": [
+  {
+   "file": "cat-transport-1.jpg",
+   "author": "Ermell",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ICE_Testfahrt_Unteroberndorfer_Br%C3%BCcke_9113767.jpg"
+  },
+  {
+   "file": "cat-transport-2.jpg",
+   "author": "Julian Herzog (Website)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:DB_ICE_1_M%C3%BCnchen_Hauptbahnhof_2015_01.jpg"
+  },
+  {
+   "file": "cat-transport-3.jpg",
+   "author": "Reinhold Möller Ermell",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ICE_Klasse_412_in_Fulda-20250525-RM-154349.jpg"
+  },
+  {
+   "file": "cat-transport-4.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Zug_auf_der_Strecke_Dortmund-Enschede_--_2015_--_6647.jpg"
+  },
+  {
+   "file": "cat-transport-5.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Eisenbahnlinie_Dortmund-Enschede_--_2015_--_9918.jpg"
+  },
+  {
+   "file": "cat-transport-6.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Baumschule_Reckmann_--_2014_--_8081_--_Ausschnitt.jpg"
+  },
+  {
+   "file": "cat-transport-7.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Autobahn_43,_ehemaliger_Notlandeplatz_--_2019_--_2732.jpg"
+  },
+  {
+   "file": "cat-transport-8.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Autobahn_43,_ehemaliger_Notlandeplatz_--_2019_--_2739.jpg"
+  }
+ ],
+ "cat-finansy": [
+  {
+   "file": "cat-finansy-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Skulptur_-Bulle_%26_B%C3%A4r-_--_2015_--_6763.jpg"
+  },
+  {
+   "file": "cat-finansy-2.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg"
+  },
+  {
+   "file": "cat-finansy-3.jpg",
+   "author": "Michielverbeek",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_die_Europ%C3%A4ische_Zentralbank_vanaf_die_Alte_Mainbr%C3%BCcke_foto5_2016-08-11_16.21.jpg"
+  },
+  {
+   "file": "cat-finansy-4.jpg",
+   "author": "Michielverbeek",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_zuidelijk_deel_van_de_Eiserne_Steg_Dm_met_de_Dreik%C3%B6nigskirche_Dm_en_de_Europ%C3%A4ische_Zentralbank_op_de_achtergrondIMG_1649_2024-05-26_19.01.jpg"
+  }
+ ],
+ "cat-mir": [
+  {
+   "file": "cat-mir-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle_(WA,_USA),_P-I_Globe_--_2022_--_1708.jpg"
+  },
+  {
+   "file": "cat-mir-2.jpg",
+   "author": "Markus Koljonen (Dilaudid)",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Swayambhunath_world_peace_monument.jpg"
+  },
+  {
+   "file": "cat-mir-3.jpg",
+   "author": "Neoclassicism Enthusiast",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Grave_of_Iulia_Ha%C8%99deu_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(16).jpg"
+  }
+ ],
+ "cat-rabota": [
+  {
+   "file": "cat-rabota-1.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_LVM,_B%C3%BCrogeb%C3%A4ude_--_2013_--_5149-51.jpg"
+  },
+  {
+   "file": "cat-rabota-2.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Innenhafen,_B%C3%BCrogeb%C3%A4ude_--_2020_--_2159.jpg"
+  },
+  {
+   "file": "cat-rabota-3.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_B%C3%BCrogeb%C3%A4ude_am_Sandtorkai_--_2023_--_6637.jpg"
+  },
+  {
+   "file": "cat-rabota-4.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_B%C3%BCrogeb%C3%A4ude_am_Sandtorkai_--_2023_--_6638.jpg"
+  },
+  {
+   "file": "cat-rabota-5.jpg",
+   "author": "Ansgar Koreng",
+   "license": "CC BY-SA 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:150101_Haus_der_Bundespressekonferenz_und_B%C3%BCrogeb%C3%A4ude_Reinhardtstra%C3%9Fe_56-58.jpg"
+  },
+  {
+   "file": "cat-rabota-6.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg"
+  },
+  {
+   "file": "cat-rabota-7.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5,_Ausblick_--_2024_--_4241.jpg"
+  },
+  {
+   "file": "cat-rabota-8.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg"
+  }
+ ],
+ "cat-dokumenty": [
+  {
+   "file": "cat-dokumenty-1.jpg",
+   "author": "Carsten Steger",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Karlsruhe_Schlossplatz_and_Schlossgarten_(view_from_the_east).jpg"
+  },
+  {
+   "file": "cat-dokumenty-2.jpg",
+   "author": "Carsten Steger",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Karlsruhe_Schlossgarten_(view_from_the_south).jpg"
+  },
+  {
+   "file": "cat-dokumenty-3.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Rathaus,_B%C3%BCrgerb%C3%BCro_--_2017_--_9757.jpg"
+  }
+ ]
+}

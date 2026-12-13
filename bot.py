@@ -505,24 +505,74 @@ def utm(a):
     return f"?utm_source=telegram&utm_medium=social&utm_campaign={a['city']}"
 
 
-def format_post(a, info):
+CAT_EMOJI = {"mir": "🌍", "finansy": "📈", "gorod": "🏙", "transport": "🚆", "zhilye": "🏠", "rabota": "💼",
+             "dokumenty": "📄", "dengi": "💶", "sobytiya": "🎭", "bezopasnost": "🚨", "zdorovye": "🩺",
+             "obshchestvo": "👥", "sport": "⚽"}
+
+
+def _visible(h):
+    return len(html.unescape(re.sub(r"<[^>]+>", "", h)))
+
+
+def format_post(a, info, limit=1024):
+    """Подпись к карточке-картинке. Чистая вёрстка: рубрика, заголовок, 2–3 предложения, что это значит, источник.
+    Ссылки на сайт и чат вынесены в кнопки под постом."""
     m = a["tr"][C.MAIN_LANG]
     e = html.escape
-    parts = [f"<b>{e(m['title'])}</b>", "", e(m["text"])]
-    if m.get("why"):
-        parts += ["", f"💡 {e(m['why'])}"]
-    links = [f"🔗 {e(C.UI[C.MAIN_LANG][3])}: <a href=\"{e(a['source_url'])}\">{e(a['source'])}</a>"]
+    cat = a.get("cat", "gorod")
+    city = C.CITY[a["city"]][1]
+    head = ""  # город и рубрика уже на картинке
+    title = f"{CAT_EMOJI.get(cat, '📰')} <b>{e(m['title'])}</b>"
+    why = f"💡 <i>{e(m['why'])}</i>" if m.get("why") else ""
+    src = f"Источник: <a href=\"{e(a['source_url'])}\">{e(a['source'])}</a>"
+    tags = [city.replace(" ", "_").replace("-", "_")] + [re.sub(r"\W+", "_", t).strip("_") for t in a.get("tags", [])[:1] if t]
+    foot = src  # без хэштегов: чище читается
+    try:
+        import photos
+        ph = photos.pick(a)
+        if ph:  # автор и лицензия фото (условие свободных лицензий)
+            foot += f' · Фото: <a href="{e(ph["page"])}">{e(ph["author"][:40])}</a>, {e(ph["license"])}'
+    except Exception:
+        pass
+    sents = re.split(r"(?<=[.!?…])\s+", m["text"].strip())[:3]  # коротко: не больше 3 предложений
+    while True:
+        body = e(" ".join(sents))
+        text = "\n\n".join(x for x in [head, title, body, why, foot] if x)
+        if _visible(text) <= limit or len(sents) <= 1:
+            break
+        sents = sents[:-1]
+    if _visible(text) > limit:  # совсем длинное: без «что это значит»
+        text = "\n\n".join(x for x in [head, title, body, foot] if x)
+    return text
+
+
+def post_buttons(a, info):
+    row = []
     if site_url():
-        links.append(f"<a href=\"{e(article_url(a) + utm(a))}\">Читать полностью</a>")
-    parts += ["", " · ".join(links)]
-    tags = " ".join("#" + re.sub(r"\W+", "_", t).strip("_") for t in a.get("tags", []) if t)
-    city_tag = "#" + C.CITY[a["city"]][1].replace(" ", "_")
-    ch = info[a["city"]]
-    foot = f"{city_tag} {tags}".strip()
-    chat = ch.get("chat")
+        row.append({"text": "Читать на сайте", "url": article_url(a) + utm(a)})
+    chat = info.get(a["city"], {}).get("chat")
     if chat:
-        foot += f"\n💬 <a href=\"{e(chat)}\">Обсудить в чате</a>"
-    return "\n".join(parts) + "\n\n" + foot
+        row.append({"text": "💬 Обсудить", "url": chat})
+    return {"inline_keyboard": [row]} if row else None
+
+
+def make_card(a):
+    """Картинка-карточка новости (та же, что og:image на сайте). None, если Pillow недоступен."""
+    try:
+        import brand
+        m = a["tr"][C.MAIN_LANG]
+        d = dt.datetime.fromisoformat(a["date"]).astimezone(dt.timezone(dt.timedelta(hours=1)))
+        months = "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split()
+        import photos
+        ph = photos.pick(a)
+        path = os.path.join(ROOT, "data", f".card-{a['id']}.jpg")
+        brand.cover(m["title"], C.cat_name(a.get("cat", "gorod"), C.MAIN_LANG), C.CITY[a["city"]][1], path,
+                    a.get("cat", "gorod"), f"{d.day} {months[d.month - 1]}",
+                    ph and ph["path"], ph and photos.credit(ph))
+        return path
+    except Exception as ex:
+        log("  ! карточка не сделана:", ex)
+        return None
 
 
 # ---------------- Telegram ----------------
@@ -545,12 +595,46 @@ def tg(method, payload):
     raise RuntimeError("Telegram: слишком много повторов")
 
 
-def send(chat, text, preview_url=None):
+def send_photo(chat, path, caption, markup=None):
+    """sendPhoto с загрузкой файла (multipart, только stdlib)."""
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    if not token:
+        raise RuntimeError("нет TELEGRAM_BOT_TOKEN")
+    bnd = "----seg" + hashlib.md5(caption.encode()).hexdigest()
+    fields = {"chat_id": str(chat), "caption": caption, "parse_mode": "HTML"}
+    if markup:
+        fields["reply_markup"] = json.dumps(markup, ensure_ascii=False)
+    parts = []
+    for k, v in fields.items():
+        parts.append(f'--{bnd}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n'.encode() + v.encode() + b"\r\n")
+    with open(path, "rb") as f:
+        img = f.read()
+    parts.append(f'--{bnd}\r\nContent-Disposition: form-data; name="photo"; filename="card.jpg"\r\nContent-Type: image/jpeg\r\n\r\n'.encode() + img + b"\r\n")
+    data = b"".join(parts) + f"--{bnd}--\r\n".encode()
+    for attempt in range(3):
+        try:
+            http(f"https://api.telegram.org/bot{token}/sendPhoto", data=data, timeout=60,
+                 headers={"Content-Type": f"multipart/form-data; boundary={bnd}"})
+            time.sleep(3)
+            return
+        except urllib.error.HTTPError as ex:
+            body = json.loads(ex.read() or b"{}")
+            wait = body.get("parameters", {}).get("retry_after")
+            if wait:
+                time.sleep(wait + 1)
+                continue
+            raise RuntimeError(f"{ex.code} {body.get('description')}")
+    raise RuntimeError("Telegram: слишком много повторов")
+
+
+def send(chat, text, preview_url=None, markup=None):
     p = {"chat_id": chat, "text": text, "parse_mode": "HTML"}
     if preview_url:
         p["link_preview_options"] = {"url": preview_url, "prefer_large_media": True}
     else:
         p["link_preview_options"] = {"is_disabled": True}
+    if markup:
+        p["reply_markup"] = markup
     tg("sendMessage", p)
     time.sleep(3)
 
@@ -739,7 +823,15 @@ def cmd_post():
     send_poll(info)
     for a in sorted([a for a in articles if not a.get("posted")], key=lambda a: a["date"]):
         try:
-            send(info[a["city"]]["chat_id"], format_post(a, info), article_url(a) if site_url() else None)
+            chat_id = info[a["city"]]["chat_id"]
+            card = make_card(a)
+            if card:
+                try:
+                    send_photo(chat_id, card, format_post(a, info), post_buttons(a, info))
+                finally:
+                    os.remove(card)
+            else:
+                send(chat_id, format_post(a, info, 4000), None, post_buttons(a, info))
             a["posted"] = True
             sent += 1
         except Exception as e:
