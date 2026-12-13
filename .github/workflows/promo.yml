@@ -1,0 +1,49 @@
+name: Продвижение
+
+# Каждый час: подборки, «соседи по сети», вопрос недели, папка, гайд дня (telegra.ph), Bluesky/Mastodon, IndexNow.
+# Работает независимо от workflow «Новости». Что и когда уже сделано, помнит data/promo_state.json.
+on:
+  schedule:
+    - cron: "40 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  promo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+      TELEGRAPH_TOKEN: ${{ secrets.TELEGRAPH_TOKEN }}
+      BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
+      BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+      MASTODON_URL: ${{ vars.MASTODON_URL }}
+      MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+      SITE_URL: ${{ vars.SITE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Адрес сайта
+        run: |
+          OWNER=$(echo "${GITHUB_REPOSITORY%%/*}" | tr 'A-Z' 'a-z')
+          echo "SITE_URL=${SITE_URL:-https://$OWNER.github.io/${GITHUB_REPOSITORY#*/}}" >> "$GITHUB_ENV"
+      - name: Продвижение
+        run: python promo.py all
+      - name: Сохранить состояние
+        if: always()
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data/promo_state.json data/guides.json data/budget.json 2>/dev/null || true
+          git commit -m "Продвижение $(date -u +%F\ %H:%M)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done

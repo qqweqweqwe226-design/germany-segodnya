@@ -68,15 +68,6 @@ jobs:
           sleep 60
           python bot.py post
 
-      - name: Продвижение (подборки, соседи, соцсети, IndexNow)
-        continue-on-error: true
-        env:
-          BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
-          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
-          MASTODON_URL: ${{ vars.MASTODON_URL }}
-          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
-        run: python promo.py all
-
       - name: Отметить опубликованное
         if: always()
         run: |

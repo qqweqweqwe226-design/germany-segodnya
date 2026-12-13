@@ -22,6 +22,8 @@ import urllib.parse
 
 import bot as B
 import config as C
+import guides as G
+import holidays as HD
 
 E = html.escape
 NOW = B.NOW
@@ -218,6 +220,87 @@ def cmd_post():
                                          "Напишите здесь /invite, и бот пришлёт вашу личную ссылку-приглашение. "
                                          "В начале месяца поблагодарим тех, кто позвал больше всех соседей.", None))
 
+    # запуск, один раз: приветственный пост в каждом канале и первый вопрос в каждом чате
+    if once("launch", "v1"):
+        for i, key in enumerate(cities):
+            ch = info[key]
+            about = "по всей Германии" if key == "germany" else f"в {prep(key)}"
+            rows = [f"Здесь каждый день главное, что происходит {about}: транспорт и перекрытия, документы и законы, "
+                    "погода по утрам, афиша на выходные."]
+            rows.append("Каждый день выходит практичный гайд: Anmeldung, квартира, врач, Kita и другое.")
+            if ch.get("chat"):
+                rows.append(f"Вопросы и советы соседей обсуждаем в <a href=\"{E(ch['chat'])}\">чате</a>.")
+            if lk.get("folder"):
+                rows.append(f"Другие города сети: <a href=\"{E(lk['folder'])}\">папка «Германия сегодня»</a>.")
+            out.append((ch["chat_id"], f"👋 <b>{city(key)} сегодня: мы запустились</b>\n\n" + "\n\n".join(rows),
+                        share_buttons(key, info, lk)))
+            if groups.get(key):
+                q = QUESTIONS[(i + 11) % len(QUESTIONS)].format(p=prep(key), g=C.GEN.get(key, city(key)))
+                out.append((groups[key], f"💬 <b>Первый вопрос в чате</b>\n\n{q}", None))
+        for chat, text, markup in out:  # запуск отправляем сразу, до чек-листов и гайда
+            try:
+                send(chat, text, markup)
+            except Exception as e:
+                log("  ! запуск", chat, e)
+        out.clear()
+    # быстрый старт, один раз: чек-лист «Переезд в <город>» (PDF с сайта) в каждый канал и чат, в канале закрепить
+    if B.site_url() and HOUR >= 10 and once("magnet", "v1"):
+        for key in cities:
+            pdf = f"{B.site_url()}/checklist/pereezd-{key}.pdf"
+            cap = (f"📋 <b>Переезд в {'Германию' if key == 'germany' else city(key)}: чек-лист первых недель</b>\n\n"
+                   "Anmeldung, страховка, счёт, Steuer-ID, врач, Kita и важные номера на одной странице. "
+                   "Сохраните себе и отправьте тому, кто только приехал.")
+            for chat, pin in ((info[key]["chat_id"], True), (groups.get(key), False)):
+                if not chat:
+                    continue
+                try:
+                    r = B.tg("sendDocument", {"chat_id": chat, "document": pdf, "caption": cap, "parse_mode": "HTML",
+                                              "reply_markup": share_buttons(key, info, lk)})
+                    if pin:
+                        B.tg("pinChatMessage", {"chat_id": chat, "message_id": r["result"]["message_id"],
+                                                "disable_notification": True})
+                    time.sleep(3)
+                except Exception as e:
+                    log("  ! чек-лист", key, e)
+                    if "wrong" in str(e).lower() or "failed to get" in str(e).lower():
+                        done.pop("magnet", None)  # PDF ещё не на сайте: повторим в следующий час
+    # гайд дня (первые 3 недели по два в день, потом по одному): telegra.ph + анонс в канале города + свои соцсети
+    st.setdefault("guides_start", DAY)
+    fast = DAY < (dt.date.fromisoformat(st["guides_start"]) + dt.timedelta(days=21)).isoformat()
+    slot = DAY + ("-b" if fast and HOUR >= 17 else "")
+    if HOUR >= 9 and once("guide", slot):
+        try:
+            g = G.write_one(st, info)
+            if g:
+                G.announce(g, info, send, share_buttons, lk)
+                fake = {"id": "g-" + g["id"], "city": g["city"], "url": g["url"],
+                        "tr": {C.MAIN_LANG: {"title": g["title"], "text": g["lead"]}}}
+                for net, fn in (("bluesky", bluesky), ("mastodon", mastodon)):
+                    try:
+                        fn([fake])
+                    except Exception as e:
+                        log("  !", net, e)
+                log("  гайд:", g["id"], g["url"])
+        except Exception as e:
+            done.pop("guide", None)  # не вышло: попробуем в следующий запуск
+            log("  ! гайд", e)
+    # с 14 декабря: праздники следующего года для каждой земли (считаются по закону, без ИИ)
+    if BERLIN.month == 12 and BERLIN.day >= 13 and HOUR >= 11 and once("holidays", str(BERLIN.year + 1)):
+        for key in cities:
+            out.append((info[key]["chat_id"], HD.text(key, BERLIN.year + 1, prep(key)), share_buttons(key, info, lk)))
+    # каждое утро: личное сообщение владельцу с готовым текстом и местами, где им поделиться (5 минут ручного пиара)
+    if HOUR >= 8 and once("owner_tip", DAY):
+        try:
+            owner_tip(st, info)
+        except Exception as e:
+            log("  ! подсказка владельцу", e)
+    # 20-го: подборка всех гайдов города «сохраните»
+    if BERLIN.day == 20 and HOUR >= 11 and once("guide_list", BERLIN.strftime("%Y-%m")):
+        for key in cities:
+            txt = G.monthly_list(key, info)
+            if txt:
+                out.append((info[key]["chat_id"], txt, share_buttons(key, info, lk)))
+
     sent = 0
     for chat, text, markup in out:
         try:
@@ -227,6 +310,45 @@ def cmd_post():
             log("  ! не отправлено", chat, e)
     B.save("promo_state.json", st)
     log(f"Промо-постов: {sent}")
+
+
+def owner_id(st, info):
+    """Создатель канала Германии = владелец сети. Бот может написать ему, если тот хоть раз нажал Start у бота."""
+    if not st.get("owner_id"):
+        adm = B.tg("getChatAdministrators", {"chat_id": info["germany"]["chat_id"]}).get("result", [])
+        st["owner_id"] = next((a["user"]["id"] for a in adm if a.get("status") == "creator"), None)
+    return st["owner_id"]
+
+
+def owner_tip(st, info):
+    oid = owner_id(st, info)
+    if not oid:
+        return
+    keys = [c[0] for c in C.CITIES]
+    n = BERLIN.toordinal()
+    key = keys[n % len(keys)]
+    nm, pr = city(key), prep(key)
+    where = "Германию" if key == "germany" else nm
+    gl = [g for g in G.load_guides() if g["city"] == key]
+    kind = n // len(keys) % 3
+    if kind == 1 and gl:
+        g = gl[-1]
+        link, paste = g["url"], f"Нашёл понятный разбор: «{g['title']}». Может, кому-то пригодится: {g['url']}"
+    elif kind == 2 and BERLIN.month in (12, 1):
+        link = info[key].get("channel_link", "")
+        paste = f"Кто планирует отпуск: вот все праздники {BERLIN.year + (1 if BERLIN.month == 12 else 0)} {('в ' + pr) if key != 'germany' else 'по Германии'} с днями недели и длинными выходными: {link}"
+    else:
+        link = f"{B.site_url()}/checklist/pereezd-{key}.pdf" if B.site_url() else info[key].get("channel_link", "")
+        paste = (f"Собрал чек-лист для тех, кто недавно переехал в {where}: Anmeldung, страховка, счёт, врач, Kita "
+                 f"и важные номера на одной странице. Может, кому-то пригодится: {link}")
+    q = urllib.parse.quote(f"Русские в {pr}" if key != "germany" else "Русские в Германии")
+    txt = (f"☀️ <b>Пиар на сегодня: {E(nm)}</b> (5 минут)\n\nТекст, который можно скопировать:\n<code>{E(paste)}</code>\n\n"
+           "Куда поделиться (только где это разрешено правилами группы):\n"
+           f"• <a href=\"https://www.facebook.com/search/groups/?q={q}\">группы Facebook «Русские в {E(pr)}»</a>: раздел «полезное» или ответ на свежий вопрос о переезде\n"
+           f"• поиск Telegram: «{E(nm)} чат», ответ тому, кто спрашивает про документы или квартиру\n"
+           "• знакомым, которые недавно переехали\n\n"
+           "Один-два места в день достаточно. Не копируйте в много групп подряд: модераторы банят за одинаковые сообщения.")
+    B.tg("sendMessage", {"chat_id": oid, "text": txt, "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}})
 
 
 # ---------------- Свои страницы в соцсетях ----------------
@@ -264,9 +386,9 @@ def bluesky(arts):
                          "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": mt.group(1).decode()}]})
         if tags:
             rec["facets"] = tags
-        if B.site_url():
+        if a.get("url") or B.site_url():
             rec["embed"] = {"$type": "app.bsky.embed.external", "external": {
-                "uri": B.article_url(a), "title": a["tr"][C.MAIN_LANG]["title"][:300], "description": f"{city(a['city'])} сегодня"}}
+                "uri": a.get("url") or B.article_url(a), "title": a["tr"][C.MAIN_LANG]["title"][:300], "description": f"{city(a['city'])} сегодня"}}
         try:
             B.http(api + "com.atproto.repo.createRecord",
                    json.dumps({"repo": sess["did"], "collection": "app.bsky.feed.post", "record": rec}).encode(), headers=auth)
@@ -283,7 +405,7 @@ def mastodon(arts):
         return []
     ok = []
     for a in arts:
-        url = B.article_url(a) if B.site_url() else a["source_url"]
+        url = a.get("url") or (B.article_url(a) if B.site_url() else a["source_url"])
         text = post_text(a, 470 - 25) + f"\n{url}"
         data = urllib.parse.urlencode({"status": text, "language": C.MAIN_LANG, "visibility": "public"}).encode()
         try:
