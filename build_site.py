@@ -16,6 +16,8 @@ from urllib.parse import quote
 
 import config as C
 import photos
+import checklist as CL
+from guides import PORTALS as _PORTALS
 from bot import load, channels, site_url, ROOT
 
 OUT = os.path.join(ROOT, "_site")
@@ -837,14 +839,14 @@ def build():
         links = f'<h2>Официальные источники</h2><ul>{links}</ul>' if links else ""
         more = "".join(f'<li><a href="{url(L, "gid", o["city"], o["topic"])}">{E(o["title"])}</a></li>'
                        for o in guides if o["city"] == key and o["id"] != g["id"])
-        pdf = asset(f"checklist/pereezd-{key}.pdf")
+        ckl = url(L, "gid", key, "pereezd")
         cr = [(ui(L, 1), url(L)), ("Гайды", gid), (C.city_name(key, L), gid + f"#{key}")]
         body = (crumbs_html(cr) + '<div class="art-grid"><article class="art prose" id="art">'
                 + f'<h1>{E(g["title"])}</h1><p class="standfirst">{E(g.get("lead", ""))}</p>'
                 + f'<p class="upd">Обновлено: {time_tag(g["date"], L, True, rel=False)}</p>' + secs + tips + faq + links
                 + '<p><small>Правила меняются, перед визитом в ведомство сверяйтесь с официальным сайтом.</small></p>'
                 + tg_insert(L, key, ctx) + "</article><aside class=side>"
-                + f'<section class="box"><h2>Чек-лист переезда</h2><p><a href="{pdf}">📋 PDF: первые недели в {E("Германии" if key == "germany" else C.city_name(key, L))}</a></p></section>'
+                + f'<section class="box"><h2>Чек-лист переезда</h2><p><a href="{ckl}">📋 Первые недели в {E("Германии" if key == "germany" else C.city_name(key, L))}</a></p></section>'
                 + (f'<section class="box"><h2>Ещё гайды</h2><ul class="hl">{more}</ul></section>' if more else "") + "</aside></div>")
         graph = [org(L), crumbs(cr + [(g["title"], canon)]),
                  {"@type": "Article", "@id": canon + "#article", "headline": g["title"][:110], "description": g.get("lead", "")[:300],
@@ -858,12 +860,32 @@ def build():
               shell(L, f'{g["title"]} | {ui(L, 1)}', g.get("lead", ""), canon, body, ctx, graph=graph, og_type="article", city=key,
                     extra_head=f'<meta property="article:published_time" content="{g["date"]}">'))
         sitemaps[L].append((canon, g["date"]))
+    # чек-лист переезда: страница на каждый город (текст из checklist.py, тот же, что закреплён в канале)
+    for key, *_ in C.CITIES:
+        nm = "Германию" if key == "germany" else C.city_name(key, L)
+        canon = url(L, "gid", key, "pereezd")
+        title = f"Переезд в {nm}: чек-лист первых недель"
+        lead = "Anmeldung, страховка, счёт, Steuer-ID, врач, Kita и важные номера: что сделать в первые 14 дней и первый месяц."
+        cr = [(ui(L, 1), url(L)), ("Гайды", gid), (C.city_name(key, L), gid + f"#{key}")]
+        portal = _PORTALS.get(key)
+        body = (crumbs_html(cr) + '<div class="art-grid"><article class="art prose" id="art">'
+                + f'<h1>{E(title)}</h1><p class="standfirst">{E(lead)}</p>' + CL.page_html(key)
+                + (f'<p><a href="{E(portal)}" rel="noopener" target="_blank">🏛 Портал города</a></p>' if portal else "")
+                + '<p><small>Правила меняются, перед визитом в ведомство сверяйтесь с официальным сайтом.</small></p>'
+                + tg_insert(L, key, ctx) + "</article></div>")
+        write(f"/gid/{key}/pereezd/index.html",
+              shell(L, f"{title} | {ui(L, 1)}", lead, canon, body, ctx, city=key,
+                    graph=[org(L), crumbs(cr + [(title, canon)]),
+                           {"@type": "Article", "@id": canon + "#article", "headline": title, "description": lead,
+                            "inLanguage": L, "mainEntityOfPage": canon, "image": asset(f"img/og_{key}.png"),
+                            "author": {"@id": f"{site_url()}/#org"}, "publisher": {"@id": f"{site_url()}/#org"}}]))
+        sitemaps[L].append((canon, updated))
     rows = ""
     for key, *_ in C.CITIES:
         nm = "Германию" if key == "germany" else C.city_name(key, L)
         gl = "".join(f'<li><a href="{url(L, "gid", g["city"], g["topic"])}">{E(g["title"])}</a></li>' for g in guides if g["city"] == key)
         rows += (f'<section class="box" id="{key}"><h2>{E(C.city_name(key, L) if key != "germany" else "Вся Германия")}</h2>'
-                 f'<p><a href="{asset(f"checklist/pereezd-{key}.pdf")}">📋 Чек-лист «Переезд в {E(nm)}» (PDF)</a></p>'
+                 f'<p><a href="{url(L, "gid", key, "pereezd")}">📋 Чек-лист «Переезд в {E(nm)}»</a></p>'
                  + (f'<ul class="hl">{gl}</ul>' if gl else "") + "</section>")
     write("/gid/index.html", shell(L, f"Гайды для жизни в Германии: Anmeldung, квартира, врач, Kita | {ui(L, 1)}",
                                    "Практичные гайды и чек-листы переезда по городам Германии: Anmeldung, поиск квартиры, врач, Kita, Ausländerbehörde, работа.",

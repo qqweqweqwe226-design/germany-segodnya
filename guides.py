@@ -176,9 +176,7 @@ def announce(g, info, send, share_buttons, lk):
            f"<a href=\"{E(g['url'])}\">Читать гайд</a> (откроется прямо в Telegram)")
     mk = {"inline_keyboard": [[{"text": f"📤 Отправить тому, кто переезжает в {city_prep}"[:64],
                                 "url": "https://t.me/share/url?" + urllib.parse.urlencode({"url": g["url"], "text": g["title"]})}]]}
-    p = {"chat_id": info[g["city"]]["chat_id"], "text": txt, "parse_mode": "HTML", "reply_markup": mk,
-         "link_preview_options": {"url": g["url"], "prefer_large_media": False, "show_above_text": False}}
-    B.tg("sendMessage", p)
+    send(info[g["city"]]["chat_id"], txt, mk)  # с фото-карточкой города (promo.send)
 
 
 def monthly_list(key, info):

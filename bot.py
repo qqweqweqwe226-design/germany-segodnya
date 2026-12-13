@@ -224,6 +224,71 @@ def live_key():
 
 
 def gemini(prompt, max_tokens=16000):
+    """Сначала Gemini (все ключи по кругу); если лимиты кончились, запасные бесплатные нейросети."""
+    try:
+        return _gemini(prompt, max_tokens)
+    except RuntimeError as e:
+        log("  ! Gemini недоступен, пробую запасные:", str(e)[:200])
+        res = fallback_llm(prompt, max_tokens)
+        if res is None:
+            raise
+        return res
+
+
+# Запасные бесплатные нейросети (OpenAI-совместимый API). Ключи необязательны: какие заданы, те и работают.
+FALLBACKS = [
+    ("GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions",
+     os.environ.get("GROQ_MODELS", "llama-3.3-70b-versatile,openai/gpt-oss-120b,qwen/qwen3-32b")),
+    ("MISTRAL_API_KEY", "https://api.mistral.ai/v1/chat/completions",
+     os.environ.get("MISTRAL_MODELS", "mistral-small-latest,open-mistral-nemo")),
+    ("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions",
+     os.environ.get("OPENROUTER_MODELS", "deepseek/deepseek-chat-v3-0324:free,meta-llama/llama-3.3-70b-instruct:free")),
+]
+_fb_dead = set()
+
+
+def _json_from(text):
+    text = text.strip()
+    if text.startswith("```"):
+        text = re.sub(r"^```\w*\s*|\s*```$", "", text)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        m = re.search(r"[\[{].*[\]}]", text, re.S)
+        return json.loads(m.group(0)) if m else None
+
+
+def fallback_llm(prompt, max_tokens=8000):
+    for env, url, models in FALLBACKS:
+        key = os.environ.get(env, "").replace("\ufeff", "").strip()
+        if not key:
+            continue
+        for model in [m.strip() for m in models.split(",") if m.strip()]:
+            if (env, model) in _fb_dead:
+                continue
+            body = json.dumps({"model": model, "temperature": 0.4, "max_tokens": min(max_tokens, 8000),
+                               "response_format": {"type": "json_object"},
+                               "messages": [{"role": "system", "content": "Отвечай только валидным JSON, без пояснений."},
+                                            {"role": "user", "content": prompt}]}).encode()
+            try:
+                raw = http(url, data=body, timeout=180, headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
+                text = json.loads(raw)["choices"][0]["message"]["content"]
+                res = _json_from(text)
+                if res is not None:
+                    log(f"  запасная нейросеть: {env.split('_')[0].lower()} / {model}")
+                    time.sleep(3)
+                    return res
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode(errors="ignore")[:200]
+                log(f"  ! {model}: HTTP {e.code} {msg}")
+                if e.code in (400, 401, 403, 404, 429):
+                    _fb_dead.add((env, model))
+            except Exception as e:
+                log(f"  ! {model}: {e}")
+    return None
+
+
+def _gemini(prompt, max_tokens=16000):
     global _turn
     keys = gemini_keys()
     if not keys:

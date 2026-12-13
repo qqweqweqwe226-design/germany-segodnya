@@ -23,6 +23,7 @@ import urllib.parse
 import bot as B
 import config as C
 import guides as G
+import checklist as CL
 import holidays as HD
 
 E = html.escape
@@ -90,7 +91,73 @@ def buttons(rows):
     return {"inline_keyboard": [[{"text": t, "url": u} for t, u in row if u] for row in rows if any(u for _, u in row)]}
 
 
-def send(chat, text, markup=None, thread=None):
+_chat_city = None
+
+
+def chat_city(chat):
+    """Город по chat_id канала или чата (для фото города в посте)."""
+    global _chat_city
+    if _chat_city is None:
+        _chat_city = {}
+        for k, v in B.channels().items():
+            _chat_city[str(v.get("chat_id"))] = k
+        for k, v in links().get("groups", {}).items():
+            _chat_city[str(v)] = k
+    return _chat_city.get(str(chat))
+
+
+def card(key, text, kicker="Сегодня"):
+    """Фото-карточка 1600×900 (свободное фото города + заголовок поста), как у новостей. None, если нет Pillow/фото."""
+    try:
+        import brand
+        import photos
+        m = re.search(r"<b>(.*?)</b>", text, re.S)
+        title = re.sub(r"<[^>]+>", "", m.group(1) if m else text.split("\n")[0])
+        title = re.sub(r"^[^\wА-Яа-яЁё«]+", "", html.unescape(title)).strip()[:110]
+        ph = photos.pick({"id": hashlib.md5(text.encode()).hexdigest(), "city": key, "cat": "gorod"})
+        path = os.path.join(B.ROOT, "data", f".promo-{hashlib.md5(text.encode()).hexdigest()[:10]}.jpg")
+        brand.cover(title, kicker, C.CITY[key][1], path, "gorod", "", ph and ph["path"], ph and photos.credit(ph))
+        return path
+    except Exception as e:
+        log("  (без фото)", e)
+        return None
+
+
+def send_card(chat, path, caption, markup=None, thread=None):
+    """sendPhoto файлом, возвращает message_id."""
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    bnd = "----seg" + hashlib.md5(caption.encode()).hexdigest()
+    fields = {"chat_id": str(chat), "caption": caption, "parse_mode": "HTML"}
+    if markup and markup.get("inline_keyboard"):
+        fields["reply_markup"] = json.dumps(markup, ensure_ascii=False)
+    if thread:
+        fields["message_thread_id"] = str(thread)
+    parts = [f'--{bnd}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n'.encode() + v.encode() + b"\r\n"
+             for k, v in fields.items()]
+    with open(path, "rb") as f:
+        parts.append(f'--{bnd}\r\nContent-Disposition: form-data; name="photo"; filename="card.jpg"\r\n'
+                     f'Content-Type: image/jpeg\r\n\r\n'.encode() + f.read() + b"\r\n")
+    r = json.loads(B.http(f"https://api.telegram.org/bot{token}/sendPhoto", data=b"".join(parts) + f"--{bnd}--\r\n".encode(),
+                          timeout=60, headers={"Content-Type": f"multipart/form-data; boundary={bnd}"}))
+    time.sleep(3)
+    return r.get("result", {}).get("message_id")
+
+
+def send(chat, text, markup=None, thread=None, photo=True):
+    """Пост с фото-карточкой города, если текст влезает в подпись (1024), иначе обычным сообщением."""
+    key = chat_city(chat) if photo else None
+    if key and len(re.sub(r"<[^>]+>", "", text)) <= 1000 and os.environ.get("TELEGRAM_BOT_TOKEN"):
+        path = card(key, text)
+        if path:
+            try:
+                return send_card(chat, path, text, markup, thread)
+            except Exception as e:
+                log("  ! фото, шлю текстом", e)
+            finally:
+                try:
+                    os.remove(path)
+                except OSError:
+                    pass
     p = {"chat_id": chat, "text": text, "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}}
     if markup and markup.get("inline_keyboard"):
         p["reply_markup"] = markup
@@ -243,27 +310,35 @@ def cmd_post():
             except Exception as e:
                 log("  ! запуск", chat, e)
         out.clear()
-    # быстрый старт, один раз: чек-лист «Переезд в <город>» (PDF с сайта) в каждый канал и чат, в канале закрепить
-    if B.site_url() and HOUR >= 10 and once("magnet", "v1"):
+    # быстрый старт, один раз: чек-лист «Переезд в <город>» статьёй telegra.ph (открывается прямо в Telegram)
+    # + короткий пост со ссылкой в канал (закреп) и чат. Старые PDF удаляет skript/udalit_pdf.py на ПК.
+    if HOUR >= 10 and once("magnet", "v3"):
+        urls = st.setdefault("magnet_url", {})
         for key in cities:
-            pdf = f"{B.site_url()}/checklist/pereezd-{key}.pdf"
-            cap = (f"📋 <b>Переезд в {'Германию' if key == 'germany' else city(key)}: чек-лист первых недель</b>\n\n"
-                   "Anmeldung, страховка, счёт, Steuer-ID, врач, Kita и важные номера на одной странице. "
-                   "Сохраните себе и отправьте тому, кто только приехал.")
+            try:
+                if not urls.get(key):
+                    urls[key] = G.tgraph("createPage", {
+                        "access_token": G.tgraph_token(st), "title": f"Переезд в {CL.where(key)}: чек-лист первых недель",
+                        "author_name": f"{city(key)} сегодня", "author_url": info[key].get("channel_link", ""),
+                        "content": json.dumps(CL.tg_nodes(key, G.PORTALS.get(key, "")), ensure_ascii=False)})["url"]
+            except Exception as e:
+                log("  ! чек-лист telegraph", key, e)
+                done.pop("magnet", None)  # повторим в следующий час
+                continue
+            u = urls[key]
+            text = (f"📋 <b>Переезд в {E(CL.where(key))}: чек-лист первых недель</b>\n\n"
+                    "Anmeldung, страховка, счёт, Steuer-ID, врач, Kita и важные номера. Всё по шагам.\n\n"
+                    f"<a href=\"{E(u)}\">Открыть чек-лист</a> (откроется прямо в Telegram)")
             for chat, pin in ((info[key]["chat_id"], True), (groups.get(key), False)):
                 if not chat:
                     continue
                 try:
-                    r = B.tg("sendDocument", {"chat_id": chat, "document": pdf, "caption": cap, "parse_mode": "HTML",
-                                              "reply_markup": share_buttons(key, info, lk)})
-                    if pin:
-                        B.tg("pinChatMessage", {"chat_id": chat, "message_id": r["result"]["message_id"],
-                                                "disable_notification": True})
-                    time.sleep(3)
+                    mid = send(chat, text, share_buttons(key, info, lk))
+                    if pin and mid:
+                        st.setdefault("magnet_msg", {})[key] = mid
+                        B.tg("pinChatMessage", {"chat_id": chat, "message_id": mid, "disable_notification": True})
                 except Exception as e:
                     log("  ! чек-лист", key, e)
-                    if "wrong" in str(e).lower() or "failed to get" in str(e).lower():
-                        done.pop("magnet", None)  # PDF ещё не на сайте: повторим в следующий час
     # гайд дня (первые 3 недели по два в день, потом по одному): telegra.ph + анонс в канале города + свои соцсети
     st.setdefault("guides_start", DAY)
     fast = DAY < (dt.date.fromisoformat(st["guides_start"]) + dt.timedelta(days=21)).isoformat()
@@ -338,9 +413,12 @@ def owner_tip(st, info):
         link = info[key].get("channel_link", "")
         paste = f"Кто планирует отпуск: вот все праздники {BERLIN.year + (1 if BERLIN.month == 12 else 0)} {('в ' + pr) if key != 'germany' else 'по Германии'} с днями недели и длинными выходными: {link}"
     else:
-        link = f"{B.site_url()}/checklist/pereezd-{key}.pdf" if B.site_url() else info[key].get("channel_link", "")
+        cl, mid = info[key].get("channel_link", ""), st.get("magnet_msg", {}).get(key)
+        un = cl.rstrip("/").rsplit("/", 1)[-1] if cl.startswith("https://t.me/") and "/+" not in cl and "joinchat" not in cl else ""
+        link = (st.get("magnet_url", {}).get(key) or (f"https://t.me/{un}/{mid}" if un and mid else None) or
+                (f"{B.site_url()}/gid/{key}/pereezd/" if B.site_url() else info[key].get("channel_link", "")))
         paste = (f"Собрал чек-лист для тех, кто недавно переехал в {where}: Anmeldung, страховка, счёт, врач, Kita "
-                 f"и важные номера на одной странице. Может, кому-то пригодится: {link}")
+                 f"и важные номера, всё по шагам. Может, кому-то пригодится: {link}")
     q = urllib.parse.quote(f"Русские в {pr}" if key != "germany" else "Русские в Германии")
     txt = (f"☀️ <b>Пиар на сегодня: {E(nm)}</b> (5 минут)\n\nТекст, который можно скопировать:\n<code>{E(paste)}</code>\n\n"
            "Куда поделиться (только где это разрешено правилами группы):\n"
@@ -534,7 +612,7 @@ def cmd_welcome():
             except Exception:
                 pass
         try:
-            st.setdefault("last", {})[str(cid)] = send(cid, txt, mk)
+            st.setdefault("last", {})[str(cid)] = send(cid, txt, mk, photo=False)
         except Exception as e:
             log("  ! приветствие", by_group[cid], e)
     for cid, m in invites:
@@ -551,7 +629,7 @@ def cmd_welcome():
             log("  ! /invite", e)
     for cid in starts:
         try:
-            send(cid, network_text(info, lk))
+            send(cid, network_text(info, lk), photo=False)
         except Exception as e:
             log("  ! /start", e)
     # 1-го числа: спасибо тем, кто пригласил больше всех за прошлый месяц (признание вместо денег)
