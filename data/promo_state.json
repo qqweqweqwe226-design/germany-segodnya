@@ -1,10 +1,44 @@
 {
  "done": {
   "launch": "v1",
-  "magnet": "v1",
+  "magnet": "v3",
   "holidays": "2027",
   "owner_tip": "2026-12-13"
  },
  "indexnow_at": "2026-12-13T13:33+00:00",
- "guides_start": "2026-12-13"
+ "guides_start": "2026-12-13",
+ "magnet_url": {
+  "germany": "https://telegra.ph/Pereezd-v-Germaniyu-chek-list-pervyh-nedel-12-13",
+  "hamburg": "https://telegra.ph/Pereezd-v-Gamburg-chek-list-pervyh-nedel-12-13",
+  "berlin": "https://telegra.ph/Pereezd-v-Berlin-chek-list-pervyh-nedel-12-13",
+  "muenchen": "https://telegra.ph/Pereezd-v-Myunhen-chek-list-pervyh-nedel-12-13",
+  "koeln": "https://telegra.ph/Pereezd-v-Kyoln-chek-list-pervyh-nedel-12-13",
+  "frankfurt": "https://telegra.ph/Pereezd-v-Frankfurt-chek-list-pervyh-nedel-12-13",
+  "duesseldorf": "https://telegra.ph/Pereezd-v-Dyusseldorf-chek-list-pervyh-nedel-12-13",
+  "stuttgart": "https://telegra.ph/Pereezd-v-SHtutgart-chek-list-pervyh-nedel-12-13",
+  "hannover": "https://telegra.ph/Pereezd-v-Gannover-chek-list-pervyh-nedel-12-13",
+  "nuernberg": "https://telegra.ph/Pereezd-v-Nyurnberg-chek-list-pervyh-nedel-12-13",
+  "leipzig": "https://telegra.ph/Pereezd-v-Lejpcig-chek-list-pervyh-nedel-12-13",
+  "dresden": "https://telegra.ph/Pereezd-v-Drezden-chek-list-pervyh-nedel-12-13",
+  "bremen": "https://telegra.ph/Pereezd-v-Bremen-chek-list-pervyh-nedel-12-13",
+  "dortmund": "https://telegra.ph/Pereezd-v-Dortmund-chek-list-pervyh-nedel-12-13",
+  "essen": "https://telegra.ph/Pereezd-v-EHssen-chek-list-pervyh-nedel-12-13"
+ },
+ "magnet_msg": {
+  "germany": 18,
+  "hamburg": 15,
+  "berlin": 15,
+  "muenchen": 15,
+  "koeln": 14,
+  "frankfurt": 14,
+  "duesseldorf": 15,
+  "stuttgart": 14,
+  "hannover": 14,
+  "nuernberg": 15,
+  "leipzig": 15,
+  "dresden": 13,
+  "bremen": 14,
+  "dortmund": 13,
+  "essen": 14
+ }
 }
