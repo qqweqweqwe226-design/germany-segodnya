@@ -184,6 +184,20 @@ def _save_audio(b64, mime, path):
     return path
 
 
+def _sane(path, text):
+    """Длина записи должна соответствовать тексту: 0.18–0.75 с на слово."""
+    try:
+        with wave.open(path) as w:
+            sec = w.getnframes() / w.getframerate()
+    except Exception:
+        return False
+    words = max(1, len(text.split()))
+    ok = 0.18 * words <= sec <= 0.75 * words + 1.5
+    if not ok:
+        log(f"  ! странная длина голоса {sec:.1f} c на {words} слов — пробую иначе")
+    return ok
+
+
 def tts_gemini(text, path):
     """Голос Gemini TTS: живой, с интонацией. Бесплатный ключ тот же, что для новостей."""
     voice = os.environ.get("REEL_GEMINI_VOICE", "Charon")
@@ -203,9 +217,9 @@ def tts_gemini(text, path):
                                                       "generation_config": {"speech_config": [{"voice": voice}]}}, key)
                     aud = [c for st in r.get("steps", []) if st.get("type") == "model_output"
                            for c in st.get("content", []) if c.get("type") == "audio" and c.get("data")]
-                    if aud:
+                    if aud and _sane(_save_audio(aud[-1]["data"], aud[-1].get("mime_type", ""), path), text):
                         log(f"  голос: Gemini {model} / {voice}")
-                        return _save_audio(aud[-1]["data"], aud[-1].get("mime_type", ""), path)
+                        return path
                 except urllib.error.HTTPError as e:
                     msg = e.read().decode(errors="ignore")[:160]
                     log(f"  ! {model} interactions: {e.code} {msg}")
@@ -220,8 +234,9 @@ def tts_gemini(text, path):
                     "generationConfig": {"responseModalities": ["AUDIO"],
                                          "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}, key)
                 part = r["candidates"][0]["content"]["parts"][0]["inlineData"]
-                log(f"  голос: Gemini {model} / {voice}")
-                return _save_audio(part["data"], part.get("mimeType", ""), path)
+                if _sane(_save_audio(part["data"], part.get("mimeType", ""), path), text):
+                    log(f"  голос: Gemini {model} / {voice}")
+                    return path
             except urllib.error.HTTPError as e:
                 log(f"  ! {model} generateContent: {e.code} {e.read().decode(errors='ignore')[:160]}")
             except Exception as e:
@@ -518,7 +533,13 @@ def build(out_dir=OUT):
     texts = [f"Германия сегодня. {hook}."] + [a["_voice"] for a in stories] + [outro_text]
     voices = []
     for i, tx in enumerate(texts):
-        voices.append(wav_read(tts(tx, os.path.join(out_dir, f"v{i}.wav"))))
+        raw = tts(tx, os.path.join(out_dir, f"v{i}.wav"))
+        tight = os.path.join(out_dir, f"v{i}t.wav")
+        # срезать тишину в начале и в конце записи — паузы задаёт таймлайн
+        trim = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
+                        f"{trim},areverse,{trim},areverse", tight], check=True)
+        voices.append(wav_read(tight if os.path.getsize(tight) > 20000 else raw))
     sr = voices[0][1]
     # таймлайн
     lead = [0.75] + [0.55] * len(stories) + [0.5]
@@ -585,7 +606,8 @@ def publish(video=os.path.join(OUT, "reel.mp4"), caption_path=os.path.join(OUT, 
     uid = os.environ.get("IG_USER_ID", "").strip()
     tok = os.environ.get("IG_ACCESS_TOKEN", "").replace("﻿", "").strip()
     if not uid or not tok:
-        raise SystemExit("нет IG_USER_ID / IG_ACCESS_TOKEN — публикация пропущена")
+        log("Нет IG_USER_ID / IG_ACCESS_TOKEN — публикация пропущена, ролик лежит в Artifacts")
+        return None
     base = os.environ.get("IG_GRAPH", "https://graph.facebook.com/v23.0").rstrip("/")
     ver = base.rsplit("/", 1)[-1]
     caption = open(caption_path, encoding="utf-8").read()
@@ -610,6 +632,8 @@ def publish(video=os.path.join(OUT, "reel.mp4"), caption_path=os.path.join(OUT, 
 
 
 def mark_used(media_id):
+    if not media_id:
+        return
     p = os.path.join(ROOT, "data", "reels.json")
     st = load_json("reels.json", {})
     ids = json.load(open(os.path.join(OUT, "ids.json")))
