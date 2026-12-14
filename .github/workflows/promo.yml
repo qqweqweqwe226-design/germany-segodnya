@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: news
@@ -31,6 +32,13 @@ jobs:
       MASTODON_URL: ${{ vars.MASTODON_URL }}
       MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
       SITE_URL: ${{ vars.SITE_URL }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OWNER_ID: ${{ vars.OWNER_ID }}
+      PANEL_USERS: ${{ vars.PANEL_USERS }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      GEMINI_KEYS_COUNT: ${{ vars.GEMINI_KEYS_COUNT }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,11 +51,14 @@ jobs:
           echo "SITE_URL=${SITE_URL:-https://$OWNER.github.io/${GITHUB_REPOSITORY#*/}}" >> "$GITHUB_ENV"
       - name: Продвижение
         run: python promo.py all
+      - name: "Панель: алерты, отчёты, статистика"
+        continue-on-error: true
+        run: python panel.py tick
       - name: Сохранить состояние
         if: always()
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          for f in data/promo_state.json data/guides.json data/budget.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/promo_state.json data/guides.json data/budget.json data/panel_tick.json data/stats.json data/invite_links.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git commit -m "Продвижение $(date -u +%F\ %H:%M)" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done

@@ -1,11 +1,15 @@
-name: Приветствие в чатах
+name: Приветствие в чатах и панель
 
-# Раз в 15 минут бот приветствует новичков в чатах сети и отвечает на /start.
-# Ничего не коммитит (состояние хранится в кэше Actions), поэтому не мешает workflow «Новости».
+# Раз в 5 минут: приветствия новичков в чатах, ответ на /start и панель владельца (кнопки, снять пост, пауза, одобрение роликов).
+# Состояние в кэше Actions; коммитит только крошечные data/removed.json и data/joins.json, если они изменились.
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
 
 concurrency:
   group: welcome
@@ -18,11 +22,19 @@ jobs:
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       SITE_URL: ${{ vars.SITE_URL }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      OWNER_ID: ${{ vars.OWNER_ID }}
+      PANEL_USERS: ${{ vars.PANEL_USERS }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache/restore@v4
         with:
-          path: data/welcome_state.json
+          path: |
+            data/welcome_state.json
+            data/panel_ui.json
           key: welcome-${{ github.run_id }}
           restore-keys: welcome-
       - name: Адрес сайта
@@ -31,8 +43,18 @@ jobs:
           echo "SITE_URL=${SITE_URL:-https://$OWNER.github.io/${GITHUB_REPOSITORY#*/}}" >> "$GITHUB_ENV"
       - name: Приветствия
         run: python promo.py welcome
+      - name: Сохранить изменения панели
+        if: always()
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          for f in data/removed.json data/joins.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          git commit -m "Панель $(date -u +%F\ %H:%M)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - uses: actions/cache/save@v4
         if: always()
         with:
-          path: data/welcome_state.json
+          path: |
+            data/welcome_state.json
+            data/panel_ui.json
           key: welcome-${{ github.run_id }}

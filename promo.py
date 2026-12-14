@@ -568,9 +568,16 @@ def cmd_welcome():
     sp = os.path.join(B.DATA, "welcome_state.json")
     st = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
     off = st.get("offset", 0)
-    res = B.tg("getUpdates", {"offset": off, "timeout": 0, "allowed_updates": ["message", "chat_member"]}).get("result", [])
+    res = B.tg("getUpdates", {"offset": off, "timeout": 0, "allowed_updates": ["message", "chat_member", "callback_query"]}).get("result", [])
     joins, starts, invites = {}, set(), []
     month = BERLIN.strftime("%Y-%m")
+    try:  # панель владельца: личка, кнопки, вступления в каналы
+        import panel
+        panel.process_updates(res)
+        panel_owners = panel.owners()
+    except Exception as e:
+        log("  ! панель", e)
+        panel_owners = set()
     for u in res:
         off = max(off, u["update_id"] + 1)
         cm = u.get("chat_member")
@@ -590,7 +597,8 @@ def cmd_welcome():
             people = [p for p in m["new_chat_members"] if not p.get("is_bot")]
             joins.setdefault(cid, []).extend(people)
         elif m.get("chat", {}).get("type") == "private" and text.startswith("/start"):
-            starts.add(cid)
+            if (m.get("from") or {}).get("id") not in panel_owners:  # владельцу отвечает панель
+                starts.add(cid)
         elif cid in by_group and re.match(r"^/(invite|priglasit)(@\w+)?$", text) and m.get("from"):
             invites.append((cid, m))
         elif cid in by_group and re.match(r"^/(goroda|start|kanaly)(@\w+)?$", text):

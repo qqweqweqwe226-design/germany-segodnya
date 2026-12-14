@@ -443,12 +443,99 @@ def rewrite(cands, articles):
                                      "bullets": [str(b).strip() for b in (r.get("bullets") or [])][:3]}},
                 "posted": False,
             }
+            if not fact_check(art, f"{it['title']} {it['desc']} {it['source']}"):
+                log("  ✂ факт-чек: неподтверждённые числа в главном, новость пропущена:", r["title"][:80])
+                per_city[k] -= 1
+                continue
             if k in getattr(C, "SECTIONS", {}):  # раздел: только на сайте, в канал не отправляем
                 art.update(city="germany", cat=k, section=k, district="", posted=True)
             articles.insert(0, art)
             new.append(art)
         log(f"  пересказано: {sum(per_city.values())} ({', '.join(chunk)})")
     return new, True
+
+
+# ---------------- Факт-чек: каждое число в пересказе должно быть в источнике ----------------
+_DE_NUM = {"eins": 1, "ein": 1, "eine": 1, "einen": 1, "zwei": 2, "drei": 3, "vier": 4, "fünf": 5, "sechs": 6, "sieben": 7,
+           "acht": 8, "neun": 9, "zehn": 10, "elf": 11, "zwölf": 12, "hälfte": 50, "halb": 50, "dutzend": 12,
+           "hundert": 100, "tausend": 1000}
+_WORD_NUM = {"million": "000000", "millionen": "000000", "mio": "000000", "milliarde": "000000000", "milliarden": "000000000",
+             "mrd": "000000000", "миллион": "000000", "миллиона": "000000", "миллионов": "000000", "млн": "000000",
+             "миллиард": "000000000", "миллиарда": "000000000", "миллиардов": "000000000", "млрд": "000000000",
+             "тыс": "000", "тысяч": "000", "тысячи": "000", "тысяча": "000", "tausend": "000"}
+
+
+def _numbers(text):
+    """Числа из текста в каноническом виде: «1.500» = «1 500» = «1500», «12,5» = «12.5», «3 млн» = «3000000»."""
+    out = set()
+    t = text.replace("\u00a0", " ").replace("\u202f", " ")
+    for m in re.finditer(r"(?<![\w.,])(\d{1,3}(?:[ .]\d{3})+|\d+)(?:[.,](\d+))?(?:\s*([A-Za-zА-Яа-яäöüÄÖÜ]+))?", t):
+        whole, frac, word = m.group(1), m.group(2), (m.group(3) or "").lower().rstrip(".")
+        whole = re.sub(r"[ .]", "", whole)
+        num = whole + ("." + frac.rstrip("0") if frac and frac.strip("0") else "")
+        out.add(num.rstrip("."))
+        if word in _WORD_NUM and not frac:
+            out.add(whole + _WORD_NUM[word])
+        if word in _WORD_NUM and frac:  # 1,5 Millionen → 1500000
+            z = len(_WORD_NUM[word]) - len(frac)
+            if z >= 0:
+                out.add((whole + frac + "0" * z).lstrip("0") or "0")
+    return out
+
+
+def _source_numbers(src):
+    nums = _numbers(src)
+    low = src.lower()
+    for w, n in _DE_NUM.items():
+        if re.search(rf"\b{w}\b", low):
+            nums.add(str(n))
+    for y in range(NOW.year - 1, NOW.year + 3):  # годы рядом с текущим допустимы («в 2027 году»)
+        nums.add(str(y))
+    if re.search(r"\b(heute|gestern|morgen)\b", low):  # «сегодня, 14 декабря»: число = дата публикации
+        for d in (-1, 0, 1):
+            nums.add(str((NOW + dt.timedelta(days=d)).day))
+    return nums
+
+
+def unconfirmed(text, src_nums):
+    return [n for n in _numbers(text) if n not in src_nums and not (n.isdigit() and int(n) <= 3)]
+
+
+def _fc_count(kind, n):
+    st = load("factcheck.json", {})
+    day = st.setdefault(TODAY, {"removed": 0, "dropped": 0})
+    day[kind] = day.get(kind, 0) + n
+    save("factcheck.json", {k: v for k, v in st.items() if k >= (NOW - dt.timedelta(days=14)).strftime("%Y-%m-%d")})
+
+
+def fact_check(art, src):
+    """Убирает из пересказа предложения и пункты с числами, которых нет в источнике (выдуманные суммы, даты, адреса).
+    Возвращает False, если неподтверждённое число в заголовке: такую новость не публикуем."""
+    src_nums = _source_numbers(src)
+    m = art["tr"][C.MAIN_LANG]
+    if unconfirmed(m["title"], src_nums):
+        _fc_count("dropped", 1)
+        return False
+    removed = []
+    parts = re.split(r"(?<=[.!?…])\s+", m["text"])
+    keep = [p for p in parts if not unconfirmed(p, src_nums)]
+    removed += [p for p in parts if p not in keep]
+    if keep and len(" ".join(keep)) >= 60:
+        m["text"] = " ".join(keep)
+    elif removed:
+        _fc_count("dropped", 1)
+        return False
+    if m.get("why") and unconfirmed(m["why"], src_nums):
+        removed.append(m["why"])
+        m["why"] = ""
+    bl = [b for b in m.get("bullets", []) if not unconfirmed(b, src_nums)]
+    removed += [b for b in m.get("bullets", []) if b not in bl]
+    m["bullets"] = bl
+    if removed:
+        art["fc_removed"] = len(removed)
+        _fc_count("removed", len(removed))
+        log(f"  ✂ факт-чек: убрано {len(removed)} фраз с неподтверждёнными числами ({art['city']})")
+    return True
 
 
 def translate(articles, max_calls):
@@ -678,10 +765,13 @@ def send_photo(chat, path, caption, markup=None):
     data = b"".join(parts) + f"--{bnd}--\r\n".encode()
     for attempt in range(3):
         try:
-            http(f"https://api.telegram.org/bot{token}/sendPhoto", data=data, timeout=60,
-                 headers={"Content-Type": f"multipart/form-data; boundary={bnd}"})
+            r = http(f"https://api.telegram.org/bot{token}/sendPhoto", data=data, timeout=60,
+                     headers={"Content-Type": f"multipart/form-data; boundary={bnd}"})
             time.sleep(3)
-            return
+            try:
+                return json.loads(r).get("result", {}).get("message_id")
+            except Exception:
+                return None
         except urllib.error.HTTPError as ex:
             body = json.loads(ex.read() or b"{}")
             wait = body.get("parameters", {}).get("retry_after")
@@ -700,8 +790,9 @@ def send(chat, text, preview_url=None, markup=None):
         p["link_preview_options"] = {"is_disabled": True}
     if markup:
         p["reply_markup"] = markup
-    tg("sendMessage", p)
+    r = tg("sendMessage", p)
     time.sleep(3)
+    return (r.get("result") or {}).get("message_id")
 
 
 # ---------------- Дедупликация по смыслу (эмбеддинги Gemini, 1 запрос за запуск) ----------------
@@ -886,18 +977,21 @@ def cmd_post():
                 left.append(q)
     save("queue.json", left)
     send_poll(info)
-    for a in sorted([a for a in articles if not a.get("posted")], key=lambda a: a["date"]):
+    removed = set(load("removed.json", []))  # сняты владельцем через панель
+    for a in sorted([a for a in articles if not a.get("posted") and a["id"] not in removed], key=lambda a: a["date"]):
         try:
             chat_id = info[a["city"]]["chat_id"]
             card = make_card(a)
             if card:
                 try:
-                    send_photo(chat_id, card, format_post(a, info), post_buttons(a, info))
+                    mid = send_photo(chat_id, card, format_post(a, info), post_buttons(a, info))
                 finally:
                     os.remove(card)
             else:
-                send(chat_id, format_post(a, info, 4000), None, post_buttons(a, info))
+                mid = send(chat_id, format_post(a, info, 4000), None, post_buttons(a, info))
             a["posted"] = True
+            if mid:
+                a["msg_id"] = mid
             sent += 1
         except Exception as e:
             log("  ! не отправлено", a["city"], e)

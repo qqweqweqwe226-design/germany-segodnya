@@ -1,0 +1,46 @@
+name: "Reels: публикация после одобрения"
+
+# Запускается кнопкой «Опубликовать» в Telegram-панели. Берёт ровно тот ролик, который владелец видел и одобрил.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Номер запуска «Reels Instagram», из которого взять готовый ролик"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: reels-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OWNER_ID: ${{ vars.OWNER_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_GRAPH: ${{ vars.IG_GRAPH }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Скачать одобренный ролик
+        run: gh run download "${{ inputs.run_id }}" -n reel -D out
+      - name: Instagram и Facebook
+        run: |
+          pip install --quiet pillow numpy
+          python reels.py publish_all
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data/reels.json
+          git commit -m "Reels $(date -u +%F)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

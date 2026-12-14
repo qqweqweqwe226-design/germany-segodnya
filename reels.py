@@ -139,7 +139,7 @@ def write_script(stories):
     tags = list(dict.fromkeys(tags + base + [C.CITY[a["city"]][1].lower().replace(" ", "") for a in stories]))[:15]
     cap = (res or {}).get("caption") or ("Главное в Германии сегодня\n" + "\n".join("• " + a["_short"] for a in stories))
     credits = "\n".join("📷 " + photos.credit(photos.pick(a)) for a in stories)
-    tgline = "Все новости и ваш город — ссылка в профиле. Telegram: @germany_segodnya"
+    tgline = "Все новости и ваш город — ссылка в профиле. Telegram: @germany_segodnya\nТекст подготовлен с помощью ИИ и проверен редакцией, озвучка синтезирована."
     caption = f"{cap.strip()}\n\n{tgline}\n\n{' '.join('#' + t for t in tags)}\n\n{credits}"
     return hook, caption[:2150]
 
@@ -631,6 +631,98 @@ def publish(video=os.path.join(OUT, "reel.mp4"), caption_path=os.path.join(OUT, 
     return r.get("id")
 
 
+def publish_facebook(video=os.path.join(OUT, "reel.mp4"), caption_path=os.path.join(OUT, "caption.txt")):
+    """Reels на страницу Facebook (тот же ролик). Нужны секрет FB_PAGE_ID и токен страницы (IG_ACCESS_TOKEN
+    от ig_token.py подходит, если при выдаче прав отмечены pages_manage_posts и publish_video). Без них мягко пропускает."""
+    pid = os.environ.get("FB_PAGE_ID", "").strip()
+    tok = (os.environ.get("FB_PAGE_TOKEN") or os.environ.get("IG_ACCESS_TOKEN", "")).replace("\ufeff", "").strip()
+    if not pid or not tok:
+        log("Нет FB_PAGE_ID — Facebook пропущен")
+        return None
+    base = os.environ.get("IG_GRAPH", "https://graph.facebook.com/v23.0").rstrip("/")
+    caption = open(caption_path, encoding="utf-8").read()
+    fb_caption = re.sub(r"(?m)^📷.*$\n?", "", caption).strip()  # Facebook: без хэштег-простыни и подписей к фото
+    fb_caption = re.sub(r"(#\S+\s*){3,}", lambda m: " ".join(m.group(0).split()[:2]), fb_caption)[:2000]
+    st = graph("POST", f"{base}/{pid}/video_reels", data=urllib.parse.urlencode({"upload_phase": "start", "access_token": tok}).encode())
+    vid = st["video_id"]
+    size = os.path.getsize(video)
+    graph("POST", st.get("upload_url") or f"https://rupload.facebook.com/video-upload/{base.rsplit('/', 1)[-1]}/{vid}",
+          data=open(video, "rb").read(), headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)}, timeout=600)
+    graph("POST", f"{base}/{pid}/video_reels", data=urllib.parse.urlencode({
+        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": fb_caption, "access_token": tok}).encode())
+    log("Facebook Reels отправлен, видео", vid)
+    return vid
+
+
+def tg_api(method, fields, files=None):
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    bnd = "----reel" + str(int(time.time()))
+    parts = [f'--{bnd}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n'.encode() + str(v).encode() + b"\r\n" for k, v in fields.items()]
+    for k, (name, data, ctype) in (files or {}).items():
+        parts.append(f'--{bnd}\r\nContent-Disposition: form-data; name="{k}"; filename="{name}"\r\nContent-Type: {ctype}\r\n\r\n'.encode() + data + b"\r\n")
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=b"".join(parts) + f"--{bnd}--\r\n".encode(),
+                                 headers={"Content-Type": f"multipart/form-data; boundary={bnd}"})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        return json.loads(r.read().decode())
+
+
+def tiktok_caption(caption):
+    """Подпись для TikTok: поисковая первая строка, 1–3 предложения, 4 хэштега, без 📷-подписей и ссылок."""
+    body = re.sub(r"(?m)^📷.*$\n?", "", caption)
+    tags = re.findall(r"#\w+", body)
+    text = re.sub(r"#\w+", "", body)
+    text = re.sub(r"\n{3,}", "\n\n", re.sub(r"(?m)^Все новости.*$\n?", "", text)).strip()
+    pick = [t for t in tags if t.lower() in ("#германия", "#новостигермании", "#жизньвгермании")][:3] + [t for t in tags if t.lower() not in ("#германия", "#новостигермании", "#жизньвгермании")][:1]
+    return (text[:1700] + "\n\n" + " ".join(pick[:4])).strip()
+
+
+def notify(video=os.path.join(OUT, "reel.mp4"), caption_path=os.path.join(OUT, "caption.txt")):
+    """Присылает владельцу готовый ролик с кнопками: «Опубликовать в Instagram и Facebook» / «Пропустить» / «Выложил в TikTok».
+    Публикация идёт только после нажатия (panel.py → workflow reels_publish.yml). Подпись для TikTok — отдельным сообщением
+    с кнопкой копирования. Ничего не публикует сам."""
+    oid = os.environ.get("OWNER_ID") or (json.load(open(os.path.join(ROOT, "data", "promo_state.json"))).get("owner_id") if os.path.exists(os.path.join(ROOT, "data", "promo_state.json")) else None)
+    if not oid or not os.environ.get("TELEGRAM_BOT_TOKEN"):
+        log("Нет владельца/токена Telegram — ролик остаётся в Artifacts")
+        return None
+    rid = os.environ.get("GITHUB_RUN_ID", "local")
+    caption = open(caption_path, encoding="utf-8").read()
+    ig_on = bool(os.environ.get("IG_USER_ID") and os.environ.get("IG_ACCESS_TOKEN"))
+    rows = []
+    if ig_on:
+        rows.append([{"text": "✅ Опубликовать в Instagram и Facebook", "callback_data": f"rl:ok:{rid}"}])
+        rows.append([{"text": "❌ Пропустить", "callback_data": f"rl:no:{rid}"}])
+    rows.append([{"text": "📱 Выложил в TikTok", "callback_data": f"rl:tt:{rid}"}])
+    head = ("🎬 Новый ролик готов. " + ("Нажмите «Опубликовать», и он выйдет в Instagram и Facebook." if ig_on else
+            "Instagram пока не подключён: скачайте ролик и выложите в TikTok/Instagram вручную.")) + "\n\n" + caption.split("\n\n")[0][:300]
+    r = tg_api("sendVideo", {"chat_id": oid, "caption": head[:1000], "supports_streaming": "true", "width": 1080, "height": 1920,
+                              "reply_markup": json.dumps({"inline_keyboard": rows})},
+               {"video": ("reel.mp4", open(video, "rb").read(), "video/mp4")})
+    tt = tiktok_caption(caption)
+    copy = [[{"text": "📋 Скопировать подпись", "copy_text": {"text": tt[:256]}}]] if len(tt) <= 256 else None
+    msg = {"chat_id": oid, "parse_mode": "HTML", "text": "Подпись для TikTok (нажмите, чтобы скопировать):\n\n<code>" + html_escape(tt) + "</code>\n\n"
+           "Перед публикацией: включите метку «ИИ-контент» (голос синтетический), обложка — первый кадр, комментарии включены. "
+           "Звук добавьте в приложении (тренд из «Звуки» → «Для бизнеса» не годится, берите из общей библиотеки)."}
+    if copy:
+        msg["reply_markup"] = json.dumps({"inline_keyboard": copy})
+    tg_api("sendMessage", msg)
+    log("Ролик отправлен владельцу, id запуска", rid)
+    return rid
+
+
+def html_escape(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def done_notice(ig_id, fb_id):
+    oid = os.environ.get("OWNER_ID") or json.load(open(os.path.join(ROOT, "data", "promo_state.json"))).get("owner_id")
+    if not oid or not os.environ.get("TELEGRAM_BOT_TOKEN"):
+        return
+    got = [n for n, v in (("Instagram", ig_id), ("Facebook", fb_id)) if v]
+    text = ("✅ Ролик опубликован: " + " и ".join(got) + ". Загляните в комментарии в первый час: ответы поднимают охват.") if got else \
+           "⚠️ Ролик не удалось опубликовать ни в Instagram, ни в Facebook. Смотрите лог запуска: /doctor"
+    tg_api("sendMessage", {"chat_id": oid, "text": text})
+
+
 def mark_used(media_id):
     if not media_id:
         return
@@ -652,3 +744,22 @@ if __name__ == "__main__":
     elif cmd == "auto":
         build()
         mark_used(publish())
+    elif cmd == "notify":
+        notify()
+    elif cmd == "publish_all":  # после одобрения владельцем: оба сервиса независимо друг от друга
+        ig_id = fb_id = None
+        try:
+            ig_id = publish()
+        except Exception as e:
+            log("  ! Instagram:", e)
+        try:
+            fb_id = publish_facebook()
+        except Exception as e:
+            log("  ! Facebook:", e)
+        mark_used(ig_id or fb_id)
+        try:
+            done_notice(ig_id, fb_id)
+        except Exception as e:
+            log("  ! уведомление", e)
+        if not (ig_id or fb_id):
+            sys.exit(1)

@@ -624,7 +624,9 @@ def news_ld(a, lang, canon):
 
 # ---------- build ----------
 def build():
-    articles = [a for a in load("articles.json", []) if C.MAIN_LANG in a.get("tr", {}) and a.get("posted") != "skip"]
+    removed = set(load("removed.json", []))  # сняты владельцем через панель (ошибка, поправка)
+    articles = [a for a in load("articles.json", []) if C.MAIN_LANG in a.get("tr", {}) and a.get("posted") != "skip"
+                and a["id"] not in removed]
     articles.sort(key=lambda a: a["date"], reverse=True)
     by_id = {a["id"]: a for a in articles}
     info = channels()

@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: "Публиковать в Instagram (нет = только собрать ролик для просмотра)"
+        description: "Сразу публиковать без одобрения (обычно нет: ролик придёт в Telegram-панель с кнопкой)"
         type: boolean
-        default: true
+        default: false
 
 permissions:
   contents: write
@@ -27,6 +27,7 @@ jobs:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      OWNER_ID: ${{ vars.OWNER_ID }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_GRAPH: ${{ vars.IG_GRAPH }}
@@ -62,12 +63,22 @@ jobs:
           path: |
             out/reel.mp4
             out/caption.txt
+            out/ids.json
           retention-days: 14
 
-      - name: Опубликовать в Instagram
-        if: github.event_name == 'schedule' || inputs.publish
+      - name: Прислать владельцу на одобрение (Telegram)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python reels.py notify
+
+      - name: Опубликовать сразу (только если включено REELS_AUTOPUBLISH=1 или запуск вручную с галочкой)
+        if: (github.event_name == 'schedule' && vars.REELS_AUTOPUBLISH == '1') || inputs.publish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
         run: |
-          python reels.py publish
+          python reels.py publish_all
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
           git add data/reels.json

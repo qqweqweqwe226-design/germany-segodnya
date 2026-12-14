@@ -12,3 +12,4 @@ state.json
 
 out/
 .voice/
+data/panel_ui.json

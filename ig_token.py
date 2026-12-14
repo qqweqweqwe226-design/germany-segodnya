@@ -4,7 +4,7 @@
 1. Положите рядом файл ig.txt из трёх строк: App ID, App Secret, токен из Graph API Explorer.
 2. python ig_token.py
 Скрипт получает вечный токен страницы Facebook, находит ваш Instagram-аккаунт,
-записывает секреты IG_USER_ID и IG_ACCESS_TOKEN в GitHub (нужен gh, вход уже выполнен) и удаляет ig.txt."""
+записывает секреты IG_USER_ID, IG_ACCESS_TOKEN и FB_PAGE_ID (для Facebook Reels) в GitHub (нужен gh, вход уже выполнен) и удаляет ig.txt."""
 import json
 import os
 import subprocess
@@ -36,7 +36,7 @@ if not found:
 p = found[0]
 ig = p["instagram_business_account"]
 print(f"Страница: {p['name']}  →  Instagram: @{ig.get('username')}")
-for name, val in (("IG_USER_ID", ig["id"]), ("IG_ACCESS_TOKEN", p["access_token"])):
+for name, val in (("IG_USER_ID", ig["id"]), ("IG_ACCESS_TOKEN", p["access_token"]), ("FB_PAGE_ID", p["id"])):
     subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=val.encode(), check=True)
     print("секрет записан:", name)
 os.remove(f)
