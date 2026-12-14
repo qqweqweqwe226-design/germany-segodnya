@@ -120,6 +120,7 @@ def write_script(stories):
     try:
         import bot
         bot.BUDGET = bot.Budget()
+        bot.BUDGET.limit += 3      # одному ролику — свой маленький запас сверх лимита новостей
         res = bot.gemini(SCRIPT_PROMPT.format(items=items), max_tokens=4000)
     except Exception as e:
         log("  ! нейросеть недоступна, беру тексты новостей:", str(e)[:200])
