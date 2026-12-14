@@ -31,6 +31,7 @@ jobs:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_GRAPH: ${{ vars.IG_GRAPH }}
       REEL_VOICE: ${{ vars.REEL_VOICE || 'ru-RU-DmitryNeural' }}
+      REEL_GEMINI_VOICE: ${{ vars.REEL_GEMINI_VOICE || 'Charon' }}
       PIPER_MODEL: ${{ github.workspace }}/.voice/ru-irinia-medium.onnx
     steps:
       - uses: actions/checkout@v4

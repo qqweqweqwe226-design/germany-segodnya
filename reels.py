@@ -18,6 +18,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import wave
@@ -149,8 +150,88 @@ def clean(s):
 
 # ───────────────────────── диктор ─────────────────────────
 
+STYLE = os.environ.get("REEL_STYLE", "Опытный диктор вечерних теленовостей: уверенно, живо и по-человечески, "
+                       "естественная интонация, смысловые ударения на главном, короткие паузы между мыслями, без спешки")
+
+
+def _gemini_keys():
+    try:
+        import bot
+        return bot.gemini_keys()
+    except Exception:
+        return [k for k in re.split(r"[\s,;]+", os.environ.get("GEMINI_API_KEYS", "") + " " + os.environ.get("GEMINI_API_KEY", "")) if k]
+
+
+def _post(url, body, key):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                 headers={"Content-Type": "application/json", "x-goog-api-key": key})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        return json.loads(r.read().decode())
+
+
+def _save_audio(b64, mime, path):
+    import base64
+    raw = base64.b64decode(b64)
+    if raw[:4] == b"RIFF":
+        open(path + ".g.wav", "wb").write(raw)
+        src = ["-i", path + ".g.wav"]
+    else:                       # голый PCM 16 бит, 24 кГц, моно
+        rate = re.search(r"rate=(\d+)", mime or "")
+        open(path + ".g.pcm", "wb").write(raw)
+        src = ["-f", "s16le", "-ar", rate.group(1) if rate else "24000", "-ac", "1", "-i", path + ".g.pcm"]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *src, "-ar", "44100", "-ac", "1", path], check=True)
+    return path
+
+
+def tts_gemini(text, path):
+    """Голос Gemini TTS: живой, с интонацией. Бесплатный ключ тот же, что для новостей."""
+    voice = os.environ.get("REEL_GEMINI_VOICE", "Charon")
+    models = [m.strip() for m in os.environ.get("REEL_TTS_MODELS", "gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts,"
+                                                 "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",") if m.strip()]
+    api = "https://generativelanguage.googleapis.com/v1beta"
+    for key in _gemini_keys():
+        for model in models:
+            # новый API interactions (стиль подачи — аннотация speech_metadata)
+            for with_style in (True, False):
+                item = {"type": "text", "text": text}
+                if with_style:
+                    item["annotations"] = [{"type": "speech_metadata", "style": STYLE}]
+                try:
+                    r = _post(f"{api}/interactions", {"model": model, "input": [{"type": "user_input", "content": [item]}],
+                                                      "response_format": {"type": "audio"},
+                                                      "generation_config": {"speech_config": [{"voice": voice}]}}, key)
+                    aud = [c for st in r.get("steps", []) if st.get("type") == "model_output"
+                           for c in st.get("content", []) if c.get("type") == "audio" and c.get("data")]
+                    if aud:
+                        log(f"  голос: Gemini {model} / {voice}")
+                        return _save_audio(aud[-1]["data"], aud[-1].get("mime_type", ""), path)
+                except urllib.error.HTTPError as e:
+                    msg = e.read().decode(errors="ignore")[:160]
+                    log(f"  ! {model} interactions: {e.code} {msg}")
+                    if e.code in (401, 403, 429):
+                        break
+                except Exception as e:
+                    log(f"  ! {model}: {e}")
+            # прежний способ generateContent (модели 2.5)
+            try:
+                r = _post(f"{api}/models/{model}:generateContent", {
+                    "contents": [{"parts": [{"text": f"{STYLE}. Прочитай текст:\n{text}"}]}],
+                    "generationConfig": {"responseModalities": ["AUDIO"],
+                                         "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}, key)
+                part = r["candidates"][0]["content"]["parts"][0]["inlineData"]
+                log(f"  голос: Gemini {model} / {voice}")
+                return _save_audio(part["data"], part.get("mimeType", ""), path)
+            except urllib.error.HTTPError as e:
+                log(f"  ! {model} generateContent: {e.code} {e.read().decode(errors='ignore')[:160]}")
+            except Exception as e:
+                log(f"  ! {model}: {e}")
+    return None
+
+
 def tts(text, path):
-    """mp3/wav с голосом. edge-tts (нейроголос Microsoft), запасной — piper (офлайн)."""
+    """wav с голосом. Gemini TTS (живой диктор) → edge-tts (Microsoft) → piper (офлайн)."""
+    if os.environ.get("REEL_TTS", "gemini") == "gemini" and tts_gemini(text, path):
+        return path
     voice = os.environ.get("REEL_VOICE", "ru-RU-DmitryNeural")
     rate = os.environ.get("REEL_RATE", "+6%")
     try:
