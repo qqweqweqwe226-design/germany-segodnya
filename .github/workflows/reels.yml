@@ -1,0 +1,74 @@
+name: Reels Instagram
+
+on:
+  schedule:
+    - cron: "0 16 * * 1,3,5"   # пн, ср, пт в 17:00 по Берлину (вечерний пик Instagram)
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Публиковать в Instagram (нет = только собрать ролик для просмотра)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_GRAPH: ${{ vars.IG_GRAPH }}
+      REEL_VOICE: ${{ vars.REEL_VOICE || 'ru-RU-DmitryNeural' }}
+      PIPER_MODEL: ${{ github.workspace }}/.voice/ru-irinia-medium.onnx
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Инструменты
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --quiet pillow numpy edge-tts piper-tts
+      - name: Запасной офлайн-голос
+        uses: actions/cache@v4
+        with:
+          path: .voice
+          key: voice-ru-irinia-medium
+      - run: |
+          if [ ! -f .voice/ru-irinia-medium.onnx ]; then
+            mkdir -p .voice && curl -sL https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-ru-irinia-medium.tar.gz | tar xz -C .voice
+          fi
+
+      - name: Собрать ролик
+        run: python reels.py build
+
+      - name: Ролик для просмотра (Artifacts)
+        uses: actions/upload-artifact@v4
+        with:
+          name: reel
+          path: |
+            out/reel.mp4
+            out/caption.txt
+          retention-days: 14
+
+      - name: Опубликовать в Instagram
+        if: github.event_name == 'schedule' || inputs.publish
+        run: |
+          python reels.py publish
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data/reels.json
+          git commit -m "Reels $(date -u +%F)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

@@ -10,3 +10,5 @@ bot_token.txt
 api_hash.txt
 state.json
 
+out/
+.voice/
