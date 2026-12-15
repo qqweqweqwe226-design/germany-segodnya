@@ -1,0 +1,56 @@
+name: Перенос участников
+
+# Раз в день переносит активных участников из группы «У нас в Гамбурге»
+# в канал «Гамбург сегодня» от аккаунта владельца (Telethon).
+# Порция растягивается примерно на 5 часов, дневной лимит 12 → 30.
+# Прогресс (ID людей) хранится только в кэше Actions, в репозиторий не коммитится.
+on:
+  schedule:
+    - cron: "17 8 * * *"   # около 09:17 / 10:17 по Берлину
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: transfer
+  cancel-in-progress: false
+
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      TG_API_ID: ${{ secrets.TG_API_ID }}
+      TG_API_HASH: ${{ secrets.TG_API_HASH }}
+      TG_SESSION: ${{ secrets.TG_SESSION }}
+      TRANSFER_SOURCE: ${{ vars.TRANSFER_SOURCE }}
+      TRANSFER_TARGET: ${{ vars.TRANSFER_TARGET }}
+      TRANSFER_ONCE: "1"
+      MAX_WINDOW_H: "5"
+      TRANSFER_DIR: data/transfer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q telethon==1.46.0
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/transfer
+          key: transfer-${{ github.run_id }}
+          restore-keys: transfer-
+      - name: Проверка секретов
+        run: |
+          for v in TG_API_ID TG_API_HASH TG_SESSION; do
+            if [ -z "${!v}" ]; then echo "Нет секрета $v"; exit 1; fi
+          done
+          mkdir -p data/transfer
+      - name: Перенос
+        run: python -u tg_transfer.py
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: data/transfer
+          key: transfer-${{ github.run_id }}
