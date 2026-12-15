@@ -1,6 +1,12 @@
 {
- "seen_fail": [],
- "fails_today": {},
+ "seen_fail": [
+  49615807522
+ ],
+ "fails_today": {
+  "2026-12-15": [
+   "Новости"
+  ]
+ },
  "links_ok": "2026-12-15",
  "alerts": {}
 }
