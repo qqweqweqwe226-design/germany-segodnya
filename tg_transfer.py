@@ -69,9 +69,9 @@ DAYS_BACK = 30            # кто писал за последние N дней
 MAX_MESSAGES = 5000
 
 # Дневной лимит: старт осторожный, потом растёт, если всё спокойно
-DAILY_START = 12
-DAILY_MAX = 30
-DAILY_STEP = 3            # +3 в день после "чистого" дня
+DAILY_START = 8
+DAILY_MAX = 20
+DAILY_STEP = 2            # +2 в день после "чистого" дня
 DAILY_MIN = 5
 
 # Активные часы (как у живого человека) — вне их скрипт спит
@@ -80,8 +80,8 @@ ACTIVE_FROM = 9
 ACTIVE_TO = 22
 
 # Паузы между добавлениями (сек) — дополнительно растягиваются на день
-DELAY_MIN = 90
-DELAY_MAX = 300
+DELAY_MIN = 120
+DELAY_MAX = 420
 
 PEER_FLOOD_PAUSE_DAYS = 3   # пауза после PEER_FLOOD
 MAX_PEER_FLOODS = 3         # после стольких PEER_FLOOD — полная остановка
