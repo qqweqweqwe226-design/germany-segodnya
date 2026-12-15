@@ -1,5 +1,845 @@
 [
  {
+  "id": "1db1dbd76cb85fe2",
+  "city": "germany",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-novyy-dizayn-banknot-evro-vyzval-diskussii-o-zaschite-ptits-1db1",
+  "source": "Berliner Zeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTjVYNS1zNXdaUDUwZ0IzREpVa01yRWRMcXp6a0FBeXNWV19OTk52bWI0MldVd2pBSUo0bXFzbWdsRlRCNVlCemk2SmRoSUQwSjdLWU9obEE1TGNIUDktaFd6b2Q3OGtNazRGOE5mblpBeG5XUkhGNFJxaUhPY21VbnhB?oc=5",
+  "tags": [
+   "деньги",
+   "общество"
+  ],
+  "cat": "finansy",
+  "rank": 2,
+  "district": "",
+  "src_title": "Wie die EZB mit Vögeln auf den neuen Euro-Scheinen den Glastod beschwört - Berliner Zeitung",
+  "tr": {
+   "ru": {
+    "title": "Новый дизайн банкнот евро вызвал дискуссии о защите птиц",
+    "text": "Выбор птиц для оформления будущих банкнот евро стал поводом для обсуждения среди экологов и СМИ. Критики обращают внимание на риски столкновения птиц со стеклянными поверхностями. Европейский центр планирования учел эти аспекты при разработке концепции. Новые купюры поступят в обращение в рамках планового обновления наличных денег.",
+    "why": "Оформление новых денег привлекает внимание к экологическим проблемам.",
+    "bullets": [
+     "Обсуждается дизайн новых евробанкнот",
+     "Экологи поднимают тему защиты птиц",
+     "Изменения затронут наличные расчеты"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "finansy"
+ },
+ {
+  "id": "434dd1931fd9124c",
+  "city": "germany",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-evropeyskiy-tsentralnyy-bank-utverdil-dizayn-novyh-banknot-evro-434d",
+  "source": "European Central Bank",
+  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUtRZ0w1VDlDQnRnNHZjMzV6Ny1xbHhabThrRF9uOF9tMm4tSVpOZklIYUVieE0xWDVYNjFKSWxJd2hxYlo0OE5tU281aEVqVXVTTXl0dGNIWkg0YkYxY28wNEpXT2k3dmZnWUlSR3hMOVRSR05Sa3hyNXlEblRkOEUyR1pRZm1TbVo0MFYwYmcwc20xMGln?oc=5",
+  "tags": [
+   "деньги",
+   "законы"
+  ],
+  "cat": "finansy",
+  "rank": 3,
+  "district": "",
+  "src_title": "Selected design of future euro banknotes - European Central Bank",
+  "tr": {
+   "ru": {
+    "title": "Европейский центральный банк утвердил дизайн новых банкнот евро",
+    "text": "Европейский центральный банк официально определился с новым дизайном будущих банкнот евро. На купюрах появятся изображения птиц и представителей живой природы. Процесс внедрения новых денежных знаков займет определенное время. Изменения коснутся всех жителей еврозоны.",
+    "why": "В будущем в кошельках появятся совершенно новые купюры евро.",
+    "bullets": [
+     "Утвержден дизайн новых банкнот евро",
+     "На купюрах изобразят птиц и природу",
+     "Следите за официальными анонсами ЕЦБ"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "finansy"
+ },
+ {
+  "id": "ab7c6ec3e6f8b806",
+  "city": "essen",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-v-essene-politsiya-provela-spetsoperatsiyu-iz-za-ugroz-v-pryamoy-trans-ab7c",
+  "source": "Radio Essen",
+  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGdnWXhMa3VzU0VQM1hCaVBZSTkxaTBMZ1N6R2xPVGM4VFJCY2wxR1VGZURFZkVTLUNJY2RWZWFJWEZhUE00RmNsU3VGWnJGcDBmZ1ZLSm9ka0hJd3RmdmgtNmdqZ1RRcVkzXzJaT3ZqWU5rTmp1Y2F2OWV3ZUFxTmtCUFVwVG9hMzJheldKMGNhM0VUeVRF?oc=5",
+  "tags": [
+   "полиция",
+   "безопасность",
+   "инцидент"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Polizeieinsatz in Essen nach Drohung im Livestream - Radio Essen",
+  "tr": {
+   "ru": {
+    "title": "В Эссене полиция провела спецоперацию из-за угроз в прямой трансляции",
+    "text": "Полиция Эссена провела экстренную операцию после того, как один из участников интернет-трансляции озвучил прямые угрозы безопасности. Силовики быстро определили местонахождение стримера и выехали на адрес для проверки и задержания. Территория рядом с жилым домом была оцеплена на время работы спецподразделений. В результате инцидента никто из соседей и прохожих не пострадал.",
+    "why": "Угроза нейтрализована, опасности для жителей прилегающего квартала нет.",
+    "bullets": [
+     "Полиция Эссена задержала автора угроз в прямом эфире",
+     "Место вещания стримера было оцеплено спецслужбами",
+     "Угрозы для безопасности жителей района нет"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "40164e12ed592545",
+  "city": "dortmund",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-politsiya-dortmunda-peredala-na-blagotvoritelnost-8500-evro-4016",
+  "source": "Presseportal",
+  "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kMEdxVVdKS2o1dnVsTF9sdVU3Rk5sb3hwbC1vdzRNcC03YWJnXzNyNEotVC1hRUxUYjljeDdLcjdqMXJ3ZHFINFNDN2NpRHZGZkRKQ3JFbi1PNGpWOTMyUnJ0NA?oc=5",
+  "tags": [
+   "благотворительность",
+   "полиция",
+   "дети"
+  ],
+  "cat": "obshchestvo",
+  "rank": 2,
+  "district": "",
+  "src_title": "POL-DO: Benefizkonzert 2026: Die Polizei Dortmund spendet 8.500 Euro an die help and hope Stiftung - Presseportal",
+  "tr": {
+   "ru": {
+    "title": "Полиция Дортмунда передала на благотворительность 8500 евро",
+    "text": "Полиция Дортмунда собрала 8500 евро благодаря проведению традиционного благотворительного концерта. Всю сумму направили в фонд help and hope Stiftung, который помогает детям и молодежи из неблагополучных семей региона. Средства пойдут на образовательные проекты и социальную адаптацию подростков. Полицейское управление поблагодарило горожан и гостей Дортмунда за активное участие в сборе пожертвований.",
+    "why": "",
+    "bullets": [
+     "Полиция собрала 8500 евро на благотворительном концерте",
+     "Деньги переданы фонду help and hope на помощь детям",
+     "Сбор средств прошел при участии жителей города"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "5ccab733e7201a3e",
+  "city": "dortmund",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-chetvertfinal-ligi-natsiy-germaniya-belgiya-proydet-v-dortmunde-5cca",
+  "source": "FLVW",
+  "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdm9DMTRoRDNJOXFPOVpVOGNhb3RqSXJ2eXFUd3NPRG5aeFJBWXltZFlMb2k4NVU1TWh1czlHOWZSX2dQLUVadWJEQzk2YW5oUlllRnFxX2NYWk8tdThlSmVFMVRpeS1kOU9sbEl0SVhNZktqdVIydGt5MXI5c1B1M3BGQQ?oc=5",
+  "tags": [
+   "футбол",
+   "спорт",
+   "стадион"
+  ],
+  "cat": "sport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Nations-League-Viertelfinale gegen Belgien in Dortmund - FLVW",
+  "tr": {
+   "ru": {
+    "title": "Четвертьфинал Лиги наций Германия — Бельгия пройдет в Дортмунде",
+    "text": "Дортмунд примет домашний матч сборной Германии против Бельгии в рамках четвертьфинала Лиги наций. Встреча лучших национальных команд состоится на главном городском стадионе Signal Iduna Park. Городские службы и транспортные предприятия уже начали подготовку к приему десятков тысяч болельщиков со всей Европы. Информация о старте продаж билетов будет опубликована Немецким футбольным союзом в ближайшее время.",
+    "why": "Болельщики смогут увидеть матч сборной на домашней арене, а в день игры возможны транспортные заторы.",
+    "bullets": [
+     "Матч Германия — Бельгия в Лиге наций пройдет в Дортмунде",
+     "Игру примет домашний стадион Signal Iduna Park",
+     "Билеты поступят в открытую продажу через каналы DFB"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "164f5bb242f454b5",
+  "city": "bremen",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-ezhenedelnye-rynki-bremena-izmenili-grafik-na-prazdniki-164f",
+  "source": "Weser Kurier",
+  "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTlpWWWh4dnJQU2NFN0RVTkQzNEZMS2c1SG5VYTc3WGc3aXB1SS1VMDBHZWlyNmZiLXVpVUZTbW02WVZPcExaSkJnQmh5MVVRS1QtWEkyVGl4R0VUejFqMHQ4Q2VJaENtc1hQdWVNQ3VFY2hoV1FkeER5YkVMdHVWTnlGVk9XMHVQdnhNY1YwdndobERMRTlkVGdmUktnU1JzZ01SZ0J3TG9fT0xmRm8yYnRVR2xZOC00VGtPbmJzallJQ0h1?oc=5",
+  "tags": [
+   "рынки",
+   "продукты",
+   "график"
+  ],
+  "cat": "gorod",
+  "rank": 2,
+  "district": "",
+  "src_title": "So öffnen die Wochenmärkte in Bremen an Heiligabend und Silvester - Weser Kurier",
+  "tr": {
+   "ru": {
+    "title": "Еженедельные рынки Бремена изменили график на праздники",
+    "text": "Часть торговых рядов закроется значительно раньше обычного времени, а некоторые локации не откроются вовсе. Полные перечни открытых площадок и часы их работы опубликованы оператором рынков. Обычный режим торговли восстановится после завершения праздничных дней.",
+    "why": "Покупателям фермерской продукции нужно свериться с новым расписанием точек.",
+    "bullets": [
+     "Часть районных торговых рядов в праздники будет закрыта",
+     "Перед поездкой проверяйте часы работы конкретной площадки"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 2
+ },
+ {
+  "id": "653cd323878142bb",
+  "city": "bremen",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-supermarkety-bremena-sokratyat-grafik-raboty-v-sochelnik-653c",
+  "source": "Weser Kurier",
+  "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmdJZlJwWDU0MkxyX1ZyaVpUZkcxSHVBZnZFb1drSll4T3VsbnNPZFh0SmNkbWkza1NCT1I1emhYeUtNeG1BTHc1TzNOYXJjRWE5ZUotMy1pRWVpZExHbFhBOXo1QXNkMGc1X2JRVGZ3NjE2OEU1QU9pRHlHb0haSDZ0Umg0eUVGeDdoSkpDdkp5QUdRNHRqbjZ6SFkzTmpsT05BRVVkc09JY2h0WEFrRlZacm83S1BIZVNWMTNVcHpSZHdOVFE?oc=5",
+  "tags": [
+   "магазины",
+   "праздники",
+   "расписание"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Öffnungszeiten Supermärkte Bremen Heiligabend: Rewe, Aldi & Co. kürzer - Weser Kurier",
+  "tr": {
+   "ru": {
+    "title": "Супермаркеты Бремена сократят график работы в Сочельник",
+    "text": "В канун Рождества большинство торговых точек закроются не позже полудня или раннего вечера в соответствии с законодательством. Аптеки и дежурные магазины на главном вокзале города сохранят особый праздничный график. Жителям рекомендуют заранее закупить необходимые продукты и подарки.",
+    "why": "",
+    "bullets": [
+     "Ограничения коснутся сетей Rewe, Aldi, Lidl и других",
+     "Закупки продуктов стоит спланировать на утренние часы"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 3
+ },
+ {
+  "id": "82a41c3f0fcb7132",
+  "city": "dresden",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-remontnye-raboty-na-koenigsbruecker-strasse-priostanovili-do-3-yanvary-82a4",
+  "source": "Sächsische Zeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVVpXWndydWo3ckFWcjFITnVWUHR3U3h6RFBjZ2ZOQ3JHWGcyMl9UampVZFR5c2N6R2p2emlTMGtDTEkwT1hLZUhUWTl0emw1YUlHU0xTdWloTmxPOTM2aHBaUmNmcWJKQlRZSjM2M3g2TnRuWnhyQ1NCcVVjV1lWZDZ3WWl3bUcwM1FOYWxpc25RV0VvT3k4V01XUXpjZWFrZFlRb1NhVFBTMTNGZlMxU0hCNS1PMDBxLW5IVmVPY1ljNGZvM2I3cE5qQ1hsTDU2OUpYQ2oxa9IB8wFBVV95cUxNc0Q4V2lwTS1IQW1icW5WSE9ZMG82SVVhMVhNdklTQlJYZHRKUjhVNEU4dTVNaTN1bjRqbXQ3T191U2p6YXYwSHJJLVJSVzZMd2lIYVM1S1pnQWF6RElwWnZTYVg4U1NpSjB3djBTemxSRkt6RWNtOE4zX3VidUVvcE1kQUNlUlBoaGtEVUdLTmk0c0J4eFJnMnd2XzFVM3JHR1ZBRmtiN2RKUzZsWVFPdEtIdjlfYjREZ2NoTkZXYTdGSnBod2NCR3laUjFfTHAyNFdwXy1zMWtvWVlHLVR2ZEI5WUVmN3FCLXVLX1pMYm5EckU?oc=5",
+  "tags": [
+   "дороги",
+   "ремонт",
+   "авто"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Königsbrücker Straße in Dresden: Bauarbeiten ruhen bis 3. Januar - Sächsische Zeitung",
+  "tr": {
+   "ru": {
+    "title": "Ремонтные работы на Königsbrücker Straße приостановили до 3 января",
+    "text": "Строительные работы на магистрали Königsbrücker Straße в Дрездене временно заморожены до 3 января. Подрядчики ушли на новогодние каникулы и освободили часть проезжей части для движения транспорта. Водителям следует обращать внимание на временную разметку и ограничения скорости на действующем участке.",
+    "why": "Проезд по участку улицы станет проще на время рождественских праздников.",
+    "bullets": [
+     "Ремонт на Königsbrücker Straße приостановлен до 3 января",
+     "Движение транспорта на участке временно облегчено",
+     "Водителям необходимо соблюдать временные скоростные ограничения"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 1
+ },
+ {
+  "id": "97c8b2d7b79a709c",
+  "city": "dresden",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-drezden-voydet-v-novyy-god-bez-utverzhdennogo-byudzheta-97c8",
+  "source": "mdr.de",
+  "source_url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-beschlussvorlage-komromisse,haushalt-stadtrat-106.html",
+  "tags": [
+   "бюджет",
+   "политика",
+   "финансы"
+  ],
+  "cat": "gorod",
+  "rank": 4,
+  "district": "",
+  "src_title": "Stadt Dresden geht vermutlich ohne beschlossenen Haushalt ins neue Jahr",
+  "tr": {
+   "ru": {
+    "title": "Дрезден войдет в новый год без утвержденного бюджета",
+    "text": "Городской совет Дрездена не успел согласовать бюджет города на следующий год до наступления праздников. Из-за разногласий фракций даже скорректированные предложения обер-бургомистра не набрали достаточного числа голосов. Город начнет финансовый период в режиме предварительного управления средствами, что временно ограничит финансирование части новых добровольных инициатив. Переговоры по проекту продолжатся в январе.",
+    "why": "Задержка бюджета может отложить запуск новых городских социальных программ и субсидий.",
+    "bullets": [
+     "Горсовет Дрездена не утвердил бюджет до конца года",
+     "Действует режим временного управления городскими расходами",
+     "Рассмотрение статей бюджета возобновится в январе"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "f0aa9d5aa70cfcc9",
+  "city": "leipzig",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-v-zooparke-leyptsiga-poyavilas-novaya-medveditsa-f0aa",
+  "source": "Radio Leipzig",
+  "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjBuOV90UzhMWlBDNloyU0dyYmhNaWhyaWhGSDVPTnItOVMwem1sOG5Lb0xzcFVZMmtwVHFGVWlGSzdZREJGTV9MbUhhZnR2cllFNlNWMHZGcVloYUZ6XzlhNnJya2tqVEphTExFU1NjVE16bWdtM3g4Qnd6Zmk1UTlab3BYS1lheUdRMQ?oc=5",
+  "tags": [
+   "зоопарк",
+   "досуг",
+   "семья"
+  ],
+  "cat": "sobytiya",
+  "rank": 2,
+  "district": "",
+  "src_title": "Der Zoo hat eine süße neue Bären-Dame - Radio Leipzig",
+  "tr": {
+   "ru": {
+    "title": "В зоопарке Лейпцига появилась новая медведица",
+    "text": "В зоопарк Лейпцига привезли новую самку медведя. Животное уже осваивается в вольере после переезда и находится под наблюдением ветеринаров. Посетители смогут увидеть нового питомца в ближайшее время в профильной зоне зоосада. Администрация готовит вольер к регулярным показам для жителей и гостей города.",
+    "why": "Семьи с детьми могут планировать визит в зоопарк на новые показательные кормления.",
+    "bullets": [
+     "В зоопарк Лейпцига доставили новую медведицу",
+     "Животное успешно проходит период адаптации в вольере",
+     "Посетители смогут увидеть ее в часы работы зоопарка"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "58dd1af5adfc7fec",
+  "city": "leipzig",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-v-leyptsige-nochyu-sgoreli-neskolko-avtomobiley-58dd",
+  "source": "mdr.de",
+  "source_url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/news-polizei-feuerwehr-ermittlungen,auto-braende-100.html",
+  "tags": [
+   "происшествия",
+   "авто"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Mehrere Fahrzeuge brennen in Leipzig",
+  "tr": {
+   "ru": {
+    "title": "В Лейпциге ночью сгорели несколько автомобилей",
+    "text": "В ночь на вторник в Лейпциге неизвестные подожгли несколько припаркованных машин. Огонь повредил автомобили, на место выезжали пожарные и оперативные службы. Городская полиция начала расследование инцидента и устанавливает возможные мотивы преступников. Сведений о пострадавших в правоохранительные органы пока не поступало.",
+    "why": "Владельцам авто стоит быть внимательнее при выборе места парковки в ночное время.",
+    "bullets": [
+     "Несколько автомобилей сгорели в Лейпциге в ночь на вторник",
+     "Полиция ищет свидетелей происшествия и проводит экспертизы",
+     "Автовладельцам рекомендуют парковаться на охраняемых стоянках"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "145aba5f3e721694",
+  "city": "nuernberg",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-bund-naturschutz-vystupil-protiv-planov-zastroyki-byvshey-ploschadki-i-145a",
+  "source": "NN.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMG55WWpENnJoZ1VtRUs5cnJYTXJhUWstV2hxeDlMY2lSN251U2lNV21NQ2VTeW1vNFVnTzZIdTVIcERSZ1B0b2pfdlgyNWJZRHZVUm9ad1Qwa0FuX2R4Sk5FTjhaV2ZhbUZJTzNWRUZvV3FJVnVLcmVaTVJfcVJjaXpnOGY2TE9kd1hTTThxb3hfODNDSnIyRlQxc0V0Z04yejd3MHZQT3IzVzJUQjl5S1dDVUlJdnJzRTduaGIwSFFlTnM?oc=5",
+  "tags": [
+   "строительство",
+   "экология",
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Neue Pläne für Ikea-Areal in Nürnberg: Der Bund Naturschutz stellt sich gegen die Stadt - NN.de",
+  "tr": {
+   "ru": {
+    "title": "Bund Naturschutz выступил против планов застройки бывшей площадки Ikea",
+    "text": "Природоохранная организация Bund Naturschutz заявила протест против текущих планов городских властей по освоению территории бывшего магазина Ikea в Нюрнберге. Экологи требуют пересмотреть концепцию использования освободившегося участка и сохранить больше зеленых зон. Муниципалитет рассматривает несколько вариантов редевелопмента этой промышленно-торговой зоны. Окончательное решение о параметрах будущего строительства еще предстоит утвердить городскому совету.",
+    "why": "Разногласия экологов и мэрии могут затянуть застройку крупного городского участка.",
+    "bullets": [
+     "Bund Naturschutz оспорил проект застройки территории Ikea",
+     "Экологи требуют расширения зеленых насаждений на участке",
+     "Городской совет продолжит обсуждение судьбы зоны"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "6f38300ac2ec2e19",
+  "city": "nuernberg",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-otmenyayutsya-poezda-gorodskoy-elektrichki-s3-mezhdu-nyurnbergom-i-noy-6f38",
+  "source": "www.charivari.com",
+  "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXdqN0k0aThHem4zUk5xOEROVk9DbUpwamt5VThYZnVQNm83bXFyYXg3dndndUNnYzlHWU9TZjkzdTNiZnNaQ2dld3d3YW5mMXFfR0JlOC1hQ2ZYTWVVTzVLQl9rbnh4ckZ6dlJXckpYRlJVTUh2Y2ZoazRTWHRmZlppYUlUYXVvYTBXMnEzZ0g3OVU?oc=5",
+  "tags": [
+   "транспорт",
+   "поезда",
+   "сбои"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Züge der S3 zwischen Neumarkt und Nürnberg entfallen - www.charivari.com",
+  "tr": {
+   "ru": {
+    "title": "Отменяются поезда городской электрички S3 между Нюрнбергом и Ноймарктом",
+    "text": "Движение поездов городской электрички S3 на участке между Ноймарктом и Нюрнбергом временно отменено. Из-за отмены рейсов пассажирам приходится искать альтернативные варианты проезда или пользоваться региональными экспрессами. Железнодорожные службы информируют о сбоях на электронных табло и в мобильных приложениях. Пассажирам рекомендуется закладывать дополнительное время на поездки между городами.",
+    "why": "Пассажирам электричек приходится пересаживаться на другие маршруты или планировать объезд.",
+    "bullets": [
+     "Отменены поезда S3 между Нюрнбергом и Ноймарктом",
+     "Пассажирам предлагают использовать региональные экспрессы",
+     "Время в пути по маршруту существенно увеличивается"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "a044664a18a110a6",
+  "city": "hannover",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-vystavka-agritechnica-privlekaet-v-gannover-sotni-tysyach-gostey-a044",
+  "source": "Reifenpresse.de",
+  "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjBGeWo0YU5FQktWNHFILS1FeEE3RElhakQ3SUV3Q3BDWjFaV0R4UXRzbHB5bkJoV2NwVWtYbWtuU056a1Q0eUZqZHNyazl0NWxEN00tdlVDN2dWcS1NdkJYYmw0SU1Xc2ZJZWxTNmVxOUFfREpZSU55TjM1MXB1Nm55UVRyMFo1M01VLTByWnBTbDlic0xwVQ?oc=5",
+  "tags": [
+   "выставка",
+   "транспорт",
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 3,
+  "district": "",
+  "src_title": "Agritechnica lockt Hunderttausende Besucher nach Hannover - Reifenpresse.de",
+  "tr": {
+   "ru": {
+    "title": "Выставка Agritechnica привлекает в Ганновер сотни тысяч гостей",
+    "text": "Крупнейшая международная выставка сельскохозяйственной техники Agritechnica в Ганновере вновь принимает сотни тысяч специалистов и гостей со всего мира. Экспозиция традиционно заполняет выставочный центр Deutsche Messe, представляя новые образцы аграрной индустрии. Из-за масштабного события городская транспортная система испытывает повышенную нагрузку, а загрузка гостиниц достигает пиковых значений. Полиция и транспортные службы Ганновера ввели специальные схемы движения возле выставочного комплекса.",
+    "why": "Масштабная выставка усложняет дорожную обстановку и загружает общественный транспорт.",
+    "bullets": [
+     "В выставочном комплексе проходит Agritechnica",
+     "Движение транспорта у выставочных залов ограничено",
+     "Гостиницы и транспорт Ганновера работают с нагрузкой"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c189701ebf60f4fb",
+  "city": "stuttgart",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-na-zh-d-vetke-mezhdu-shtutgartom-i-haylbronnom-smenilsya-operator-c189",
+  "source": "Stimme",
+  "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNRlU2aHN6SXlsekdhMWhwV1p6MldIZ2d5ekZselM5dmVKX3FQTlNwcjloY2hXc1NYb24xQVpBLVduZUxtWG5jZFMzSGNpc1U1a0o1YUd5LUVkckRrbnlGOXhEUzhlblpiZ0JzcXhERXNrLWZZRFJlemw1WFJFbkNpYUhIbTRsYklyUzkxbEpod18wU2lQM1VNSUsya0ZieG4wWkVPN3lMM3lsRHpZa0g5dUU1ZGg3M2lZd1FDU3h2a2ZZUGNkVEE3RGdZVG5zdEUxWERqWEdBWWhXT1V3aDJ3WmJZOGdNeTJTVEsyOExJYzZPYjVmbFNBd3o0T20taHJiamMwNXlDaDJzQUplb01XRXdTcWNYcnl4blJR?oc=5",
+  "tags": [
+   "поезда",
+   "транспорт",
+   "регион"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Betreiberwechsel auf Bahnstrecke Stuttgart - Heilbronn: So lief der Start - Stimme",
+  "tr": {
+   "ru": {
+    "title": "На ж/д ветке между Штутгартом и Хайльбронном сменился оператор",
+    "text": "На железнодорожном маршруте Штутгарт — Хайльбронн начал работу новый региональный железнодорожный перевозчик. Смена компании сопровождается обновлением подвижного состава и изменениями в организации пассажиропотока. Первые дни работы в новом статусе показали общее соблюдение графиков, хотя отдельные сбои фиксируются профильными службами. Маршрутом ежедневно пользуются тысячи жителей региона.",
+    "why": "Пассажирам направления стоит следить за расписанием из-за смены компании-перевозчика.",
+    "bullets": [
+     "Сменился оператор маршрута Штутгарт — Хайльбронн",
+     "На линию выходят другие составы",
+     "Пассажирам рекомендуется проверять расписание"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "ed828856856bcd7f",
+  "city": "duesseldorf",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-zavod-mercedes-benz-v-dyusseldorfe-vypustil-millionnyy-sprinter-ed82",
+  "source": "Logistra.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVldRMGxsbkVmRU5HT2UtV2NCMlNHbXBPeXRMN1RaS2s3dllBRHg2Y016VnA1cC1rVklSNDIwZmZrMmZlS2dubDgtMndjT3RBTGZzcUVxMFRxa3RpLWhEZzE1em1mMFVYNWJQTDhqMEN4c3Fla3pKa2pqOEdzb2NLUWt1YVgtYWRQYXEwTjdmUFkxYmc4NUVidk5DMTlBcU5fR0E?oc=5",
+  "tags": [
+   "авто",
+   "производство",
+   "работа"
+  ],
+  "cat": "rabota",
+  "rank": 3,
+  "district": "",
+  "src_title": "Mercedes-Benz Vans feiert eine Million Sprinter aus Düsseldorf - Logistra.de",
+  "tr": {
+   "ru": {
+    "title": "Завод Mercedes-Benz в Дюссельдорфе выпустил миллионный Sprinter",
+    "text": "Предприятие Mercedes-Benz Vans в Дюссельдорфе достигло рубежа в один миллион произведенных микроавтобусов модели Sprinter. Местный завод остается ключевой производственной площадкой концерна в Германии. На предприятии продолжается модернизация сборочных линий и внедрение технологий для выпуска электрических версий коммерческих авто. Руководство завода отметило вклад персонала в достижение рекордного показателя.",
+    "why": "Успех ключевого завода укрепляет стабильность крупного работодателя города.",
+    "bullets": [
+     "Завод в Дюссельдорфе собрал миллионный Sprinter",
+     "Предприятие модернизирует производственные линии",
+     "Стабильная загрузка сохраняет рабочие места"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "40a5a967c9bfe326",
+  "city": "duesseldorf",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-biznes-park-segro-v-rayone-flingern-prodolzhaet-rasshirenie-40a5",
+  "source": "RP Online",
+  "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcTUxWHFJY190dEN1eDlOaWZhbXBqY0JnOXRWWmdOOEpiRVBoQWtndElhcHRzcUFWcHNvSDh4QThmRVFZRVJYZllkUS14ZnU4SU9vT2xhbDgweU9WbkQyNGt4bEp0UEJqbVFNOWl0TGpZYjhWNlpjcDBDRFYxZFhfa2ViT3pGX0hTOE9NRGM2eUs1VmVISm9pQ2VCaXp2b2hlUTJSRHJaRWs?oc=5",
+  "tags": [
+   "бизнес",
+   "строительство",
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Gewerbe in Düsseldorf: Segro-Park Flingern wächst weiter - RP Online",
+  "tr": {
+   "ru": {
+    "title": "Бизнес-парк Segro в районе Флингерн продолжает расширение",
+    "text": "Девелоперская компания Segro расширяет коммерческий парк в дюссельдорфском районе Flingern. Проект предполагает ввод новых площадей для предприятий сферы услуг, легкой промышленности и логистики. Территория развивается как современный деловой кластер города. За счет расширения комплекса в районе ожидается появление новых рабочих мест.",
+    "why": "Расширение деловой зоны развивает инфраструктуру района и создает рабочие места.",
+    "bullets": [
+     "Segro расширяет бизнес-парк в районе Flingern",
+     "Строятся площади для сервиса и логистики",
+     "В районе появятся новые рабочие места"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "596f2fa66461ddd0",
+  "city": "frankfurt",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-iz-aeroporta-frankfurta-zapustili-pryamye-reysy-v-beliz-596f",
+  "source": "Netz Trends",
+  "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJWHMyX2JMakQ1WDBRenNoT0lIWm1FSlRKdUxDMWM3WlE5WTBVWDBlZGxvLVlKSUhuVjdHcmQwbi1xZ3J4Z3BIQTloRGlfY1VlcVhoelpEblpvcWF4ZTQ1bmZTX19UM1FxVzVXVnVxM2RvNFloSUE5elp3?oc=5",
+  "tags": [
+   "авиация",
+   "туризм",
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 2,
+  "district": "",
+  "src_title": "Belize ab Frankfurt: Zwei Flüge pro Woche sind jetzt buchbar - Netz Trends",
+  "tr": {
+   "ru": {
+    "title": "Из аэропорта Франкфурта запустили прямые рейсы в Белиз",
+    "text": "Авиакомпании открыли бронирование билетов на новые регулярные рейсы из Франкфурта в Белиз. Полеты по этому направлению будут выполняться дважды в неделю. Маршрут ориентирован на туристов и деловых путешественников, отправляющихся в Центральную Америку. Продажи билетов уже стартовали через сайты бронирования и туристические агентства.",
+    "why": "Пассажиры из Франкфурта получили новый прямой маршрут для дальних перелетов.",
+    "bullets": [
+     "Открыты рейсы из Франкфурта в Белиз",
+     "Самолеты будут летать два раза в неделю",
+     "Билеты уже доступны для покупки"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "b78655e5faeef937",
+  "city": "koeln",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-v-shvetsii-nachalsya-sud-po-delu-o-podgotovke-napadeniya-na-sinagogu-v-b786",
+  "source": "WEB.DE",
+  "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmVMUXFyWmkzNWhrRXJua1owNEo5anBwajd2dlpVMEJ2N3ZjbnBhQjZ0dGZ4N2xkdngySGhLN1ZUQWtFM0QzdlFKTkRBN1FQdzVFU19Eek00dmFCYnV4ckVwMDVpek9xdlZNZ2FkX2xuSE1wVndMNWR1RGhna2xVMzlYLXR1Mm1iaVVEUkY2dXQ?oc=5",
+  "tags": [
+   "безопасность",
+   "суд",
+   "полиция"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Prozess in Schweden um Terrorpläne gegen Kölner Synagoge - WEB.DE",
+  "tr": {
+   "ru": {
+    "title": "В Швеции начался суд по делу о подготовке нападения на синагогу в Кёльне",
+    "text": "Шведский суд приступил к рассмотрению дела в отношении подозреваемых в подготовке террористического акта против еврейской общины Кёльна. По данным следствия, обвиняемые собирали информацию о синагоге города и планировали вооруженное нападение. Немецкие спецслужбы тесно сотрудничают со скандинавскими коллегами в рамках этого расследования. В Кёльне безопасность вокруг религиозных и еврейских культурных учреждений остается под усиленным контролем полиции.",
+    "why": "Полиция Кёльна сохраняет повышенные меры безопасности вокруг религиозных объектов города.",
+    "bullets": [
+     "Суд в Швеции рассматривает планы атаки на синагогу в Кёльне",
+     "Касается жителей Кёльна и религиозных общин города",
+     "Учитывать усиленное присутствие полиции у еврейских центров"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "980becd1f685da34",
+  "city": "koeln",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-zhitelyam-kelna-napomnili-o-neobhodimosti-otvetit-na-pisma-po-rundfunk-980b",
+  "source": "Express",
+  "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTjg0Q0pmcGVTZmxDd3kxZXcyRDgtUW9hNk1PeVdzT3FvQWlGa01ERTBodGVpRnk1NGV2S2w2ZzZiUHFQZnllMENKWm5RRFlvT21FN2dOekMyeDJPXzVuM0h6SFdFbU0yWUc5QlNlMDZPMFNBYnd3cmlSRldOQTBaZTRyOTZ1aFJJM1dOR2hDbnpEWEs4Vjl2VDFHZw?oc=5",
+  "tags": [
+   "деньги",
+   "документы",
+   "сборы"
+  ],
+  "cat": "dokumenty",
+  "rank": 4,
+  "district": "",
+  "src_title": "Auch GEZ-Post bekommen?: Rundfunkbeitrag: Kölner sollten sofort reagieren - Express",
+  "tr": {
+   "ru": {
+    "title": "Жителям Кёльна напомнили о необходимости ответить на письма по Rundfunkbeitrag",
+    "text": "Служба сбора обязательного радио- и телевещательного взноса (Beitragsservice) разослала кёльнцам уведомления о сверке данных по домохозяйствам. Эксперты призывают жителей отреагировать на письма и перепроверить свои регистрационные номера, даже если сбор уже оплачивается кем-то из соседей по квартире. Игнорирование запросов может привести к автоматическому начислению задолженности и штрафным санкциям. Ответ можно отправить онлайн через официальный портал ведомства.",
+    "why": "Своевременный ответ на письмо Beitragsservice позволит избежать ошибочных долгов и штрафов.",
+    "bullets": [
+     "Служба Beitragsservice начала сверку адресов жителей Кёльна",
+     "Касается всех совершеннолетних жителей и арендаторов",
+     "Заполнить анкету на сайте ведомства во избежание штрафов"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "69580abfa37b8948",
+  "city": "muenchen",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-myunhen-vozglavil-reyting-gorodov-bavarii-po-chislu-dorozhnyh-stroek-6958",
+  "source": "Augsburger Allgemeine",
+  "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUVhrTjdfV2FRWDdJUURCNWVFMGJiTEZCWmdwNHNIOWxjUk5YOUhTTUxwOVlQMUVTQTgzeWRtMDNHQmtTdE1SZWZ3ZHdLSE1xNEt4U0RIb0djcWVYdEVEaHZKMmZpQVl4bkswRVhUb0lSLXJvZG9HZ3NyVzVReVd2UVo1dEQwYS1lMzdfcDg1OGRoTjJITVdvMlJ2ZEJOX0RmUzZPaUFGeF9Kd24zNm9ieUhYb2d6R01ObzFuMlMwdWgxVGVfMlpTWjJfMTJ0MW9KaXgza1k4czBvTnpBbE5jcWlzaVQ3ai1BRU0wWnhOcldRWW1qcHJj?oc=5",
+  "tags": [
+   "транспорт",
+   "дороги",
+   "авто"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Bayerische Städte im Baustellen-Ranking: Wo Augsburger Autofahrer aufatmen und Münchner verzweifeln - Augsburger Allgemeine",
+  "tr": {
+   "ru": {
+    "title": "Мюнхен возглавил рейтинг городов Баварии по числу дорожных строек",
+    "text": "В новом общеземельном сравнении дорожной ситуации Мюнхен занял одно из первых мест по масштабу дорожных заторов и количеству активных строек. Водители в баварской столице теряют значительно больше времени в пробках, чем автомобилисты других крупных городов региона, таких как Аугсбург. Основными причинами задержек названы одновременный ремонт коммуникаций и затянувшиеся дорожные работы на ключевых магистралях. Эксперты рекомендуют водителям по возможности пересаживаться на общественный транспорт.",
+    "why": "Автомобилистам города нужно закладывать больше времени на дорогу из-за многочисленных сужений полос.",
+    "bullets": [
+     "Мюнхен признан лидером Баварии по числу пробок из-за ремонтов",
+     "Касается всех водителей и пользователей автотранспорта",
+     "Планировать маршруты заранее и выезжать с запасом времени"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "f0da8cde000f860b",
+  "city": "muenchen",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-sud-v-myunhene-otklonil-zhalobu-sosedey-na-shum-ot-restorana-v-shvabin-f0da",
+  "source": "FAZ",
+  "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVHdJdUg3Q29iRno1aW9JY0tLdmU1Yk15MDA3OS1JLWxuQjhxLURjeWZIdVNtcnJKSWhrUE9BM3JCWThKVmlidW56RFVpSUhrY2hnOXlTVk15alZ1YTFhUFFwVjA5WDM2bEpFbWZXR3AwZExPbmRXLWxTdVY4WUNta1pLMGlqaExVdmFBenE4UXZlX3F2R29pdHFnZTdIMWppVGt6N3lIalNNN2wyZzhsZXhuaEJYUXJjUWxSWVZibjVUOEtxMU9vVldQX1ROYVFVeDB3?oc=5",
+  "tags": [
+   "суд",
+   "жильё",
+   "город"
+  ],
+  "cat": "zhilye",
+  "rank": 2,
+  "district": "schwabing",
+  "src_title": "Schnitzel-Lärm in Schwabing: Gericht urteilt zu Lasten der Anwohner - FAZ",
+  "tr": {
+   "ru": {
+    "title": "Суд в Мюнхене отклонил жалобу соседей на шум от ресторана в Швабинге",
+    "text": "Суд вынес решение не в пользу жильцов дома в мюнхенском районе Schwabing, которые жаловались на громкий шум от работы кухни соседнего ресторана. Соседи требовали ограничить работу заведения из-за шума от отбивания шницелей и кухонных вытяжек в вечерние часы. Судьи сочли уровень шума допустимым для оживленного городского квартала с развитой гастрономией. Это решение создает прецедент для споров между заведениями общепита и жителями центральных районов Мюнхена.",
+    "why": "Жителям центральных районов стоит учитывать, что суды чаще защищают право гастрономии на нормальную работу.",
+    "bullets": [
+     "Суд отклонил иск жителей Швабинга против шума от ресторана",
+     "Касается жильцов домов по соседству с заведениями общепита",
+     "Учитывать судебную практику при подаче жалоб на шум"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "f0f89a77bbda2827",
+  "city": "berlin",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-politsiya-berlina-zapretila-troim-islamistam-poseschat-rozhdestvenskie-f0f8",
+  "source": "BZ Berlin",
+  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlBvaHZtQ3pMemtJb25rV1A5VURhR1g2TXUwSHM3WHQzZWhlbW41a0RSU2RkNkFFbkxCaDdVX0Ewa3pRV0hyakZIOVY3ZmNBanlSUUFhaklJNmZIY29CVUt6Tnd2ODFqMGliUWFZUFlGbHFKdVgtZWd4RWZ5WmtXSzA3Zk12d1NyaDhuVzJyZVJKUGRZWG9WUnViSFZtLTdKdlFfOUtWNnZPZ2ZyNnVlUDdnc2FoQnltVmdGMV8tQVd2bkVNNG9J?oc=5",
+  "tags": [
+   "безопасность",
+   "полиция",
+   "ярмарка"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Berliner Polizei verhängt Weihnachtsmarkt-Verbot gegen drei Islamisten - BZ Berlin",
+  "tr": {
+   "ru": {
+    "title": "Полиция Берлина запретила троим исламистам посещать рождественские ярмарки",
+    "text": "Правоохранительные органы Берлина вынесли официальный запрет на посещение рождественских ярмарок троим лицам, отнесенным к исламистской среде. Мера принята полицией превентивно для обеспечения безопасности горожан и гостей столицы в праздничный период. За соблюдением ограничений следят сотрудники полиции и службы безопасности, дежурящие на праздничных площадках города. Нарушителям предписания грозит задержание и судебное преследование.",
+    "why": "Меры контроля на столичных ярмарках усилены в целях безопасности посетителей.",
+    "bullets": [
+     "Трем лицам официально запретили вход на ярмарки столицы",
+     "Касается посетителей рождественских рынков в Берлине",
+     "Соблюдать бдительность и правила досмотра на входах"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "2dc75d878477e892",
+  "city": "berlin",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-politsiya-berlina-styanula-spetstehniku-na-ulitsu-rigaer-strasse-dlya-2dc7",
+  "source": "Frankfurter Rundschau",
+  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEtpQUVVNHI2RmxKaVlUU0l1eTVkX2lkSDRsVnY4QWtvMEJzb3d2QzRiaXkycnJqd0Q0MlcyVlY5STNMWU8yb09Zc0I4OHBJZTBHdmN1OHZjVWdNcVZ3VUV1TDZ2TmdMZTBzZ3BZWGE0S19nM1hjM2xRVFJCMkx2dEhXV3lCTGVYSVNaY08wSFpUSnVhWi1LTjJ2cEsxelA4MGlLRC1nRQ?oc=5",
+  "tags": [
+   "безопасность",
+   "полиция",
+   "транспорт"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "friedrichshain-kreuzberg",
+  "src_title": "Räumung der Rigaer 94: Polizei rückt mit Räumfahrzeug an – hinter der Hoftür warten Barrikaden - Frankfurter Rundschau",
+  "tr": {
+   "ru": {
+    "title": "Полиция Берлина стянула спецтехнику на улицу Rigaer Strasse для выселения",
+    "text": "Берлинская полиция проводит операцию около здания Rigaer 94 в районе Friedrichshain с использованием тяжелой спецтехники. Во внутреннем дворе здания были обнаружены баррикады, установленные жильцами для предотвращения судебного выселения. Район вокруг оцеплен правоохранительными органами, что привело к ограничению движения транспорта и пешеходов на прилегающих улицах. Ситуация в квартале остается напряженной.",
+    "why": "Жителям района стоит избегать окрестностей Rigaer Strasse из-за перекрытий и полицейской операции.",
+    "bullets": [
+     "Полиция Берлина начала операцию по выселению на Rigaer 94",
+     "Касается жителей и водителей в районе Friedrichshain",
+     "Выбирать пути объезда закрытых улиц вокруг места операции"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "5b35ffff1600fc00",
+  "city": "hamburg",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-passazhiry-otsenili-hudshie-avtovokzaly-i-avtobusnye-stantsii-gamburga-5b35",
+  "source": "NAHVERKEHR HAMBURG",
+  "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOajdnWF9aQWNOZ3VKT004RzlWTnJRUXpORzU5STVSNm5NV2pjVDZZXy05QmowbXo5UkRtN1VMUEdLazZ3Z3NRcWQyWmhkUmZUUW5DZTA0VmkxeUZHSTBNaWUxYzRSV19sdFBEOUR6MERUeUZwSml5SHFLLXdaZG9CQUJpcEVqMUhrblVLdkk3TXNUelE?oc=5",
+  "tags": [
+   "транспорт",
+   "город",
+   "автобус"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Das sind die schlimmsten Busbahnhöfe in Hamburg - NAHVERKEHR HAMBURG",
+  "tr": {
+   "ru": {
+    "title": "Пассажиры оценили худшие автовокзалы и автобусные станции Гамбурга",
+    "text": "В Гамбурге опубликован антирейтинг автовокзалов и пересадочных узлов городского и междугороднего транспорта. Пассажиры жалуются на нехватку навесов от дождя, грязь, плохую освещенность и отсутствие актуальных табло с расписанием на ряде станций. Общественные организации призывают транспортные службы города модернизировать проблемные остановки и повысить безопасность в вечернее время. Городские власти рассматривают планы поэтапного ремонта инфраструктуры.",
+    "why": "Пассажирам автобусов стоит учитывать неудобства при пересадках на проблемных терминалах города.",
+    "bullets": [
+     "Составлен список самых неудобных автобусных станций города",
+     "Касается пассажиров автобусов и пригородных маршрутов",
+     "Учитывать состояние пересадочных узлов при планировании поездок"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "442187e6e4a6d40e",
+  "city": "hamburg",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-v-gamburge-nazvali-samye-populyarnye-rayonnye-shkoly-dlya-zapisi-na-uc-4421",
+  "source": "Hamburger Abendblatt",
+  "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHRUcmZmLTBoUmVQbE50cHZOLV9hTkQ3dU05N3FXUkx6Rzl3czBXZ2FGS2o5aDdiQ05KSTBqaUE3NFhQanpLUmlqeEdla0dzZ0VhY3ZIZHd5V193YVJ1YS1uUzc5ZmlLUmVvNkZBT29Xb042WkVKTjI1Y2FHQ210X2s2LTYzUVBXRS1FUXB0VnRLSEEwZ2hwT2NYNTFhT2JPcWw1SU1OT0hXYjdGNmRuUmYyU1U4RVlkOUxJaC1CVUdEcktjczhfV1ZfaU9tb0ZXOV9HLV9KWXlRdw?oc=5",
+  "tags": [
+   "школа",
+   "дети",
+   "образование"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Schulwahl 2027: Diese Stadtteilschulen in Hamburg waren zuletzt am beliebtesten - Hamburger Abendblatt",
+  "tr": {
+   "ru": {
+    "title": "В Гамбурге назвали самые популярные районные школы для записи на учебу",
+    "text": "Школьное ведомство Гамбурга подвело итоги востребованности городских школ (Stadtteilschulen) в преддверии новой кампании записи на 2027 год. В ряде популярных учебных заведений спрос со стороны родителей вновь превысил количество доступных мест в первых и пятых классах. Из-за высокого конкурса распределение школьников в таких заведениях будет проходить по установленным критериям отбора и квотам. Родителям рекомендуют указывать несколько альтернативных школ при подаче заявлений.",
+    "why": "Родителям будущих учеников стоит заранее подготовить запасные варианты школ на случай нехватки мест.",
+    "bullets": [
+     "Определены самые загруженные школы Гамбурга перед набором",
+     "Касается семей с детьми школьного возраста",
+     "Выбрать несколько альтернативных учебных заведений при записи"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "13ec7129be04229c",
+  "city": "germany",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-milliony-pensionerov-v-germanii-poluchayut-menee-1450-evro-v-mesyats-13ec",
+  "source": "Frankfurter Rundschau",
+  "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlgzQi10U2l4ejZSX3VrRE1FWjBIZHdIVDVxTzhDUnhKZkl6STJ5TE9md3B2MEpuQ3BUczJuYk5TNXc1bUhIcGwzX3RGcWpLaFFReXlZRGZFdUJKbGVyaWQxX3FUVHNkWDN3OG53MVRpdWRZYy04SF9XaEFlTTJnbmhFRGlpSC1aU2Q2V1p2c0c5QjVVUlhnenhPb0VEUQ?oc=5",
+  "tags": [
+   "пенсии",
+   "деньги",
+   "общество"
+  ],
+  "cat": "dengi",
+  "rank": 4,
+  "district": "",
+  "src_title": "„Die Schieflage bei Löhnen und Renten ist inakzeptabel groß“: Millionen Renten unter 1.450 Euro - Frankfurter Rundschau",
+  "tr": {
+   "ru": {
+    "title": "Миллионы пенсионеров в Германии получают менее 1450 евро в месяц",
+    "text": "В Германии сохраняется существенный разрыв между доходами работающих граждан и пенсионными выплатами, из-за чего миллионы пожилых людей получают меньше 1450 евро. Статистика указывает на растущий риск бедности среди пенсионеров на фоне инфляции и стоимости жизни. Общественные организации призывают власти скорректировать пенсионную систему и минимальные стандарты поддержки. Вопрос затрагивает как нынешних пенсионеров, так и тех, кто сейчас формирует свои пенсионные накопления.",
+    "why": "Многим жителям с низкими выплатами может потребоваться оформление базового государственного обеспечения (Grundsicherung).",
+    "bullets": [
+     "Миллионы пенсий в Германии не превышают отметку в 1450 евро",
+     "Касается получателей пенсий и людей предпенсионного возраста",
+     "Проверить право на социальные доплаты в ведомстве соцобеспечения"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "a6e711ee255a16dc",
+  "city": "germany",
+  "date": "2026-12-15T10:55+00:00",
+  "slug": "2026-12-15-set-saturn-zakryvaet-pochti-vse-magaziny-v-germanii-a6e7",
+  "source": "Business Insider Deutschland",
+  "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMUdOTUFVNEFOWTRWUWRRcWUxdTIyakFGdUgtSklDeEhHNVZuejR4bG1YQm1GSy1KZWFfc2x3R1JBWktjVmNDaHhnc0dQbGY4S29HZnZwNktkc2s4aUFjR2ZJSjZHSDN1dXBzbEh6VjZSYjM2N2xZWlBIdzdfcFRyUXk1MFRrbko4RExvVmRDSHh5dURFdVREYnh0ZFRBS2oyTWllcU5lZkVKdUhaOHl3VHRRajJWU3pwYlJRQWpB?oc=5",
+  "tags": [
+   "магазины",
+   "деньги",
+   "покупки"
+  ],
+  "cat": "dengi",
+  "rank": 3,
+  "district": "",
+  "src_title": "Saturn macht in Deutschland dicht – nur eine Filiale soll übrig bleiben - Business Insider Deutschland",
+  "tr": {
+   "ru": {
+    "title": "Сеть Saturn закрывает почти все магазины в Германии",
+    "text": "Торговая сеть электроники Saturn закрывает свои магазины по всей Германии, оставив работать только один филиал. Большинство точек бренда постепенно прекратят работу или будут переведены под марку MediaMarkt, входящую в ту же материнскую группу. Решение принято в рамках реструктуризации и оптимизации розничной сети компании. Для покупателей это означает смену вывесок привычных магазинов техники и возможные изменения в расположении сервисных отделов.",
+    "why": "Покупателям техники стоит учитывать закрытие привычных магазинов Saturn и перевод обслуживания под бренд MediaMarkt.",
+    "bullets": [
+     "Saturn оставляет в Германии только один магазин бренда",
+     "Касается всех покупателей электроники и клиентов сети",
+     "Проверить статус ближайшего филиала и перенести сервис"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "9d0ca91131a7df33",
   "city": "germany",
   "date": "2026-12-15T06:53+00:00",
