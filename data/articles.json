@@ -5095,6 +5095,36 @@
      "Двое пострадавших в тяжелом состоянии",
      "Подозреваемый обнаружен мертвым"
     ]
+   },
+   "uk": {
+    "title": "Стрілянина в Гафенсіті: двоє тяжко поранені, підозрюваний загинув",
+    "text": "Двоє людей дістали тяжкі поранення внаслідок стрілянини в районі Гафенсіті в Гамбурзі. На місці події працювали посилені наряди поліції та рятувальні служби. Підозрюваного у скоєнні злочину знайшли мертвим. Правоохоронці з'ясовують усі обставини інциденту.",
+    "why": "Стрілянина в людному районі порушує питання щодо безпеки в місті.",
+    "bullets": [
+     "Стрілянина в районі Гафенсіті в Гамбурзі",
+     "Двоє потерпілих у тяжкому стані",
+     "Підозрюваного виявили мертвим"
+    ]
+   },
+   "de": {
+    "title": "Schüsse in der HafenCity: Zwei Schwerverletzte, Verdächtiger tot",
+    "text": "Bei einer Schießerei im Hamburger Stadtteil HafenCity wurden zwei Menschen schwer verletzt. Polizei und Rettungsdienste waren mit einem Großaufgebot im Einsatz. Der Tatverdächtige wurde tot aufgefunden. Die Ermittlungsbehörden arbeiten an der Aufklärung der genauen Hintergründe.",
+    "why": "Schüsse in einem belebten Stadtviertel werfen Fragen zur Sicherheitslage auf.",
+    "bullets": [
+     "Schüsse in der Hamburger HafenCity",
+     "Zwei Verletzte in kritischem Zustand",
+     "Verdächtiger tot aufgefunden"
+    ]
+   },
+   "en": {
+    "title": "Shooting in HafenCity: Two critically injured, suspect dead",
+    "text": "Two people were critically injured in a shooting in Hamburg's HafenCity district. A heavy police and emergency response was deployed to the scene. The suspect was found dead. Law enforcement authorities are investigating the circumstances surrounding the incident.",
+    "why": "A shooting in a busy district raises serious concerns about public safety.",
+    "bullets": [
+     "Shooting in Hamburg's HafenCity",
+     "Two victims in critical condition",
+     "Suspect found dead"
+    ]
    }
   },
   "posted": true,
