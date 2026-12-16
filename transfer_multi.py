@@ -291,9 +291,6 @@ def pair_problem(acc, src, dst, chats, mine):
     s, d = chats[src], chats[dst]
     if src == dst:
         return "источник и цель — один и тот же чат"
-    for cid, c in ((src, s), (dst, d)):
-        if cid not in mine:
-            return f"«{c['title']}» — не твой чат: ни один подключённый аккаунт там не админ"
     if s["kind"] == "channel":
         return f"«{s['title']}» — канал, в нём не видно, кто пишет. Источником может быть только группа"
     if not d["inv"]:
@@ -557,7 +554,7 @@ async def main():
                 st_acc.update(status=f"не подключился: {e}"[:200], connected=False)
                 log(acc, st_acc["status"])
 
-        # свои чаты = где хотя бы один подключённый аккаунт админ или владелец
+        # все чаты подключённых аккаунтов (админство больше не требуется)
         own = {}
         for acc, chats in scans.items():
             for cid, c in chats.items():
@@ -567,7 +564,7 @@ async def main():
                     o["adm"].append(acc)
                 if c["inv"]:
                     o["inv"].append(acc)
-        mine = {cid: o for cid, o in own.items() if o["adm"]}
+        mine = dict(own)
         if scans:
             status["chats"] = sorted(mine.values(), key=lambda o: (o["kind"], o["title"].casefold()))[:MAX_CHATS]
 
