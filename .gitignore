@@ -13,3 +13,5 @@ state.json
 out/
 .voice/
 data/panel_ui.json
+# прогресс переноса (ID людей) — только в кэше Actions
+data/transfer/

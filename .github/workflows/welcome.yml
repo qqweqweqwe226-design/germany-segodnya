@@ -1,7 +1,8 @@
 name: Приветствие в чатах и панель
 
 # Раз в 5 минут: приветствия новичков в чатах, ответ на /start и панель владельца (кнопки, снять пост, пауза, одобрение роликов).
-# Состояние в кэше Actions; коммитит только крошечные data/removed.json и data/joins.json, если они изменились.
+# Состояние в кэше Actions; коммитит только крошечные data/removed.json, data/joins.json и настройки переноса
+# data/transfer_pairs.json (раздел панели «🔁 Перенос людей»), если они изменились.
 on:
   schedule:
     - cron: "*/5 * * * *"
@@ -48,7 +49,7 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          for f in data/removed.json data/joins.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/removed.json data/joins.json data/transfer_pairs.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git commit -m "Панель $(date -u +%F\ %H:%M)" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - uses: actions/cache/save@v4

@@ -1,16 +1,22 @@
 name: Перенос участников
 
-# Раз в день переносит активных участников из группы «У нас в Гамбурге»
-# в канал «Гамбург сегодня» от аккаунта владельца (Telethon).
-# Порция растягивается примерно на 5 часов, дневной лимит 12 → 30.
-# Прогресс (ID людей) хранится только в кэше Actions, в репозиторий не коммитится.
+# Раз в день переносит активных участников по парам из панели (раздел «🔁 Перенос людей», data/transfer_pairs.json).
+# Только между своими чатами: хотя бы один подключённый аккаунт должен быть там админом.
+# Аккаунты: секрет TG_SESSION (MAIN) и TG_SESSION_<ИМЯ> для остальных, новые подхватываются сами.
+# Из панели: 🚀 Запустить (mode=run), 🔍 Проверить (mode=check), ⏹ Остановить (отменяет текущий запуск).
+# Прогресс (ID людей) только в кэше Actions; в репозиторий идёт сводка без личных данных data/transfer_status.json.
 on:
   schedule:
     - cron: "17 8 * * *"   # около 09:17 / 10:17 по Берлину
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run — переносить, check — только проверить пары"
+        required: false
+        default: run
 
 permissions:
-  contents: read
+  contents: write
   actions: write
 
 concurrency:
@@ -22,14 +28,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
-      TG_API_ID: ${{ secrets.TG_API_ID }}
-      TG_API_HASH: ${{ secrets.TG_API_HASH }}
-      TG_SESSION: ${{ secrets.TG_SESSION }}
-      TRANSFER_SOURCE: ${{ vars.TRANSFER_SOURCE }}
-      TRANSFER_TARGET: ${{ vars.TRANSFER_TARGET }}
-      TRANSFER_ONCE: "1"
+      SECRETS_JSON: ${{ toJSON(secrets) }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      OWNER_ID: ${{ vars.OWNER_ID }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TRANSFER_MODE: ${{ inputs.mode || 'run' }}
+      TRANSFER_GIT: "1"
       MAX_WINDOW_H: "5"
-      TRANSFER_DIR: data/transfer
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,14 +46,19 @@ jobs:
           path: data/transfer
           key: transfer-${{ github.run_id }}
           restore-keys: transfer-
-      - name: Проверка секретов
+      - name: Git
         run: |
-          for v in TG_API_ID TG_API_HASH TG_SESSION; do
-            if [ -z "${!v}" ]; then echo "Нет секрета $v"; exit 1; fi
-          done
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
           mkdir -p data/transfer
       - name: Перенос
-        run: python -u tg_transfer.py
+        run: python -u transfer_multi.py
+      - name: Сохранить сводку
+        if: always()
+        run: |
+          if [ -f data/transfer_status.json ]; then git add data/transfer_status.json; fi
+          git commit -q -m "Перенос: сводка $(date -u +%F\ %H:%M)" || exit 0
+          for i in 1 2 3; do git pull --rebase --autostash -q && git push -q && break; sleep 5; done
       - uses: actions/cache/save@v4
         if: always()
         with:

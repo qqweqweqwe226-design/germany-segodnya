@@ -6,6 +6,7 @@
   /doctor    — самопроверка: workflow, права бота, Gemini, Instagram/Facebook
   /pause, /resume — остановить или включить всю публикацию
   /report    — отчёт за день прямо сейчас
+  /perenos   — перенос людей между своими чатами (раздел в transfer_panel.py)
 Кнопки «Опубликовать»/«Пропустить» под роликами Reels и «Выложил в TikTok» тоже обрабатываются здесь.
 
 Как работает: workflow «Приветствие в чатах» (каждые 5 мин) читает события бота (promo.cmd_welcome) и передаёт сюда
@@ -44,7 +45,8 @@ def berlin(t=None):
 
 BT = berlin()
 DAY = BT.strftime("%Y-%m-%d")
-WORKFLOWS = [("news.yml", "Новости"), ("promo.yml", "Продвижение"), ("reels.yml", "Ролики Reels"), ("welcome.yml", "Панель и приветствия")]
+WORKFLOWS = [("news.yml", "Новости"), ("promo.yml", "Продвижение"), ("reels.yml", "Ролики Reels"), ("welcome.yml", "Панель и приветствия"),
+             ("transfer.yml", "Перенос людей")]
 PAUSABLE = ["news.yml", "promo.yml", "reels.yml"]
 SOURCES = {"site": "сайт", "ig": "Instagram", "fb": "Facebook", "tt": "TikTok", "bio": "ссылка в профиле"}
 STATE_PATH = os.path.join(B.DATA, "panel_state.json")
@@ -386,10 +388,11 @@ def menu(st):
         [btn("📊 Статистика", "p:stats"), btn("📰 Посты", "p:posts")],
         [btn("🩺 Проверка", "p:doc"), btn(f"🎬 Ролики{f' ({q})' if q else ''}", "p:reels")],
         [btn("🔗 Ссылки для профилей", "p:links"), btn("▶️ Включить всё", "p:resume") if paused else btn("⏸ Пауза всего", "p:pause")],
+        [btn("🔁 Перенос людей", "t:home")],
     ])
 
 
-HELP = ("Команды: /menu /stats /posts /doctor /report /pause /resume\n"
+HELP = ("Команды: /menu /stats /posts /doctor /report /pause /resume /perenos\n"
         "Под роликами: «Опубликовать» отправит их в Instagram и Facebook, «Выложил в TikTok» отметит ручную публикацию.")
 
 
@@ -411,7 +414,17 @@ def handle_message(m, st):
     cmd = text.split()[0].split("@")[0].lower() if text.startswith("/") else ""
     chat = m["chat"]["id"]
     try:
-        if cmd in ("/start", "/menu", "/panel", ""):
+        if not text.startswith("/") and str(st.get("await", "")).startswith("tr_"):  # шаг мастера переноса
+            import transfer_panel as TP
+            if TP.on_text(text, chat, st):
+                return True
+        if cmd:
+            st.pop("await", None)
+        if cmd in ("/perenos", "/transfer"):
+            import transfer_panel as TP
+            t, k = TP.home(st)
+            say(chat, t, k)
+        elif cmd in ("/start", "/menu", "/panel", ""):
             if not text.startswith("/") and st.get("await_link"):  # ссылка на ролик в TikTok
                 rid = st.pop("await_link")
                 st.setdefault("reels", {}).setdefault(rid, {})["tiktok"] = text[:200]
@@ -492,6 +505,9 @@ def handle_callback(cq, st):
             say(chat, remove_post(data[7:]), kb([[btn("📰 Посты", "p:posts"), btn("⬅️ Меню", "p:menu")]]), edit=mid)
         elif data.startswith("rl:"):
             reel_action(data, chat, mid, st)
+        elif data.startswith("t:"):
+            import transfer_panel as TP
+            TP.on_callback(data, chat, mid, st)
     except Exception as e:
         log("  ! кнопка", data, e)
         say(chat, f"⚠️ Не получилось: {E(str(e))[:300]}")
@@ -648,7 +664,7 @@ def weekly_report(st, snap):
 def check_failures(st):
     """Алерт, если какой-то workflow упал за последние 2 часа (каждый сбой один раз)."""
     seen = set(st.get("seen_fail", []))
-    for f, name in WORKFLOWS[:3]:
+    for f, name in [w for w in WORKFLOWS if w[0] != "welcome.yml"]:
         state, runs = wf_state(f)
         for r in runs:
             if r.get("conclusion") in ("failure", "timed_out") and r["id"] not in seen and \
