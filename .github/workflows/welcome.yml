@@ -1,11 +1,13 @@
 name: Приветствие в чатах и панель
 
-# Раз в 5 минут: приветствия новичков в чатах, ответ на /start и панель владельца (кнопки, снять пост, пауза, одобрение роликов).
+# Бот почти всё время на связи: каждый запуск ~50 минут опрашивает Telegram раз в несколько секунд
+# (приветствия новичков, ответ на /start и /invite, панель владельца и её кнопки), а в конце сам запускает следующий круг.
+# Расписание раз в 30 минут — страховка, если цепочка оборвалась. Выключить бота: Actions → этот workflow → Disable workflow.
 # Состояние в кэше Actions; коммитит только крошечные data/removed.json, data/joins.json и настройки переноса
-# data/transfer_pairs.json (раздел панели «🔁 Перенос людей»), если они изменились.
+# data/transfer_pairs.json (раздел панели «🔁 Перенос людей») — сразу, как они изменились.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -19,7 +21,7 @@ concurrency:
 jobs:
   welcome:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 58
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       SITE_URL: ${{ vars.SITE_URL }}
@@ -29,6 +31,8 @@ jobs:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      LOOP_MIN: "50"   # сколько минут один запуск держит бота на связи
+      POLL_SEC: "3"    # пауза между опросами Telegram
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache/restore@v4
@@ -42,16 +46,41 @@ jobs:
         run: |
           OWNER=$(echo "${GITHUB_REPOSITORY%%/*}" | tr 'A-Z' 'a-z')
           echo "SITE_URL=${SITE_URL:-https://$OWNER.github.io/${GITHUB_REPOSITORY#*/}}" >> "$GITHUB_ENV"
-      - name: Приветствия
-        run: python promo.py welcome
-      - name: Сохранить изменения панели
-        if: always()
+      - name: Git
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          for f in data/removed.json data/joins.json data/transfer_pairs.json; do if [ -f "$f" ]; then git add "$f"; fi; done
-          git commit -m "Панель $(date -u +%F\ %H:%M)" || exit 0
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Бот на связи
+        run: |
+          end=$(( $(date +%s) + LOOP_MIN * 60 ))
+          last_sync=0
+          while [ "$(date +%s)" -lt "$end" ]; do
+            timeout 120 python promo.py welcome || echo "! promo.py welcome: код $?"
+            for f in data/removed.json data/joins.json data/transfer_pairs.json; do
+              if [ -f "$f" ]; then git add "$f"; fi
+            done
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Панель $(date -u +%F\ %H:%M)" || true
+              last_sync=0
+            fi
+            # раз в минуту (и сразу после изменений в панели): свежие данные из репозитория и отправка своих
+            if [ $(( $(date +%s) - last_sync )) -ge 60 ]; then
+              git pull --rebase --autostash -q || git rebase --abort || true
+              if [ -n "$(git log origin/main..HEAD --oneline 2>/dev/null)" ]; then git push -q || true; fi
+              last_sync=$(date +%s)
+            fi
+            sleep "$POLL_SEC"
+          done
+      - name: Сохранить изменения панели
+        if: always()
+        run: |
+          for f in data/removed.json data/joins.json data/transfer_pairs.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          git commit -q -m "Панель $(date -u +%F\ %H:%M)" || true
+          if [ -n "$(git log origin/main..HEAD --oneline 2>/dev/null)" ]; then
+            for i in 1 2 3; do git pull --rebase --autostash -q && git push -q && break; sleep 5; done
+          fi
       - uses: actions/cache/save@v4
         if: always()
         with:
@@ -59,3 +88,8 @@ jobs:
             data/welcome_state.json
             data/panel_ui.json
           key: welcome-${{ github.run_id }}
+      - name: Следующий круг
+        run: |
+          curl -fsS -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/welcome.yml/dispatches" \
+            -d '{"ref":"${{ github.ref_name }}"}' || echo "Следующий круг не запустился, подхватит расписание"
