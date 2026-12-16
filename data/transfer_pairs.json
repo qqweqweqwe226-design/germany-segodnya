@@ -1,0 +1,17 @@
+{
+ "paused": true,
+ "accounts": {
+  "MAIN": {
+   "daily_max": 20
+  }
+ },
+ "pairs": [
+  {
+   "id": "hamburg",
+   "account": "MAIN",
+   "source": "У нас в Гамбурге",
+   "target": "Гамбург сегодня",
+   "enabled": true
+  }
+ ]
+}
