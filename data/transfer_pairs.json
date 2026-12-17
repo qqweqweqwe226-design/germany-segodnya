@@ -1,5 +1,5 @@
 {
- "paused": true,
+ "paused": false,
  "accounts": {
   "MAIN": {
    "daily_max": 20
