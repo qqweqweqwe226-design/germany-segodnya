@@ -727,7 +727,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 37
  },
  {
   "id": "7f0320a76743a3d7",
@@ -1020,7 +1021,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 34
  },
  {
   "id": "ecc630726e26a5b7",
@@ -1526,7 +1528,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 38
  },
  {
   "id": "eb2b23e725b39ba5",
