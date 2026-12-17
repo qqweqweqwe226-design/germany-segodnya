@@ -1,5 +1,2153 @@
 [
  {
+  "id": "ff6372e0ff09652c",
+  "city": "germany",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-etsb-gotovitsya-vnov-povysit-protsentnye-stavki-i-prognoz-inflyatsii-ff63",
+  "source": "Cash",
+  "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeU9MbUxJNlo1c09IOXJwcXlSMVVPcU9idnBTS1g2bG9JSmdkU09EWTJWckNzRk40bWptR0ZxU01YWFhCdmxZa1RWNTFYS25BZldfVXg2RDA3dzQ2SVl2WHcyN0NIVnZvSmd2T0F5eHFDZ3VFenRlM2gtZms3SnNOaVV0S0xmNVBiRmhVM0ZyY2FybXF0MWZmSmxCVFdIYnY2TWNPTG9ZTHJVMWYz?oc=5",
+  "tags": [
+   "деньги",
+   "ецб",
+   "инфляция"
+  ],
+  "cat": "finansy",
+  "rank": 4,
+  "district": "",
+  "src_title": "EZB wird Zinsen wohl erneut erhöhen und Inflationsprognosen anheben - Cash",
+  "tr": {
+   "ru": {
+    "title": "ЕЦБ готовится вновь повысить процентные ставки и прогноз инфляции",
+    "text": "Европейский центральный банк планирует снова повысить базовые процентные ставки. Регулятор также намерен скорректировать в сторону повышения свои прогнозы по инфляции в странах еврозоны. Ожидается, что решение огласят по итогам очередного заседания совета управляющих.",
+    "why": "Повышение ставки ЕЦБ ведет к удорожанию ипотеки и потребительских кредитов в Германии.",
+    "bullets": [
+     "ЕЦБ готовится снова поднять ставки и прогноз инфляции",
+     "Нововведения затронут всех владельцев кредитов и вкладов",
+     "Пересмотреть условия кредитования и сбережений"
+    ]
+   },
+   "uk": {
+    "title": "ЄЦБ готується знову підвищити відсоткові ставки та прогноз інфляції",
+    "text": "Європейський центральний банк планує чергове підвищення базових відсоткових ставок. Регулятор також має намір переглянути у бік зростання прогнози щодо інфляції в єврозоні. Очікується, що рішення оголосять за підсумками майбутнього засідання Ради керуючих.",
+    "why": "Підвищення ставки ЄЦБ призведе до подорожчання іпотеки та споживчих кредитів у Німеччині.",
+    "bullets": [
+     "ЄЦБ планує підвищити ставки та прогноз щодо інфляції",
+     "Зміни торкнуться позичальників і вкладників",
+     "Варто переглянути умови кредитів і заощаджень"
+    ]
+   },
+   "de": {
+    "title": "EZB bereitet weitere Zinserhöhung und Anhebung der Inflationsprognose vor",
+    "text": "Die Europäische Zentralbank plant eine erneute Anhebung der Leitzinsen. Zudem will die Notenbank ihre Inflationsprognosen für den Euroraum nach oben korrigieren. Die Entscheidung soll nach der nächsten Sitzung des EZB-Rats bekannt gegeben werden.",
+    "why": "Höhere EZB-Zinsen verteuern Baufinanzierungen und Verbraucherkredite in Deutschland.",
+    "bullets": [
+     "EZB plant Anhebung der Leitzinsen und Inflationsprognose",
+     "Auswirkungen auf Kreditnehmer und Sparer",
+     "Kredit- und Sparkonditionen überprüfen"
+    ]
+   },
+   "en": {
+    "title": "ECB prepares to raise interest rates and inflation forecast again",
+    "text": "The European Central Bank is planning another interest rate hike. The regulator also intends to revise its inflation projections for the eurozone upward. The decision is expected to be announced following the next Governing Council meeting.",
+    "why": "An ECB rate hike will make mortgages and consumer loans in Germany more expensive.",
+    "bullets": [
+     "ECB prepares to hike rates and raise inflation outlook",
+     "Changes will affect borrowers and savers",
+     "Review terms on loans and savings"
+    ]
+   },
+   "tr": {
+    "title": "AMB faiz oranlarını ve enflasyon tahminini yeniden artırmaya hazırlanıyor",
+    "text": "Avrupa Merkez Bankası (AMB), temel faiz oranlarını yeniden artırmayı planlıyor. Düzenleyici kurum, euro bölgesindeki ülkelere ilişkin enflasyon tahminlerini de yukarı yönlü revize etmeye hazırlanıyor. Kararın, yönetim konseyinin önümüzdeki toplantısının ardından açıklanması bekleniyor.",
+    "why": "AMB'nin faiz artırımı, Almanya'da konut kredilerinin ve tüketici kredilerinin maliyetlerini artırıyor.",
+    "bullets": [
+     "AMB faizleri ve enflasyon tahminini yeniden yükseltmeye hazırlanıyor",
+     "Yeni düzenlemeler tüm kredi ve mevduat sahiplerini etkileyecek",
+     "Kredi ve tasarruf koşullarını gözden geçirin"
+    ]
+   },
+   "ar": {
+    "title": "البنك المركزي الأوروبي يستعد لرفع أسعار الفائدة وتوقعات التضخم مجدداً",
+    "text": "يخطط البنك المركزي الأوروبي لرفع أسعار الفائدة الرئيسية مرة أخرى. كما يعتزم المنظم تعديل توقعات التضخم في دول منطقة اليورو نحو الانخفاض أو الارتفاع. ومن المتوقع أن يتم إعلان القرار في ختام الاجتماع القادم لمجلس الإدارة.",
+    "why": "يؤدي رفع أسعار الفائدة من قبل البنك المركزي الأوروبي إلى زيادة تكلفة القروض العقارية والاستهلاكية في ألمانيا.",
+    "bullets": [
+     "البنك المركزي الأوروبي يستعد لرفع الفائدة وتوقعات التضخم مجدداً",
+     "التدابير الجديدة ستؤثر على جميع أصحاب القروض والودائع",
+     "إعادة النظر في شروط الائتمان والمدخرات"
+    ]
+   },
+   "pl": {
+    "title": "EBC szykuje się do kolejnej podwyżki stóp procentowych i prognozy inflacji",
+    "text": "Europejski Bank Centralny planuje ponowne podniesienie głównych stóp procentowych. Regulator zamierza również skorygować w górę swoje prognozy dotyczące inflacji w krajach strefy euro. Oczekuje się, że decyzja zostanie ogłoszona po zakończeniu posiedzenia rady prezesów.",
+    "why": "Podwyżka stóp EBC prowadzi do wzrostu kosztów kredytów hipotecznych i konsumenckich w Niemczech.",
+    "bullets": [
+     "EBC szykuje się do ponownego podniesienia stóp i prognozy inflacji",
+     "Nowe regulacje dotkną wszystkich posiadaczy kredytów i lokat",
+     "Przeanalizuj warunki kredytowania i oszczędności"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "finansy"
+ },
+ {
+  "id": "a867e840dfd6a8fa",
+  "city": "germany",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-parlament-izrailya-otklonil-spornyy-zakonoproekt-o-regulirovanii-smi-a867",
+  "source": "Lippische Landes-Zeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZmx4MnN4U2E4bHRTSmd1N3NfdE01YlYxMFZKaGJqaWE2dk9WOWJhUnZQQm5yZlJfeVAwSXFHRktqT0lfNTBnU2tJZnYwX1B5S21IajROZkkwSGZmZnI4VVE0ZkNYeTVzUG9iZjJtelVmb01xeFZ3SGNaVVVkaUxVcHI2WC1HYTg0R2VKb3hqQkU2M1lnWU0xTWFjNmtKSVhRNkdNM0lIMGREX2hQeXUySURuMV9lM3VObkE?oc=5",
+  "tags": [
+   "законы",
+   "медиа",
+   "израиль"
+  ],
+  "cat": "mir",
+  "rank": 2,
+  "district": "",
+  "src_title": "Israels Parlament kippt Netanjahus umstrittenes Mediengesetz - Lippische Landes-Zeitung",
+  "tr": {
+   "ru": {
+    "title": "Парламент Израиля отклонил спорный законопроект о регулировании СМИ",
+    "text": "Парламент Израиля отклонил спорный законопроект премьер-министра Биньямина Нетаньяху о регулировании СМИ. Инициатива ранее вызвала острые дискуссии среди политиков и журналистов. Депутаты отказались одобрить предложенные изменения в законодательстве.",
+    "why": "",
+    "bullets": [
+     "Кнессет отклонил правительственный законопроект о медиа",
+     "Решение затрагивает сферу работы израильских СМИ",
+     "Принять к сведению сохранение прежних норм"
+    ]
+   },
+   "uk": {
+    "title": "Парламент Ізраїлю відхилив суперечливий законопроєкт про регулювання ЗМІ",
+    "text": "Парламент Ізраїлю відхилив суперечливий законопроєкт прем'єр-міністра Біньяміна Нетаньягу щодо регулювання медіа. Ця ініціатива раніше спровокувала запеклі дискусії серед політиків і журналістів. Депутати відмовилися підтримати запропоновані зміни до законодавства.",
+    "why": "",
+    "bullets": [
+     "Кнесет відхилив урядовий законопроєкт про медіа",
+     "Рішення стосується роботи ізраїльських ЗМІ",
+     "Чинні норми регулювання залишаються без змін"
+    ]
+   },
+   "de": {
+    "title": "Israelisches Parlament lehnt umstrittenes Mediengesetz ab",
+    "text": "Das israelische Parlament hat einen umstrittenen Gesetzentwurf von Ministerpräsident Benjamin Netanjahu zur Medienregulierung abgelehnt. Der Vorstoß hatte zuvor heftige Debatten unter Politikern und Journalisten ausgelöst. Die Abgeordneten verweigerten den geplanten Gesetzesänderungen ihre Zustimmung.",
+    "why": "",
+    "bullets": [
+     "Knesset stoppt Regierungsentwurf zur Medienregulierung",
+     "Entscheidung betrifft die Arbeitsbedingungen israelischer Medien",
+     "Bestehende Regelungen bleiben vorerst in Kraft"
+    ]
+   },
+   "en": {
+    "title": "Israeli parliament rejects controversial media regulation bill",
+    "text": "Israel's parliament has rejected a contentious media regulation bill proposed by Prime Minister Benjamin Netanyahu. The initiative had previously sparked fierce debate among politicians and journalists. Lawmakers declined to pass the proposed legislative changes.",
+    "why": "",
+    "bullets": [
+     "Knesset votes down government media bill",
+     "Decision directly impacts Israeli media operations",
+     "Take note that current regulations remain in effect"
+    ]
+   },
+   "tr": {
+    "title": "İsrail Parlamentosu, tartışmalı medya düzenlemesi yasa tasarısını reddetti",
+    "text": "İsrail Parlamentosu, Başbakan Binyamin Netanyahu'nun tartışmalı medya düzenlemesi yasa tasarısını reddetti. Girişim, daha önce siyasetçiler ve gazeteciler arasında sert tartışmalara yol açmıştı. Milletvekilleri, tasarıda öngörülen yasal değişiklikleri onaylamaktan kaçındı.",
+    "why": "",
+    "bullets": [
+     "Knesset, hükümetin medya yasa tasarısını reddetti",
+     "Karar, İsrail medyasının çalışma alanını ilgilendiriyor",
+     "Mevcut kurعارın korunacağını dikkate alın"
+    ]
+   },
+   "ar": {
+    "title": "البرلمان الإسرائيلي يرفض مشروع قانون مثير للجدل لتنظيم وسائل الإعلام",
+    "text": "رفض البرلمان الإسرائيلي مشروع قانون مثير للجدل قدمه رئيس الوزراء بنيامين نتنياهو بشأن تنظيم وسائل الإعلام. وكانت المبادرة قد أثارت في السابق نقاشات حادة بين السياسيين والصحفيين. ورفض النواب الموافقة على التغييرات المقترحة في التشريع.",
+    "why": "",
+    "bullets": [
+     "الكنيست يرفض مشروع القانون الحكومي الخاص بالmedia",
+     "القرار يؤثر على مجال عمل وسائل الإعلام الإسرائيلية",
+     "أخذ العلم بالابقاء على المعايير السابقة"
+    ]
+   },
+   "pl": {
+    "title": "Parlament Izraela odrzucił sporny projekt ustawy o regulacji mediów",
+    "text": "Parlament Izraela odrzucił kontrowersyjny projekt ustawy premiera Binjamina Netanjahu dotyczący regulacji mediów. Wcześniej inicjatywa ta wywołała ostre dyskusje wśród polityków i dziennikarzy. Posłowie odmówili poparcia proponowanych zmian w prawie.",
+    "why": "",
+    "bullets": [
+     "Kneset odrzucił rządowy projekt ustawy medialnej",
+     "Decyzja dotyczy sfery pracy izraelskich mediów",
+     "Przyjąć do wiadomości zachowanie dotychczasowych norm"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "mir"
+ },
+ {
+  "id": "9abe99dc6b2ceca1",
+  "city": "germany",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-sammit-es-v-bryussele-torgovaya-sdelka-s-indiey-i-rasshirenie-soyuza-9abe",
+  "source": "tagesschau.de",
+  "source_url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+  "tags": [
+   "евросоюз",
+   "политика",
+   "торговля"
+  ],
+  "cat": "mir",
+  "rank": 3,
+  "district": "",
+  "src_title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+  "tr": {
+   "ru": {
+    "title": "Саммит ЕС в Брюсселе: торговая сделка с Индией и расширение союза",
+    "text": "Лидеры стран Евросоюза провели в Брюсселе встречу на высшем уровне без затяжных споров о бюджете. Главными темами повестки стали переговоры о вступлении Украины и новое торговое соглашение с Индией. Саммит завершился быстрее обычного из-за отсутствия разногласий по финансированию.",
+    "why": "Торговые договоры союза напрямую влияют на цены и поставки товаров в европейские магазины.",
+    "bullets": [
+     "Лидеры ЕС обсудили соглашение с Индией и расширение блока",
+     "Решения определяют торговую политику стран союза",
+     "Следить за официальными итогами переговоров"
+    ]
+   },
+   "uk": {
+    "title": "Саміт ЄС у Брюсселі: торговельна угода з Індією та розширення блоку",
+    "text": "Лідери країн Євросоюзу провели в Брюсселі саміт без затяжних суперечок щодо бюджету. Головними пунктами порядку денного стали переговори про вступ України та нова торговельна угода з Індією. Зустріч завершилася раніше, ніж зазвичай, завдяки відсутності розбіжностей щодо фінансування.",
+    "why": "Торговельні договори ЄС безпосередньо впливають на ціни та асортимент товарів у європейських магазинах.",
+    "bullets": [
+     "Лідери ЄС обговорили угоду з Індією та розширення союзу",
+     "Рішення визначають торговельну політику Євросоюзу",
+     "Стежте за офіційними підсумками переговорів"
+    ]
+   },
+   "de": {
+    "title": "EU-Gipfel in Brüssel: Handelsabkommen mit Indien und Erweiterung im Fokus",
+    "text": "Die Staats- und Regierungschefs der EU sind in Brüssel zu einem Gipfeltreffen zusammengekommen, das ohne langwierige Haushaltsstreitigkeiten verlief. Im Mittelpunkt standen die Beitrittsverhandlungen mit der Ukraine und ein neues Handelsabkommen mit Indien. Da offene Finanzfragen rasch beigelegt wurden, endete das Treffen früher als gewohnt.",
+    "why": "Handelsabkommen der Union wirken sich direkt auf Preise und Warenverfügbarkeit in europäischen Geschäften aus.",
+    "bullets": [
+     "EU-Spitzen beraten über Indien-Abkommen und EU-Erweiterung",
+     "Beschlüsse weichenstellend für europäische Handelspolitik",
+     "Offizielle Ergebnisse der Verhandlungen im Blick behalten"
+    ]
+   },
+   "en": {
+    "title": "EU summit in Brussels: Trade deal with India and bloc expansion",
+    "text": "European Union leaders met in Brussels for a summit that avoided prolonged budget disputes. High on the agenda were accession talks with Ukraine and a new trade pact with India. The meeting wrapped up earlier than usual thanks to a lack of disagreements over funding.",
+    "why": "EU trade agreements directly influence consumer prices and goods availability in European stores.",
+    "bullets": [
+     "EU leaders discuss India trade deal and enlargement",
+     "Decisions shape future EU trade policy",
+     "Keep track of the official summit outcomes"
+    ]
+   },
+   "tr": {
+    "title": "Brüksel'deki AB Zirvesi: Hindistan ile ticaret anlaşması ve birliğin genişlemesi",
+    "text": "Avrupa Birliği liderleri, bütçe konusunda uzun süren tartışmalar olmaksızın Brüksel'de üst düzey bir toplantı gerçekleştirdi. Gündemin ana maddelerini Ukrayna'nın katılım müzakereleri ve Hindistan ile yeni ticaret anlaşması oluşturdu. Finansman konusunda anlaşmazlık yaşanmaması nedeniyle zirve her zamankinden daha kısa sürede sona erdi.",
+    "why": "Birliğin ticaret anlaşmaları, Avrupa'daki mağazalarda fiyatları ve mal tedarikini doğrudan etkiliyor.",
+    "bullets": [
+     "AB liderleri Hindistan ile anlaşmayı ve bloğun genişlemesini görüştü",
+     "Kararlar, birlik ülkelerinin ticaret politikasını belirliyor",
+     "Görüşmelerin resmi sonuçlarını takip edin"
+    ]
+   },
+   "ar": {
+    "title": "قمة الاتحاد الأوروبي في بروكسل: اتفاق تجاري مع الهند وتوسيع الاتحاد",
+    "text": "عقد قادة دول الاتحاد الأوروبي اجتماعاً رفيع المستوى في بروكسل دون نزاعات مطولة حول الميزانية. وكانت الموضوعات الرئيسية على جدول الأعمال هي مفاوضات انضمام أوكرانيا واتفاق تجاري جديد مع الهند. وانتهت القمة بشكل أسرع من المعتاد لعدم وجود خلافات حول التمويل.",
+    "why": "تؤثر الاتفاقيات التجارية للاتحاد بشكل مباشر على الأسعار وتوريد البضائع إلى المتاجر الأوروبية.",
+    "bullets": [
+     "قادة الاتحاد الأوروبي يناقشون الاتفاق مع الهند وتوسيع الكتلة",
+     "القرارات تحدد السياسة التجارية لدول الاتحاد",
+     "متابعة النتائج الرسمية للمفاوضات"
+    ]
+   },
+   "pl": {
+    "title": "Szczyt UE w Brukseli: umowa handlowa z Indiami i rozszerzenie wspólnoty",
+    "text": "Liderzy krajów Unii Europejskiej spotkali się na szczycie w Brukseli bez długich sporów o budżet. Głównymi tematami obrad były negocjacje akcesyjne z Ukrainą oraz nowa umowa handlowa z Indiami. Szczyt zakończył się szybciej niż zwykle z powodu braku rozbieżności w kwestia finansowania.",
+    "why": "Umowy handlowe unii bezpośrednio wpływają na ceny i dostawy towarów do europejskich sklepów.",
+    "bullets": [
+     "Liderzy UE omówili umowę z Indiami i rozszerzenie bloku",
+     "Decyzje definiują politykę handlową krajów członkowskich",
+     "Śledź oficjalne wyniki negocjacji"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "mir"
+ },
+ {
+  "id": "60b383c87a744587",
+  "city": "essen",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-v-sude-rassmatrivayut-klimaticheskiy-isk-protiv-energeticheskogo-konts-60b3",
+  "source": "Spiegel",
+  "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaUNUbVZ0UXVuLXhSZ0pVS2o2UF9Fdkp0Qm1STmVpN2xrOXRlbC1mNk9UcUZWcHFWcFQyb1FTWFZtc0RJNzNWbDVuaURIeHBMWVY4aWYxc2kxcE5NcVk1aVRSR01jN1FPTTJMWnpBeGpRU2xXR2pQRjVUVkdycDZKZmhIMHBMT1N5M0xUb3ZuV2VnUmVra3h5cmk4R1FqeGtoNW9LdF9qUFhHcUd2UlVkN1RwS1NfbXRob1k1N1RFc3lUbGptcEZSelVZVk5VTU03bkw5UVhrN2s5T1BQUWxyRGFyWQ?oc=5",
+  "tags": [
+   "экология",
+   "суд",
+   "деньги"
+  ],
+  "cat": "obshchestvo",
+  "rank": 3,
+  "district": "",
+  "src_title": "Klimawandel: Peruanische Kläger fordern Schutzmaßnahmen von RWE vor Gericht - Spiegel",
+  "tr": {
+   "ru": {
+    "title": "В суде рассматривают климатический иск против энергетического концерна RWE",
+    "text": "В судебном разбирательстве против базирующегося в Эссене энергетического гиганта RWE начался новый этап. Истцы из Перу требуют от концерна профинансировать защитные меры от наводнений в их регионе, ссылаясь на вклад выбросов угольных станций компании в таяние ледников. Исход процесса в Германии может создать юридический прецедент для глобальной ответственности крупных корпораций за экологический ущерб.",
+    "why": "Решение суда может повлиять на экологические стандарты и финансовую нагрузку немецких энергокомпаний.",
+    "bullets": [
+     "Против эссенского концерна RWE подан крупный климатический иск",
+     "Касается энергетической отрасли и немецких корпораций",
+     "Суд определяет степень финансовой ответственности за выбросы"
+    ]
+   },
+   "uk": {
+    "title": "Суд розглядає кліматичний позов проти енергетичного концерну RWE",
+    "text": "У судовому процесі проти енергетичного гіганта RWE зі штаб-квартирою в Ессені розпочався новий етап. Позивачі з Перу вимагають, щоб концерн профінансував заходи захисту від повеней у їхньому регіоні, заявляючи про роль викидів вугільних станцій компанії в таненні льодовиків. Рішення німецького суду може створити юридичний прецедент щодо глобальної відповідальності корпорацій за кліматичні збитки.",
+    "why": "Судовий вердикт може вплинути на екологічні стандарти та фінансове навантаження німецьких енергокомпаній.",
+    "bullets": [
+     "Проти ессенського концерну RWE подано знаковий кліматичний позов",
+     "Справа стосується енергетичної галузі та корпорацій Німеччини",
+     "Суд визначає ступінь фінансової відповідальності за викиди"
+    ]
+   },
+   "de": {
+    "title": "Klimaklage gegen RWE vor Gericht verhandelt",
+    "text": "Im Rechtsstreit gegen den Essener Energiekonzern RWE hat eine neue Phase begonnen. Kläger aus Peru fordern vom Unternehmen eine finanzielle Beteiligung an Schutzmaßnahmen gegen Überschwemmungen in ihrer Heimat und verweisen auf den Beitrag der Kohlekraftwerke zur Gletscherschmelze. Der Ausgang des Verfahrens könnte einen weltweiten Präzedenzfall für die Haftung von Großkonzernen bei Klimaschäden schaffen.",
+    "why": "Das Urteil könnte Umweltstandards und die finanzielle Belastung deutscher Energieversorger maßgeblich beeinflussen.",
+    "bullets": [
+     "Klimaklage gegen Essener Konzern RWE verhandelt",
+     "Relevanz für Energiebranche und deutsche Großunternehmen",
+     "Gericht prüft finanzielle Haftung für Emissionen"
+    ]
+   },
+   "en": {
+    "title": "Climate lawsuit against energy giant RWE heads to court",
+    "text": "A new phase has begun in the legal battle against Essen-based energy group RWE. Claimants from Peru are demanding that the company help fund flood-protection measures in their home region, citing the role of RWE's coal emissions in glacier melt. The verdict in Germany could establish a key precedent for corporate liability regarding climate-related damage.",
+    "why": "The ruling may affect environmental regulations and financial burdens for German energy providers.",
+    "bullets": [
+     "Major climate lawsuit underway against Essen-based RWE",
+     "Directly concerns the energy sector and German corporations",
+     "Court examines financial liability for emissions"
+    ]
+   },
+   "tr": {
+    "title": "Enerji devi RWE'ye karşı iklim davası mahkemede görülüyor",
+    "text": "Merkezi Essen'de bulunan enerji devi RWE aleyhine açılan davada yeni bir aşamaya geçildi. Peru'dan davacılar, şirketin kömür santrallerinden kaynaklanan emisyonların buzulların erimesine katkıda bulunduğunu belirterek, kendi bölgelerinde sel baskınlarına karşı koruma önlemlerinin finanse edilmesini talep ediyor. Almanya'daki davanın sonucu, büyük şirketlerin çevresel zararlardan küresel sorumluluğu açısından yasal bir emsal oluşturabilir.",
+    "why": "Mahkeme kararı, Alman enerji şirketlerinin çevre standartlarını ve mali yükünü etkileyebilir.",
+    "bullets": [
+     "Essen merkezli RWE şirketine karşı büyük bir iklim davası açıldı",
+     "Enerji sektörünü ve Alman şirketlerini ilgilendiriyor",
+     "Mahkeme, emisyonlar için mali sorumluluk derecesini belirliyor"
+    ]
+   },
+   "ar": {
+    "title": "محكمة تنظر في دعوى مناخية ضد شركة الطاقة العملاقة RWE",
+    "text": "بدأت مرحلة جديدة في الدعوى القضائية ضد عملاق الطاقة RWE الذي يتخذ من إيسن مقراً له. يطالب المدعون من بيرو بأن تمول الشركة تدابير الحماية من الفيضانات في منطقتهم، مشيرين إلى مساهمة انبعاثات محطات الفحم التابعة للشركات في ذوبان الأنهار الجليدية. قد تخلق نتيجة هذه القضية في ألمانيا سوابق قانونية للمسؤولية العالمية للشركات الكبرى عن الأضرار البيئية.",
+    "why": "قد تؤثر محكمة القرار على المعايير البيئية والعبء المالي لشركات الطاقة الألمانية.",
+    "bullets": [
+     "رفع دعوى مناخية كبرى ضد شركة RWE في إيسن",
+     "تتعلق بقطاع الطاقة والشركات الألمانية",
+     "المحكمة تحدد مدى المسؤولية المالية عن الانبعاثات"
+    ]
+   },
+   "pl": {
+    "title": "W sądzie rozpatrywany jest pozew klimatyczny przeciwko koncernowi energetycznemu RWE",
+    "text": "W procesie sądowym przeciwko energetycznemu gigantowi RWE z siedzibą w Essen rozpoczął się nowy etap. Powodowie z Peru domagają się, aby koncern sfinansował środki ochrony przed powodzią w ich regionie, powołując się na fakt, że emisje z elektrowni węglowych firmy przyczyniają się do topnienia lodowców. Wynik procesu w Niemczech może stworzyć precedens prawny dotyczący globalnej odpowiedzialności wielkich korporacji za szkody środowiskowe.",
+    "why": "Decyzja sądu może wpłynąć na standardy ekologiczne i obciążenia finansowe niemieckich firm energetycznych.",
+    "bullets": [
+     "Wniesiono poważny pozew klimatyczny przeciwko koncernowi RWE z Essen",
+     "Dotyczy sektora energetycznego i niemieckich korporacji",
+     "Sąd ustala stopień odpowiedzialności finansowej za emisje"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "44f0879218b3bb83",
+  "city": "essen",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-sluzhbu-spaseniya-zhivotnyh-v-essene-kritikuyut-za-otkaz-pomogat-dikim-44f0",
+  "source": "WAZ",
+  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS0xiWldsRlI3VHM2b1l3LVN2a09WVGppQjZ4T0IzcWZDa1ZQdU10RjBIeFRqZDI1SVBkRWFQTnMtLW5IX2xWVi1HS0RNc3FlMS1oUl9XYU5zQndoYmVfRjNRT3BzNXRyMTFtenItU1R4NWlLaU5PalExUzFaZmliRm9PRkstS2laSERULUxaODQ0Ry1GQUg4bFo1RWJJdXNIQ3lidjBlbXotZzlwQXhwU191cHkxVVRyaFIzektMVUZId0JBWHlZ?oc=5",
+  "tags": [
+   "город",
+   "животные",
+   "безопасность"
+  ],
+  "cat": "gorod",
+  "rank": 2,
+  "district": "",
+  "src_title": "Tierrettung Essen: „Ausschließlich Haustiere“, Kritik an Ausbildung der Feuerwehr - WAZ",
+  "tr": {
+   "ru": {
+    "title": "Службу спасения животных в Эссене критикуют за отказ помогать диким зверям",
+    "text": "В Эссене разгорелась дискуссия вокруг работы муниципальной службы спасения животных: спасатели выезжают только к домашним питомцам. Защитники природы и общественность выразили недовольство тем, что раненые дикие животные остаются без оперативной помощи. Критике также подверглась подготовка сотрудников пожарной охраны Stadt Essen, которым часто не хватает квалификации для работы с птицами и лесными обитателями.",
+    "why": "При обнаружении раненых диких животных горожанам пока приходится обращаться в частные приюты и волонтерские центры.",
+    "bullets": [
+     "Служба спасения животных помогает только домашним питомцам",
+     "Касается всех жителей города и владельцев животных",
+     "Для помощи диким животным ищите профильные волонтерские центры"
+    ]
+   },
+   "uk": {
+    "title": "Службу порятунку тварин в Ессені критикують за відмову допомагати диким звірам",
+    "text": "В Ессені розгорілася дискусія щодо муніципальної служби порятунку тварин: фахівці виїжджають на виклики лише до домашніх улюбленців. Зоозахисники та громадськість обурені тим, що поранені дикі звірі залишаються без оперативної допомоги. Критика торкнулася і пожежної охорони Stadt Essen, чиїм співробітникам часто бракує кваліфікації для поводження з птахами та лісовими тваринами.",
+    "why": "Якщо ви виявили травмовану дику тварину, наразі слід звертатися до приватних притулків чи волонтерських центрів.",
+    "bullets": [
+     "Служба порятунку тварин виїжджає лише до домашніх улюбленців",
+     "Інформація важлива для жителів міста та власників тварин",
+     "Для допомоги диким тваринам звертайтеся до профільних волонтерів"
+    ]
+   },
+   "de": {
+    "title": "Kritik an Tierrettung in Essen: Keine Einsätze für Wildtiere",
+    "text": "In Essen gibt es Unmut über die städtische Tierrettung: Die Einsatzkräfte rücken ausschließlich für Haustiere aus. Tierschützer und Bürger kritisieren, dass verletzte Wildtiere auf der Strecke bleiben. Zudem steht die Feuerwehr der Stadt Essen in der Kritik, da Einsatzkräften häufig die spezifische Ausbildung fehle, um verletzte Vögel oder Waldtiere sachgerecht zu versorgen.",
+    "why": "Wer verletzte Wildtiere findet, muss sich vorerst an private Auffangstationen und Ehrenamtliche wenden.",
+    "bullets": [
+     "Tierrettung hilft nur Haustieren, keine Einsätze für Wildtiere",
+     "Relevant für Stadtbevölkerung und Tierhalter",
+     "Bei Wildtieren vorerst private Schutzstationen kontaktieren"
+    ]
+   },
+   "en": {
+    "title": "Animal rescue in Essen under fire for not assisting wild animals",
+    "text": "A controversy has broken out in Essen over the city's animal rescue service, which responds exclusively to calls involving pets. Wildlife advocates and local residents have voiced frustration that injured wild animals are left without immediate aid. The Stadt Essen fire brigade has also faced criticism over whether personnel have adequate training to handle birds and forest wildlife.",
+    "why": "Anyone finding injured wild animals currently needs to reach out to private shelters or volunteer centers.",
+    "bullets": [
+     "Animal rescue service only responds to calls for pets",
+     "Relevant for all local residents and pet owners",
+     "Contact dedicated volunteer wildlife rescue groups for assistance"
+    ]
+   },
+   "tr": {
+    "title": "Essen'deki hayvan kurtarma servisi, yaban hayvanlarına yardım etmediği için eleştiriliyor",
+    "text": "Essen'de belediyeye bağlı hayvan kurtarma servisinin çalışmaları tartışma yarattı: Ekipler yalnızca evcil hayvanlara müdahale ediyor. Doğa korumacılar ve kamuoyu, yaralı yaban hayvanlarının hızlı yardımdan mahrum kalmasından duydukları rahatsızlığı dile getirdi. Kuşlar ve yaban hayatıyla ilgilenmekte genellikle yeterli niteliğe sahip olmayan Stadt Essen itfaiye teşkilatı personeli de eleştirilerin hedefi oldu.",
+    "why": "Yaralı yaban hayvanlarıyla karşılaşan şehir sakinlerinin şimdilik özel barınaklara ve gönüllü merkezlerine başvurması gerekiyor.",
+    "bullets": [
+     "Hayvan kurtarma servisi yalnızca evcil hayvanlara yardım ediyor",
+     "Şehrin tüm sakinlerini ve hayvan sahiplerini ilgilendiriyor",
+     "Yaban hayvanlarına yardım için uzman gönüllü merkezlerini arayın"
+    ]
+   },
+   "ar": {
+    "title": "انتقادات لخدمة إنقاذ الحيوانات في إيسن بسبب رفضها مساعدة الحيوانات البرية",
+    "text": "تصاعدت في إيسن النقاشات حول عمل خدمة إنقاذ الحيوانات البلدية: حيث يستجيب المنقذون للحيوانات الأليفة فقط. وأعرب حماة البيئة والجمهور عن استيائهم من بقاء الحيوانات البرية المصابة دون مساعدة فورية. كما تعرض تدريب عناصر إطفاء Stadt Essen لانتقادات، لعدم امتلاكهم الكفاية في كثير من الأحيان للتعامل مع الطيور والحيوانات البرية.",
+    "why": "عند العثور على حيوانات برية مصابة، يتعين على المواطنين في الوقت الحالي اللجوء إلى الملجأ الخاصة ومراكز المتطوعين.",
+    "bullets": [
+     "خدمة إنقاذ الحيوانات تساعد الحيوانات الأليفة فقط",
+     "تتعلق بجميع سكان المدينة وأصحاب الحيوانات",
+     "للمساعدة في إنقاذ الحيوانات البرية، ابحث عن مراكز المتطوعين المختصة"
+    ]
+   },
+   "pl": {
+    "title": "Służba ratownictwa zwierząt w Essen krytykowana za odmowę pomocy dzikim zwierzętom",
+    "text": "W Essen rozgorziła dyskusja wokół działalności miejskiej służby ratownictwa zwierząt: ratownicy wyjeżdżają wyłącznie do domowych pupili. Obrońcy przyrody i opinia publiczna wyrażili niezadowolenie z faktu, że ranne dzikie zwierzęta pozostają bez szybkiej pomocy. Krytyka spotkała również przygotowanie pracowników straży pożarnej Stadt Essen, którym często brakuje kwalifikacji do pracy z ptakami i dzikimi zwierzętami.",
+    "why": "W przypadku znalezienia rannych dzikich zwierząt mieszkańcy muszą na razie zgłaszać się do prywatnych schronisk i centrów wolontariatu.",
+    "bullets": [
+     "Służba ratownictwa zwierząt pomaga tylko domowym pupilom",
+     "Dotyczy wszystkich mieszkańców miasta i właścicieli zwierząt",
+     "W celu pomocy dzikim zwierzętom szukaj specjalistycznych centrów wolontariatu"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "fe7a001d51dddf80",
+  "city": "bremen",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-v-bremene-postroyat-novyy-most-cherez-vezer-za-21-million-evro-fe7a",
+  "source": "buten un binnen",
+  "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkF4MEM3cFRJYnVmWlpOclBtamN4UzBzNmczOE96cnpTaW0tYzJPUmpNejBLcTduY1VtZkc0bWNlcjd4YURfMEtCVFVya0lpSk9mZmE0c294ZUVWaWt2RmlEaHZWT2c2d09jUWcyVmVBLW5KTzRybHktQ3NmcW5wdlpPVHJzYk40V2o0Uw?oc=5",
+  "tags": [
+   "транспорт",
+   "строительство",
+   "город"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Für 21 Millionen Euro: Bremen will neue Weserbrücke bauen - buten un binnen",
+  "tr": {
+   "ru": {
+    "title": "В Бремене построят новый мост через Везер за 21 миллион евро",
+    "text": "Сенат Бремена одобрил строительство нового моста через Везер стоимостью 21 миллион евро. Сооружение свяжет развивающийся район Überseeinsel и Woltmershausen. Переправа предназначена для пешеходов и велосипедистов, что позволит разгрузить существующие маршруты и улучшить доступность обоих берегов.",
+    "why": "Велосипедисты и пешеходы получат быстрый прямой путь между районами Überseeinsel и Woltmershausen.",
+    "bullets": [
+     "Построят мост через Везер за 21 млн евро",
+     "Касается жителей районов Woltmershausen и Überseeinsel",
+     "Новый маршрут свяжет два берега для пешеходов и велосипедов"
+    ]
+   },
+   "uk": {
+    "title": "У Бремені побудують новий міст через Везер за 21 мільйон євро",
+    "text": "Сенат Бремена схвалив будівництво нового мосту через річку Везер вартістю 21 мільйон євро. Споруда з'єднає район Überseeinsel, що стрімко розвивається, із Woltmershausen. Переправа призначена для пішоходів і велосипедистів, що дозволить розвантажити наявні маршрути та покращити сполучення між обома берегами.",
+    "why": "Велосипедисти й пішоходи отримають швидке пряме сполучення між Überseeinsel та Woltmershausen.",
+    "bullets": [
+     "Через Везер звведуть новий міст за 21 млн євро",
+     "Проєкт важливий для мешканців Woltmershausen та Überseeinsel",
+     "Переправа відкриє прямий пішохідний і веломаршрут між берегами"
+    ]
+   },
+   "de": {
+    "title": "Bremen beschließt neue Weserbrücke für 21 Millionen Euro",
+    "text": "Der Bremer Senat hat den Bau einer neuen Brücke über die Weser für 21 Millionen Euro bewilligt. Das Bauwerk soll die aufstrebende Überseeinsel mit Woltmershausen verbinden. Die Querung ist ausschließlich für Fußgänger und den Radverkehr vorgesehen, um bestehende Wege zu entlasten und die Erreichbarkeit beider Ufer zu verbessern.",
+    "why": "Radfahrer und Fußgänger profitieren künftig von einer direkten Verbindung zwischen der Überseeinsel und Woltmershausen.",
+    "bullets": [
+     "Neue Brücke über die Weser für 21 Millionen Euro beschlossen",
+     "Wichtig für Anwohner in Woltmershausen und auf der Überseeinsel",
+     "Direkte Fuß- und Radverbindung zwischen beiden Ufern"
+    ]
+   },
+   "en": {
+    "title": "Bremen approves new €21 million bridge over the Weser",
+    "text": "The Senate of Bremen has approved the construction of a new €21 million bridge over the Weser River. The crossing will link the expanding Überseeinsel district with Woltmershausen. Designed for pedestrians and cyclists, the new bridge will ease traffic on existing routes and improve access between both banks.",
+    "why": "Cyclists and pedestrians will get a direct, fast connection between Überseeinsel and Woltmershausen.",
+    "bullets": [
+     "New Weser bridge approved with €21 million budget",
+     "Relevant for residents of Woltmershausen and Überseeinsel",
+     "Direct pedestrian and cycle route linking both banks"
+    ]
+   },
+   "tr": {
+    "title": "Bremen'de 21 milyon euro maliyetle yeni bir Weser köprüsü inşa edilecek",
+    "text": "Bremen Senatosu, Weser nehri üzerinde 21 milyon euro değerinde yeni bir köprü inşa edilmesini onayladı. Yapı, gelişmekte olan Überseeinsel bölgesi ile Woltmershausen'i birbirine bağlayacak. Geçiş noktası yayalar ve bisikletliler için tasarlandı; bu sayede mevcut güzergahların yükünün hafifletilmesi ve her iki yakanın erişilebilirliğinin artırılması amaçlanıyor.",
+    "why": "Bisikletliler ve yayalar, Überseeinsel ile Woltmershausen bölgeleri arasında hızlı ve doğrudan bir yola kavuşacak.",
+    "bullets": [
+     "21 milyon euro karşılığında Weser üzerinde köprü inşa edilecek",
+     "Woltmershausen ve Überseeinsel sakinlerini ilgilendiriyor",
+     "Yeni güzergah iki yakayı yaya ve bisiklet trafiği için birbirine bağlayacak"
+    ]
+   },
+   "ar": {
+    "title": "بناء جسر جديد فوق نهر فيسر في بريمن بتكلفة 21 مليون يورو",
+    "text": "وافق مجلس الشيوخ في بريمن على بناء جسر جديد فوق نهر فيسر بتكلفة 21 مليون يورو. سيقوم الهرب بربط منطقة Überseeinsel النامية ومنطقة Woltmershausen. الجسر مخصص للمشاة وراكبي الدراجات، مما سيخفف من ازدحام الطرق الحالية ويحسن سهولة الوصول بين الضفتين.",
+    "why": "سيحصل راكبو الدراجات والمشاة على طريق مباشر وسريع بين منطقتي Überseeinsel وWoltmershausen.",
+    "bullets": [
+     "بناء جسر فوق نهر فيسر بتكلفة 21 مليون يورو",
+     "يخص سكان منطقتي Woltmershausen وÜberseeinsel",
+     "المسار الجديد سيربط بين الضفتين للمشاة والدراجات"
+    ]
+   },
+   "pl": {
+    "title": "W Dreźnie zbudują nowy most przez Wezerę za 21 milionów euro",
+    "text": "Senat Bremy zatwierdził budowę nowego mostu przez Wezerę o wartości 21 milionów euro. Konstrukcja połączy rozwijającą się dzielnicę Überseeinsel z Woltmershausen. Przeprawa jest przeznaczona dla pieszych i roweristów, co pozwoli odciążyć istniejące trasy i poprawić dostępność obu brzegów.",
+    "why": "Rowerzyści i piesi zyskają szybką, bezpośrednią drogę między dzielnicami Überseeinsel a Woltmershausen.",
+    "bullets": [
+     "Zbudują most przez Wezerę za 21 mln euro",
+     "Dotyczy mieszkańców dzielnic Woltmershausen i Überseeinsel",
+     "Nowa trasa połączy dwa brzegi dla pieszych i rowerów"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "9a4967f877a26a88",
+  "city": "dresden",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-gorodskaya-administratsiya-drezdena-gotovit-massovuyu-rassylku-pisem-z-9a49",
+  "source": "TAG24",
+  "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXAwdExxUlVjRWE2aTJNSWhyUjRPZ0ZWaFB5OXVuWVBlcFBCZjFPcVRuRUVBOWRyU0RhRWRsOGw4alJCbXRNclZPSUNpLW1FMTJfX2FSLWJ0NThHR1hRWFdBTlVoVF9IQ2VPd1ZfQ1FZTHU0TG94Um4tRkNPWlEwUFFRcWNkUVptQnRRakZkT2hZSlFKZzVLeGJyeG5kUDUxTnpXcWtLemN5bWhJ?oc=5",
+  "tags": [
+   "документы",
+   "город",
+   "почта"
+  ],
+  "cat": "dokumenty",
+  "rank": 3,
+  "district": "",
+  "src_title": "Warum Ihr bald Post von der Stadt Dresden bekommen könntet - TAG24",
+  "tr": {
+   "ru": {
+    "title": "Городская администрация Дрездена готовит массовую рассылку писем жителям",
+    "text": "Власти Дрездена уведомили о планируемой официальной почтовой рассылке, которую в ближайшее время получат многие горожане. Городские службы направляют письма в рамках актуализации административных данных и плановых проверок. Жителям рекомендуют внимательно ознакомиться с содержанием писем и при необходимости отправить запрошенные ответы в указанные сроки.",
+    "why": "Полученные письма от ведомств требуют внимания, чтобы избежать просрочки ответов.",
+    "bullets": [
+     "Мэрия Дрездена разошлет жителям официальные уведомления",
+     "Касается получателей муниципальной корреспонденции",
+     "Проверяйте почтовый ящик и соблюдайте сроки ответа"
+    ]
+   },
+   "uk": {
+    "title": "Адміністрація Дрездена готує масову розсилку листів жителям",
+    "text": "Міська влада Дрездена попередила про масштабну поштову розсилку, яку найближчим часом отримають багато городян. Служби надсилають листи в межах оновлення адміністративних даних та планових перевірок. Жителям радять уважно перевірити кореспонденцію та за потреби надати відповіді у визначені строки.",
+    "why": "Офіційні листи від міських відомств вимагають уваги, аби не пропустити встановлені терміни.",
+    "bullets": [
+     "Мерія Дрездена розішле мешканцям офіційні листи",
+     "Стосується отримувачів міської кореспонденції",
+     "Перевіряйте поштову скриньку та дотримуйтесь термінів відповіді"
+    ]
+   },
+   "de": {
+    "title": "Dresdner Stadtverwaltung plant großangelegten Bürgerbrief-Versand",
+    "text": "Die Stadt Dresden kündigt eine umfangreiche Postwurfsendung an, die in Kürze bei vielen Bürgern im Briefkasten landen wird. Die Schreiben dienen der Datenaktualisierung und planmäßigen Verwaltungserfassungen. Empfänger werden gebeten, die Unterlagen aufmerksam zu prüfen und erforderliche Rückmeldungen fristgerecht einzureichen.",
+    "why": "Behördenschreiben sollten zügig geprüft werden, um keine Rückmeldefristen zu versäumen.",
+    "bullets": [
+     "Stadtverwaltung Dresden versendet behördliche Briefe an Bürger",
+     "Relevant für alle Empfänger städtischer Post",
+     "Briefkasten prüfen und Rückmeldefristen beachten"
+    ]
+   },
+   "en": {
+    "title": "Dresden city administration to mail out letters to residents",
+    "text": "The Dresden municipal administration has announced a large-scale mailing that many residents will receive shortly. The letters are being sent out for administrative data updates and routine registry checks. Citizens are advised to review the contents carefully and return any requested information on time.",
+    "why": "Official letters require prompt attention to avoid missing response deadlines.",
+    "bullets": [
+     "Dresden city hall to send out official notifications",
+     "Concerns recipients of municipal mailings",
+     "Check your mailbox and keep track of deadlines"
+    ]
+   },
+   "tr": {
+    "title": "Dresden şehir yönetimi sakinlere toplu posta gönderilmesine hazırlanıyor",
+    "text": "Dresden makamları, önümüzdeki günlerde birçok şehir sakininin alacağı planlı resmi bir posta gönderisi hakkında bilgilendirmede bulundu. Belediye birimleri, idari verilerin güncellenmesi ve rutin denetimler kapsamında mektuplar gönderiyor. Sakinlerin, mektupların içeriğini dikkatlice incelemeleri ve gerekirse istenen yanıtları belirtilen süre içinde göndermeleri tavsiye ediliyor.",
+    "why": "Resmi kurumlardan gelen mektupların, yanıt sürelerinin aşılmaması için dikkatle incelenmesi gerekiyor.",
+    "bullets": [
+     "Dresden belediyesi sakinlere resmi bildirimler gönderecek",
+     "Belediye yazışmalarının alıcılarını ilgilendiriyor",
+     "Posta kutunuzu kontrol edin ve yanıt sürelerine uyun"
+    ]
+   },
+   "ar": {
+    "title": "إدارة مدينة درسدن تستعد لإرسال رسائل بريدية جماعية للسكان",
+    "text": "أخطرت سلطات درسدن بشأن إرسال بريدي رسمي تخطط له والذي سيتلقاه العديد من سكان المدينة في المستقبل القريب. ترسل الخدمات البلدية الرسائل في إطار تحديث البيانات الإدارية عمليات التفتيش المخططة. يُنصح السكان بقراءة محتوى الرسائل بعناية وإرسال الردود المطلوبة في المواعيد المحددة إذا لزم الأمر.",
+    "why": "تتطلب الرسائل الواردة من الجهات الحكومية اهتماماً لتجنب تأخير الردود.",
+    "bullets": [
+     "بلدية درسدن سترسل إشعارات رسمية للسكان",
+     "تتعلق بمستلمي المراسلات البلدية",
+     "تحقق من صندوق البريد الخاص بك والتزم بمواعيد الرد"
+    ]
+   },
+   "pl": {
+    "title": "Urząd miasta w Dreźnie przygotowuje masową wysyłkę listów do mieszkańców",
+    "text": "Władze Drezna poinformowały o planowanej urzędowej wysyłce pocztowej, którą w najbliższym czasie otrzyma wielu mieszkańców. Służby miejske wysyłają listy w ramach aktualizacji danych administracyjnych oraz planowych kontroli. Mieszkańcom zaleca się uważne zapoznanie się z treścią korespondencji i w razie potrzeby przesłanie żądanych odpowiedzi w wyznaczonym terminie.",
+    "why": "Otrzymane listy z urzędów wymagają uwagi, aby uniknąć opóźnień w udzieleniu odpowiedzi.",
+    "bullets": [
+     "Magistrat w Dreźnie rozesłać urzędowe zawiadomienia do mieszkańców",
+     "Dotyczy odbiorców korespondencji miejskiej",
+     "Sprawdzaj skrzynkę pocztową i dotrzymuj terminów odpowiedzi"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "a7803c72e42809cd",
+  "city": "dresden",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-v-drezdene-obyavleno-preduprezhdenie-o-gololeditse-na-dorogah-a780",
+  "source": "tixio - Nachrichten",
+  "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbFdCdU4zTmlfUXl6TWJnS3l5RkxyWDNaOUlndF9rMVJveXFPY0JBbHFibUdPb1BLeE4zMkJhTGhFSnV0UERWSklxeGhjOHVlSEV1elFObC1nQ2xOLVFsVFpSM1FtVV9ieTlvS3hWaW1PY2Uxb1c5UGNVNThLd1J3NzNPYUpvOFBzNDlsTVZfYU9zUHdpQlRVcUJOMU94Y0hyMElMeUhSLXJVUjRqT3BFOWxNemlPNFE?oc=5",
+  "tags": [
+   "погода",
+   "транспорт",
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "",
+  "src_title": "Warnung vor Glätte für den Erzgebirgskreis, die Stadt Dresden und weitere Gebiete - tixio - Nachrichten",
+  "tr": {
+   "ru": {
+    "title": "В Дрездене объявлено предупреждение о гололедице на дорогах",
+    "text": "Метеорологи предупредили жителей Дрездена и соседнего округа Erzgebirgskreis об опасности сильной гололедицы. Из-за перепадов температур и влажности на проезжей части и тротуарах образуется тонкий слой льда. Дорожные службы приведены в повышенную готовность для обработки трасс противогололедными смесями.",
+    "why": "Водителям и пешеходам следует закладывать больше времени на дорогу из-за риска скольжения.",
+    "bullets": [
+     "В Дрездене и окрестностях ожидается гололедица",
+     "Касается всех автомобилистов и пешеходов",
+     "Снижайте скорость и будьте внимательны на дорогах"
+    ]
+   },
+   "uk": {
+    "title": "У Дрездені оголошено попередження про ожеледицю на дорогах",
+    "text": "Метеорологи попередили мешканців Дрездена та сусіднього району Erzgebirgskreis про ризик сильної ожеледиці. Через перепади температури та підвищену вологість на дорогах і тротуарах утворюється тонка крижана кірка. Дорожні служби приведені в стан підвищеної готовності для обробки покриття реагентами.",
+    "why": "Водіям і пішоходам варто закладати більше часу на дорогу через небезпеку посковзнутися.",
+    "bullets": [
+     "У Дрездені та околицях очікується ожеледиця",
+     "Стосується водіїв і пішоходів",
+     "Знижуйте швидкість і будьте уважні на дорозі"
+    ]
+   },
+   "de": {
+    "title": "Glättewarnung für Dresden und Umgebung herausgegeben",
+    "text": "Meteorologen warnen Verkehrsteilnehmer in Dresden und im benachbarten Erzgebirgskreis vor gefährlicher Straßenglätte. Wegen schwankender Temperaturen und Nässe kann sich auf Straßen und Gehwegen tückisches Blitzeis bilden. Die Winterdienste sind in erhöhter Alarmbereitschaft, um Strecken frühzeitig zu streuen.",
+    "why": "Autofahrer und Fußgänger sollten wegen Rutschgefahr mehr Zeit für ihre Wege einplanen.",
+    "bullets": [
+     "Glättewarnung für Dresden und den Erzgebirgskreis",
+     "Gilt für alle Autofahrer und Fußgänger",
+     "Fahrweise anpassen und Vorsicht auf Wegen walten lassen"
+    ]
+   },
+   "en": {
+    "title": "Ice warning issued for roads across Dresden",
+    "text": "Meteorologists have issued a severe black ice warning for Dresden and the neighboring Erzgebirgskreis district. Fluctuating temperatures and moisture are creating slick conditions on roads and sidewalks. Road maintenance crews are on high alert to treat surfaces with de-icing materials.",
+    "why": "Drivers and pedestrians should allow extra travel time due to slippery conditions.",
+    "bullets": [
+     "Black ice warning issued for Dresden and region",
+     "Affects both drivers and pedestrians",
+     "Reduce speed and take extra caution on the roads"
+    ]
+   },
+   "tr": {
+    "title": "Dresden'de yollarda buzlanma uyarısı yapıldı",
+    "text": "Meteorologlar, Dresden ve komşu Erzgebirgskreis bölgesi sakinlerini şiddetli gizli buzlanma tehlikesine karşı uyardı. Sıcaklık dalgalanmaları ve nem nedeniyle yollarda ve kaldırımlarda ince bir buz tabakası oluşuyor. Yol bakım ekipleri, yolları buz önleyici solüsyonlarla işlemek üzere yüksek alarma geçirildi.",
+    "why": "Sürücüler ve yayalar, kayma riski nedeniyle yolculukları için daha fazla zaman ayırmalıdır.",
+    "bullets": [
+     "Dresden ve çevresinde buzlanma bekleniyor",
+     "Tüm sürücüleri ve yayaları ilgilendiriyor",
+     "Hızınızı düşürün ve yollarda dikkatli olun"
+    ]
+   },
+   "ar": {
+    "title": "إعلان تحذير من تشكل الجليد على الطرق في درسدن",
+    "text": "حذر علماء الأجواء سكان درسدن ومنطقة أرتسجيبيرغسكرايس المجاورة من خطر تشكل طبقات الجليد الخطيرة. وبسبب تقلبات درجات الحرارة والرطوبة، تتشكل طبقة رقيقة من الجليد على الطرق والممرات. وقد وُضعت خدمات الطرق في حالة التأهب القصوى لمعالجة الطرق بمخاليط مضادة للانزلاق.",
+    "why": "يجب على السائقين والمشاة تخصيص وقت أطول للطريق بسبب خطر الانزلاق.",
+    "bullets": [
+     "من المتوقع حدوث جليد على الطرق في درسدن والمناطق المحيطة",
+     "يتعلق بجميع السائقين والمشاة",
+     "خفض السرعة وكن حذراً على الطرق"
+    ]
+   },
+   "pl": {
+    "title": "W Dreźnie ogłoszono ostrzeżenie przed gołoledzą na drogach",
+    "text": "Meteorologowie ostrzegli mieszkańców Drezna i sąsiadującego powiatu Erzgebirgskreis przed niebezpieczeństwem silnej gołoledzi. Z powodu wahań temperatur i wilgotności na jezdнях i chodnikach tworzy się cienka warstwa lodu. Służby drogowe zostały postawione w stan gotowości, aby posypać trasy solą i piaskiem.",
+    "why": "Kierowcy i piesi powinni zaplanować więcej czasu na drogę ze względu na ryzyko poślizgu.",
+    "bullets": [
+     "W Dreźnie i okolicach spodziewana jest gołoledź",
+     "Dotyczy wszystkich kierowców i pieszych",
+     "Zmniejsz prędkość i bądź ostrożny na drogach"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "db00ebd2fde7d6c0",
+  "city": "leipzig",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-politsiya-rassleduet-pokushenie-na-ubiystvo-v-parke-za-operoy-v-leypts-db00",
+  "source": "TAG24",
+  "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORnpKU00zY1NCUzZtdEVNV3R3NFM2ck9KUW1KS0hqZTdNMFBqZnhMTGNDd0ZNWTVxYm1hOEJwT2I2VkNlMWFhdkl2QUduWFJyS2pJZXo5TXB6cGJ2ZjhxN3pVNDJlWWdYN1dUWFFMcGdUaGstVlFGbWI1Z2h3dDdma0MzVXBrQ0RKeXdoS016blJEaEtwSm53LXZlQnlRdmFxQnc?oc=5",
+  "tags": [
+   "безопасность",
+   "криминал",
+   "полиция"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Leipzigs gefährlichster Park: Mordversuch hinter der Oper - TAG24",
+  "tr": {
+   "ru": {
+    "title": "Полиция расследует покушение на убийство в парке за Оперой в Лейпциге",
+    "text": "В парке за Лейпцигской оперой произошло нападение, которое правоохранительные органы квалифицировали как попытку убийства. Полиция оцепила место происшествия и выясняет обстоятельства случившегося. Этот зеленый массив в центре города давно считается криминогенной зоной из-за частых инцидентов с насилием и наркоторговлей.",
+    "why": "Горожанам рекомендуют соблюдать осторожность и избегать прогулок в парке у Оперы в темное время суток.",
+    "bullets": [
+     "В парке за Оперой произошло тяжкое нападение, полиция ведет следствие",
+     "Касается жителей центра и прохожих",
+     "Проявляйте осторожность и избегайте этот район ночью"
+    ]
+   },
+   "uk": {
+    "title": "Поліція розслідує замах на вбивство в парку за Оперою в Лейпцигу",
+    "text": "У парку за Лейпцизькою оперою стався напад, який правоохоронці кваліфікували як замах на вбивство. Поліція оточила місце події та встановлює всі обставини. Ця паркова зона в центрі міста вже тривалий час вважається проблемною через регулярні інциденти з насильством і наркоторгівлею.",
+    "why": "Жителям радять бути обачними й уникати прогулянок у парку біля Опери в темну пору доби.",
+    "bullets": [
+     "Тяжкий напад у парку за Оперою: поліція веде розслідування",
+     "Стосується мешканців центру та перехожих",
+     "Будьте обережні та уникайте цієї зони вночі"
+    ]
+   },
+   "de": {
+    "title": "Versuchtes Tötungsdelikt im Park hinter der Leipziger Oper: Polizei ermittelt",
+    "text": "Im Park hinter der Oper Leipzig ist es zu einem schweren Angriff gekommen, den die Ermittler als versuchtes Tötungsdelikt einstufen. Die Polizei sicherte den Tatort weiträumig ab und ermittelt zu den Hintergründen. Die Grünanlage im Stadtzentrum gilt seit Längerem als Kriminalitätsschwerpunkt wegen Gewaltdelikten und Drogenhandels.",
+    "why": "Passanten wird empfohlen, den Park an der Oper vor allem bei Dunkelheit zu meiden.",
+    "bullets": [
+     "Schwere Gewalttat im Opernpark: Polizei ermittelt wegen versuchter Tötung",
+     "Wichtig für Anwohner der Innenstadt und Passanten",
+     "Bereich meiden und nachts besondere Vorsicht walten lassen"
+    ]
+   },
+   "en": {
+    "title": "Police investigate attempted murder in park behind Leipzig Opera",
+    "text": "An attack classified by authorities as attempted murder has occurred in the park behind the Leipzig Opera. Police cordoned off the area and are investigating the circumstances. The central park area has long been considered a crime hotspot due to recurring violence and illicit drug trade.",
+    "why": "Residents and visitors are advised to exercise caution and avoid the park after dark.",
+    "bullets": [
+     "Violent attack in park behind Opera: attempted murder investigation underway",
+     "Concerns downtown residents and passersby",
+     "Exercise caution and avoid the area at night"
+    ]
+   },
+   "tr": {
+    "title": "Leipzig'de Opera binasının arkasındaki parkta cinayete teşebbüs soruşturuluyor",
+    "text": "Leipzig Opera binasının arkasındaki parkta kolluk kuvvetlerinin cinayete teşebbüs olarak nitelendirdiği bir saldırı gerçekleşti. Polis olay yerini ablukaya aldı ve olayın koşullarını araştırıyor. Şehir merkezindeki bu yeşil alan, sık yaşanan şiddet olayları ve uyuşturucu ticareti nedeniyle uzun süredir suç potansiyeli yüksek bir bölge olarak kabul ediliyor.",
+    "why": "Vatandaşlara, hava karardıktan sonra Opera binasının yakınındaki parkta yürüyüş yapmaktan kaçınmaları ve dikkatli olmaları öneriliyor.",
+    "bullets": [
+     "Opera binasının arkasındaki parkta ciddi bir saldırı meydana geldi, polis soruşturma yürütüyor",
+     "Şehir merkezinde yaşayanları ve yoldan geçenleri ilgilendiriyor",
+     "Tedbirli olun ve gece bu bölgeden kaçının"
+    ]
+   },
+   "ar": {
+    "title": "الشرطة تحقق في محاولة قتل في الحديقة خلف الأوبرا في لايبزيغ",
+    "text": "قع هجوم في الحديقة الواقعة خلف دار الأوبرا في لايبزيغ، والذي وصفته قوات إنفاذ القانون بأنه محاولة قتل. قامت الشرطة بتطويق مكان الحادث وتتحقق من ملابسات ما حدث. تعتبر هذه المساحة الخضراء في وسط المدينة منذ فترة طويلة منطقة خطرة بسبب الحوادث المتكررة للعنف وتجارة المخدرات.",
+    "why": "يُنصح المواطنون بتوخي الحذر وتجنب المشي في الحديقة بالقرب من الأوبرا في وقت متأخر من الليل.",
+    "bullets": [
+     "وقع هجوم خطير في الحديقة خلف الأوبرا والشرطة تجري تحقيقات",
+     "يخص سكان المركز والمارة",
+     "توخي الحذر وتجنب هذه المنطقة ليلاً"
+    ]
+   },
+   "pl": {
+    "title": "Policja bada usiłowanie zabójstwa w parku za Operą w Lipsku",
+    "text": "W parku za Operą w Lipsku doszło do napaści, którą organy ścigania zakwalifikowały jako usiłowanie zabójstwa. Policja otoczyła miejsce zdarzenia i wyjaśnia okoliczności incydentu. Ten zielony teren w centrum miasta od dawna uchodzi za strefę podwyższonego ryzyka ze względu na częste incydenty z użyciem przemocy i handel narkotykami.",
+    "why": "Mieszkańcom zaleca się zachowanie ostrożności i unikanie spacerów w parku przy Operze po zmroku.",
+    "bullets": [
+     "W parku za Operą doszło do poważnego ataku, policja prowadzi śledztwo",
+     "Dotyczy mieszkańców centrum i przechodniów",
+     "Zachowaj ostrożność i omijaj tę okolicę w nocy"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "53aae96446dc5af2",
+  "city": "nuernberg",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-avariya-na-trasse-a3-v-storonu-nyurnberga-sezd-perekryt-iz-za-perevern-53aa",
+  "source": "DIE ZEIT",
+  "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pTjhLaHJTZFl1X1ZNb01WVkhkSGVYMHMwTHRMbGE2cDl6T2Q1WVZfNk1QbU43Zk91VXc1cVY5cFBOOF95dWZXRkhobXo3NUxvaDFlZWQ1OVRKRXdqbllaZXFDRU95Nmx0YkNfUkFxQ3FvbmxlVzZvMnliNkYyUQ?oc=5",
+  "tags": [
+   "транспорт",
+   "безопасность"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "A3 Richtung Nürnberg: Lkw kippt um - A3-Überleitung gesperrt - DIE ZEIT",
+  "tr": {
+   "ru": {
+    "title": "Авария на трассе A3 в сторону Нюрнберга: съезд перекрыт из-за перевернувшейся фуры",
+    "text": "Грузовой автомобиль опрокинулся на развязке в направлении Нюрнберга на автобане A3. В результате происшествия съезд на трассе оказался заблокирован для движения транспорта. На месте происшествия работают экстренные службы и эвакуационная техника. Водителям рекомендуют планировать маршруты в объезд аварийной зоны.",
+    "why": "Автомобилистам на трассе A3 придется столкнуться с пробками или объезжать место ДТП.",
+    "bullets": [
+     "На автобане A3 опрокинулся грузовик, съезд заблокирован",
+     "Касается водителей, следующих в направлении Нюрнберга",
+     "Используйте навигатор для поиска путей объезда"
+    ]
+   },
+   "uk": {
+    "title": "Аварія на автобані A3 в бік Нюрнберга: з'їзд перекрито через перекинуту фуру",
+    "text": "Вантажівка перекинулася на розв'язці в напрямку Нюрнберга на автобані A3. Через інцидент з'їзд із траси повністю заблоковано для руху транспорту. На місці працюють екстрені служби та спецтехніка для евакуації. Водіям рекомендують планувати маршрути в об'їзд аварійної ділянки.",
+    "why": "Водіям на трасі A3 доведеться зіткнутися із заторами або шукати шляхи об'їзду місця ДТП.",
+    "bullets": [
+     "На трасі A3 перекинулася вантажівка, з'їзд перекрито",
+     "Стосується водіїв, які прямують у бік Нюрнберга",
+     "Використовуйте навігатори для пошуку об'їзних шляхів"
+    ]
+   },
+   "de": {
+    "title": "Unfall auf der A3 Richtung Nürnberg: Ausfahrt nach Lkw-Überschlag gesperrt",
+    "text": "Auf der Autobahn A3 ist an einer Anschlussstelle in Fahrtrichtung Nürnberg ein Lastwagen umgekippt. Infolge des Unfalls musste die Abfahrt für den Verkehr voll gesperrt werden. Rettungsdienste und Bergungsfahrzeuge sind vor Ort im Einsatz. Autofahrern wird geraten, die Unfallstelle weiträumig zu umfahren.",
+    "why": "Auf der A3 müssen Verkehrsteilnehmer mit Staus und Verzögerungen rechnen oder ausweichen.",
+    "bullets": [
+     "Lkw auf A3 umgestürzt: Anschlussstelle voll gesperrt",
+     "Betrifft Autofahrer in Fahrtrichtung Nürnberg",
+     "Verkehrsbehinderungen einplanen und Bereich umfahren"
+    ]
+   },
+   "en": {
+    "title": "Crash on A3 toward Nuremberg: Exit closed after truck overturns",
+    "text": "A truck has overturned at an interchange on the A3 autobahn heading toward Nuremberg. As a result, the exit has been completely closed to traffic. Emergency responders and recovery vehicles are working at the scene. Drivers are advised to seek alternative routes around the crash site.",
+    "why": "Drivers traveling on the A3 face traffic delays or will need to divert around the scene.",
+    "bullets": [
+     "Truck overturns on A3 autobahn, exit blocked",
+     "Concerns drivers heading toward Nuremberg",
+     "Check navigation apps for detour options"
+    ]
+   },
+   "tr": {
+    "title": "Nürnberg yönündeki A3 otoyolunda kaza: Devrilen tır nedeniyle gişe kapalı",
+    "text": "Nürnberg yönündeki A3 otoyolunun kavşağında bir kamyon devrildi. Olay sonucunda otoyoldaki çıkış trafiğe kapatıldı. Acil durum ekipleri ve kurtarma araçları olay yerinde çalışmalarını sürdürüyor. Sürücülere kaza bölgesinden kaçınmak için alternatif güzergahlar planlamaları öneriliyor.",
+    "why": "A3 otoyolundaki sürücüler trafik sıkışıklığıyla karşılaşacak veya kaza yerini dolanmak zorunda kalacak.",
+    "bullets": [
+     "A3 otoyolunda kamyon devrildi, çıkış yolu kapalı",
+     "Nürnberg yönüne giden sürücüleri ilgilendiriyor",
+     "Alternatif rotalar bulmak için navigasyon kullanın"
+    ]
+   },
+   "ar": {
+    "title": "حادث على طريق A3 السريع باتجاه نورمبرغ: إغلاق المخرج بسبب انقلاب شاحنة",
+    "text": "انقلبت شاحنة على تقاطع الطرق في اتجاه نورمبرغ على طريق A3 السريع. ونتيجة للحادث، تم إغلاق المخرج على الطريق السريع أمام حركة المرور. تعمل فرق الطوارئ ومعدات الإنقاذ في مكان الحادث. يُنصح السائقون بتخطيط مساراتهم لتجنب منطقة الحادث.",
+    "why": "سيواجه سائقو السيارات على الطريق السريع A3 ازدحاماً مرورياً أو سيتعين عليهم الالتفاف حول موقع الحادث.",
+    "bullets": [
+     "انقلاب شاحنة على طريق A3 السريع وإغلاق المخرج",
+     "يخص السائقين المتجهين نحو نورمبرغ",
+     "استخدم نظام الملاحة للبحث عن طرق بديلة"
+    ]
+   },
+   "pl": {
+    "title": "Wypadek na autostradzie A3 w kierunku Norymbergi: zjazd zablokowany przez przewróconą ciężarówkę",
+    "text": "Samochód ciężarowy przewrócił się na węźle w kierunku Norymbergi na autostradzie A3. W wyniku zdarzenia zjazd z trasy został zablokowany dla ruchu. Na miejscu pracują służby ratunkowe oraz sprzęt holowniczy. Kierowcom zaleca się zaplanowanie tras objazdowych wokół miejsca kolizji.",
+    "why": "Kierowcy na autostradzie A3 napotkają korki lub będą musieli objąć miejsce wypadku.",
+    "bullets": [
+     "Na autostradzie A3 przewróciła się ciężarówka, zjazd zablokowany",
+     "Dotyczy kierowców jadących w kierunku Norymbergi",
+     "Skorzystaj z nawigacji, aby znaleźć trasy objazdowe"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "d178205a352fa659",
+  "city": "nuernberg",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-sboi-v-dvizhenii-poezdov-pod-nyurnbergom-iz-za-zatyanuvshihsya-stroek-d178",
+  "source": "inFranken.de",
+  "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNjBTTndOb2MtNnJvanhkNlF3RkwtLVVWWlRkT1N5dFc5UFJMRk9nNUJUSFFLN3JicUpBNDhmc1pTWVE1eVUtSlE1OVl5TzNFWFRVT2ZMdHRFRGwxMVZNTS05a3lpaGtFZmRhQzV1YkZhYl9MaUwxMElYUzY4X3VvRG8xdHBSVDN6YlhEbWNLMmJnTGd2eUwxUW0wakQ1R1ZTRmlEcGU1eGtQVFFVU3MwMmczSHpMTDVsQzlTdFRycXRQWFRsU3Zv?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "\"Nicht planmäßig beendete Bauarbeiten\" sorgen für Verspätungen und Zugausfälle - inFranken.de",
+  "tr": {
+   "ru": {
+    "title": "Сбои в движении поездов под Нюрнбергом из-за затянувшихся строек",
+    "text": "Пассажиры поездов в регионе Нюрнберга сталкиваются с задержками и отменами рейсов. Причиной транспортных проблем стали строительные работы на железнодорожных путях, которые не удалось завершить в установленный срок. Ограничения затронули как региональные маршруты, так и дальнее сообщение. Железнодорожные службы корректируют график, чтобы стабилизировать движение.",
+    "why": "Пассажирам на вокзалах Нюрнберга нужно заранее сверять статус своих рейсов перед выездом.",
+    "bullets": [
+     "Затянувшийся ремонт путей привел к отменам и опозданиям поездов",
+     "Касается пассажиров региональных линий и поездов дальнего следования",
+     "Проверяйте расписание поездов онлайн перед поездкой"
+    ]
+   },
+   "uk": {
+    "title": "Збої в русі поїздів під Нюрнбергом через затяжні ремонтні роботи",
+    "text": "Пасажири залізниці в районі Нюрнберга зазнають незручностей через затримки та скасування рейсів. Причиною стали ремонтні роботи на коліях, які не вдалося завершити у заплановані терміни. Обмеження вплинули як на регіональні маршрути, так і на поїзди далекого сполучення. Залізничні служби коригують графік для якнайшвидшої стабілізації руху.",
+    "why": "Пасажирам на вокзалах Нюрнберга варто заздалегідь перевіряти статус своїх рейсів перед виходом із дому.",
+    "bullets": [
+     "Затримка ремонтних робіт спричинила збої та скасування поїздів",
+     "Стосується пасажирів приміських рейсів та поїздів далекого сполучення",
+     "Перевіряйте розклад поїздів онлайн перед виїздом"
+    ]
+   },
+   "de": {
+    "title": "Zugausfälle und Verspätungen im Raum Nürnberg wegen verzögerter Bauarbeiten",
+    "text": "Bahnreisende im Großraum Nürnberg müssen sich auf erhebliche Verzögerungen und Zugausfälle einstellen. Hintergrund sind Gleisbauarbeiten, die nicht wie geplant abgeschlossen werden konnten. Von den Beeinträchtigungen sind sowohl der Regional- als auch der Fernverkehr betroffen. Die Bahn passt den Fahrplan an, um den Verkehr schrittweise zu stabilisieren.",
+    "why": "Reisende im Raum Nürnberg sollten ihren Zugstatus vor Fahrtantritt online prüfen.",
+    "bullets": [
+     "Verzögerte Bauarbeiten führen zu Zugausfällen und Verspätungen",
+     "Betrifft Fahrgäste im Regional- und Fernverkehr",
+     "Verbindung vor Reiseantritt online prüfen"
+    ]
+   },
+   "en": {
+    "title": "Train disruptions around Nuremberg due to delayed track work",
+    "text": "Rail passengers in the Nuremberg region are facing delays and cancellations. The travel disruptions stem from track construction work that was not completed on schedule. Both regional and long-distance services are impacted. Railway operators are adjusting timetables to gradually restore normal operations.",
+    "why": "Passengers traveling through Nuremberg should check their departure status online before leaving home.",
+    "bullets": [
+     "Delayed track work causes cancellations and late trains",
+     "Affects passengers on regional and long-distance routes",
+     "Check live train schedules online before traveling"
+    ]
+   },
+   "tr": {
+    "title": "Nürnberg yakınlarında uzayan inşaat çalışmaları nedeniyle tren seferlerinde aksamalar",
+    "text": "Nürnberg bölgesindeki tren yolcuları gecikmeler ve sefer iptalleriyle karşı karşıya kalıyor. Ulaşım sorunlarının nedeni, demiryolu hatlarında zamanında tamamlanamayan inşaat çalışmaları oldu. Kısıtlamalar hem bölgesel rotaları hem de şehirlerarası seferleri etkiledi. Demiryolu ekipleri, trafiği istikrara kavuşturmak için tarifeyi yeniden düzenliyor.",
+    "why": "Nürnberg'deki garlarda bulunan yolcuların, yola çıkmadan önce seferlerinin durumunu önceden kontrol etmeleri gerekiyor.",
+    "bullets": [
+     "Uzatılan ray onarımları trenlerin iptaline ve gecikmesine yol açtı",
+     "Bölgesel hatların ve anahat trenlerinin yolcularını ilgilendiriyor",
+     "Yolculuktan önce tren tarifesini çevrimiçi olarak kontrol edin"
+    ]
+   },
+   "ar": {
+    "title": "اضطرابات في حركة القطارات قرب نورمبرغ بسبب أعمال البناء المتأخرة",
+    "text": "يواجه ركاب القطارات في منطقة نورمبرغ تأخيرات وإلغاء للرحلات. كانت أعمال البناء على خطوط السكك الحديدية التي لم تكتمل في الوقت المحدد هي سبب مشاكل النقل. أثرت القيود على المسارات الإقليمية والرحلات الطويلة المسافة. تقوم خدمات السكك الحديدية بتعديل الجدول الزمني لتحقيق الاستقرار في حركة المرور.",
+    "why": "يحتاج الركاب في محطات نورمبرغ إلى التحقق مسبقاً من حالة رحلاتهم قبل المغادرة.",
+    "bullets": [
+     "أدت أعمال الإصلاح المطولة للخطوط إلى إلغاء وتأخير القطارات",
+     "تتعلق بركاب الخطوط الإقليمية والقطارات بعيدة المدى",
+     "تحقق من جدول مواعيد القطارات عبر الإنترنت قبل السفر"
+    ]
+   },
+   "pl": {
+    "title": "Utrudnienia w ruchu pociągów pod Norymbergą z powodu przedłużających się prac budowlanych",
+    "text": "Pasażerowie pociągów w regionie Norymbergi napotykają opóźnienia i odwołania kursów. Przyczyną problemów transportowych były prace budowlane na torach kolejowych, których nie udało się ukończyć w terminie. Ograniczenia objęły zarówno trasy regionalne, jak i połączenia dalekobieżne. Służby kolejowe korygują rozkład jazdy, aby ustabilizować ruch.",
+    "why": "Pasażerowie na dworcach w Norymberdze muszą wcześniej sprawdzać status swoich połączeń przed wyjazdem.",
+    "bullets": [
+     "Przedłużający się remont torów doprowadził do odwołań i opóźnień pociągów",
+     "Dotyczy pasażerów linii regionalnych i pociągów dalekobieżnych",
+     "Sprawdzaj rozkład jazdy pociągów online przed podróżą"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "101a77461daeb71e",
+  "city": "hannover",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-glava-volkswagen-oliver-blyume-obnadezhil-zavod-v-gannovere-101a",
+  "source": "NDR.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHF1Q0FiOEJaOWkyWjd1OGV2ZjBBd3hQejI5bkZvUWM1bnBOVW1xMTBzazhkeDUtQmdMYVN0SHBNZHFSVGdOdE1oRFFyaEY2ZlFzdExPbFZubHVERUVUVUc2Y2hMbmJkbXpTcERfbEdwTE9hdWZWSGRZWFlJckFFV2lzcFZ2bGozRjJtLXVkNGFEb2VucWoyMEhEN3Nqbjc4ZEF6Rml3STVRelA2T0hZcENGeFg1bkhTYWc?oc=5",
+  "tags": [
+   "работа",
+   "город"
+  ],
+  "cat": "rabota",
+  "rank": 4,
+  "district": "",
+  "src_title": "VW-Chef Blume schürt Hoffnung für Emden und Hannover - NDR.de",
+  "tr": {
+   "ru": {
+    "title": "Глава Volkswagen Оливер Блюме обнадежил завод в Ганновере",
+    "text": "Руководитель концерна Volkswagen Оливер Блюме выступил с оптимистичными заявлениями о перспективах предприятий в Эмдене и Ганновере. Заявления сделаны на фоне масштабных дискуссий о планах реструктуризации и снижения издержек в компании. Для ганноверского завода это сигнал о возможном сохранении производственных мощностей. Детали будущих программ развития и занятости уточняются руководством.",
+    "why": "Сотрудники завода в Ганновере получают перспективу стабильной занятости в период реформ.",
+    "bullets": [
+     "Глава VW высказался о стабильном будущем завода в Ганновере",
+     "Касается персонала предприятия и смежных производств",
+     "Следите за официальными сообщениями руководства автоконцерна"
+    ]
+   },
+   "uk": {
+    "title": "Очільник Volkswagen Олівер Блюме висловив оптимізм щодо заводу в Ганновері",
+    "text": "Керівник концерну Volkswagen Олівер Блюме виступив з оптимістичними заявами щодо перспектив підприємств в Емдені та Ганновері. Його слова пролунали на тлі масштабних обговорень програм реструктуризації та скорочення витрат. Для заводу в Ганновері це сигнал про можливе збереження виробничих потужностей. Деталі подальших планів розвитку та збереження зайнятості ще узгоджуються керівництвом.",
+    "why": "Працівники заводу в Ганновері отримують надію на стабільну зайнятість у період реформ.",
+    "bullets": [
+     "Глава VW зробив обнадійливу заяву про завод у Ганновері",
+     "Стосується персоналу підприємства та суміжних виробництв",
+     "Стежте за офіційними повідомленнями керівництва автоконцерну"
+    ]
+   },
+   "de": {
+    "title": "VW-Chef Oliver Blume macht Werk Hannover Hoffnung",
+    "text": "Volkswagen-Chef Oliver Blume hat sich zuversichtlich zur Zukunft der Standorte Emden und Hannover geäußert. Die Äußerungen fallen in eine Zeit intensiver Debatten über Restrukturierungsmaßnahmen und Sparprogramme im Konzern. Für das Werk in Hannover gilt die Botschaft als Signal für den Erhalt von Fertigungskapazitäten. Konkrete Details zu künftigen Modellen und Beschäftigungssicherung stehen noch aus.",
+    "why": "Für die Beschäftigten im Werk Hannover zeichnet sich eine stabilere Perspektive während des Umbaus ab.",
+    "bullets": [
+     "VW-Chef Blume stellt Perspektiven für Standort Hannover in Aussicht",
+     "Relevant für Belegschaft und Zulieferbetriebe",
+     "Offizielle Mitteilungen der Konzernführung verfolgen"
+    ]
+   },
+   "en": {
+    "title": "Volkswagen CEO Oliver Blume offers reassurance to Hanover plant",
+    "text": "Volkswagen CEO Oliver Blume has delivered an optimistic outlook for the company's manufacturing sites in Emden and Hanover. His remarks arrive amidst intense discussions over corporate restructuring and cost-cutting initiatives. For the Hanover plant, this signals the likely retention of production capacity. Specific details on future model allocations and job security are still being finalized.",
+    "why": "Workers at the Hanover plant gain prospects for job stability during company reforms.",
+    "bullets": [
+     "VW CEO Blume signals positive outlook for Hanover plant",
+     "Directly affects plant employees and supplier networks",
+     "Follow official statements from Volkswagen management"
+    ]
+   },
+   "tr": {
+    "title": "Volkswagen CEO'su Oliver Blume'den Hannover fabrikasına umut veren açıklama",
+    "text": "Volkswagen Grubu CEO'su Oliver Blume, Emden ve Hannover'deki tesislerin geleceği hakkında iyimser açıklamalarda bulundu. Açıklamalar, şirketteki geniş kapsamlı yeniden yapılandırma ve maliyet düşürme planlarına dair tartışmaların fonunda yapıldı. Hannover fabrikası için bu durum, üretim kapasitesinin korunabileceğine dair bir sinyal niteliğinde. Gelecek kalkınma ve istihdam programlarının detayları yönetim tarafından netleştiriliyor.",
+    "why": "Hannover fabrikasının çalışanları, reform döneminde istikrarlı bir istihdam perspektifine kavuşuyor.",
+    "bullets": [
+     "VW CEO'su Hannover fabrikasının istikrarlı geleceğinden söz etti",
+     "İşletme personelini ve yan sanayi üretimini ilgilendiriyor",
+     "Otomotiv üreticisinin yönetiminin resmi açıklamalarını takip edin"
+    ]
+   },
+   "ar": {
+    "title": "رئيس فولكس فاجن أوليفر بلومه يبعث بالأمل لمصنع هانوفر",
+    "text": "أدلى رئيس مجموعة فولكس فاجن، أوليفر بلومه، بتصريحات متفائلة حول آفاق الشركات في إمدن وهانوفر. جاءت هذه التصريحات على خلفية نقاشات واسعة النطاق حول خطط إعادة الهструкرة وخفض التكاليف في الشركة. بالنسبة لمصنع هانوفر، تعد هذه إشارة إلى احتمال الحفاظ على القدرات الإنتاجية. يتم توضيح تفاصيل برامج التنمية والتوظيف المستقبلية من قبل الإدارة.",
+    "why": "يحصل موظفو المصنع في هانوفر على أفق توظيف مستقر في فترة الإصلاحات.",
+    "bullets": [
+     "رئيس فولكس فاجن يتحدث عن المستقبل المستقرار لمصنع هانوفر",
+     "يتعلق بموظفي المؤسسة والإنتاج المرتبط بها",
+     "تابع التصريحات الرسمية لإدارة شركة السيارات"
+    ]
+   },
+   "pl": {
+    "title": "Szef Volkswagena Oliver Blume dał nadzieję fabryce w Hanowerze",
+    "text": "Szef koncernu Volkswagen Oliver Blume wypowiedział się w optymistycznym tonie o perspektywach zakładów w Emden i Hanowerze. Oświadczenia te padły na tle szeroko zakrojonych dyskusji o planach restrukturyзации i obniżenia kosztów w firmie. Dla fabryki w Hanowerze to sygnał o możliwym zachowaniu mocy produkcyjnych. Szczegóły przyszłych programów rozwoju i zatrudnienia są doprecyzowywane przez kierownictwo.",
+    "why": "Pracownicy zakładu w Hanowerze zyskują perspektywę stabilnego zatrudnienia w okresie reform.",
+    "bullets": [
+     "Szef VW wypowiedział się o stabilnej przyszłości fabryki w Hanowerze",
+     "Dotyczy personelu zakładu oraz powiązanych produkcji",
+     "Śledź oficjalne komunikaty kierownictwa koncernu samochodowego"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "6545056695d1515b",
+  "city": "hannover",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-v-gannovere-perekryli-suedschnellweg-iz-za-smescheniya-mosta-cherez-re-6545",
+  "source": "HAZ",
+  "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdEJoVllFcVhmaV92eXU1cG1jT2wwaXJBWE5QVDdiR2tDLWcyZ3pvY3c2cmZzX2lhZGE5WU1OQVJyYnhFRHdXbTVKdTJEZVMzY1FRdFBvLWloNFdQdXRqdWZZWGV2Uy1VZG1zNzN3V2M2QXhPeEdidVJiN05YbEFkNTlFQmUxVTBtM1A2VldORHR5cy1VTjNrcjg0dWdoNHNzczg4c0pvSkJUWEwzSF8wOFdKSFlLQk44YW9QODVhQ20ta1pNSWptaGxUOXFTaTVNa2FhV0JZOWdZSUtGODFxcNIB_AFBVV95cUxPQ1E5OXdmeGZnMmRnQkF1U0ZaOGxjb21ZeWxZbVJBaS1ZVGdkOUpxWGxJVGlMWjFvS0xMQ0lhLVQwZ3FhQWNOSmFhS2hrWU5SR0RGdldJdlFFNlFKLW5FVE51S1psb3BRWkpUdXF6QnJDMl9qc0ZZeUFVOTVFbHVyTTBZaG80NW04cnhxM0FCU0VOVjNJUkkyVXV1ZS11MjFLTGJtUUpXcDU4eXhEX0xkbFRTcGE4R0h5a3p2MEdIb2EwUktFS1lLM3hLNlk0UW9abGRRSkxXcjdhdDJ0cnZ5cXBxNWtRWkNIc1U4ajNPVGtGV2NNWi04YTNueDA?oc=5",
+  "tags": [
+   "транспорт",
+   "город"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Hannover: Südschnellweg gesperrt – Sensoren melden Veränderungen an Leinebrücke - HAZ",
+  "tr": {
+   "ru": {
+    "title": "В Ганновере перекрыли Südschnellweg из-за смещения моста через реку Лайне",
+    "text": "Движение по магистрали Südschnellweg в Ганновере полностью перекрыли из-за опасных показателей датчиков на мосту Leinebrücke. Электронные приборы зафиксировали изменения в несущих конструкциях объекта. Специалисты начали срочную внеплановую проверку мостового перехода для оценки его безопасности. Автомобилистам приходится искать объездные пути через городские улицы.",
+    "why": "Водителям нужно закладывать дополнительное время на поездки и объезжать закрытый участок.",
+    "bullets": [
+     "Магистраль Südschnellweg перекрыта для движения транспорта",
+     "Касается автомобилистов, следующих через реку Лайне",
+     "Выбирайте объездные маршруты и следите за обновлениями"
+    ]
+   },
+   "uk": {
+    "title": "У Ганновері перекрили Südschnellweg через зсув мосту через річку Лайне",
+    "text": "Рух магістраллю Südschnellweg у Ганновері повністю перекрили через небезпечні показники датчиків на мосту Leinebrücke. Електронні прилади зафіксували зміни в несних конструкціях об'єкта. Фахівці розпочали термінову позапланову перевірку мостового переходу задля оцінки його безпеки. Автомобілістам доводиться шукати об'їзні шляхи міськими вулицями.",
+    "why": "Водіям потрібно закладати додатковий час на поїздки та об'їжджати закриту ділянку.",
+    "bullets": [
+     "Магістраль Südschnellweg перекрита для руху транспорту",
+     "Стосується автомобілістів, які прямують через річку Лайне",
+     "Обирайте об'їзні маршрути та стежте за оновленнями"
+    ]
+   },
+   "de": {
+    "title": "Hannover: Südschnellweg wegen Bewegung an Leinebrücke gesperrt",
+    "text": "Der Verkehr auf dem Südschnellweg in Hannover wurde wegen auffälliger Sensorwerte an der Leinebrücke komplett gestoppt. Elektronische Messgeräte hatten Veränderungen an der Tragstruktur des Bauwerks registriert. Fachleute haben eine dringende Sonderprüfung des Brückenübergangs zur Sicherheitseinschätzung begonnen. Autofahrer müssen Umwege über das Stadtgebiet in Kauf nehmen.",
+    "why": "Pendler und Autofahrer müssen mehr Reisezeit einplanen und den gesperrten Bereich umfahren.",
+    "bullets": [
+     "Südschnellweg für den Fahrzeugverkehr gesperrt",
+     "Betrifft Autofahrer mit Weg über die Leine",
+     "Umleitungen nutzen und aktuelle Verkehrsinfos beachten"
+    ]
+   },
+   "en": {
+    "title": "Südschnellweg in Hanover closed due to bridge movement over the Leine river",
+    "text": "Traffic on the Südschnellweg in Hanover has been completely shut down following concerning sensor readings at the Leinebrücke bridge. Electronic devices detected shifts in the structure's load-bearing elements. Specialists have launched an urgent, unscheduled inspection of the bridge to assess its safety. Motorists are forced to seek alternative routes through city streets.",
+    "why": "Drivers need to plan extra travel time and detour around the closed section.",
+    "bullets": [
+     "Südschnellweg closed to traffic",
+     "Affects motorists traveling across the Leine river",
+     "Choose detour routes and monitor updates"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "e82048057c0aa111",
+  "city": "stuttgart",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-konflikt-roditeley-i-uchiteley-v-shkole-carl-benz-schule-v-shtutgarte-e820",
+  "source": "شبكة تواصل الإخبارية",
+  "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sY2FQRG85UC1yZW1vZkhPLURhRFVwbndRbEJOMW9lUHRIUnNGclhPMGZnekZXNFd1cjJWbkt0OTFyT20yUnFoaTdXYndXc3RkTEo4?oc=5",
+  "tags": [
+   "общество",
+   "безопасность"
+  ],
+  "cat": "obshchestvo",
+  "rank": 3,
+  "district": "",
+  "src_title": "Was ist an der Carl-Benz-Schule in Stuttgart los? Eltern bedrohen Lehrkräfte, Mehrheit gegen höheres Tor - شبكة تواصل الإخبارية",
+  "tr": {
+   "ru": {
+    "title": "Конфликт родителей и учителей в школе Carl-Benz-Schule в Штутгарте",
+    "text": "Педагоги сообщают о регулярных угрозах в свой адрес со стороны взрослых. При этом предложение установить более высокий забор вокруг территории школы не нашло поддержки у большинства. Ситуация находится на контроле профильных ведомств и правоохранительных органов.",
+    "why": "Родителям и ученикам этой школы важно знать о напряженной обстановке и мерах безопасности.",
+    "bullets": [
+     "Конфликт затронул учителей, учеников и их родителей",
+     "Следите за официальными решениями руководства школы"
+    ]
+   },
+   "uk": {
+    "title": "Конфликт батьків і вчителів у школі Carl-Benz-Schule у Штутгарті",
+    "text": "Педагоги повідомляють про регулярні погрози на свою адресу з боку дорослих. Водночас пропозиція встановити вищий паркан навколо території школи не знайшла підтримки у більшості. Ситуація перебуває під контролем профільних відомств і правоохоронних органів.",
+    "why": "Батькам та учням цієї школи важливо знати про напружену обстановку та заходи безпеки.",
+    "bullets": [
+     "Конфлікт зачепив учителів, учнів та їхніх батьків",
+     "Стежте за офіційними рішеннями керівництва школи"
+    ]
+   },
+   "de": {
+    "title": "Konflikt zwischen Eltern und Lehrkräften an der Stuttgarter Carl-Benz-Schule",
+    "text": "Lehrkräfte berichten über regelmäßige Bedrohungen gegen ihre Person durch Erwachsene. Der Vorschlag, einen höheren Zaun um das Schulgelände zu errichten, fand jedoch keine Mehrheit. Die Situation wird von den zuständigen Behörden und der Polizei beobachtet.",
+    "why": "Für Eltern und Schüler dieser Schule ist es wichtig, über die angespannte Lage und Sicherheitsmaßnahmen Bescheid zu wissen.",
+    "bullets": [
+     "Konflikt betrifft Lehrer, Schüler und deren Eltern",
+     "Offizielle Entscheidungen der Schulleitung verfolgen"
+    ]
+   },
+   "en": {
+    "title": "Parent-teacher conflict at the Carl-Benz-Schule in Stuttgart",
+    "text": "Teachers report receiving regular threats from adults. Meanwhile, a proposal to install a higher fence around the school grounds failed to find majority support. The situation is being monitored by relevant authorities and law enforcement agencies.",
+    "why": "Parents and students at this school need to be aware of the tense situation and safety measures.",
+    "bullets": [
+     "Conflict affects teachers, students, and their parents",
+     "Monitor official decisions from school management"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 2
+ },
+ {
+  "id": "e736e085286611ee",
+  "city": "stuttgart",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-preduprezhdenie-o-gololeditse-v-shtutgarte-i-rayone-esslingen-e736",
+  "source": "tixio - Nachrichten",
+  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdTlkVXdkdjVidU9za00zLV94bzZYbHkwOFlNOXc5NjB3dHpkdi1PSEQ5VE0yTXlNT203eW9NaEFDeUNYTDZ5QndmU29kUlVHam9QTkFRN3djbWthNklUMzdDUmg4b2UzTTZocVBNZ3RqRzNBeFlfWloyV0dybTNmRDlfdEJqNm5uSUZ6aTF2aTM5Y2FMbnotX0ZGZU9MeXZ3S2pVU1NPblZNYWU2QmwtcXVKRjNWZUxHeFE?oc=5",
+  "tags": [
+   "погода",
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Warnung vor Glätte für die Stadt Stuttgart, den Kreis Esslingen und weitere Gebiete - tixio - Nachrichten",
+  "tr": {
+   "ru": {
+    "title": "Предупреждение о гололедице в Штутгарте и районе Эсслинген",
+    "text": "Метеорологи выпустили предупреждение о гололедице на дорогах и тротуарах Штутгарта и соседнего района Esslingen. Опасные погодные условия могут привести к образованию ледяной корки и снижению сцепления колес с асфальтом. Водителей просят соблюдать дистанцию и избегать резких маневров. Пешеходам также следует соблюдать осторожность при выходе на улицу.",
+    "why": "Поездки на автомобиле и пешие прогулки могут стать опаснее из-за скользких дорог.",
+    "bullets": [
+     "В Штутгарте и окрестностях объявлено предупреждение о гололедице",
+     "Касается водителей и пешеходов",
+     "Будьте аккуратны на дорогах и увеличьте дистанцию"
+    ]
+   },
+   "uk": {
+    "title": "Попередження про ожеледицю у Штутгарті та районі Есслінген",
+    "text": "Метеорологи випустили попередження про ожеледицю на дорогах і тротуарах Штутгарта та сусіднього району Есслінген. Небезпечні погодні умови можуть призвести до утворення крижаної кірки та зниження зчеплення коліс з асфальтом. Водіїв просять дотримуватися дистанції та уникати різких маневрів. Пішоходам також слід бути обережними під час виходу на вулицю.",
+    "why": "Поїздки на автомобілі та піші прогулянки можуть стати небезпечнішими через слизькі дороги.",
+    "bullets": [
+     "У Штутгарті та околицях оголошено попередження про ожеледицю",
+     "Стосується водіїв та пішоходів",
+     "Будьте обережні на дорогах і збільште дистанцію"
+    ]
+   },
+   "de": {
+    "title": "Glatteiswarnung für Stuttgart und den Kreis Esslingen",
+    "text": "Meteorologen haben eine Warnung vor Glatteis auf Straßen und Gehinffeln in Stuttgart und dem benachbarten Kreis Esslingen herausgegeben. Die gefährlichen Wetterbedingungen können zu Eisbildung und verminderter Bodenhaftung führen. Autofahrer werden gebeten, Abstand zu halten und abrupte Fahrmanöver zu vermeiden. Auch Fußgänger sollten beim Gang nach draußen vorsichtig sein.",
+    "why": "Fahrten mit dem Auto und Fußwege können durch glatte Straßen gefährlicher werden.",
+    "bullets": [
+     "Glatteiswarnung für Stuttgart und Umgebung ausgerufen",
+     "Betrifft Autofahrer und Fußgänger",
+     "Vorsichtig fahren und Abstand vergrößern"
+    ]
+   },
+   "en": {
+    "title": "Black ice warning issued for Stuttgart and the Esslingen district",
+    "text": "Meteorologists have issued a warning for black ice on roads and sidewalks in Stuttgart and the neighboring Esslingen district. Dangerous weather conditions could lead to ice formation and reduced traction. Drivers are asked to keep their distance and avoid sudden maneuvers. Pedestrians should also exercise caution when heading outside.",
+    "why": "Driving and walking can become more hazardous due to slippery roads.",
+    "bullets": [
+     "Black ice warning issued for Stuttgart and surrounding areas",
+     "Affects drivers and pedestrians",
+     "Drive carefully and increase following distance"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "1967bfc9e2400d78",
+  "city": "duesseldorf",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-liniyu-s6-zakroyut-v-dyusseldorfe-s-fevralya-zapustyat-avtobusy-1967",
+  "source": "Antenne Düsseldorf",
+  "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnhlQXRLS2dvMGZ6R2NxMVFxcUU0ZkJoNmVfUUtWTVpBQWZ5YkJValpxajFnb2lNSVZ1b3JyQ2R3ckpRazFpWE12bnIxZWVOdnktVnJ6aEQtaHFjaEZfaWJ5cXFpWVFWTEJuNGRqdmh4VDU0dHpodlYyM3ozaFlMaXpDVFdUcUZVazFXVm1YZ0RrRkYzSnV6dWh4eGI?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "S6 Sperrung Düsseldorf: Ersatzbusse ab Februar - Antenne Düsseldorf",
+  "tr": {
+   "ru": {
+    "title": "Линию S6 закроют в Дюссельдорфе: с февраля запустят автобусы",
+    "text": "Движение поездов по маршруту городской электрички S6 в Дюссельдорфе будет временно остановлено. С февраля вместо поездов пассажиров будут перевозить компенсационные автобусы. Дорожные работы потребуют корректировки привычных маршрутов для тех, кто регулярно пользуется этой веткой. Подробное расписание движения автобусов подготовят к началу ограничений.",
+    "why": "Пассажирам линии S6 придется тратить больше времени на дорогу из-за пересадки на автобусы.",
+    "bullets": [
+     "Движение поездов линии S6 прекратится с февраля",
+     "Касается всех пассажиров данной ветки городской электрички",
+     "Изучите схему движения компенсационных автобусов заранее"
+    ]
+   },
+   "uk": {
+    "title": "Лінію S6 закриють у Дюссельдорфі: з лютого запустять автобуси",
+    "text": "Рух поїздів за маршрутом міської електрички S6 у Дюссельдорфі буде тимчасово зупинено. З лютого замість поїздів пасажирів перевозитимуть компенсаційні автобуси. Дорожні роботи вимагатимуть коригування звичних маршрутів для тих, хто регулярно користується цією гілкою. Детальний розклад руху автобусів підготують до початку обмежень.",
+    "why": "Пасажирам лінії S6 доведеться витрачати більше часу на дорогу через пересадку на автобуси.",
+    "bullets": [
+     "Рух поїздів лінії S6 припиниться з лютого",
+     "Стосується всіх пасажирів цієї гілки міської електрички",
+     "Вивчіть схему руху компенсаційних автобусів заздалегідь"
+    ]
+   },
+   "de": {
+    "title": "S6-Sperrung in Düsseldorf: Ersatzbusse ab Februar",
+    "text": "Der Bahnverkehr auf der S-Bahn-Linie S6 in Düsseldorf wird vorübergehend eingestellt. Ab Februar werden als Ersatz für die Züge Busse eingesetzt. Die Bauarbeiten machen Anpassungen der gewohnten Pendlerwege erforderlich. Ein detaillierter Busfahrplan wird rechtzeitig vor Beginn der Einschränkungen veröffentlicht.",
+    "why": "Fahrgäste der S6 müssen wegen des Umstiegs auf Busse mehr Fahrzeit einplanen.",
+    "bullets": [
+     "Zugverkehr der Linie S6 stoppt ab Februar",
+     "Betrifft alle Nutzer dieser S-Bahn-Linie",
+     "Fahrplan für Ersatzbusse im Vorfeld prüfen"
+    ]
+   },
+   "en": {
+    "title": "S6 line closure in Düsseldorf: replacement buses to run from February",
+    "text": "Train service on the S6 suburban rail line in Düsseldorf will be temporarily suspended. Starting in February, replacement buses will transport passengers instead of trains. Road and rail work will require adjustments to routine routes for regular commuters. A detailed bus timetable will be prepared before restrictions begin.",
+    "why": "Passengers on the S6 line will have to spend more time traveling due to the transfer to buses.",
+    "bullets": [
+     "S6 train service to halt starting in February",
+     "Affects all passengers on this S-Bahn branch",
+     "Review the replacement bus schedule in advance"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c6ea2fd00d0e14ac",
+  "city": "duesseldorf",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-defitsit-v-300-millionov-evro-v-dyusseldorfe-vyrastut-gorodskie-sbory-c6ea",
+  "source": "wdr.de",
+  "source_url": "https://www1.wdr.de/nrw/duesseldorf/duesseldorf-doppelhaushalt-2027-2028-sparmassnahmen-100.html",
+  "tags": [
+   "город",
+   "деньги"
+  ],
+  "cat": "dengi",
+  "rank": 4,
+  "district": "",
+  "src_title": "Düsseldorf: 300 Millionen Euro Minus im Haushalt 2027",
+  "tr": {
+   "ru": {
+    "title": "Дефицит в 300 миллионов евро: в Дюссельдорфе вырастут городские сборы",
+    "text": "В бюджете Дюссельдорфа на 2027 и 2028 годы прогнозируется нехватка примерно по 300 миллионов евро в год. Городские власти заявляют о неизбежном повышении коммунальных сборов и тарифов. Муниципалитету предстоит решить, на каких проектах и статьях расходов придется дополнительно экономить. Ситуация затронет широкий круг коммунальных услуг для горожан.",
+    "why": "Жителям города стоит готовиться к увеличению расходов на муниципальные сборы.",
+    "bullets": [
+     "Дефицит бюджета Дюссельдорфа составит около 300 млн евро в год",
+     "Коснется налогоплательщиков и пользователей городских услуг",
+     "Учитывайте планируемый рост тарифов в личном бюджете"
+    ]
+   },
+   "uk": {
+    "title": "Дефіцит у 300 мільйонів євро: у Дюссельдорфі зростуть міські збори",
+    "text": "У бюджеті Дюссельдорфа на 2027 і 2028 роки прогнозується нестача приблизно по 300 мільйонів євро на рік. Міська влада заявляє про неминучість підвищення комунальних зборів і тарифів. Муніципалітету доведеться вирішити, на яких проєктах та статтях витрат доведеться додатково економити. Ситуація зачепить широкий спектр комунальних послуг для городян.",
+    "why": "Мешканцям міста варто готуватися до збільшення витрат на муніципальні збори.",
+    "bullets": [
+     "Дефіцит бюджету Дюссельдорфа становитиме близько 300 млн євро на рік",
+     "Стовсується платників податків та користувачів міських послуг",
+     "Враховуйте плановане зростання тарифів в особистому бюджеті"
+    ]
+   },
+   "de": {
+    "title": "300 Millionen Euro Defizit: Düsseldorf plant höhere Gebühren",
+    "text": "Im Düsseldorfer Haushalt für die Jahre 2027 und 2028 wird ein Defizit von jeweils rund 300 Millionen Euro pro Jahr prognostiziert. Die Stadtverwaltung kündigt unausweichliche Erhöhungen bei kommunalen Gebühren und Tarifen an. Die Kommune muss entscheiden, bei welchen Projekten und Ausgabenposten zusätzlich gespart werden soll. Die Lage betrifft zahlreiche städtische Dienstleistungen für die Bürger.",
+    "why": "St الادanwohner müssen sich auf steigende Kosten für städtische Gebühren einstellen.",
+    "bullets": [
+     "Haushaltsdefizit in Düsseldorf bei rund 300 Mio. Euro jährlich",
+     "Betrifft Steuerzahler und Nutzer städtischer Services",
+     "Geplante Tariferhöhungen bei der persönlichen Finanzplanung berücksichtigen"
+    ]
+   },
+   "en": {
+    "title": "300 million euro deficit: Düsseldorf to raise municipal fees",
+    "text": "Düsseldorf's budget for 2027 and 2028 projects a shortfall of approximately 300 million euros per year. City officials announce inevitable increases in municipal fees and tariffs. The municipality will have to decide which projects and expenditure items require additional cuts. The situation will impact a wide range of municipal services for residents.",
+    "why": "City residents should prepare for increased spending on municipal fees.",
+    "bullets": [
+     "Düsseldorf budget deficit to hit roughly 300m euros annually",
+     "Affects taxpayers and users of municipal services",
+     "Factor planned tariff increases into personal budgets"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c44246b77ebdc682",
+  "city": "frankfurt",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-mainova-povyshaet-tseny-na-energiyu-zhitelyam-frankfurta-sovetuyut-sme-c442",
+  "source": "fnp.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNDFwN0lUYU5VdEw1ejVRcGlsTVZEVS13cFRxZmNFTVQ0dktRZ0hSR0ExaTIzdWRES2gzUGVnR0JldUpQVkk2N24xbmdoUktqWVJrR1ZyRHRZY21EZ2J0YmhLYTB6M2l5dWNzOG9femd3SzdsYmZpUVZfRXJDVktJMktrcHZSTVlKREF1QXNlUEd0OThNYl9LcjFKWnRaNG9wYTNHRVZSMHRwS0M2QUxJX0o4dGRDdW5WWmk5TU51ZUtjYU9aZ1ZSSnBVdw?oc=5",
+  "tags": [
+   "деньги",
+   "город"
+  ],
+  "cat": "dengi",
+  "rank": 4,
+  "district": "",
+  "src_title": "Mainova und Co. erhöhen Energiepreise: Verbraucherzentrale Hessen rät Frankfurtern zum Wechsel - fnp.de",
+  "tr": {
+   "ru": {
+    "title": "Mainova повышает цены на энергию: жителям Франкфурта советуют сменить поставщика",
+    "text": "Поставщик энергии Mainova и другие компании поднимают тарифы для потребителей во Франкфурте. Общество защиты прав потребителей земли Гессен рекомендует горожанам не соглашаться на новые условия автоматически, а сравнить предложения конкурентов. Эксперты отмечают, что своевременный переход к другому поставщику может существенно снизить расходы домохозяйств на свет и отопление. Сравнивать тарифы советуют через независимые порталы.",
+    "why": "Пересмотр действующего тарифа поможет уменьшить счета за коммунальные услуги.",
+    "bullets": [
+     "Компания Mainova повышает цены на электроэнергию и отопление",
+     "Касается всех клиентов компании во Франкфурте",
+     "Сравните актуальные тарифы и подумайте о смене поставщика"
+    ]
+   },
+   "uk": {
+    "title": "Mainova підвищує ціни на енергію: мешканцям Франкфурта радять змінити постачальника",
+    "text": "Постачальник енергії Mainova та інші компанії підіймають тарифи для споживачів у Франкфурті. Товариство захисту прав споживачів землі Гессен рекомендує городянам не погоджуватися на нові умови автоматично, а порівняти пропозиції конкурентів. Експерти зазначають, що своєчасний перехід до іншого постачальника може суттєво знизити витрати домогосподарств на світло та опалення. Порівнювати тарифи радять через незалежні портали.",
+    "why": "Перегляд чинного тарифу допоможе зменшити рахунки за комунальні послуги.",
+    "bullets": [
+     "Компанія Mainova підвищує ціни на електроенергію та опалення",
+     "Стосується всіх клієнтів компанії у Франкфурті",
+     "Порівняйте актуальні тарифи та подумайте про зміну постачальника"
+    ]
+   },
+   "de": {
+    "title": "Mainova erhöht Energiepreise: Frankfurter sollen Anbieter wechseln",
+    "text": "Der Energieversorger Mainova und weitere Unternehmen heben ihre Tarife für Verbraucher in Frankfurt an. Die Verbraucherzentrale Hessen empfiehlt den Bürgerinnen und Bürgern, den neuen Bedingungen nicht einfach zuzustimmen, sondern Konkurrenzangebote zu vergleichen. Experten betonen, dass ein rechtzeitiger Wechsel zu einem anderen Anbieter die Strom- und Heizkosten von Haushalten spürbar senken kann. Zum Tarifvergleich raten unabhängige Portale.",
+    "why": "Das Überprüfen des aktuellen Tarifs hilft dabei, die Nebenkostenrechnung zu senken.",
+    "bullets": [
+     "Mainova erhöht Strom- und Wärmepreise",
+     "Betrifft alle Kunden des Energieversorgers in Frankfurt",
+     "Aktuelle Tarife vergleichen und über Anbieterwechsel nachdenken"
+    ]
+   },
+   "en": {
+    "title": "Mainova raises energy prices: Frankfurt residents advised to switch providers",
+    "text": "Energy supplier Mainova and other companies are raising tariffs for consumers in Frankfurt. The Hessian Consumer Protection Center recommends that residents avoid accepting the new conditions automatically and instead compare competitor offers. Experts note that timely switching to another provider can significantly reduce household electricity and heating costs. Comparing tariffs via independent portals is advised.",
+    "why": "Reviewing current tariffs can help reduce utility bills.",
+    "bullets": [
+     "Mainova is increasing electricity and heating prices",
+     "Affects all company customers in Frankfurt",
+     "Compare current tariffs and consider switching providers"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "febb31f1e9c2c4da",
+  "city": "frankfurt",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-frankfurt-boretsya-s-zavysheniem-arendnoy-platy-podano-uzhe-976-zhalob-febb",
+  "source": "fnp.de",
+  "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTlBvRlV1MUxKOUhBQVphTHMxQWZYV2lrbERJSzdtN1RJQ2hhZERFdG9FMnhuWlVrUVhNLXNqdVpsd0NPREpHSjNHMGViSDVmZVNPcS1wd3NXZWlNbFBpV24xTTc0OThxVGdLcDc0R2JtbG94ejcxTVROeGdpUV9xZ0RfZmdVZk5rUk5zYUZ1enp4SnJVZllQc1hvUExpRTcxbDVfRmJMMWpfTERpd3puTmdhd1djQ2s?oc=5",
+  "tags": [
+   "жилье",
+   "деньги",
+   "законы"
+  ],
+  "cat": "zhilye",
+  "rank": 4,
+  "district": "",
+  "src_title": "Mietwucherparagraf soll leichter greifen – Frankfurt hat schon 976 Anzeigen - fnp.de",
+  "tr": {
+   "ru": {
+    "title": "Франкфурт борется с завышением арендной платы: подано уже 976 жалоб",
+    "text": "Власти Франкфурта зарегистрировали 976 заявлений от горожан по поводу завышенной стоимости аренды жилья. В Германии планируют упростить применение статьи о ростовщичестве в сфере аренды Mietwucherparagraf, чтобы эффективнее наказывать недобросовестных арендодателей. Город активно поддерживает ужесточение правил на федеральном уровне. Для арендаторов это означает появление дополнительных юридических рычагов при защите от необоснованного роста цен.",
+    "why": "Съемщикам жилья станет проще отстаивать свои права и оспаривать завышенную стоимость аренды.",
+    "bullets": [
+     "Во Франкфурте подано 976 жалоб на завышенную аренду жилья",
+     "Правила наказания за ростовщичество планируют упростить",
+     "Проверьте условия своего договора на соответствие закону"
+    ]
+   },
+   "uk": {
+    "title": "Франкфурт бореться із завищенням орендної плати: подано вже 976 скарг",
+    "text": "Влада Франкфурта зареєструвала 976 заяв від городян щодо завищеної вартості оренди житла. У Німеччині планують спростити застосування статті про лихварство у сфері оренди Mietwurgerparagraf, щоб ефективніше карати недобросовісних орендодавців. Місто активно підтримує посилення правил на федеральному рівні. Для орендарів це означає появу додаткових юридичних важелів під час захисту від необґрунтованого зростання цін.",
+    "why": "Наймачам житла стане простіше відстоювати свої права та оспорювати завищену вартість оренди.",
+    "bullets": [
+     "У Франкфурті подано 976 скарг на завищену оренду житла",
+     "Правила покарання за лихварство планують спростити",
+     "Перевірте умови свого договору на відповідність закону"
+    ]
+   },
+   "de": {
+    "title": "Frankfurt geht gegen Mietwucher vor: Bereits 976 Beschwerden eingegangen",
+    "text": "Die Stadt Frankfurt hat 976 Anträge von Bürgerinnen und Bürgern wegen überhöhter Mietpreise registriert. In Deutschland ist geplant, die Anwendung des Mietwucherparagrafen zu vereinfachen, um unfaire Vermieter effektiver zu belangen. Die Stadt unterstützt die Verschärfung der Regeln auf Bundesebene aktiv. Für Mieter bedeutet dies zusätzliche rechtliche Hebel im Kampf gegen unbegründete Preissteigerungen.",
+    "why": "Mieter können künftig leichter ihre Rechte einfordern und zu hohe Mieten anprangern.",
+    "bullets": [
+     "976 Beschwerden über Mietwucher in Frankfurt eingereicht",
+     "Regeln zur Ahndung von Wucher sollen vereinfacht werden",
+     "Eigenen Mietvertrag auf rechtliche Konformität prüfen"
+    ]
+   },
+   "en": {
+    "title": "Frankfurt cracks down on inflated rent: 976 complaints already filed",
+    "text": "Frankfurt authorities have registered 976 applications from residents regarding excessive rental costs. Germany plans to simplify the application of the rent gouging law (Mietwucherparagraf) to more effectively penalize unscrupulous landlords. The city actively supports tightening rules at the federal level. For tenants, this means having additional legal leverage to protect against unjustified price hikes.",
+    "why": "Tenants will find it easier to defend their rights and contest inflated rental costs.",
+    "bullets": [
+     "976 complaints about inflated rent filed in Frankfurt",
+     "Rules for penalizing rent gouging set to be simplified",
+     "Check contract terms to ensure they comply with the law"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "411f2e26c509b4fc",
+  "city": "koeln",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-avtoklub-adac-prognoziruet-menshe-zatorov-na-dorogah-vokrug-kelna-v-pr-411f",
+  "source": "Radio Köln",
+  "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakFCN1dBeXpLWFFoNVlhcXg5cld1VFZoMnFOZDdaVVNRdTlfMkNvX3NRSWs1X3QzNlNYX3Fqa2I0OFRoYkUwdTRNNlFZdWRUZ2x2YzdFM1ljNUtmRmk4S2FUMXhnWXNzaC1ad2xuWWRsdkpneDd1YXhFek9kVDhaNGxhUUtMdGtFZkVoVQ?oc=5",
+  "tags": [
+   "транспорт",
+   "дороги",
+   "праздники"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "ADAC: Weniger Staus um Weihnachten erwartet - Radio Köln",
+  "tr": {
+   "ru": {
+    "title": "Автоклуб ADAC прогнозирует меньше заторов на дорогах вокруг Кёльна в праздники",
+    "text": "Автомобильный клуб ADAC ожидает более спокойную дорожную обстановку вокруг Кёльна в рождественские дни по сравнению с прошлыми годами. Эксперты связывают прогноз с распределением праздничных выходных и снижением пиковой нагрузки на магистрали. Тем не менее задержки возможны на ключевых транзитных развязках и участках с действующими ремонтами. Водителям рекомендуют планировать дальние выезды на раннее утро или поздний вечер.",
+    "why": "Праздничные поездки на автомобиле из Кёльна могут пройти быстрее, чем обычно.",
+    "bullets": [
+     "ADAC прогнозирует сокращение праздничных заторов вокруг Кёльна",
+     "Касается автопутешественников и жителей региона",
+     "Выбирать менее загруженные часы для выезда из города"
+    ]
+   },
+   "uk": {
+    "title": "Автоклуб ADAC прогнозує менше заторів на дорогах навколо Кельна у свята",
+    "text": "Автомобільний клуб ADAC очікує на спокійнішу дорожню обстановку навколо Кельна у різдвяні дні порівняно з минулими роками. Експерти пов'язують прогноз із розподілом святкових вихідних та зниженням пікового навантаження на магістралі. Проте затримки можливі на ключових транзитних розв'язках і ділянках із діючими ремонтами. Водіям рекомендують планувати дальні виїзди на ранковий ранок або пізній вечір.",
+    "why": "Святкові поїздки на автомобілі з Кельна можуть пройти швидше, ніж зазвичай.",
+    "bullets": [
+     "ADAC прогнозує скорочення святкових заторів навколо Кельна",
+     "Стосується автоподорожуючих та жителів регіону",
+     "Обирайте менш завантажені години для виїзду з міста"
+    ]
+   },
+   "de": {
+    "title": "ADAC prognostiziert weniger Staus rund um Köln an den Feiertagen",
+    "text": "Der Automobilclub ADAC erwartet an den Weihnachtstagen eine ruhigere Verkehrslage rund um Köln als in den Vorjahren. Experten führen dies auf die Verteilung der Feiertage und eine geringere Spitzenbelastung auf den Fernstraßen zurück. Dennoch kann es an wichtigen Autobahnkreuzen und Baustellen zu Verzögerungen kommen. Fahrern wird empfohlen, Fernreisen auf die frühen Morgen- oder späten Abendstunden zu legen.",
+    "why": "Fahrten mit dem Auto ab Köln könnten über die Feiertage zügiger verlaufen als gewohnt.",
+    "bullets": [
+     "ADAC rechnet mit weniger Feiertagsstaus um Köln",
+     "Betrifft Autofahrer und Pendler in der Region",
+     "Weniger befahrene Startzeiten für Fahrten nutzen"
+    ]
+   },
+   "en": {
+    "title": "ADAC predicts fewer traffic jams around Cologne during the holidays",
+    "text": "The ADAC automobile club expects calmer traffic conditions around Cologne over the Christmas holidays compared to previous years. Experts attribute this forecast to the distribution of public holidays and a reduction in peak highway congestion. Nevertheless, delays remain possible at key transit junctions and construction sites. Drivers are advised to schedule long trips for early morning or late evening.",
+    "why": "Holiday car trips from Cologne may go faster than usual.",
+    "bullets": [
+     "ADAC forecasts a drop in holiday traffic jams around Cologne",
+     "Affects motorists and regional residents",
+     "Choose less busy hours to depart from the city"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "97b9767773c572e1",
+  "city": "koeln",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-dorozhnye-raboty-na-avtobane-a4-vozle-rodenkirchen-prodlyatsya-do-yanv-97b9",
+  "source": "News.de",
+  "source_url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOZklUenhSajdVNU5BejFqbGlxaC1idDZFeDRlNld5emdXN3FBSGg3TmswNDAyU2xxandybnlVSTVkYm52U2lmaExxT0VfWWR5Y2NKUWNZdlRDTS1RZzVrY3phYVVuZlBfWlBmaDRqQ0NEQjd2REVvV0ItNFJyNmduQzdRS3FWb25abDV3UmVKQWxiTDZZUDBfNEZOaG5oWXBiTDVZa2RzdHp4N3o1WmN2UVVSSEFCaWtFV3ZnUGtyTkxtNXJaU2ZoUzhpeDBKRW5GSGZJUUd4UW1tMnZnWk5ySlY5TDdkMG9ZX1dvUnhkREFPWUhETGJoZmE2dlFFMS1ZcDdSWXNxSmRycElYQUJCa1A2R2ZGVE55NE12cC1ETi1xVl9Cd1ZWNUxGV25pMkRsM2h4Y0UzaFoyMHFzY1Byb3BNamZIdjZuZlQyVDFXQWhMLWpJbV9HNTRXbXFHY0E?oc=5",
+  "tags": [
+   "транспорт",
+   "автобан",
+   "дороги"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "rodenkirchen",
+  "src_title": "Köln: Dauerbaustelle auf der A4 bei Rodenkirchen noch bis Januar 2027 - News.de",
+  "tr": {
+   "ru": {
+    "title": "Дорожные работы на автобане A4 возле Rodenkirchen продлятся до января 2027 года",
+    "text": "Ремонтная зона на автобане A4 в районе Rodenkirchen под Кёльном сохранится до января 2027 года. Дорожные службы продолжают капитальное обновление дорожного полотна и инфраструктурных объектов на этом загруженном участке. Сужение проезжей части и ограничение скорости вызывают регулярные заторы, особенно в часы пик. Водителям советуют учитывать постоянную строительную зону при поездках на юге Кёльна.",
+    "why": "Водителям южной части Кёльна придется закладывать время на пробки на A4 еще долгое время.",
+    "bullets": [
+     "Сужение полос и ремонт на A4 возле Rodenkirchen продлены до 2027 года",
+     "Касается автомобилистов и транзитного грузового транспорта",
+     "Использовать альтернативные маршруты в объезд участка Rodenkirchen"
+    ]
+   },
+   "uk": {
+    "title": "Дорожні роботи на автобані A4 поблизу Роденкірхена триватимуть до січня 2027 року",
+    "text": "Ремонтна зона на автобані A4 в районі Роденкірхен під Кельном збережеться до січня 2027 року. Дорожні служби продовжують капітальне оновлення дорожнього полотна та інфраструктурних об'єктів на цій завантаженій ділянці. Звуження проїжджої частини та обмеження швидкості викликають регулярні затори, особливо в години пік. Водіям радять зважати на постійну будівельну зону під час поїздок на півдні Кельна.",
+    "why": "Водіям південної частини Кельна доведеться закладати час на корки на A4 ще довгий час.",
+    "bullets": [
+     "Звуження смуг та ремонт на A4 поблизу Роденкірхена продовжено до 2027 року",
+     "Стосується автомобілістів і транзитного вантажного транспорту",
+     "Використовуйте альтернативні маршрути в об'їзд ділянки Роденкірхен"
+    ]
+   },
+   "de": {
+    "title": "Baustelle auf A4 bei Rodenkirchen bleibt bis Januar 2027 bestehen",
+    "text": "Die Baustellenzone auf der Autobahn A4 im Bereich Rodenkirchen bei Köln bleibt bis Januar 2027 erhalten. Die Straßenmeistereien setzen die Grundinstandsetzung der Fahrbahn und der Infrastruktur auf dem stark befahrenen Abschnitt fort. Spurverengungen und Tempolimits sorgen regelmäßig für Staus, vor allem im Berufsverkehr. Autofahrern wird geraten, die Dauerbaustelle bei Fahrten im Kölner Süden einzukalkulieren.",
+    "why": "Autofahrer im Kölner Süden müssen sich noch lange auf zähfließenden Verkehr auf der A4 einstellen.",
+    "bullets": [
+     "Fahrbahnverengung und Arbeiten auf der A4 bei Rodenkirchen bis 2027 verlängert",
+     "Betrifft Autofahrer und den Lkw-Transitverkehr",
+     "Ausweichrouten um den Bereich Rodenkirchen nutzen"
+    ]
+   },
+   "en": {
+    "title": "Roadwork on the A4 near Rodenkirchen to last until January 2027",
+    "text": "The construction zone on the A4 motorway in the Rodenkirchen area near Cologne will remain in place until January 2027. Road crews are continuing comprehensive upgrades to the road surface and infrastructure on this busy stretch. Lane narrowing and speed limits cause regular traffic jams, especially during rush hour. Drivers are advised to account for the ongoing construction zone when traveling in southern Cologne.",
+    "why": "Drivers in southern Cologne will have to factor in traffic delays on the A4 for a long time to come.",
+    "bullets": [
+     "Lane narrowing and repairs on the A4 near Rodenkirchen extended to 2027",
+     "Affects motorists and transit freight traffic",
+     "Use alternative routes to bypass the Rodenkirchen section"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "f11ece4b1a611021",
+  "city": "muenchen",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-stroitelstvo-vtoroy-vetki-s-bahn-v-myunhene-kak-prodvigaetsya-tonnelep-f11e",
+  "source": "Onetz",
+  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSHdsX0F0NmxXUC1yMmk5NkZoUWdpV1ZkMDZVZGtxR2VocDc2OHNCc0RhRDBGSVBSZFpmeVJuOVJwME9odmhKZTBMaU5BdWRhYkpRRVl4bzdERFpOZ1VDaFNqcG9FU3YwQkxqUUFWbDZHQWdQWlJjTDlUMXRXS1pYRi1kNmQxSWdhNDJhd3N5VklkWVVxVC1kMVA3a1JhU0JhS3BaY1gteHVrQ0tWUU1nTHo0Nno?oc=5",
+  "tags": [
+   "транспорт",
+   "строительство",
+   "город"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "So kommt der Riesenbohrer für die zweite Stammstrecke voran - Onetz",
+  "tr": {
+   "ru": {
+    "title": "Строительство второй ветки S-Bahn в Мюнхене: как продвигается тоннелепроходка",
+    "text": "Гигантский тоннелепроходческий щит продолжает работу под землей на ключевом участке строительства второй центральной ветки S-Bahn в Мюнхене. Специалисты отчитались о текущих темпах бурения тоннеля под городской застройкой. Сложные грунтовые условия требуют постоянного инженерного контроля и применения специальных технологий укрепления. Проект второй магистрали остается крупнейшей транспортной стройкой столицы Баварии.",
+    "why": "Проект в будущем разгрузит железнодорожный узел города и сократит интервалы электричек.",
+    "bullets": [
+     "Тоннелепроходческий щит ведет проходку второй ветки Stammstrecke",
+     "Касается пассажиров пригородных поездов S-Bahn в Мюнхене",
+     "Следить за графиком реализации долгосрочного транспортного проекта"
+    ]
+   },
+   "uk": {
+    "title": "Будівництво другої гілки S-Bahn у Мюнхені: як просувається проходка тунелю",
+    "text": "Гігантський тунелепрохідницький щит продовжує роботу під землею на ключовій ділянці будівництва другої центральної гілки S-Bahn у Мюнхені. Фахівці відзвітували про поточні темпи буріння тунелю під міською забудовою. Складні ґрунтові умови вимагають постійного інженерного контролю та застосування спеціальних технологій укріплення. Проєкт другої магістралі залишається найбільшим транспортним будівництвом столиці Баварії.",
+    "why": "Проєкт у майбутньому розвантажить залізничний вузол міста та скоротить інтервали електричок.",
+    "bullets": [
+     "Тунелепрохідницький щит веде проходку другої гілки Stammstrecke",
+     "Стосується пасажирів приміських поїздів S-Bahn у Мюнхені",
+     "Стежте за графіком реалізації довгострокового транспортного проєкту"
+    ]
+   },
+   "de": {
+    "title": "Bau der zweiten S-Bahn-Stammstrecke in München: Fortschritte beim Tunnelvortrieb",
+    "text": "Die gigantische Tunnelbohrmaschine arbeitet sich im Untergrund des zentralen Abschnitts der zweiten S-Bahn-Stammstrecke in München weiter vor. Fachleute haben über den aktuellen Stand des Vortriebs unter dem dichten Stadtgebiet berichtet. Anspruchsvolle Bodenverhältnisse erfordern ständige ingenieurtechnische Überwachung und den Einsatz spezieller Stabilisierungsverfahren. Das Projekt der zweiten Trasse bleibt das größte Verkehrsbauvorhaben der bayerischen Landeshauptstadt.",
+    "why": "Das Projekt wird künftig den Eisenbahnknotenpunkt entlasten und die Taktfrequenz der S-Bahnen verkürzen.",
+    "bullets": [
+     "Tunnelbohrmaschine treibt zweite Stammstrecke voran",
+     "Betrifft S-Bahn-Fahrgäste im Großraum München",
+     "Zeitplan des langfristigen Verkehrsprojekts verfolgen"
+    ]
+   },
+   "en": {
+    "title": "Construction of Munich's second S-Bahn line: tunneling progress update",
+    "text": "The giant tunnel boring machine continues working underground on a key section of the second central S-Bahn line in Munich. Specialists reported on the current pace of tunneling beneath the urban area. Challenging soil conditions require constant engineering oversight and specialized stabilization techniques. The second trunk route project remains the Bavarian capital's largest transportation construction effort.",
+    "why": "The project will eventually relieve congestion at the city's rail hub and shorten S-Bahn intervals.",
+    "bullets": [
+     "Tunnel boring machine driving the second Stammstrecke",
+     "Affects suburban S-Bahn passengers in Munich",
+     "Monitor the schedule of this long-term transport project"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "405c21993bba30aa",
+  "city": "muenchen",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-preduprezhdenie-o-gololede-v-myunhene-zamorozki-do-minus-treh-gradusov-405c",
+  "source": "t-online – München",
+  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMW5GZDM5MlljMlBYY1RMWjBkXzJlNTNjUnBQOEJ5VG01dVk5WUdLWWlqUHVQSzRmd0lxWjRPcnluZEQ4SWtRZTlSQnd4VzcxX2lzLXpURUtGRHFHNFQ1QktjRktIcW83V1ltNUsxNTFycjEzU0hmcDhaT19vYjB5azlIc0VXOVkxcmw0Mmh0dnFSa0JyMl9sU1d3b0JlMHU1YkxYUS1YVUFLUXNxMEpiTlVOc3hWd3hiZmc?oc=5",
+  "tags": [
+   "погода",
+   "транспорт",
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "",
+  "src_title": "Amtliche Warnung in München: Glätte und Frost bis –3 Grad am Donnerstagmorgen - t-online – München",
+  "tr": {
+   "ru": {
+    "title": "Предупреждение о гололеде в Мюнхене: заморозки до минус трех градусов",
+    "text": "Метеорологическая служба выпустила официальное предупреждение о гололедице и морозах в Мюнхене на утро четверга. Столбики термометров могут опуститься до отметки минус три градуса, что приведет к замерзанию влаги на дорожном полотне. Особенно скользкими могут оказаться мосты, эстакады и второстепенные улицы города. Городские коммунальные службы переведены в режим готовности к обработке трасс противогололедными смесями.",
+    "why": "Водителям и велосипедистам нужно снижать скорость, а пешеходам соблюдать осторожность на тротуарах.",
+    "bullets": [
+     "В Мюнхене объявлено предупреждение о заморозках до –3 градусов и гололеде",
+     "Касается водителей, пешеходов и велосипедистов",
+     "Выезжать заранее, соблюдать дистанцию и избегать резких маневров"
+    ]
+   },
+   "uk": {
+    "title": "Попередження про ожеледицю у Мюнхені: заморозки до мінус трьох градусів",
+    "text": "Метеорологічна служба випустила офіційне попередження про ожеледицю та морози у Мюнхені на ранок четверга. Стовпчики термометрів можуть опуститися до позначки мінус три градуси, що призведе до замерзання вологи на дорожньому полотні. Особливо слизькими можуть виявитися мости, естакади та другорядні вулиці міста. Міські комунальні служби переведені в режим готовності до обробки трас протиожеледними сумішами.",
+    "why": "Водіям та велосипедистам потрібно знижувати швидкість, а пішоходам дотримуватися обережності на тротуарах.",
+    "bullets": [
+     "У Мюнхені оголошено попередження про заморозки до –3 градусів та ожеледицю",
+     "Стосується водіїв, пішоходів та велосипедистів",
+     "Виїжджати завчасно, дотримуватися дистанції та уникати різких маневрів"
+    ]
+   },
+   "de": {
+    "title": "Glatteiswarnung in München: Frost bis minus drei Grad",
+    "text": "Der Deutsche Wetterdienst hat für den frühen Donnerstagmorgen eine offizielle Warnung vor Glatteis und Frost in München herausgegeben. Die Thermometer können auf bis zu minus drei Grad sinken, was zur Verזיelung von Nässe auf den Straßen führt. Besonders Brücken, Überführungen und Nebenstraßen können glatt werden. Die städtischen Reinigungsdienste stehen bereit, um die Fahrbahnen mit Streugut zu behandeln.",
+    "why": "Autofahrer und Radfahrende müssen das Tempo drosseln, Fußgänger auf Gehwegen aufpassen.",
+    "bullets": [
+     "Münchner Glatteis- und Frostwarnung bis –3 Grad",
+     "Betrifft Autofahrer, Fußgänger und Radfahrer",
+     "Früher losfahren, Abstand halten und ruckartige Lenkmanöver vermeiden"
+    ]
+   },
+   "en": {
+    "title": "Black ice warning in Munich: temperatures dropping to minus three degrees",
+    "text": "The meteorological service has issued an official warning for black ice and frost in Munich for Thursday morning. Temperatures could drop to minus three degrees Celsius, causing moisture on roadways to freeze. Bridges, overpasses, and secondary streets may become especially slick. Municipal maintenance services have been placed on standby to treat roadways with anti-ice mixtures.",
+    "why": "Drivers and cyclists need to reduce speed, while pedestrians must exercise caution on sidewalks.",
+    "bullets": [
+     "Munich black ice and freeze warning down to –3 degrees",
+     "Affects drivers, pedestrians, and cyclists",
+     "Leave early, keep a safe distance, and avoid sharp maneuvers"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "3df121e2e5479240",
+  "city": "berlin",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-myagkaya-pogoda-bez-morozov-sohranitsya-v-berline-do-vyhodnyh-3df1",
+  "source": "n-tv.de",
+  "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2FSREYxYUZFakVqU2NNUl9xdG04aFBJTlNKX2w4MV96Q3k1SUo1U21PeXp0Umw3Y1FJRTl2Tm1SUGhvTFRiYTNxSzNnNlpReTJzUXZEMXhod3ZPZzN0cmVmU0FGYUhyWDNqdGUxSmpnQ0J3MjlyamhWM0Q2TjI4M2hqSHY1YkdwbExmLXpiV2RQX3VVRVM1ZGNjNmNaaDFIQ2kxSmlQVlFCZUM3ZEEtWnRBU1BXZUVuZFFCVF9MNA?oc=5",
+  "tags": [
+   "погода",
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 2,
+  "district": "",
+  "src_title": "Berlin & Brandenburg: Milde Temperaturen bis zum letzten Adventswochenende - n-tv.de",
+  "tr": {
+   "ru": {
+    "title": "Мягкая погода без морозов сохранится в Берлине до выходных",
+    "text": "Метеорологи прогнозируют сохранение умеренно теплой погоды в Берлине и Бранденбурге вплоть до конца предпраздничной недели. Температура воздуха останется выше климатической нормы для конца декабря, существенных заморозков не ожидается. Прогноз обещает преимущественно облачную погоду с периодическими осадками. Настоящая зимняя погода со снегом и устойчивым минусом пока откладывается.",
+    "why": "Водителям и пешеходам пока не грозит сильный гололед на дорогах Берлина.",
+    "bullets": [
+     "В столичном регионе сохранится плюсовая температура до выходных",
+     "Касается всех жителей Берлина и окрестностей",
+     "Одеваться с расчетом на сырую и пасмурную погоду без мороза"
+    ]
+   },
+   "uk": {
+    "title": "М'яка погода без морозів збережеться у Берліні до вихідних",
+    "text": "Метеорологи прогнозують збереження помірно теплої погоди у Берліні та Бранденбурзі аж до кінця передсвяткового тижня. Температура повітря залишиться вищою за кліматичну норму для кінця грудня, суттєвих заморозків не очікується. Прогноз обіцяє переважно хмарну погоду з періодичними опадами. Справжня зимова погода зі снігом та стійким мінусом поки відкладається.",
+    "why": "Водіям та пішоходам поки не загрожує сильна ожеледиця на дорогах Берліна.",
+    "bullets": [
+     "У столичному регіоні збережеться плюсова температура до вихідних",
+     "Стосується всіх жителів Берліна та околиць",
+     "Одягатися з розрахунком на сиру та похмуру погоду без морозу"
+    ]
+   },
+   "de": {
+    "title": "Milde und frostfreie Wetterlage bleibt in Berlin bis zum Wochenende",
+    "text": "Meteorologen sagen für Berlin und Brandenburg bis zum Ende der vorweihnachtlichen Woche weiterhin milde Temperaturen voraus. Die Werte bleiben über dem Klimaschnitt für Ende Dezember, nennenswerter Frost ist nicht in Sicht. Die Aussichten zeigen meist bewölkten Himmel mit gelegentlichem Niederschlag. Winterwetter mit Schnee und Dauerfrost lässt vorerst auf sich warten.",
+    "why": "Pendler und Fußgänger müssen in Berlin vorerst nicht mit glatten Straßen rechnen.",
+    "bullets": [
+     "Plustemperaturen im Hauptstadtregion bis zum Wochenende",
+     "Betrifft alle Berliner und Anwohner im Umland",
+     "Kleidung auf nasskaltes und trübes Wetter ohne Frost ausrichten"
+    ]
+   },
+   "en": {
+    "title": "Mild and frost-free weather to persist in Berlin until the weekend",
+    "text": "Meteorologists forecast moderately warm weather to continue in Berlin and Brandenburg right through the end of the pre-holiday week. Air temperatures will remain above seasonal norms for late December, with no significant freezes expected. The forecast calls for mostly cloudy skies with occasional precipitation. Winter weather with snow and steady sub-zero temperatures is on hold for now.",
+    "why": "Drivers and pedestrians do not face severe icy roads in Berlin for the time being.",
+    "bullets": [
+     "Capital region to maintain above-freezing temperatures until the weekend",
+     "Affects all residents of Berlin and surrounding areas",
+     "Dress for damp and overcast weather without frost"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "4db8d0d98f72c9df",
+  "city": "berlin",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-besporyadki-v-berline-na-rigaer-strasse-sgoreli-konteynery-i-ekskavato-4db8",
+  "source": "Berliner Zeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTkVxQnhNWEFhOVlDYVZDTGFyMnhQU2M0eWlVUjBXZnBvSHpiYVlsTEk0VDdRTW1ZQ2l6Q3czeWJfM2p6Y3k5ZEM1d3RERWFzSy1xamdfN1pwanRIVDVlS3BBM3BJZDRDak1WOEMzRnl4RVVYY3EtSFhNaHcyYTdPb1Z3S1R4WU1KMVVaUHN1aGM1MWM1NXdFTE85cVE5Y2NZR0I3YmlsRUl4aEFrdGJyWEluVzhWSkZTLV9ZWW9JM1RORlQ3MW9aNzFYY3dnUjBzX0c1WEZrYXl2cGQyc0pB?oc=5",
+  "tags": [
+   "безопасность",
+   "происшествия",
+   "полиция"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "friedrichshain-kreuzberg",
+  "src_title": "Rigaer Straße 94: Nach Räumung brennen in Berlin-Friedrichshain mehrere Container und ein Bagger - Berliner Zeitung",
+  "tr": {
+   "ru": {
+    "title": "Беспорядки в Берлине: на Rigaer Straße сгорели контейнеры и экскаватор",
+    "text": "В берлинском районе Friedrichshain неизвестные подожгли строительный экскаватор и несколько мусорных контейнеров после выселения в доме Rigaer Straße 94. Пожарные оперативно прибыли на место происшествия и ликвидировали открытое горение. Полиция усилила присутствие в микрорайоне для предотвращения новых инцидентов. Движение транспорта на прилегающих улицах временно ограничивалось из-за работы экстренных служб.",
+    "why": "Жителям окрестностей Rigaer Straße следует учитывать усиленное дежурство полиции и возможные дорожные перекрытия.",
+    "bullets": [
+     "Неизвестные сожгли технику и контейнеры возле Rigaer Straße 94",
+     "Касается жителей района Friedrichshain и местных водителей",
+     "Соблюдать осторожность в микрорайоне и следить за указаниями полиции"
+    ]
+   },
+   "uk": {
+    "title": "Безлади в Берліні: на Rigaer Straße згоріли контейнери та екскаватор",
+    "text": "У берлінському районі Friedrichshain невідомі підпалили будівельний екскаватор і кілька сміттєвих контейнерів після виселення з будинку на Rigaer Straße 94. Пожежники оперативно прибули на місце події та ліквідували відкрите горіння. Поліція посилила свою присутність у мікрорайоні задля запобігання новим інцидентам. Рух транспорту на прилеглих вулицях тимчасово обмежували через роботу екстрених служб.",
+    "why": "Мешканцям околиць Rigaer Straße варто зважати на посилене чергування поліції та можливі перекриття доріг.",
+    "bullets": [
+     "Невідомі спалили техніку та контейнери біля Rigaer Straße 94",
+     "Стосується мешканців району Friedrichshain та місцевих водіїв",
+     "Дотримуватися обережності в мікрорайоні та стежити за вказівками поліції"
+    ]
+   },
+   "de": {
+    "title": "Krawalle in Berlin: Container und Bagger brennen in der Rigaer Straße",
+    "text": "Im Berliner Stadtteil Friedrichshain haben Unbekannte nach einer Räumung in der Rigaer Straße 94 einen Bauchsbagger und mehrere Müllcontainer angezündet. Die Feuerwehr rückte schnell an und löschte das offene Feuer. Die Polizei hat ihre Präsenz im Kiez verstärkt, um weitere Zwischenfälle zu verhindern. Der Verkehr auf den umliegenden Straßen war wegen des Einsatzes der Rettungskräfte zeitweise eingeschränkt.",
+    "why": "Anwohner rund um die Rigaer Straße sollten sich auf Polizeipräsenz und mögliche Straßensperrungen einstellen.",
+    "bullets": [
+     "Unbekannte zünden Baumaschinen und Container nahe Rigaer Straße 94 an",
+     "Betrifft Anwohner im Friedrichshainer Kiez und Autofahrer vor Ort",
+     "Vorsicht im Viertel geboten, Polizeitipps beachten"
+    ]
+   },
+   "en": {
+    "title": "Riots in Berlin: Containers and excavator burned on Rigaer Straße",
+    "text": "In Berlin's Friedrichshain district, unknown perpetrators set fire to a construction excavator and several garbage containers following an eviction at Rigaer Straße 94. Firefighters quickly arrived at the scene and extinguished the open flames. Police increased their presence in the neighborhood to prevent further incidents. Traffic on surrounding streets was temporarily restricted due to the emergency services' operation.",
+    "why": "Residents around Rigaer Straße should expect an increased police presence and potential road closures.",
+    "bullets": [
+     "Unknown individuals burn machinery and containers near Rigaer Straße 94",
+     "Affects residents of the Friedrichshain district and local drivers",
+     "Exercise caution in the neighborhood and follow police instructions"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "79046742b7cfcb41",
+  "city": "hamburg",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-million-evro-dlya-parka-planten-un-blomen-rezervuar-v-bunkere-i-100-de-7904",
+  "source": "NDR.de",
+  "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNW9mUHR4QkxEa2tPTlpSdTZGOEJzZWZodlR6MlQ2OHlVVkpFM1R4aXRpUjBMTjVxcENzZlZaazNjUF8tT2VnUFpQVmNycWU3LWdOaDZPbEtqNzlVbnFvYjBSOE9LaDIwcVk1c1QyelQxdnhDc2UtVkdpVk1Gd25LTFk5aDdwaHNEY005VkdWWk51UGdQbGQydG1zRnVhaDMtM1VMZndlWW1nV25iaW1hbkJ2OHR0OWc?oc=5",
+  "tags": [
+   "город",
+   "парки",
+   "экология"
+  ],
+  "cat": "gorod",
+  "rank": 2,
+  "district": "mitte",
+  "src_title": "Eine Million für Planten un Blomen: Bunker wird Wasserspeicher, 100 neue Bäume gegen Klimawandel - NDR.de",
+  "tr": {
+   "ru": {
+    "title": "Миллион евро для парка Planten un Blomen: резервуар в бункере и 100 деревьев",
+    "text": "Парк Planten un Blomen в Гамбурге получит миллион евро на модернизацию системы полива и защиту от последствий засухи. Старый бункер на территории парка переоборудуют во вместительный резервуар для накопления дождевой воды. Кроме того, специалисты высадят 100 новых деревьев, устойчивых к климатическим изменениям. Проект призван снизить расход городской водопроводной воды в жаркие летние месяцы.",
+    "why": "Популярный парк в центре города станет зеленее и комфортнее для прогулок в жару.",
+    "bullets": [
+     "Парк получит миллион евро на высадку 100 деревьев и сбор воды",
+     "Касается посетителей парка Planten un Blomen и жителей района Mitte",
+     "Ожидать локальных благоустроительных работ на территории парка"
+    ]
+   },
+   "uk": {
+    "title": "Мільйон євро для парку Planten un Blomen: резервуар у бункері та 100 дерев",
+    "text": "Парк Planten un Blomen у Гамбурзі отримає мільйон євро на модернізацію системи поливу та захист від наслідків посухи. Старий бункер на території парку переобладнають на місткий резервуар для накопичення дощової води. Окрім того, фахівці висадять 100 нових дерев, стійких до кліматичних змін. Проєкт покликаний зменшити споживання міської водопровідної води у спекотні літні місяці.",
+    "why": "Популярний парк у центрі міста стане зеленішим і комфортнішим для прогулянок у спеку.",
+    "bullets": [
+     "Парк отримає мільйон євро на висадку 100 дерев і збір води",
+     "Стосується відвідувачів парку Planten un Blomen та мешканців району Mitte",
+     "Слід очікувати локальних робіт з благоустрою на території парку"
+    ]
+   },
+   "de": {
+    "title": "Eine Million Euro für Planten un Blomen: Bunker-Zisterne und 100 neue Bäume",
+    "text": "Der Hamburger Park Planten un Blomen erhält eine Million Euro für die Modernisierung der Bewässerung und den Schutz vor Dürrefolgen. Ein alter Bunker auf dem Gelände wird zu einer großen Zisterne für das Auffangen von Regenwasser umgebaut. Zudem pflanzen Fachleute 100 neue klimaresistente Bäume. Das Projekt soll den Verbrauch von Hamburger Leitungswasser in den heißen Sommermonaten verringern.",
+    "why": "Der beliebte Park im Stadtzentrum wird grüner und hitzeverträglicher.",
+    "bullets": [
+     "Park bekommt eine Million Euro für 100 Bäume und Wasserspeicherung",
+     "Betrifft Besucher von Planten un Blomen sowie Anwohner in Mitte",
+     "Lokale Bau- und Pflanzarbeiten im Park zu erwarten"
+    ]
+   },
+   "en": {
+    "title": "One million euros for Planten un Blomen park: bunker reservoir and 100 trees",
+    "text": "Hamburg's Planten un Blomen park will receive one million euros to modernize its irrigation system and protect against the effects of drought. An old bunker on the park grounds will be converted into a large reservoir for collecting rainwater. In addition, specialists will plant 100 new trees that are resistant to climate change. The project aims to reduce consumption of municipal tap water during the hot summer months.",
+    "why": "The popular inner-city park will become greener and more comfortable for walks during hot weather.",
+    "bullets": [
+     "Park receives one million euros for 100 trees and water harvesting",
+     "Affects visitors to Planten un Blomen and residents of the Mitte district",
+     "Expect local landscaping and construction work within the park"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "e757da467e5534e3",
+  "city": "hamburg",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-chast-elbchaussee-v-gamburge-otkryvayut-no-voditeley-zhdet-novaya-stro-e757",
+  "source": "MOPO",
+  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEdxbEtzRW1OdDVnVGxFQzE0dUFQbmxhY3c5bVVGMWhzRXdIR0RSSnVUbE0tamZ4TWpldWt4aGFaTlNsWTNTal83cER4OWd2WWYzREZSd1Zoa2ZtRmFIRHhZUXNfYjY0b2d5MTdYb3lveGRrR01SeEhvNTVPOWtfSnhuaTdtTWtZcko2azhZZk1zS1M5cGRr?oc=5",
+  "tags": [
+   "транспорт",
+   "дороги",
+   "город"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "altona",
+  "src_title": "Elbchaussee wird teilweise frei – doch die nächste Baustelle kommt - MOPO",
+  "tr": {
+   "ru": {
+    "title": "Часть Elbchaussee в Гамбурге открывают, но водителей ждет новая стройка",
+    "text": "Движение по участку улицы Elbchaussee частично возобновляется после завершения длительных дорожных работ. Одновременно дорожные службы Гамбурга анонсировали начало следующего этапа ремонта на соседнем отрезке магистрали. Новая строительная зона вновь приведет к временным ограничениям проезда и изменению схем движения. Водителям рекомендуют следить за дорожными указателями и заранее планировать поездки по западному направлению.",
+    "why": "Автомобилистам района Altona придется учитывать новые сужения и объезды на Elbchaussee.",
+    "bullets": [
+     "Один отрезок Elbchaussee открывают, но следом начнется новый ремонт",
+     "Касается автомобилистов и пассажиров автобусов в Altona",
+     "Учитывать изменения разметки и планировать дополнительное время на дорогу"
+    ]
+   },
+   "uk": {
+    "title": "Частину Elbchaussee у Гамбурзі відкривають, але на водіїв чекає нове будівництво",
+    "text": "Рух ділянкою вулиці Elbchaussee частково відновлюється після завершення тривалих дорожніх робіт. Водночас дорожні служби Гамбурга анонсували початок наступного етапу ремонту на сусідньому відрізку магістралі. Нова будівельна зона знову призведе до тимчасових обмежень проїзду та зміни схем руху. Водіям рекомендують стежити за дорожніми знаками та заздалегідь планувати поїздки в західному напрямку.",
+    "why": "Автомобілістам району Altona доведеться зважати на нові звуження та об'їзди на Elbchaussee.",
+    "bullets": [
+     "Один відрізок Elbchaussee відкривають, але одразу почнеться новий ремонт",
+     "Стосується автомобілістів і пасажирів автобусів в Altona",
+     "Враховувати зміни розмітки та планувати додатковий час на дорогу"
+    ]
+   },
+   "de": {
+    "title": "Teilfreigabe an der Elbchaussee in Hamburg, aber neue Baustelle folgt",
+    "text": "Der Verkehr auf einem Teilstück der Elbchaussee rollt nach monatelanger Bauzeit wieder. Gleichzeitig haben die Hamburger Straßenbauer den nächsten Reparaturabschnitt auf der angrenzenden Magistrale angekündigt. Die neue Baustelle führt erneut zu Verkehrseinschränkungen und geänderten Routen. Autofahrer sollten auf Beschilderungen achten und Fahrten in westlicher Richtung im Voraus planen.",
+    "why": "Autofahrer in Altona müssen sich auf neue Engstellen und Umleitungen an der Elbchaussee einstellen.",
+    "bullets": [
+     "Abschnitt der Elbchaussee frei, aber direkt neue Baustelle",
+     "Betrifft Autofahrer und Busfahrgäste in Altona",
+     "Auf veränderte Verkehrsführung achten und mehr Zeit einplanen"
+    ]
+   },
+   "en": {
+    "title": "Part of Elbchaussee in Hamburg reopening, but drivers face new construction",
+    "text": "Traffic on a section of Elbchaussee is partially resuming following the completion of lengthy roadworks. At the same time, Hamburg's road maintenance services have announced the start of the next repair phase on an adjacent stretch of the thoroughfare. The new construction zone will once again lead to temporary traffic restrictions and changed route layouts. Drivers are advised to follow road signs and plan trips heading west in advance.",
+    "why": "Motorists in the Altona district will have to contend with new bottlenecks and detours on Elbchaussee.",
+    "bullets": [
+     "One section of Elbchaussee is opening, but new repairs will immediately follow",
+     "Affects drivers and bus passengers in Altona",
+     "Factor in changed lane markings and plan extra travel time"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "10437afcbbf9d504",
+  "city": "germany",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-grafik-vyplaty-pensiy-na-2027-god-v-germanii-vse-daty-perechisleniy-1043",
+  "source": "Main-Post",
+  "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORTFZSEQ5Q015V0dydXdUa2tldWk1QzBNNXpjSDJOUW1JLV9hQm5XSGZwbzRBVXdIVzZuRUF3YVhGRjZ3Z0d5TzQzODRMajZzSmVZQ1FJa1VOYThLWnZJZktBOXpxSnRaZEk1bDhiZVl4SEdSYk44ZElkSHZwaXJHVTFnTjludmJZVnRmRlNlVDR2ZUlGUXdhR0VZZS1kYlYzY1Y1ekpNLVFTR3lGSm9TanE5YkpLQQ?oc=5",
+  "tags": [
+   "пенсии",
+   "деньги",
+   "документы"
+  ],
+  "cat": "dengi",
+  "rank": 3,
+  "district": "",
+  "src_title": "Rente 2027: Wann ist die Auszahlung? Alle Termine im Überblick - Main-Post",
+  "tr": {
+   "ru": {
+    "title": "График выплаты пенсий на 2027 год в Германии: все даты перечислений",
+    "text": "Опубликован календарь перечисления государственных пенсий в Германии на 2027 год. Пенсионная служба установила точные даты зачисления средств на банковские счета получателей с учетом выходных и праздничных дней. Выплаты традиционно поступают в последний рабочий день месяца. График позволяет получателям пособий заранее спланировать обязательные ежемесячные расходы.",
+    "why": "Пенсионеры могут заранее учесть даты зачисления денег при планировании семейного бюджета.",
+    "bullets": [
+     "Утверждены точные дни перечисления пенсий на 2027 год",
+     "Касается пенсионеров и получателей социальных пенсионных выплат",
+     "Сверить даты поступления средств со сроками списания платежей"
+    ]
+   },
+   "uk": {
+    "title": "Графік виплати пенсій на 2027 рік у Німеччині: всі дати перерахувань",
+    "text": "Опубліковано календар перерахування державних пенсій у Німеччині на 2027 рік. Пенсійна служба встановила точні дати зарахування коштів на банківські рахунки отримувачів з урахуванням вихідних та святкових днів. Виплати традиційно надходять в останній робочий день місяця. Графік дає змогу одержувачам допомоги заздалегідь спланувати обов'язкові щомісячні витрати.",
+    "why": "Пенсіонери можуть завчасно врахувати дати зарахування грошей під час планування сімейного бюджету.",
+    "bullets": [
+     "Затверджено точні дні перерахування пенсій на 2027 рік",
+     "Стосується пенсіонерів та отримувачів соціальних пенсійних виплат",
+     "Звірити дати надходження кошти зі строками списання платежів"
+    ]
+   },
+   "de": {
+    "title": "Rentenzahltermine 2027 in Deutschland: Alle Überweisungstermine",
+    "text": "Der Kalender für die Überweisung der gesetzlichen Renten in Deutschland im Jahr 2027 wurde veröffentlicht. Die Rentenversicherung hat die genauen Gutschrifttermine unter Berücksichtigung von Wochenenden und Feiertagen festgelegt. Die Zahlungen erfolgen traditionell am letzten Bankarbeitstag des Monats. Der Plan hilft Leistungsempfängern, ihre monatlichen Fixkosten im Voraus zu planen.",
+    "why": "Rentner können die Auszahlungstermine bei der Planung ihres Haushaltsbudgets berücksichtigen.",
+    "bullets": [
+     "Genaue Rentenzahlungstage für 2027 stehen fest",
+     "Betrifft Rentner und Bezieher von Altersbezügen",
+     "Zahlungseingänge mit Fristen für Lastschriften abgleichen"
+    ]
+   },
+   "en": {
+    "title": "Pension payment schedule for 2027 in Germany: All transfer dates",
+    "text": "The calendar for transferring state pensions in Germany for 2027 has been published. The pension service has established the exact dates for crediting funds to recipients' bank accounts, taking weekends and holidays into account. Payments traditionally arrive on the last business day of the month. The schedule allows beneficiaries to plan their mandatory monthly expenses in advance.",
+    "why": "Pensioners can account for the dates funds are credited when planning their family budgets in advance.",
+    "bullets": [
+     "Exact pension transfer days for 2027 have been approved",
+     "Affects retirees and recipients of social pension benefits",
+     "Check fund arrival dates against payment deduction deadlines"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "8ee1e1f0a256ef35",
+  "city": "germany",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-granitsy-srednego-klassa-v-germanii-kakoy-dohod-trebuetsya-dlya-status-8ee1",
+  "source": "Merkur.de",
+  "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSkpfSU1xRXE4eUFWREszcFA0cnNLZUVycUM1LU8tWmFidUR4WjFGSzBITzY2dzBCR3RodUdZdFNscUZqcTlCMWYwMmtFeVdqZzNmT2ZZeHRGNDF0YVVzUTJnVFJPOUN1SG0tcXNZbVg2aDJjOFZZTFRxeWwxbHNoZ3NjUTRBLVJPX09JbzZ1aDNvT1p3X2x3UktobERRRHFhT2dTMUdkQnctMVZoZ2dPc2piMF9lXzVnT21ENUpR?oc=5",
+  "tags": [
+   "деньги",
+   "доходы",
+   "общество"
+  ],
+  "cat": "dengi",
+  "rank": 3,
+  "district": "",
+  "src_title": "Mittelschicht in Deutschland: Ab diesem Nettoeinkommen gehört man dazu – und ab wann man als reich gilt - Merkur.de",
+  "tr": {
+   "ru": {
+    "title": "Границы среднего класса в Германии: какой доход требуется для статуса",
+    "text": "Экономисты опубликовали актуальные данные о порогах чистого дохода для отнесения домохозяйств к среднему классу и богатым жителям Германии. Принадлежность к среднему классу рассчитывается исходя из чистого дохода на одного человека или семью после уплаты налогов и сборов. Статистика определяет минимальную планку заработка, отделяющую средний достаток от низкого, а также уровень богатства. Показатели варьируются в зависимости от состава семьи и наличия детей.",
+    "why": "Помогает сравнить свой семейный бюджет со средними статистическими показателями по стране.",
+    "bullets": [
+     "Обнародованы критерии чистого дохода для среднего класса и богатых",
+     "Касается всех работающих жителей Германии",
+     "Оценить уровень своих доходов относительно средних по стране"
+    ]
+   },
+   "uk": {
+    "title": "Межі середнього класу в Німеччині: який дохід потрібен для статусу",
+    "text": "Економісти опублікували актуальні дані щодо порогів чистого доходу для віднесення домогосподарств до середнього класу та заможних жителів Німеччини. Належність до середнього класу розраховується виходячи з чистого доходу на одну особу чи сім'ю після сплати податків і зборів. Статистика визначає мінімальну планку заробітку, що відокремлює середній достаток від низького, а також рівень багатства. Показники варіюються залежно від складу сім'ї та наявності дітей.",
+    "why": "Допомагає порівняти свій сімейний бюджет із середніми статистичними показниками по країні.",
+    "bullets": [
+     "Оприлюднено критерії чистого доходу для середнього класу та багатих",
+     "Стосується всіх працюючих мешканців Німеччини",
+     "Оцінити рівень своїх доходів щодо середніх по країні"
+    ]
+   },
+   "de": {
+    "title": "Mittelschicht in Deutschland: Welches Einkommen für welchen Status nötig ist",
+    "text": "Ökonomen haben aktuelle Daten zu den Nettoeinkommensgrenzen für die Zuordnung von Haushalten zur Mittelschicht und zu den Reichen in Deutschland veröffentlicht. Die Zugehörigkeit zur Mittelschicht berechnet sich nach dem Nettoeinkommen pro Person oder Familie nach Abzug von Steuern und Abgaben. Die Statistik zeigt die untere Grenze, die den Durchschnitt vom niedrigen Einkommen trennt, sowie die Schwelle zum Reichtum. Die Werte variieren je nach Haushaltsgröße und Kindern.",
+    "why": "Hilft dabei, das eigene Budget mit den statistischen Durchschnittswerten des Landes zu vergleichen.",
+    "bullets": [
+     "Nettoeinkommenskriterien für Mittelschicht und Reiche veröffentlicht",
+     "Betrifft alle erwerbstätigen Einwohner in Deutschland",
+     "Eigenes Einkommen im bundesweiten Vergleich einordnen"
+    ]
+   },
+   "en": {
+    "title": "Middle-class thresholds in Germany: What income is required for the status",
+    "text": "Economists have published current data on net income thresholds for classifying households as middle class or wealthy residents in Germany. Middle-class status is calculated based on net income per person or family after taxes and deductions. The statistics define the minimum earnings bar separating average affluence from low income, as well as the wealth threshold. Figures vary depending on family composition and the presence of children.",
+    "why": "Helps compare your family budget with national statistical averages.",
+    "bullets": [
+     "Net income criteria for the middle class and the wealthy have been released",
+     "Affects all working residents in Germany",
+     "Assess your income level relative to the national average"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "cdce76b5a78f00fe",
+  "city": "germany",
+  "date": "2026-12-17T05:53+00:00",
+  "slug": "2026-12-17-rabota-do-70-let-v-germanii-skolko-pribavit-pozdniy-vyhod-na-pensiyu-cdce",
+  "source": "STERN.de",
+  "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUJEMUIyYmJXMzFzTDRmRFRfN21Tci1ucl92aFlWclJZWlFtVzAzQllJWFNObF92OTh3TFhXWGZNWHNPTjA4V0dMN19xMm02cXQxN2pHYkNBbVlsbDZvQ1NSY2hzeEZTVktRS1RTbGp5SHA3dVhJNWF6LUpYMGh6NkszSEx5MVM0OXlWVjVnd1p5WVZsc2FMYmNPdnhxNTVQbXU2Vmk4VkltTV9hZFR3?oc=5",
+  "tags": [
+   "пенсии",
+   "работа",
+   "деньги"
+  ],
+  "cat": "dengi",
+  "rank": 3,
+  "district": "",
+  "src_title": "Erst mit 70 in Rente? So viel mehr Geld bekommen Sie beim Weiterarbeiten - STERN.de",
+  "tr": {
+   "ru": {
+    "title": "Работа до 70 лет в Германии: сколько прибавит поздний выход на пенсию",
+    "text": "Пожилые работники в Германии могут существенно увеличить размер выплат, если решат выйти на пенсию позже стандартного возраста. Каждый дополнительный отработанный месяц после достижения пенсионного рубежа дает постоянную надбавку к ежемесячной выплате. Эксперты подсчитали, какую финансовую выгоду приносит продолжение трудовой деятельности до 70 лет. Расчеты показывают ощутимую разницу в пенсионных начислениях при отказе от немедленного оформления выплат.",
+    "why": "Пожилые жители могут оценить финансовую целесообразность продолжения работы после достижения пенсионного возраста.",
+    "bullets": [
+     "Поздний выход на пенсию ощутимо увеличивает ежемесячные выплаты",
+     "Касается работающих жителей пенсионного и предпенсионного возраста",
+     "Проверить персональные расчеты в пенсионном фонде перед подачей заявления"
+    ]
+   },
+   "uk": {
+    "title": "Робота до 70 років у Німеччині: скільки додасть пізній вихід на пенсію",
+    "text": "Літні працівники в Німеччині можуть суттєво збільшити розмір виплат, якщо вирішать вийти на пенсію пізніше за стандартний вік. Кожен додатковий відпрацьований місяць після досягнення пенсійного рубежу дає постійну надбавку до щомісячної виплати. Експерти підрахували, яку фінансову вигоду приносить продовження трудової діяльності до 70 років. Розрахунки показують відчутну різницю в пенсійних начислениях у разі відмови від негайного оформлення виплат.",
+    "why": "Літні жителі можуть оцінити фінансову доцільність продовження роботи після досягнення пенсійного віку.",
+    "bullets": [
+     "Пізній вихід на пенсію відчутно збільшує щомісячні виплати",
+     "Стосується працюючих мешканців пенсійного та передпенсійного віку",
+     "Перевірити персональні розрахунки в пенсійному фонді перед подачею заяви"
+    ]
+   },
+   "de": {
+    "title": "Arbeiten bis 70 in Deutschland: So viel bringt der Renteneintritt im Alter",
+    "text": "Ältere Arbeitnehmer in Deutschland können ihre Rente deutlich aufbessern, wenn sie sich für einen späteren Ruhestand entscheiden. Jeder zusätzliche Monat, den man nach Erreichen der regulären Altersgrenze weiterarbeitet, bringt einen dauerhaften Zuschlag zur monatlichen Rente. Experten haben ausgerechnet, welcher finanzielle Vorteil sich durch die Verlängerung des Erwerbslebens bis 70 ergibt. Die Berechnungen zeigen einen spürbaren Unterschied bei den Rentenpunkten, wenn man den sofortigen Bezug aufschiebt.",
+    "why": "Ältere Menschen können abwägen, ob sich das Weiterarbeiten nach Erreichen der Altersgrenze finanziell lohnt.",
+    "bullets": [
+     "Späterer Renteneintritt erhöht die monatlichen Bezüge spürbar",
+     "Betrifft Erwerbstätige im Renten- und Vorruhestandsalter",
+     "Persönliche Rentenauskunft vor der Antragstellung prüfen"
+    ]
+   },
+   "en": {
+    "title": "Working until 70 in Germany: How much retiring later adds to your pension",
+    "text": "Older workers in Germany can significantly increase their benefit amounts if they decide to retire later than the standard age. Each additional month worked after reaching the retirement threshold provides a permanent supplement to the monthly payout. Experts have calculated the financial benefit of continuing employment up to the age of 70. The calculations show a tangible difference in pension accruals if claiming benefits immediately is delayed.",
+    "why": "Older residents can assess the financial viability of continuing to work after reaching retirement age.",
+    "bullets": [
+     "Retiring later noticeably increases monthly payouts",
+     "Affects working residents of retirement and pre-retirement age",
+     "Check personal calculations with the pension fund before submitting an application"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "d093684061f36b2d",
   "city": "germany",
   "date": "2026-12-16T05:52+00:00",
