@@ -1,5 +1,173 @@
 [
  {
+  "id": "28da5f34220596e4",
+  "city": "koeln",
+  "date": "2026-12-23T05:57+00:00",
+  "slug": "2026-12-23-sotrudniki-transportnogo-predpriyatiya-kelna-sobrali-pozhertvovaniya-28da",
+  "source": "Radio Köln",
+  "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOREZjNGpORUhwaFVmWHppekRabEp1VHlfd3V5NUJTUzJlRl9UNldxX0dfM1o1NnpnTHJfOGFDNkM0TzlSbnlrcExacTl3ZVNHUmcyaGk0X2JuUkJnSjExcERVY0JtTGsxZWFHSF83SmNxRGhReXJ6dzI0UzFEN3hlVS1hWDJQaG9OR3lCWHBIcjBoZw?oc=5",
+  "tags": [
+   "общество"
+  ],
+  "cat": "obshchestvo",
+  "rank": 2,
+  "district": "",
+  "src_title": "KVB-Beschäftigte spenden für den guten Zweck - Radio Köln",
+  "tr": {
+   "ru": {
+    "title": "Сотрудники транспортного предприятия Кёльна собрали пожертвования",
+    "text": "Работники кельнской транспортной компании KVB организовали благотворительную акцию и собрали денежные средства для нуждающихся жителей города. Собранные пожертвования будут направлены в местные социальные фонды и организации, помогающие малоимущим. Подобные инициативы стали традиционными для коллектива предприятия перед рождественскими праздниками. Акция демонстрирует социальную ответственность сотрудников городской инфраструктуры.",
+    "why": "Благотворительная инициатива помогает местным социальным проектам в Кёльне.",
+    "bullets": [
+     "Работники KVB провели сбор средств",
+     "Деньги пойдут в местные фонды помощи",
+     "Акция приурочена к праздникам"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "2f7f822eda44c4f8",
+  "city": "muenchen",
+  "date": "2026-12-23T05:57+00:00",
+  "slug": "2026-12-23-mer-myunhena-otvetil-na-kritiku-po-povodu-svetofora-monaco-franze-2f7f",
+  "source": "Abendzeitung München",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjcyWFM3OS1BT3FHUjRyTzBRaEQ0MFVFajRXYmtEWkNQclRJM2ppV3duaGdzNkZwbWxFYmlrbFA5eWIxek1paHU5UEU0UDBKYzl5OGZpZlZTcEtLOUdfSEZKOTZ6a0cyNHduNVhaWVdIUWhVbE5sbkVJRmlpdzE5UnZzWVlFdndrWXNzNTUtemN1TmZadGFPSDFlcmJldkZTMEhkNkM4cGIzY25yUWhHeTQwa0ZYczZPdW5Z?oc=5",
+  "tags": [
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 2,
+  "district": "altstadt",
+  "src_title": "Monaco-Franze-Ampel in München: OB Krause kontert CSU-Kritik und rügt Investor - Abendzeitung München",
+  "tr": {
+   "ru": {
+    "title": "Мэр Мюнхена ответил на критику по поводу светофора Monaco-Franze",
+    "text": "Мюнхенский обер-бургомистр Краузе ответил на критику со стороны фракции ХСС в городском совете относительно знаменитого светофора Monaco-Franze и сделал замечание инвестору проекта. Дискуссия вокруг пешеходного объекта продолжается из-за задержек с его установкой и финансированием. Городские власти требуют от подрядчиков строгого соблюдения сроков и договоренностей. Ситуация касается жителей, следящих за культурной жизнью и благоустройством центра Мюнхена.",
+    "why": "Городские власти контролируют выполнение обязательств инвесторами в общественных проектах.",
+    "bullets": [
+     "Мэр ответил на критику оппозиции",
+     "Инвестору вынесено замечание",
+     "Проект светофора находится под контролем города"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "d98d53997a8bbebb",
+  "city": "berlin",
+  "date": "2026-12-23T05:57+00:00",
+  "slug": "2026-12-23-sboi-v-dvizhenii-berlinskoy-s-bahn-zatronuli-tri-linii-d98d",
+  "source": "Berliner Zeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTYzbkxCeUx0MHVPaHhEV0s1VVd2allNQUk5X0hDSmtnS0ZDWGVaa0FKd0c4X3ZyU2d2U0E1Wm9zOG56UlJKSlRSako5eUNuci03N3Z0SWFzVUFBUlE3Z1RKNUFSd1dVWlgyZkw5a2lNZURseTU1MkVQU1o0bUdXaEkyR2dzNDd5RjJ6dXhKMnBiTVUtRE9nOFNfbVNsOUM2Ym1PVFVnVzlYWGdmWGc?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "S-Bahn-Störung in Berlin: Diese drei Linien sind betroffen - Berliner Zeitung",
+  "tr": {
+   "ru": {
+    "title": "Сбои в движении берлинской S-Bahn затронули три линии",
+    "text": "В Берлине из-за технической неисправности нарушено движение поездов городской электрички S-Bahn на трех ключевых линиях. Пассажиры сталкиваются с задержками рейсов и отменами поездов в утренний час пик. Транспортное предприятие направило ремонтные бригады на аварийные участки для устранения неполадок. Жителям рекомендуется заранее проверять расписание перед поездкой и планировать запас времени.",
+    "why": "Возможны опоздания на работу и учебу при использовании городского транспорта.",
+    "bullets": [
+     "Поломка затронула три линии S-Bahn",
+     "На линии работают ремонтные бригады",
+     "Проверяйте актуальное расписание поездок"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "78a694bd97af6588",
+  "city": "berlin",
+  "date": "2026-12-23T05:57+00:00",
+  "slug": "2026-12-23-byudzhetnyy-senator-berlina-podvel-itogi-zhilischnogo-stroitelstva-za-78a6",
+  "source": "Berliner Morgenpost",
+  "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUkdvVWZ3Y0lwRnpzY09sUExvZW1la2d0SlY2ZzRETmZRcnlOZzFzc2kyRG5LZWRGQ1UtUWIxWldvZkVBUWtnVWdhSmxWbGNQMDI5UHJVTk91dVQyY2U2WVRqVlNtN3pRRU8tMUZNQ3psMFdVcjRub2d5QVVtb1NSb3VqX3N3MDZ5R0lLS1gwNFJ3eGdXVmtnOGNtbDFCRG1kT0tSYzlLVDZLODZlM0lJeUI1QmpjWHl4UWR2SzdWWEZGSElHSWc?oc=5",
+  "tags": [
+   "жильё"
+  ],
+  "cat": "zhilye",
+  "rank": 4,
+  "district": "",
+  "src_title": "Wohnungsbau in Berlin: Bausenator Gaebler zieht positive Bilanz für 2026 - Berliner Morgenpost",
+  "tr": {
+   "ru": {
+    "title": "Бюджетный сенатор Берлина подвел итоги жилищного строительства за год",
+    "text": "Сенатор по вопросам городского развития и жилищного строительства Берлина Габлер представил положительный отчет о проделанной работе за 2026 год. В столице удалось сдать в эксплуатацию запланированные объемы нового жилья, несмотря на кризис в строительной отрасли. Власти отмечают рост числа завершенных социальных и доступных квартир в различных районах города. Отчет важен для тех, кто ожидает очереди на получение социального жилья или планирует покупку недвижимости в столице.",
+    "why": "Отчет показывает текущие темпы решения жилищного кризиса в столице.",
+    "bullets": [
+     "Сенатор Габлер опубликовал отчет за 2026 год",
+     "Объемы ввода нового жилья соответствуют планам",
+     "Власти уделяют внимание доступным квартирам"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "9e13d09dc744cd02",
+  "city": "hamburg",
+  "date": "2026-12-23T05:57+00:00",
+  "slug": "2026-12-23-klinika-uke-v-gamburge-nachala-primenyat-novuyu-tehniku-operatsiy-na-s-9e13",
+  "source": "Hamburger Abendblatt",
+  "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTFZNcktUcy15MGJXQ1RpRDJCMVp2RlpGSUFyeDBuNmRpSS1hclNpOU5IdFNlN3hId1RucHVjSDdxSVRqSG5meUJDVjhsTXNkT1Roc3NrWXc2U0s1dVM5LXlwZFVYYVVPaXdXbUlHc2JHemw0SlNzSVlhRHU0cVlsNlBkODdnTW5KNEhjeFhpUjY1RnAtTUZDM1JVRHNkRkZfZXlqWGJxajU2NHE1a0FNRkFnTHY2R1ZlbU91aGdPcmlXYUY1bW1YQTF3?oc=5",
+  "tags": [
+   "здоровье"
+  ],
+  "cat": "zdorovye",
+  "rank": 4,
+  "district": "eimsbuettel",
+  "src_title": "UKE in Hamburg setzt auf neue OP-Technik bei jungen Herzpatienten - Hamburger Abendblatt",
+  "tr": {
+   "ru": {
+    "title": "Клиника UKE в Гамбурге начала применять новую технику операций на сердце",
+    "text": "В университетской клинике Гамбурга UKE врачи успешно внедрили новый метод хирургического вмешательства для лечения молодых пациентов с пороками сердца. Инновационная техника позволяет проводить операции с меньшей травматичностью и сокращает время восстановления пациентов. Специалисты отмечают высокую эффективность метода при сложных патологиях сердечно-сосудистой системы. Это достижение важно для семей с детьми и подростками, нуждающимися в кардиохирургической помощи в регионе.",
+    "why": "Повышается качество лечения сложных сердечных заболеваний у детей и молодежи в клинике.",
+    "bullets": [
+     "UKE внедрил малотравматичный метод операций",
+     "Техника предназначена для молодых пациентов",
+     "Сокращается время восстановления после процедур"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "60e4a7e3858a085a",
+  "city": "hamburg",
+  "date": "2026-12-23T05:57+00:00",
+  "slug": "2026-12-23-gamburgskiy-mirovladelcheskiy-soyuz-preduprezhdaet-o-novyh-pravilah-es-60e4",
+  "source": "MOPO",
+  "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZmJ5bzdsdVIxZjhUMDFXOEc5eXF6Tm1sWFJWZkQ3cnBocEZHczNjam5EaFFuR2ZfY081b1k0MVA4di0yTnFzZ053QlJZUWxUMDhMTUtma2E2Qm4ya2gtcTJCY0ZYeDdkMmpRRUEySUVtem55R2p0SmpNT1lHMDE5eWgyYm5ZbmJkQ2lYWlJWNXY0Ulg2eGhlQlVObHFIODNHTV81TmpkSGdVUE8xMURr?oc=5",
+  "tags": [
+   "жильё"
+  ],
+  "cat": "zhilye",
+  "rank": 4,
+  "district": "",
+  "src_title": "Mehr Ferienwohnungen in Hamburg? Mieterverein warnt vor neuen EU-Regeln - MOPO",
+  "tr": {
+   "ru": {
+    "title": "Гамбургский мировладельческий союз предупреждает о новых правилах ЕС для аренды",
+    "text": "В Гамбурге Мировладельческий союз выразил обеспокоенность в связи с возможным введением новых правил Европейского союза, касающихся краткосрочной аренды жилья. Организация опасается, что дополнительные ограничения приведут к сокращению числа доступных квартир для туристов и местных жителей. Новые нормы могут существенно изменить рынок аренды в городе и повлиять на доходы собственников. Изменения затронут владельцев недвижимости и арендаторов, ищущих жилье в Гамбурге.",
+    "why": "Новые правила могут повлиять на доступность и стоимость аренды жилья в городе.",
+    "bullets": [
+     "ЕС готовит новые правила краткосрочной аренды",
+     "Мировладельческий союз предупреждает о рисках",
+     "Следите за изменениями в местном законодательстве"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "00dfe25d5c96d0e2",
   "city": "essen",
   "date": "2026-12-22T05:58+00:00",
