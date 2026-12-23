@@ -23,6 +23,36 @@
      "Деньги пойдут в местные фонды помощи",
      "Акция приурочена к праздникам"
     ]
+   },
+   "uk": {
+    "title": "Співробітники транспортного підприємства Кельна зібрали пожертви",
+    "text": "Працівники кельнської транспортної компанії KVB організували благодійну акцію та зібрали кошти для нужденних мешканців міста. Зібрані пожертви спрямують до місцевих соціальних фондів та організацій, що допомагають малозабезпеченим. Подібні ініціативи стали традиційними для колективу підприємства напередодні різдвяних свят. Ця акція демонструє соціальну відповідальність працівників міської інфраструктури.",
+    "why": "Благодійна ініціатива допомагає місцевим соціальним проєктам у Кельні.",
+    "bullets": [
+     "Працівники KVB провели збір коштів",
+     "Гроші надійдуть до місцевих фондів допомоги",
+     "Акцію приурочено до свят"
+    ]
+   },
+   "de": {
+    "title": "Kölner Verkehrs-Mitarbeiter sammeln Spenden",
+    "text": "Beschäftigte der Kölner Verkehrs-Betriebe KVB haben eine Spendenaktion ins Leben gerufen, um hilfsbedürftigen Menschen in der Stadt unter die Arme zu greifen. Das gesammelte Geld kommt lokalen sozialen Einrichtungen und Organisationen zugute, die sich für Bedürftige einsetzen. Solche Aktionen sind für die Belegschaft inzwischen eine feste Tradition vor den Weihnachtsfeiertagen geworden. Damit zeigen die Mitarbeitenden der städtischen Infrastruktur echtes soziales Engagement.",
+    "why": "Die Spendenaktion unterstützt lokale soziale Projekte in Köln.",
+    "bullets": [
+     "KVB-Belegschaft sammelt Spenden",
+     "Gelder gehen an lokale Hilfsfonds",
+     "Aktion findet rund um die Feiertage statt"
+    ]
+   },
+   "en": {
+    "title": "Cologne transport employees collect donations",
+    "text": "Employees of the Cologne transport company KVB have organized a charity drive to raise funds for residents in need. The donations collected will go to local social funds and organizations supporting low-income families. Such initiatives have become a tradition for the company's staff ahead of the Christmas holidays. The campaign highlights the social responsibility of the city's infrastructure workforce.",
+    "why": "The charity initiative supports local social projects in Cologne.",
+    "bullets": [
+     "KVB staff organized a fundraiser",
+     "Money will go to local aid funds",
+     "The campaign is timed for the holidays"
+    ]
    }
   },
   "posted": true,
@@ -51,6 +81,36 @@
      "Мэр ответил на критику оппозиции",
      "Инвестору вынесено замечание",
      "Проект светофора находится под контролем города"
+    ]
+   },
+   "uk": {
+    "title": "Мер Мюнхена відповів на критику щодо світлофора Monaco-Franze",
+    "text": "Мюнхенський обербургомістр Краузе відповів на критику з боку фракції ХСС у міській раді щодо знаменитого світлофора Monaco-Franze та зробив зауваження інвестору проєкту. Дискусія довкола цього пішохідного об'єкта триває через затримки з його встановленням та фінансуванням. Міська влада вимагає від підрядників суворого дотримання термінів і домовленостей. Ситуація стосується містян, які стежать за культурним життям і благоустроєм центру Мюнхена.",
+    "why": "Міська влада контролює виконання зобов'язань інвесторами у громадських проєктах.",
+    "bullets": [
+     "Мер відповів на критику опозиції",
+     "Інвестору винесено зауваження",
+     "Проєкт світлофора перебуває під контролем міста"
+    ]
+   },
+   "de": {
+    "title": "Münchner Oberbürgermeister reagiert auf Kritik am Monaco-Franze-Ampelprojekt",
+    "text": "Münchens Oberbürgermeister Krause hat auf die Kritik der CSU-Stadtratsfraktion an der bekannten Monaco-Franze-Ampel reagiert und dabei auch den Projektinvestor in die Pflicht genommen. Die Debatte um die Fußgängerampel hält wegen Verzögerungen bei Installation und Finanzierung an. Die Stadtverwaltung fordert von den beteiligten Firmen die strikte Einhaltung von Fristen und Absprachen. Die Angelegenheit betrifft vor allem Bürgerinnen und Bürger, denen das Kulturleben und die Stadtgestaltung im Zentrum Münchner am Herzen liegen.",
+    "why": "Die Stadtspitze pocht bei öffentlichen Projekten auf die Einhaltung von Investorenzusagen.",
+    "bullets": [
+     "OB kontert Kritik der Opposition",
+     "Rüge für den Projektinvestor",
+     "Stadt behält Ampelprojekt im Blick"
+    ]
+   },
+   "en": {
+    "title": "Munich Mayor responds to criticism over the Monaco-Franze traffic light",
+    "text": "Munich's Lord Mayor Krause has responded to criticism from the CSU faction in the city council regarding the famous Monaco-Franze traffic light and issued a reprimand to the project investor. The debate surrounding the pedestrian facility continues due to delays in installation and funding. City authorities are demanding strict adherence to deadlines and agreements from contractors. The situation affects residents who follow cultural life and urban development in central Munich.",
+    "why": "City authorities are closely monitoring investors' fulfillment of commitments in public projects.",
+    "bullets": [
+     "Mayor responds to opposition criticism",
+     "Investor issued a reprimand",
+     "Traffic light project remains under city control"
     ]
    }
   },
@@ -81,6 +141,36 @@
      "На линии работают ремонтные бригады",
      "Проверяйте актуальное расписание поездок"
     ]
+   },
+   "uk": {
+    "title": "Збої в русі берлінської S-Bahn зачепили три лінії",
+    "text": "У Берліні через технічну несправність порушено рух поїздів міської електрички S-Bahn на трьох ключових лініях. Пасажири стикаються із затримками рейсів та скасуванням поїздів у ранкову годину пік. Транспортне підприємство направило ремонтні бригади на аварійні ділянки для усунення неполадок. Мешканцям рекомендують заздалегідь перевіряти розклад перед поїздкою та закладати час із запасом.",
+    "why": "Можливі запізнення на роботу та навчання при користуванні міським транспортом.",
+    "bullets": [
+     "Поשкодження зачепило три лінії S-Bahn",
+     "На лініях працюють ремонтні бригади",
+     "Перевіряйте актуальний розклад поїздок"
+    ]
+   },
+   "de": {
+    "title": "Störungen bei Berliner S-Bahn betreffen drei Linien",
+    "text": "In Berlin ist der S-Bahn-Verkehr auf drei wichtigen Linien wegen eines technischen Defekts beeinträchtigt. Pendlerinnen und Pendler müssen im morgendlichen Berufsverkehr mit Verspätungen und Zugausfällen rechnen. Die Verkehrsbetriebe haben Instandhaltungstrupps zu den Schadstellen geschickt, um die Probleme zu beheben. Fahrgästen wird geraten, sich vor Fahrtantritt über den aktuellen Fahrplan zu informieren und mehr Zeit einzuplanen.",
+    "why": "Wer den Nahverkehr nutzt, muss mit Verzögerungen auf dem Weg zur Arbeit oder Schule rechnen.",
+    "bullets": [
+     "Defekt betrifft drei S-Bahn-Linien",
+     "Reparaturbrupps im Einsatz",
+     "Aktuellen Fahrplan prüfen"
+    ]
+   },
+   "en": {
+    "title": "Berlin S-Bahn disruptions affect three lines",
+    "text": "In Berlin, S-Bahn commuter train services have been disrupted on three key lines due to a technical fault. Passengers are facing delays and train cancellations during the morning rush hour. The transport company has sent repair crews to the affected sections to fix the issues. Residents are advised to check the timetable in advance and allow extra time for their journeys.",
+    "why": "Delays to work and study are possible when using public transport.",
+    "bullets": [
+     "Breakdown affects three S-Bahn lines",
+     "Repair crews working on site",
+     "Check the current travel schedule"
+    ]
    }
   },
   "posted": true,
@@ -109,6 +199,36 @@
      "Сенатор Габлер опубликовал отчет за 2026 год",
      "Объемы ввода нового жилья соответствуют планам",
      "Власти уделяют внимание доступным квартирам"
+    ]
+   },
+   "uk": {
+    "title": "Бюджетний сенатор Берліна підбив підсумки житлового будівництва за рік",
+    "text": "Сенатор з питань міського розвитку та житлового будівництва Берліна Габлер представив позитивний звіт про виконану роботу за 2026 рік. У столиці вдалося здати в експлуатацію заплановані обсяги нового житла попри кризу в будівельній галузі. Влада зазначає зростання кількості завершених соціальних та доступних квартир у різних районах міста. Цей звіт важливий для тих, хто чекає на чергу на отримання соціального житла або планує купівлю нерухомості в столиці.",
+    "why": "Звіт показує поточні темпи подолання житлової кризи в столиці.",
+    "bullets": [
+     "Сенатор Габлер опублікував звіт за 2026 рік",
+     "Обсяги введення нового житла відповідають планам",
+     "Влада приділяє увагу доступним квартирам"
+    ]
+   },
+   "de": {
+    "title": "Berliner Bausenator zieht Bilanz zum Wohnungsbau des Jahres",
+    "text": "Berlins Senator für Stadtentwicklung und Wohnen, Gäbler, hat einen erfreulichen Arbeitsbericht für das Jahr 2026 vorgelegt. Trotz der Krise in der Baubranche ist es gelungen, die geplanten Mengen an neuem Wohnraum in der Hauptstadt fertigzustellen. Die Verwaltung verzeichnet einen Zuwachs an fertiggestellten Sozialwohnungen und bezahlbaren Apartments in verschiedenen Stadtteilen. Der Bericht ist vor allem für diejenigen relevant, die auf eine geförderte Wohnung warten oder in der Metropole Immobilien erwerben möchten.",
+    "why": "Der Bericht verdeutlicht das aktuelle Tempo bei der Bewältigung der Wohnungsnot in der Hauptstadt.",
+    "bullets": [
+     "Senator Gäbler legt Bilanz für 2026 vor",
+     "Neubauzahlen entsprechen den Planungen",
+     "Fokus liegt auch auf bezahlbarem Wohnraum"
+    ]
+   },
+   "en": {
+    "title": "Berlin's Senator for Housing summarizes annual construction figures",
+    "text": "Berlin's Senator for Urban Development and Housing, Gäbler, has presented a positive report on the work done in 2026. The capital successfully completed the planned volumes of new housing despite the crisis in the construction sector. Authorities note an increase in the number of completed social and affordable apartments in various parts of the city. The report is important for those waiting in line for social housing or planning to buy property in the capital.",
+    "why": "The report shows the current pace of addressing the housing crisis in the capital.",
+    "bullets": [
+     "Senator Gäbler published the 2026 report",
+     "New housing completions match plans",
+     "Authorities are prioritizing affordable apartments"
     ]
    }
   },
@@ -139,6 +259,36 @@
      "Техника предназначена для молодых пациентов",
      "Сокращается время восстановления после процедур"
     ]
+   },
+   "uk": {
+    "title": "Клініка UKE в Гамбурзі почала застосовувати нову техніку операцій на серці",
+    "text": "В університетській клініці Гамбурга UKE лікарі успішно впровадили новий метод хірургічного втручання для лікування молодих пацієнтів із вадами серця. Інноваційна техніка дає змогу проводити операції з меншою травматичністю та скорочує час відновлення пацієнтів. Фахівці відзначають високу ефективність методу за складних патологій серцево-судинної системи. Це досягнення важливе для сімей із дітьми та підлітками, які потребують кардіохірургічної допомоги в регіоні.",
+    "why": "Підвищується якість лікування складних серцевих захворювань у дітей та молоді в клініці.",
+    "bullets": [
+     "UKE впровадив малотравматичний метод операцій",
+     "Техніка розрахована на молодих пацієнтів",
+     "Скорочується час відновлення після процедур"
+    ]
+   },
+   "de": {
+    "title": "Hamburger UKE führt neue OP-Technik am Herzen ein",
+    "text": "Am Universitätsklinikum Hamburg UKE haben Mediziner ein neues chirurgisches Verfahren zur Behandlung junger Herzpatienten erfolgreich eingeführt. Die innovative Technik ermöglicht Eingriffe mit deutlich geringerer Belastung und verkürzt die Erholungsphase der Patientinnen und Patienten. Expertinnen und Experten betonen die hohe Wirksamkeit dieser Methode bei komplexen Herz-Kreislauf-Erkrankungen. Dies ist ein wichtiger Meilenstein für Familien mit Kindern und Jugendlichen, die in der Region auf herzchirurgische Versorgung angewiesen sind.",
+    "why": "Die Behandlungsqualität bei schweren Herzerkrankungen von Kindern und Jugendlichen an der Klinik wird verbessert.",
+    "bullets": [
+     "UKE setzt auf schonende Operationsmethode",
+     "Verfahren richtet sich an junge Patienten",
+     "Kürzere Erholungszeiten nach dem Eingriff"
+    ]
+   },
+   "en": {
+    "title": "UKE clinic in Hamburg starts using new heart surgery technique",
+    "text": "At Hamburg's university hospital UKE, doctors have successfully introduced a new surgical method for treating young patients with heart defects. The innovative technique allows for less invasive procedures and shortens patient recovery times. Specialists note the high efficiency of the method in complex cardiovascular conditions. This achievement is important for families with children and adolescents in need of cardiac surgery in the region.",
+    "why": "The quality of treatment for complex heart conditions in children and youth at the clinic is improved.",
+    "bullets": [
+     "UKE introduced a minimally invasive surgery method",
+     "Technique is designed for young patients",
+     "Recovery time after procedures is reduced"
+    ]
    }
   },
   "posted": true,
@@ -167,6 +317,36 @@
      "ЕС готовит новые правила краткосрочной аренды",
      "Мировладельческий союз предупреждает о рисках",
      "Следите за изменениями в местном законодательстве"
+    ]
+   },
+   "uk": {
+    "title": "Гамбурзький союз орендодавців попереджає про нові правила ЄС щодо оренди",
+    "text": "У Гамбурзі Союз орендодавців висловив занепокоєння через можливе введення нових правил Європейського Союзу, що стосуються короткострокової оренди житла. Організація побоюється, що додаткові обмеження призведуть до скорочення кількості доступних квартир для туристів і місцевих жителів. Нові норми можуть суттєво змінити ринок оренди в місті та вплинути на доходи власників. Зміни торкнуться власників нерухомості та орендарів, які шукають житло в Гамбурзі.",
+    "why": "Нові правила можуть вплинути на доступність і вартість оренди житла в місті.",
+    "bullets": [
+     "ЄС готує нові правила короткострокової оренди",
+     "Союз орендодавців попереджає про ризики",
+     "Стежте за змінами в місцевому законодавстві"
+    ]
+   },
+   "de": {
+    "title": "Hamburger Grundeigentümerverband warnt vor neuen EU-Regeln für die Vermietung",
+    "text": "In Hamburg hat der Grundeigentümerverband Bedenken hinsichtlich möglicher neuer EU-Vorgaben für die Kurzzeitvermietung von Wohnraum geäußert. Die Organisation befürchtet, dass zusätzliche Restriktionen zu einem Rückgang verfügbarer Unterkünfte für Reisende und Einheimische führen könnten. Die neuen Bestimmungen dürften den Mietmarkt in der Hansestadt stark verändern und sich auf die Einnahmen der Eigentümer auswirken. Die Umstellungen betreffen sowohl Immobilienbesitzer als auch Wohnungssuchende in Hamburg.",
+    "why": "Die neuen Vorschriften könnten die Verfügbarkeit und die Preise auf dem Mietmarkt vor Ort beeinflussen.",
+    "bullets": [
+     "EU plant neue Vorgaben für Kurzzeitvermietung",
+     "Grundeigentümer warnen vor Risiken",
+     "Entwicklungen bei Gesetzen im Blick behalten"
+    ]
+   },
+   "en": {
+    "title": "Hamburg Property Owners Association warns of new EU rental rules",
+    "text": "In Hamburg, the Property Owners Association has expressed concern over potential new European Union regulations regarding short-term rentals. The organization fears that additional restrictions will reduce the number of available apartments for tourists and locals alike. The new regulations could significantly alter the city's rental market and impact owners' incomes. These changes will affect both property owners and tenants looking for housing in Hamburg.",
+    "why": "The new rules could affect the availability and cost of housing rentals in the city.",
+    "bullets": [
+     "EU is preparing new short-term rental rules",
+     "Property Owners Association warns of risks",
+     "Keep an eye on changes in local legislation"
     ]
    }
   },
