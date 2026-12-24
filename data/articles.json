@@ -53,6 +53,146 @@
      "Money will go to local aid funds",
      "The campaign is timed for the holidays"
     ]
+   },
+   "tr": {
+    "title": "Köln ulaşım şirketi çalışanlarından bağış kampanyası",
+    "text": "KVB Köln ulaşım şirketinin çalışanları, şehirdeki ihtiyaç sahipleri için bir dayanışma kampanyası düzenleyerek bağış topladı. Toplanan yardımlar, yerel sosyal fonlara ve düşük gelirlilere destek olan kuruluşlara aktarılacak. Bu tür girişimler, şirket çalışanları arasında Noel öncesi bir gelenek haline geldi. Kampanya, şehir altyapısı çalışanlarının sosyal sorumluluk bilincini gözler önüne seriyor.",
+    "why": "Hayırseverlik girişimi, Köln'deki yerel sosyal projelere destek oluyor.",
+    "bullets": [
+     "KVB çalışanları bağış kampanyası düzenledi",
+     "Toplanan paralar yerel yardım fonlarına gidecek",
+     "Kampanya bayram dönemine denk getirildi"
+    ]
+   },
+   "ar": {
+    "title": "موظفو شركة النقل في كولونيا يجمعون تبرعات",
+    "text": "نظم عمال شركة النقل في كولونيا KVB حملة تضامنية وجمعوا أموالاً للمحتاجين في المدينة. سيتم توجيه التبرعات المجمعة إلى الصناديق الاجتماعية المحلية والمنظمات التي تساعد ذوي الدخل المحدود. وأصبحت هذه المبادرات تقليداً معتاداً لدى العاملين في الشركة قبل عطلة عيد الميلاد. وتُظهر الحملة المسؤولية الاجتماعية للعاملين في البنية التحتية للمدينة.",
+    "why": "المبادرة الخيرية تساعد المشاريع الاجتماعية المحلية في كولونيا.",
+    "bullets": [
+     "موظفو KVB ينظمون حملة جمع تبرعات",
+     "الأموال ستذهب إلى صناديق المساعدة المحلية",
+     "الحملة متزامنة مع العطلات"
+    ]
+   },
+   "pl": {
+    "title": "Pracownicy przedsiębiorstwa transportowego w Kolonii zebrali darowizny",
+    "text": "Pracownicy kolońskiej spółki transportowej KVB zorganizowali akcję charytatywną i zebrali fundusze dla potrzebujących mieszkańców miasta. Zebrane darmowe środki trafią do lokalnych fundacji społecznych oraz organizacji pomagających osobom o niskich dochodach. Tego typu inicjatywy stały się tradycją wśród pracowników firmy przed świętami Bożego Narodzenia. Akcja ta pokazuje odpowiedzialność społeczną pracowników infrastruktury miejskiej.",
+    "why": "Inicjatywa charytatywna wspiera lokalne projekty społeczne w Kolonii.",
+    "bullets": [
+     "Pracownicy KVB przeprowadzili zbiórkę pieniędzy",
+     "Pieniądze trafą do lokalnych fundacji pomocowych",
+     "Akcja jest powiązana z okresem świątecznym"
+    ]
+   },
+   "ro": {
+    "title": "Angajații companiei de transport din Köln au strâns donații",
+    "text": "Angajații companiei de transport KVB din Köln au organizat o acțiune caritabilă și au strâns fonduri pentru locuitorii defavorizați ai orașului. Donațiile colectate vor fi direcționate către fonduri sociale locale și organizații care ajută persoanele cu venituri reduse. Astfel de inițiative au devenit o tradiție pentru echipa întreprinderii înaintea sărbătorilor de Crăciun. Acțiunea demonstrează responsabilitatea socială a angajaților din infrastructura urbană.",
+    "why": "Inițiativa caritabilă sprijină proiectele sociale locale din Köln.",
+    "bullets": [
+     "Angajații KVB au organizat o colectă de fonduri",
+     "Banii vor merge către fonduri locale de ajutor",
+     "Acțiunea este programată pentru perioada sărbătorilor"
+    ]
+   },
+   "fa": {
+    "title": "کارکنان شرکت حمل‌ونقل کلن کمک‌های مالی جمع‌آوری کردند",
+    "text": "کارکنان شرکت حمل‌ونقل KVB در کلن با راه‌اندازی یک کمپین خیریه، برای نیازمندان شهر پول جمع‌آوری کردند. کمک‌های مالی جمع‌آوری شده به صندوق‌ها و سازمان‌های اجتماعی محلی که به اقشار کم‌درآمد کمک می‌کنند، اهدا خواهد شد. چنین اقداماتی پیش از تعطیلات کریسمس به یک سنت برای کارکنان این شرکت تبدیل شده است. این اقدام مسئولیت اجتماعی کارکنان زیرساخت‌های شهری را به نمایش می‌گذارد.",
+    "why": "این ابتکار خیریه از پروژه‌های اجتماعی محلی در کلن حمایت می‌کند.",
+    "bullets": [
+     "کارکنان KVB دست به جمع‌آوری کمک مالی زدند",
+     "پول‌ها به صندوق‌های حمایتی محلی می‌رسد",
+     "این اقدام همزمان با ایام تعطیلات انجام شده است"
+    ]
+   },
+   "es": {
+    "title": "Los empleados de la empresa de transporte de Colonia recaudan donativos",
+    "text": "Los trabajadores de la empresa de transporte KVB de Colonia organizaron una campaña benéfica y recaudaron fondos para los residentes necesitados de la ciudad. Las donaciones se destinarán a fundaciones sociales locales y organizaciones que ayudan a personas de bajos ingresos. Estas iniciativas ya son una tradición para la plantilla de la empresa antes de las fiestas navideñas. La acción demuestra la responsabilidad social de los empleados de la infraestructura urbana.",
+    "why": "La iniciativa benéfica apoya proyectos sociales locales en Colonia.",
+    "bullets": [
+     "Los trabajadores de KVB organizaron una colecta",
+     "El dinero se destinará a fondos de ayuda local",
+     "La acción coincide con las fiestas navideñas"
+    ]
+   },
+   "it": {
+    "title": "I dipendenti dell'azienda di trasporti di Colonia raccolgono donazioni",
+    "text": "I dipendenti dell'azienda di trasporti di Colonia KVB hanno organizzato una raccolta fondi benefica per sostenere i cittadini bisognosi. Le donazioni raccolte saranno destinate a fondi sociali locali e organizzazioni che aiutano le persone a basso reddito. Iniziative di questo tipo sono ormai una tradizione per il personale dell'azienda in vista delle festività natalizie. L'azione dimostra la responsabilità sociale dei lavoratori delle infrastrutture urbane.",
+    "why": "L'iniziativa benefica sostiene i progetti sociali locali a Colonia.",
+    "bullets": [
+     "I dipendenti di KVB hanno organizzato una raccolta fondi",
+     "Il denaro andrà ai fondi di aiuto locali",
+     "L'iniziativa è legata alle festività"
+    ]
+   },
+   "vi": {
+    "title": "Nhân viên công ty vận tải Cologne quyên góp từ thiện",
+    "text": "Nhân viên của công ty vận tải Cologne KVB đã tổ chức một chiến dịch từ thiện và quyên góp tiền cho cư dân có hoàn cảnh khó khăn trong thành phố. Số tiền quyên góp sẽ được chuyển đến các quỹ xã hội và tổ chức địa phương hỗ trợ người có thu nhập thấp. Những Sáng kiến như vậy đã trở thành truyền thống của tập thể công ty trước kỳ nghỉ lễ Giáng sinh. Hành động này cho thấy trách nhiệm xã hội của nhân viên cơ sở hạ tầng đô thị.",
+    "why": "Sáng kiến từ thiện hỗ trợ các dự án xã hội địa phương ở Cologne.",
+    "bullets": [
+     "Nhân viên KVB đã tổ chức quyên góp tiền",
+     "Tiền sẽ được chuyển đến các quỹ hỗ trợ địa phương",
+     "Chiến dịch được tổ chức nhân dịp lễ hội"
+    ]
+   },
+   "el": {
+    "title": "Οι εργazόμενοι της εταιρείας μεταφορών της Κολωνίας συγκέντρωσαν δωρεές",
+    "text": "Οι εργαζόμενοι της εταιρείας μεταφορών KVB της Κολωνίας οργάνωσαν μια φιλανθρωπική δράση και συγκέντρωσαν χρήματα για τους κατοίκους της πόλης που έχουν ανάγκη. Οι δωρεές που συγκεντρώθηκαν θα διατεθούν σε τοπικά κοινωνικά ταμεία και οργανώσεις που βοηθούν τα άτομα χαμηλού εισοδήματος. Τέτοιες πρωτοβουλίες έχουν γίνει παράδοση για το προσωπικό της επιχείρησης ενόψει των χριστουγεννιάτικων γιορτών. Η δράση αποδεικνύει την κοινωνική ευθύνη των εργαζομένων στις αστικές υποδομές.",
+    "why": "Η φιλανθρωπική πρωτοβουλία στηρίζει τοπικά κοινωνικά έργα στην Κολωνία.",
+    "bullets": [
+     "Οι εργαζόμενοι της KVB πραγματοποίησαν έρανο",
+     "Τα χρήματα θα πάνε σε τοπικά ταμεία βοήθειας",
+     "Η δράση συμπίπτει με τις γιορτές"
+    ]
+   },
+   "hr": {
+    "title": "Zaposlenici Kölner Verkehrs-Betriebe prikupili donacije",
+    "text": "Djelatnici kölnerskog prometnog poduzeća KVB organizirali su humanitarnu akciju i prikupili novčana sredstva za potrebpite građane. Prikupljene donacije bit će proslijeđene lokalnim socijalnim fondovima i organizacijama koje pomažu siromašnima. Slične inicijative postale su tradicija kolektiva uoči božićnih blagdana. Ova akcija pokazuje društvenu odgovornost zaposlenika gradske infrastrukture.",
+    "why": "Humanitarna inicijativa pomaže lokalnim socijalnim projektima u Kölnu.",
+    "bullets": [
+     "Djelatnici KVB-a proveli prikupljanje sredstava",
+     "Novac ide u lokalne fondove za pomoć",
+     "Akcija je vezana uz blagdane"
+    ]
+   },
+   "sr": {
+    "title": "Zaposleni u kölner transportnom preduzeću prikupili donacije",
+    "text": "Radnici kölner preduzeća KVB organizovali su humanitarnu akciju i prikupili novčana sredstva za ugrožene građane. Prikupljene donacije biće usmerene lokalnim socijalnim fondovima i organizacijama koje pomažu siromašnima. Slične inicijative postale su tradicija kolektiva pred novogodišnje i božićne praznike. Akcija pokazuje društvenu odgovornost zaposlenika gradske infrastrukture.",
+    "why": "Humanitarna inicijativa pomaže lokalnim socijalnim projektima u Kölnu.",
+    "bullets": [
+     "Radnici KVB-a sproveli sakupljanje sredstava",
+     "Novac ide u lokalne fondove pomoći",
+     "Akcija je prilagođena praznicima"
+    ]
+   },
+   "bg": {
+    "title": "Служителите на транспортното предприятие в Кьолн събраха дарения",
+    "text": "Служителите на кьолнската транспортна компания KVB организираха благотворителна акция и събраха средства за нуждаещите се жители на града. Събраните дарения ще бъдат насочени към местни социални фондове и организации, подпомагащи бедни хора. Подобни инициативи се превърнаха в традиция за колектива преди коледните празници. Акцията показва социалната отговорност на служителите в градската инфраструктура.",
+    "why": "Благотворителната инициатива помага на местни социални проекти в Кьолн.",
+    "bullets": [
+     "Служителите на KVB проведоха събиране на средства",
+     "Парите отиват в местни фондове за подкрепа",
+     "Акцията е съобразена с празниците"
+    ]
+   },
+   "fr": {
+    "title": "Le personnel des transports de Cologne a récolté des dons",
+    "text": "Les employés de la société de transport de Cologne KVB ont organisé une collecte de fonds pour venir en aide aux habitants dans le besoin de la ville. Les dons recueillis seront reversés à des fonds sociaux locaux et à des organisations qui soutiennent les personnes à faible revenu. Ce genre d'initiative est devenu une tradition pour le personnel de l'entreprise à l'approche des fêtes de Noël. Cette action témoigne de la responsabilité sociale des salariés des infrastructures municipales.",
+    "why": "Cette initiative caritative soutient des projets sociaux locaux à Cologne.",
+    "bullets": [
+     "Les employés de la KVB ont mené une collecte de fonds",
+     "L'argent sera versé à des fonds d'aide locaux",
+     "L'action coïncide avec les fêtes de fin d'année"
+    ]
+   },
+   "ku": {
+    "title": "Karkerên ragihandinê yên Kolonê alîkarî kom kirin",
+    "text": "Karkerên şîrketa ragihandinê ya Kolonê KVByê çalakiyeke xêrxwaziyê li dar xistin û ji bo niştecihên bajêr ên ku pêdiviya wan bi alîkariyê heye pere kom kirin. Dê alîkariyên hatine komkirin ji bo fonên civakî yên xwecihî û saziyên ku alîkariya kesên feqîr dikin werin şandin. Ev cure însiyatîf ji bo xebatkarên pargîdaniyê berî cejnên Sersersalê bûne kevneşopî. Ev çalakî berpirsiyariya civakî ya xebatkarên binesaziya bajêr nîşan dide.",
+    "why": "Ev însiyatîfa xêrxwaziyê piştgiriyê dide projeyên civakî yên xwecihî li Kolonê.",
+    "bullets": [
+     "Xebatkarên KVByê pere kom kirin",
+     "Pere dê biçin fonên alîkariyê yên xwecihî",
+     "Çalakî li gorî demên cejnan hatiye lidarxistin"
+    ]
    }
   },
   "posted": true,
@@ -111,6 +251,146 @@
      "Mayor responds to opposition criticism",
      "Investor issued a reprimand",
      "Traffic light project remains under city control"
+    ]
+   },
+   "tr": {
+    "title": "Münih Belediye Başkanından Monaco-Franze trafik ışığı eleştirilerine yanıt",
+    "text": "Münih Büyükşehir Belediye Başkanı Krause, belediye meclisindeki CSU grubunun meşhur Monaco-Franze trafik ışığıyla ilgili eleştirilerine yanıt verdi ve proje yatırımcısını ulaştı. Yaya geçidi projesi etrafındaki tartışmalar, kurulum ve finansman gecikmeleri nedeniyle devam ediyor. Şehir yönetimi, yüklenici firmalardan süreklilik ve anlaşmalara sıkı sıkıya uyulmasını talep ediyor. Durum, Münih merkezinin kültürel hayatını ve kent estetiğini yakından takip eden sakinleri ilgilendiriyor.",
+    "why": "Şehir yönetimi, kamu projelerindeki yatırımcıların yükümlülüklerini yerine getirmesini denetliyor.",
+    "bullets": [
+     "Belediye başkanı muhalefetin eleştirilerine yanıt verdi",
+     "Yatırımcıya uyarıda bulunuldu",
+     "Trafik ışığı projesi şehir denetiminde"
+    ]
+   },
+   "ar": {
+    "title": "عمدة ميونخ يرد على الانتقادات بشأن إشارة المرور موناكو فرانز",
+    "text": "رد عمدة ميونخ السيد كراوزه على انتقادات كتلة الحزب المسيحي الاجتماعي في مجلس المدينة بشأن إشارة المرور الشهيرة موناكو فرانز ووجه ملاحظة لمستثمر المشروع. النقاش حول مرفق المشاة مستمر بسبب التأخير في تركيبه وتمويله. تطالب سلطات المدينة المقاولين بالالتزام الصارم بالمواعيد النهائية والاتفاقات. الوضع يهم السكان الذين يتابعون الحياة الثقافية وتطوير وسط ميونخ.",
+    "why": "سلطات المدينة تراقب تنفيذ التزامات المستثمرين في المشاريع العامة.",
+    "bullets": [
+     "العمدة يرد على انتقادات المعارضة",
+     "توجيه ملاحظة للمستثمر",
+     "مشروع إشارة المرور تحت إشراف المدينة"
+    ]
+   },
+   "pl": {
+    "title": "Burmistrz Monachium odpowiedział na krytykę w sprawie sygnalizacji świetlnej Monaco-Franze",
+    "text": "Nadburmistrz Monachium Krause odniósł się do krytyki ze strony frakcji CSU w radzie miasta dotyczącej słynnej sygnalizacji świetlnej Monaco-Franze i skierował uwagi do inwestora projektu. Dyskusja wokół przejścia dla pieszych trwają z powodu opóźnień w jego montażu i finansowaniu. Władze miasta wymagają od wykonawców ścisłego przestrzegania terminów i ustaleń. Sytuacja dotyczy mieszkańców, którzy śledzą życie kulturalne i rozwój centrum Monachium.",
+    "why": "Władze miasta kontrolują wywiązywanie się inwestorów z zobowiązań w projektach publicznych.",
+    "bullets": [
+     "Burmistrz odpowiedział na krytykę opozycji",
+     "Inwestor otrzymał upomnienie",
+     "Projekt sygnalizacji jest pod kontrolą miasta"
+    ]
+   },
+   "ro": {
+    "title": "Primarul Munchenului a răspuns criticilor legate de semaforul Monaco-Franze",
+    "text": "Primarul general al Munchenului, Krause, a răspuns criticilor venite din partea fracțiunii CSU din consiliul municipal cu privire la celebrul semafor Monaco-Franze și a făcut o observație investitorului proiectului. Discuțiile din jurul obiectivului pietonal continuă din cauza întârzierilor în instalare și finanțare. Autoritățile orașului cer constructorilor respectarea strictă a termenelor și a înțelegerilor. Situația îi vizează pe locuitorii care urmăresc viața culturală și amenajarea urbană din centrul Munchenului.",
+    "why": "Autoritățile orașului controlează respectarea obligațiilor de către investitori în proiectele publice.",
+    "bullets": [
+     "Primarul a răspuns criticilor opoziției",
+     "Investitorul a primit o observație",
+     "Proiectul semaforului este sub controlul orașului"
+    ]
+   },
+   "fa": {
+    "title": "شهردار مونیخ به انتقادها درباره چراغ راهنمایی «موناکو-فرانزه» پاسخ داد",
+    "text": "کراوزه، شهردار مونیخ، به انتقادات فراکسیون CSU در شورای شهر درباره چراغ راهنمایی معروف «موناکو-فرانزه» پاسخ داد و به سرمایه‌گذار پروژه تذکر داد. بحث‌ها پیرامون این پروژه عابر پیاده به دلیل تاخیر در نصب و تامین مالی آن همچنان ادامه دارد. مقامات شهری از پیمانکاران می‌خواهند که به شدت به مهلت‌ها و توافق‌ها پایبند باشند. این وضعیت مربوط به شهروندانی است که زندگی فرهنگی و توسعه شهری مرکز مونیخ را دنبال می‌کنند.",
+    "why": "مدیریت شهری اجرای تعهدات توسط سرمایه‌گذاران در پروژه‌های عمومی را کنترل می‌کند.",
+    "bullets": [
+     "شهردار به انتقاد اپوزیسیون پاسخ داد",
+     "به سرمایه‌گذار تذکر داده شد",
+     "پروژه چراغ راهنمایی تحت نظارت شهر است"
+    ]
+   },
+   "es": {
+    "title": "El alcalde de Múnich responde a las críticas sobre el semáforo de Monaco-Franze",
+    "text": "El alcalde de Múnich, Krause, respondió a las críticas del grupo de la CSU en el ayuntamiento sobre el conocido semáforo de Monaco-Franze y llamó la atención al inversor del proyecto. El debate en torno a este elemento peatonal continúa debido a los retrasos en su instalación y financiación. Las autoridades municipales exigen a los contratistas el estricto cumplimiento de los plazos y acuerdos. La situación afecta a los vecinos que siguen la vida cultural y el urbanismo en el centro de Múnich.",
+    "why": "Las autoridades municipales controlan que los inversores cumplan sus obligaciones en los proyectos públicos.",
+    "bullets": [
+     "El alcalde respondió a las críticas de la oposición",
+     "Se le ha hecho una advertencia al inversor",
+     "El proyecto del semáforo está bajo control municipal"
+    ]
+   },
+   "it": {
+    "title": "Il sindaco di Monaco risponde alle critiche sul semaforo Monaco-Franze",
+    "text": "Il sindaco di Monaco Krause ha risposto alle critiche del gruppo CSU nel consiglio comunale in merito al famoso semaforo Monaco-Franze e ha rivolto un richiamo all'investitore del progetto. Il dibattito attorno all'attraversamento pedonale continua a causa dei ritardi nell'installazione e nel finanziamento. Le autorità cittadine pretendono dai contraenti il rigoroso rispetto delle scadenze e degli accordi. La situazione riguarda i residenti che seguono la vita culturale e la riqualificazione del centro di Monaco.",
+    "why": "L'amministrazione comunale controlla il rispetto degli impegni da parte degli investitori nei progetti pubblici.",
+    "bullets": [
+     "Il sindaco ha risposto alle critiche dell'opposizione",
+     "È stato emesso un richiamo formale all'investitore",
+     "Il progetto del semaforo è sotto il controllo della città"
+    ]
+   },
+   "vi": {
+    "title": "Thị trưởng Munich trả lời chỉ trích về đèn giao thông Monaco-Franze",
+    "text": "Thị trưởng Munich Krause đã trả lời những chỉ trích từ đảng CSU trong hội đồng thành phố liên quan đến cột đèn giao thông nổi tiếng Monaco-Franze và đưa ra lời nhắc nhở đối với nhà đầu tư dự án. Tranh cãi xung quanh công trình dành cho người đi bộ này vẫn tiếp tục do sự chậm trễ trong việc lắp đặt và cấp vốn. Chính quyền thành phố yêu cầu các nhà thầu tuân thủ nghiêm ngặt thời hạn và thỏa thuận. Tình hình này liên quan đến những cư dân theo dõi đời sống văn hóa và sự phát triển đô thị ở trung tâm Munich.",
+    "why": "Chính quyền thành phố kiểm soát việc thực hiện các cam kết của nhà đầu tư trong các dự án công cộng.",
+    "bullets": [
+     "Thị trưởng trả lời chỉ trích của phe đối lập",
+     "Nhà đầu tư đã nhận được lời khiển trách",
+     "Dự án đèn giao thông nằm dưới sự giám sát của thành phố"
+    ]
+   },
+   "el": {
+    "title": "Ο δήμαρχος του Μονάχου απάντησε στην κριτική για το φανάρι Monaco-Franze",
+    "text": "Ο δήμαρχος του Μονάχου Κράουζε απάντησε στην κριτική της παράταξης του CSU στο δημοτικό συμβούλιο σχετικά με το διάσημο φανάρι Monaco-Franze και απηύθυνε επίπληξη στον επενδυτή του έργου. Η συζήτηση γύρω από τη διάβαση πεζών συνεχίζεται λόγω των καθυστερήσεων στην τοποθέτηση και τη χρηματοδότηση. Οι δημοτικές αρχές απαιτούν από τους εργολάβους την αυστηρή τήρηση των προθεσμιών και των συμφωνιών. Η κατάσταση αφορά τους κατοίκους που παρακολουθούν την πολιτιστική ζωή και την ανάπλαση του κέντρου του Μονάχου.",
+    "why": "Η δημοτική αρχή ελέγχει την τήρηση των υποχρεώσεων από τους επενδυτές σε δημόσια έργα.",
+    "bullets": [
+     "Ο δήμαρχος απάντησε στην κριτική της αντιπολίτευσης",
+     "Επιπλήχθηκε ο επενδυτής",
+     "Το έργο του φανariού βρίσκεται υπό τον έλεγχο της πόλης"
+    ]
+   },
+   "hr": {
+    "title": "Gradonačelnik Münchena odgovorio na kritike zbog semafora Monaco-Franze",
+    "text": "Münchenski gradonačelnik Krause odgovorio je na kritike kršćansko-socijalne frakcije (CSU) u gradskom vijeću u vezi s poznatim semaforom Monaco-Franze te uputio primjedbu investitoru projekta. Rasprava oko pješačkog objekta i dalje traje zbog kašnjenja u postavljanju i financiranju. Gradske vlasti od izvođača zahtijevaju strogo poštivanje rokova i dogovora. Situacija se tiče stanovnika koji prate kulturni život i uređenje središta Münchena.",
+    "why": "Gradske vlasti nadziru ispunjavanje obveza investitora u javnim projektima.",
+    "bullets": [
+     "Gradonačelnik odgovorio na kritike oporbe",
+     "Investitoru upućena primjedba",
+     "Projekt semafora pod nadzorom grada"
+    ]
+   },
+   "sr": {
+    "title": "Gradonačelnik Münchena odgovorio na kritike povodom semafora Monaco-Franze",
+    "text": "Münchenski gradonačelnik Krause odgovorio je na kritike opozicione frakcije CSU u gradskom veću u vezi sa čuvenim semaforom Monaco-Franze i uputio primedbu investitoru projekta. Debata oko pešačkog objekta se nastavlja zbog kašnjenja u postavljanju i finansiranju. Gradski vrh zahteva od izvođača strogo poštovanje rokova i dogovora. Situacija se dotiče građana koji prate kulturni život i uređenje centra Münchena.",
+    "why": "Gradske vlasti kontrolišu ispunjavanje obaveza investitora u javnim projektima.",
+    "bullets": [
+     "Gradonačelnik odgovorio na opozicione kritike",
+     "Investitoru izrečena primedba",
+     "Projekt semafora je pod kontrolom grada"
+    ]
+   },
+   "bg": {
+    "title": "Кметът на Мюнхен отговори на критиките за светофара Monaco-Franze",
+    "text": "Мюнхенският обербургмайстор Краузе отговори на критиките от страна на фракцията на ХСС в градския съвет относно известния светофар Monaco-Franze и отправи забележка към инвеститора на проекта. Дискусията около пешеходния обект продължава заради закъснения при монтажа и финансирането. Градските власти изискват от изпълнителите стриктно спазване на сроковете и договореностите. Ситуацията засяга гражданите, които следят културния живот и благоустройството в центъра на Мюнхен.",
+    "why": "Градските власти контролират изпълнението на ангажиментите от инвеститорите в обществени проекти.",
+    "bullets": [
+     "Кметът отговори на критиките на опозицията",
+     "На инвеститора е направена забележка",
+     "Проектът за светофара е под контрола на града"
+    ]
+   },
+   "fr": {
+    "title": "Le maire de Munich répond aux critiques concernant le feu tricolore Monaco-Franze",
+    "text": "Le maire de Munich, M. Krause, a répondu aux critiques du groupe CSU au conseil municipal concernant le célèbre feu tricolore Monaco-Franze et a adressé une remarque à l'investisseur du projet. Les discussions autour de cet aménagement piétonnier persistent en raison de retards dans son installation et son financement. Les autorités municipales exigent des entrepreneurs le strict respect des délais et des accords. Cette situation concerne les habitants qui suivent de près la vie culturelle et l'aménagement du centre de Munich.",
+    "why": "Les autorités municipales contrôlent le respect des engagements par les investisseurs dans les projets publics.",
+    "bullets": [
+     "Le maire a répondu aux critiques de l'opposition",
+     "Une remarque a été formulée à l'encontre de l'investisseur",
+     "Le projet de feu tricolore est sous le contrôle de la ville"
+    ]
+   },
+   "ku": {
+    "title": "Şaredarê Munîhê bersiva rexneyên li ser çira trafîkê ya Monaco-Franze da",
+    "text": "Şaredarê Munîhê Krause bersiva rexneyên fraksiyona CSUyê ya di meclisê de li ser çira trafîkê ya navdar a Monaco-Franze da û ji veberhênerê projeyê re jî gotinek got. Nîqaşên li dor vê tesîsa peyayan ji ber derengketinên di sazkirin û fînansekirina wê de didomin. Desthilatdariya bajêr ji peymankaran dixwaze ku bi tundî rêzê li dem û peymanan bigirin. Rewş bandorê li ser niştecihên ku ji nêz ve jiyana çandî û nûvekirina navenda Munîhê dişopînin dike.",
+    "why": "Desthilatdariya bajêr cihhatina erkên veberhêneran di projeyên giştî de kontrol dike.",
+    "bullets": [
+     "Şaredar bersiva rexneyên opozisyonê da",
+     "Ji veberhêner re hişyarî hate kirin",
+     "Projeya çira trafîkê di bin kontrola bajêr de ye"
     ]
    }
   },
@@ -171,6 +451,146 @@
      "Repair crews working on site",
      "Check the current travel schedule"
     ]
+   },
+   "tr": {
+    "title": "Berlin S-Bahn seferlerindeki aksaklıklar üç hattı etkiledi",
+    "text": "Berlin'de yaşanan teknik bir arıza nedeniyle S-Bahn banliyö trenlerinin üç kritik hattındaki seferler aksadı. Yolcular, sabah işe gidiş saatlerinde sefer gecikmeleri ve iptalleriyle karşı karşıya kalıyor. Ulaşım şirketi, arızaların giderilmesi için olay yerlerine onarım ekipleri sevk etti. Sakinlere, seyahatlerinden önce tarifeleri kontrol etmeleri ve ek süre planlamaları tavsiye ediliyor.",
+    "why": "Şehir içi ulaşım kullanıldığında işe ve okula geç kalma riski bulunuyor.",
+    "bullets": [
+     "Arıza üç S-Bahn hattını etkiledi",
+     "Onarım ekipleri hat üzerinde çalışıyor",
+     "Güncel sefer saatlerini kontrol edin"
+    ]
+   },
+   "ar": {
+    "title": "تعطل حركة قطارات السكك الحديدية الخفيفة في برلين يؤثر على ثلاثة خطوط",
+    "text": "في برلين، اضطربت حركة قطارات الضواحي S-Bahn على ثلاثة خطوط رئيسية بسبب عطل تقني. يواجه الركاب تأخيرات في الرحلات وإلغاء للقطارات خلال ساعات الذروة الصباحية. أرسلت شركة النقل فرق صيانة إلى مواقع الأعطال لإصلاحها. يُنصح السكان بالتحقق من جدول المواعيد مسبقاً قبل السفر والتخطيط لوقت إضافي.",
+    "why": "احتمال التأخر عن العمل والدراسة عند استخدام وسائل النقل العام.",
+    "bullets": [
+     "العطل أثر على ثلاثة خطوط S-Bahn",
+     "فرق الصيانة تعمل على الخطوط",
+     "تحقق من جدول الرحلات المحدث"
+    ]
+   },
+   "pl": {
+    "title": "Utrudnienia w ruchu berlińskiej S-Bahn objęły trzy linie",
+    "text": "W Berlinie z powodu awarii technicznej zakłócony został ruch pociągów kolei miejskiej S-Bahn na trzech kluczowych liniach. Pasażerowie napotykają opóźnienia i odwołania kursów w porannym szczycie komunikacyjnym. Przedsiębiorstwo transportowe skierowało ekipy naprawcze w miejsca awarii, aby usunąć usterki. Mieszkańcom zaleca się wcześniejsze sprawdzanie rozkładu jazdy i zaplanowanie zapasu czasu.",
+    "why": "Możliwe są spóźnienia do pracy i szkoły przy korzystaniu z transportu miejskiego.",
+    "bullets": [
+     "Awaria dotknęła trzy linie S-Bahn",
+     "Na miejscu pracują ekipy naprawcze",
+     "Sprawdzaj aktualny rozkład jazdy"
+    ]
+   },
+   "ro": {
+    "title": "Perturbațiile de pe rețeaua S-Bahn din Berlin au afectat trei linii",
+    "text": "În Berlin, din cauza unei defecțiuni tehnice, circulația trenurilor urbane S-Bahn a fost perturbată pe trei linii cheie. Pasagerii se confruntă cu întârzieri și anulări de curse în ora de vârf a dimineții. Compania de transport a trimis echipe de intervenție în zonele afectate pentru remedierea defecțiunilor. Locuitorii sunt sfătuiți să-și verifice din timp programul înainte de călătorie și să-și planifice timp suplimentar.",
+    "why": "Sunt posibile întârzieri la serviciu sau la școală atunci când folosiți transportul public.",
+    "bullets": [
+     "Defecțiunea a afectat trei linii S-Bahn",
+     "Echipele de intervenție lucrează pe traseu",
+     "Verificați orarul actualizat al călătoriilor"
+    ]
+   },
+   "fa": {
+    "title": "اختلال در خطوط قطار شهری برلین (S-Bahn) سه خط را درگیر کرد",
+    "text": "در برلین، به دلیل نقص فنی، حرکت قطارهای شهری S-Bahn در سه خط اصلی مختل شد. مسافران در ساعات اوج ترافیک صبحگاهی با تاخیر و لغو حرکت قطارها مواجه هستند. شرکت حمل‌ونقل تیم‌های تعمیراتی را برای رفع خرابی به مناطق حادثه‌دیده اعزام کرده است. به شهروندان توصیه می‌شود پیش از سفر، برنامه حرکت را بررسی کرده و زمان اضافه در نظر بگیرند.",
+    "why": "هنگام استفاده از حمل‌ونقل عمومی، احتمال تاخیر در رسیدن به سر کار یا تحصیل وجود دارد.",
+    "bullets": [
+     "خرابی سه خط S-Bahn را تحت تاثیر قرار داد",
+     "تیم‌های تعمیراتی در حال کار روی خطوط هستند",
+     "برنامه به‌روز سفرها را بررسی کنید"
+    ]
+   },
+   "es": {
+    "title": "Las incidencias en el S-Bahn de Berlín afectan a tres líneas",
+    "text": "En Berlín, un fallo técnico ha alterado la circulación de los trenes de Cercanías S-Bahn en tres líneas clave. Los pasajeros se enfrentan a retrasos y cancelaciones en hora punta matinal. La empresa de transporte ha enviado equipos de reparación a los tramos afectados para solucionar la avería. Se recomienda a los ciudadanos consultar los horarios con antelación y planificar tiempo extra para sus desplazamientos.",
+    "why": "Es posible llegar tarde al trabajo o a clase si se utiliza el transporte público.",
+    "bullets": [
+     "La avería afecta a tres líneas del S-Bahn",
+     "Los equipos de reparación trabajan en las líneas",
+     "Compruebe los horarios actualizados antes de viajar"
+    ]
+   },
+   "it": {
+    "title": "I disservizi sulla S-Bahn di Berlino coinvolgono tre linee",
+    "text": "A Berlino, a causa di un guasto tecnico, la circolazione dei treni urbani S-Bahn è interrotta su tre linee chiave. I passeggeri affrontano ritardi e cancellazioni durante l'ora di punta mattutina. L'azienda di trasporto ha inviato squadre di manutenzione nelle sezioni interessate per risolvere i problemi. Si consiglia ai residenti di controllare in anticipo gli orari prima di mettersi in viaggio e di pianificare tempo extra.",
+    "why": "Sono possibili ritardi per il lavoro e la studio quando si utilizza il trasporto pubblico.",
+    "bullets": [
+     "Il guasto ha colpito tre linee della S-Bahn",
+     "Le squadre di manutenzione sono al lavoro sui binari",
+     "Controllate gli orari aggiornati dei viaggi"
+    ]
+   },
+   "vi": {
+    "title": "Sự cố giao thông trên tuyến S-Bahn Berlin ảnh hưởng đến ba tuyến đường",
+    "text": "Tại Berlin, do sự cố kỹ thuật, hoạt động của các đoàn tàu đô thị S-Bahn trên ba tuyến chính đã bị gián đoạn. Hành khách phải đối mặt với tình trạng chậm chuyến và hủy chuyến vào giờ cao điểm buổi sáng. Công ty vận tải đã cử các đội sửa chữa đến các khu vực sự cố để khắc phục. Người dân nên kiểm tra trước lịch trình trước khi đi lại và dự trù thêm thời gian.",
+    "why": "Có thể xảy ra tình trạng đi làm và đi học muộn khi sử dụng phương tiện giao thông công cộng.",
+    "bullets": [
+     "Sự cố ảnh hưởng đến ba tuyến S-Bahn",
+     "Các đội sửa chữa đang làm việc trên tuyến",
+     "Hãy kiểm tra lịch trình di chuyển cập nhật"
+    ]
+   },
+   "el": {
+    "title": "Προβλήματα στη S-Bahn του Βερολίνου επηρεάζουν τρεις γραμμές",
+    "text": "Στο Βερολίνο, λόγω τεχνικής βλάβης, διακόπηκε η κυκλοφορία των συρμών του προαστιακού S-Bahn σε τρεις βασικές γραμμές. Οι επιβάτες αντιμετωπίζουν καθυστερήσεις και ακυρώσεις δρομολογίων κατά την πρωινή αιχμή. Η εταιρεία μεταφορών έστειλε συνεργεία επισκευής στα σημεία της βλάβης για την αποκατάστασή της. Συνιστάται στους κατοίκους να ελέγχουν εκ των προτέρων τα δρομολόγια πριν από τη μετακίνησή τους και να υπολογίζουν επιπλέον χρόνο.",
+    "why": "Ενδέχεται να υπάρξουν καθυστερήσεις στη δουλειά και το σχολείο κατά τη χρήση των δημόσιων συγκοινωνιών.",
+    "bullets": [
+     "Η βλάβη επηρέασε τρεις γραμμές της S-Bahn",
+     "Συνεργεία επισκευής εργάζονται στις γραμμές",
+     "Ελέγξτε τα τρέχοντα δρομολόγια"
+    ]
+   },
+   "hr": {
+    "title": "Poremećaji u prometu berlinskog S-Bahna zahvatili tri linije",
+    "text": "U Berlinu je zbog tehničkog kvara ometen promet gradske željeznice S-Bahn na tri ključne linije. Putnici se suočavaju s kašnjenjima i otkazivanjima polazaka tijekom jutarnje špice. Prometno poduzeće poslalo je ekipe za popravak na pogođena mjesta kako bi uklonile kvarove. Stanovnicima se savjetuje da prije puta provjere vozni red i planiraju dodatno vrijeme.",
+    "why": "Moguća su kašnjenja na posao i u školu pri korištenju gradskog prijevoza.",
+    "bullets": [
+     "Kvar zahvatio tri linije S-Bahna",
+     "Ekipe za popravak rade na terenu",
+     "Provjerite ažurni vozni red"
+    ]
+   },
+   "sr": {
+    "title": "Smetnje u saobraćaju berlinskog S-Bahna zahvatile tri linije",
+    "text": "U Berlinu je zbog tehničkog kvara poremećen saobraćaj gradske železnice S-Bahn na tri ključne linije. Putnici se suočavaju sa kašnjenjima i otkazivanjima polazaka tokom jutarnjeg špica. Saobraćajno preduzeće uputilo je ekipe za popravku na mesta kvara radi sanacije problema. Stanovnicima se preporučuje da provere vozni red pre polaska i planiraju rezervno vreme.",
+    "why": "Moguća su kašnjenja na posao i u školu pri korišćenju gradskog prevoza.",
+    "bullets": [
+     "Kvar uticao na tri linije S-Bahna",
+     "Ekipe za popravku su na terenima",
+     "Proverite aktuelni vozni red"
+    ]
+   },
+   "bg": {
+    "title": "Проблеми в движението на берлинския S-Bahn засегнаха три линии",
+    "text": "В Берлин поради техническа неизправност е нарушено движението на влаковете от градската железница S-Bahn по три ключови линии. Пътниците се сблъскват със закъснения и отменени курсове в сутрешния пиков час. Транспортното предприятие изпрати ремонтни екипи на аварийните участъци за отстраняване на неизправностите. На жителите се препоръчва предварително да проверяват разписанието преди път и да предвидят време за запас.",
+    "why": "Възможни са закъснения за работа и учене при ползване на градския транспорт.",
+    "bullets": [
+     "Повредата засегна три линии на S-Bahn",
+     "На място работят ремонтни екипи",
+     "Проверявайте актуалното разписание"
+    ]
+   },
+   "fr": {
+    "title": "Des perturbations sur le S-Bahn de Berlin touchent trois lignes",
+    "text": "À Berlin, un problème technique a perturbé la circulation des trains de banlieue S-Bahn sur trois lignes principales. Les passagers font face à des retards et à des suppressions de trains aux heures de pointe du matin. L'entreprise de transport a dépêché des équipes de réparation sur les zones touchées afin de résoudre les pannes. Il est conseillé aux habitants de vérifier les horaires à l'avance avant de se déplacer et de prévoir une marge de temps.",
+    "why": "Des retards pour aller au travail ou à l'école sont possibles en empruntant les transports en commun.",
+    "bullets": [
+     "La panne touche trois lignes du S-Bahn",
+     "Des équipes de réparation sont à l'œuvre sur les lignes",
+     "Vérifiez les horaires actualisés de vos trajets"
+    ]
+   },
+   "ku": {
+    "title": "Astengiyên di çûnûhatina S-Bahn a Berlînê de bandor li ser sê xetan kir",
+    "text": "Li Berlînê ji ber pirsgirêkeke teknîkî çûnûhatina qatara bajêr a S-Bahnê li ser sê xetên sereke hate astengkirin. Rêwî di saetên serê sibê de bi derengketin û betalkirina qataran re rû bi rû dimînin. Şaredarî û saziya ragihandinê tîmên tamîrkirinê şandin herêmên qezayê da ku pirsgirêkan çareser bikin. Tête pêşniyarkirin ku niştecih berî rêwîtiyê li bernameyê binêrin û wextê xwe bidin pêş.",
+    "why": "Dema ku mirov ji bo çûna kar an dibistanê veguhestina giştî bi kar tîne, derengketin çêdibin.",
+    "bullets": [
+     "Xirabûnê bandor li ser sê xetên S-Bahnê kir",
+     "Tîmên tamîrkirinê li ser xetan dixebitin",
+     "Bernameya nû ya rêwîtiyan kontrol bikin"
+    ]
    }
   },
   "posted": true,
@@ -229,6 +649,146 @@
      "Senator Gäbler published the 2026 report",
      "New housing completions match plans",
      "Authorities are prioritizing affordable apartments"
+    ]
+   },
+   "tr": {
+    "title": "Berlin Bütçe Senatörü yıllık konut üretimi verilerini açıkladı",
+    "text": "Berlin Kentsel Gelişim ve Konut Senatörü Gabler, 2026 yılına ait çalışmalar hakkında olumlu bir rapor sundu. Başkentte, inşaat sektöründeki krize rağmen planlanan yeni konut hacimleri hizmete açıldı. Yetkililer, şehrin çeşitli bölgelerinde tamamlanan sosyal ve uygun fiyatlı daire sayısındaki artışa dikkat çekiyor. Bu rapor, sosyal konut sırası bekleyenler veya başkentte mülk satın almayı planlayanlar için büyük önem taşıyor.",
+    "why": "Rapor, başkentteki konut krizinin çözümü için kaydedilen mevcut ilerlemeyi gösteriyor.",
+    "bullets": [
+     "Senatör Gabler 2026 raporunu yayımladı",
+     "Yeni konut arzı planlarla uyumlu ilerliyor",
+     "Yönetim uygun fiyatlı dairelere odaklanıyor"
+    ]
+   },
+   "ar": {
+    "title": "سيناتور الميزانية في برلين يستعرض حصيلة بناء المساكن للعام",
+    "text": "قدم سيناتور التنمية الحضرية والإسكان في برلين، غابلر، تقريراً إيجابياً عن العمل المنجز لعام 2026. نجحت العاصمة في تسليم حجم المساكن الجديدة المخطط لها، على الرغم من الأزمة في قطاع البناء. وتشير السلطات إلى زيادة عدد الشقق الاجتماعية وبأسعار معقولة المكتملة في مختلف أحياء المدينة. التقرير مهم لمن ينتظرون الدور للحصول على سكن اجتماعي أو يخططون لشراء عقار في العاصمة.",
+    "why": "التقرير يوضح وتيرة حل أزمة السكن الحالية في العاصمة.",
+    "bullets": [
+     "السيناتور غابلر ينشر تقرير عام 2026",
+     "حجم المساكن الجديدة المطروحة يطابق الخطط",
+     "السلطات تولي اهتماماً للشقق بأسعار معقولة"
+    ]
+   },
+   "pl": {
+    "title": "Berliński senator ds. budżetu podsumował roczne wyniki budownictwa mieszkaniowego",
+    "text": "Senator ds. rozwoju miast i mieszkalnictwa Berlina, Gabler, przedstawił pozytywny raport z działań za 2026 rok. W stolicy udało się oddać do użytku planowaną wolumenowo nową bazę mieszkaniową, pomimo kryzysu w branży budowlanej. Władze zwracają uwagę na wzrost liczby ukończonych mieszkań socjalnych i przystępnych cenowo w różnych dzielnicach miasta. Raport jest ważny dla osób oczekujących w kolejce na mieszkanie socjalne lub planujących zakup nieruchomości w stolici.",
+    "why": "Raport pokazuje obecne tempo rozwiązywania kryzysu mieszkaniowego w stolici.",
+    "bullets": [
+     "Senator Gabler opublikował raport za 2026 rok",
+     "Wielkość oddanych mieszkań odpowiada planom",
+     "Władze zwracają uwagę na przystępne cenowo lokale"
+    ]
+   },
+   "ro": {
+    "title": "Senatorul pentru buget din Berlin a tras linie după un an de construcții de locuințe",
+    "text": "Senatorul pentru dezvoltare urbană și locuințe din Berlin, Gabler, a prezentat un raport pozitiv privind activitatea desfășurată în anul 2026. În capitală s-au putut da în folosință volumele planificate de locuințe noi, în ciuda crizei din sectorul construcțiilor. Autoritățile remarcă o creștere a numărului de locuințe sociale și accesibile finalizate în diverse cartiere ale orașului. Raportul este important pentru cei care își așteaptă rândul la o locuință socială sau intenționează să cumpere o proprietate imobiliară în capitală.",
+    "why": "Raportul arată ritmul actual de soluționare a crizei locuințelor din capitală.",
+    "bullets": [
+     "Senatorul Gabler a publicat raportul pentru 2026",
+     "Volumul de locuințe noi corespunde planurilor",
+     "Autoritățile acordă atenție apartamentelor accesibile"
+    ]
+   },
+   "fa": {
+    "title": "سناتور بودجه برلین گزارش سالانه مسکن‌سازی را ارائه کرد",
+    "text": "گابلر، سناتور توسعه شهری و مسکن برلین، گزارش مثبتی از فعالیت‌های انجام شده در سال ۲۰۲۶ ارائه داد. با وجود بحران در صنعت ساخت‌وساز، پایتخت توانسته حجم برنامه‌ریزی‌شده مسکن‌های جدید را تحویل دهد. مقامات شهری از افزایش تعداد آپارتمان‌های اجتماعی و مقرون‌به‌صرفه تکمیل‌شده در محلات مختلف شهر خبر می‌دهند. این گزارش برای کسانی که در نوبت مسکن اجتماعی هستند یا قصد خرید ملک در پایتخت را دارند، اهمیت دارد.",
+    "why": "این گزارش سرعت فعلی حل بحران مسکن در پایتخت را نشان می‌دهد.",
+    "bullets": [
+     "سناتور گابلر گزارش سال ۲۰۲۶ را منتشر کرد",
+     "حجم ساخت مسکن جدید مطابق برنامه است",
+     "مقامات به آپارتمان‌های مقرون‌به‌صرفه توجه دارند"
+    ]
+   },
+   "es": {
+    "title": "El senador de presupuestos de Berlín hace balance de la construcción de vivienda anual",
+    "text": "El senador de desarrollo urbano y vivienda de Berlín, Gabler, presentó un balance positivo del trabajo realizado en 2026. La capital ha conseguido entregar el volumen planeado de nuevas viviendas a pesar de la crisis en el sector de la construcción. Las autoridades destacan el aumento de pisos sociales y asequibles terminados en varios barrios de la ciudad. El informe es importante para quienes esperan una vivienda social o planean comprar un inmueble en la capital.",
+    "why": "El informe muestra el ritmo actual para resolver la crisis de vivienda en la capital.",
+    "bullets": [
+     "El senador Gabler publica el informe de 2026",
+     "El volumen de obra nueva cumple con lo previsto",
+     "Las autoridades prestan atención a los pisos asequibles"
+    ]
+   },
+   "it": {
+    "title": "Il senatore al bilancio di Berlino traccia un bilancio dell'edilizia residenziale per l'anno",
+    "text": "Il senatore per lo sviluppo urbano e l'edilizia abitativa di Berlino Gabler ha presentato un rapporto positivo sul lavoro svolto nel corso del 2026. Nella capitale si è riusciti a completare i volumi previsti di nuove abitazioni, nonostante la crisi nel settore delle costruzioni. Le autorità evidenziano una crescita del numero di appartamenti sociali e a prezzi accessibili ultimati in vari quartieri della città. Il rapporto è importante per chi è in attesa di un alloggio popolare o pianifica l'acquisto di immobili nella capitale.",
+    "why": "Il rapporto mostra il ritmo attuale nella risoluzione della crisi abitativa nella capitale.",
+    "bullets": [
+     "Il senatore Gabler ha pubblicato il rapporto per il 2026",
+     "I volumi di nuove costruzioni rispettano i piani",
+     "Le autorità prestano attenzione agli alloggi accessibili"
+    ]
+   },
+   "vi": {
+    "title": "Thượng nghị sĩ phụ trách ngân sách Berlin tổng kết công tác xây dựng nhà ở trong năm",
+    "text": "Thượng nghị sĩ phụ trách phát triển đô thị và nhà ở Berlin Gabler đã trình bày báo cáo tích cực về công việc đã thực hiện trong năm 2026. Thủ đô đã hoàn thành việc đưa vào sử dụng khối lượng nhà ở mới theo kế hoạch, bất chấp khủng hoảng trong ngành xây dựng. Chính quyền ghi nhận sự gia tăng số lượng các căn hộ xã hội và nhà ở giá rẻ đã hoàn thành ở các quận khác nhau của thành phố. Báo cáo này rất quan trọng đối với những ai đang chờ nhà ở xã hội hoặc có ý định mua bất động sản tại thủ đô.",
+    "why": "Báo cáo cho thấy tốc độ giải quyết khủng hoảng nhà ở hiện tại ở thủ đô.",
+    "bullets": [
+     "Thượng nghị sĩ Gabler công bố báo cáo năm 2026",
+     "Khối lượng nhà ở mới xây đạt đúng kế hoạch",
+     "Chính quyền chú trọng đến nhà ở giá rẻ"
+    ]
+   },
+   "el": {
+    "title": "Ο γερουσιαστής Προϋπολογισμού του Βερολίνου παρουσίασε τον απολογισμό της οικιστικής ανάπτυξης για το έτος",
+    "text": "Ο γερουσιαστής Αστικής Ανάπτυξης και Στέγασης του Βερολίνου Γκάμπλερ παρουσίασε μια θετική έκθεση για το έργο που επιτελέστηκε το 2026. Στην πρωτεύουσα κατέστη δυνατό να παραδοθούν τα προγραμματισμένα μεγέθη νέων κατοικιών, παρά την κρίση στον κατασκευαστικό κλάδο. Οι αρχές σημειώνουν αύξηση του αριθμού των ολοκληρωμένων κοινωνικών και προσιτών διαμερισμάτων σε διάφορες συνοικίες της πόλης. Η έκθεση είναι σημαντική για όσους περιμένουν στη λίστα για κοινωνική κατοικία ή σχεδιάζουν να αγοράσουν ακίνητο στην πρωτεύουσα.",
+    "why": "Η έκθεση δείχνει τους τρέχοντες ρυθμούς επίλυσης της στεγαστικής κρίσης στην πρωτεύουσα.",
+    "bullets": [
+     "Ο γερουσιαστής Γκάμπλερ δημοσίευσε την έκθεση για το 2026",
+     "Ο όγκος των νέων κατοικιών ανταποκρίνεται στα σχέδια",
+     "Οι αρχές δίνουν έμφαση στις προσιτές κατοικίες"
+    ]
+   },
+   "hr": {
+    "title": "Berlinski senator za proračun podnio izvješće o stanogradnji za proteklu godinu",
+    "text": "Berlinski senator za urbani razvoj i stanogradnju Gaebler predstavio je pozitivno izvješće o radu u 2026. godini. U glavnom gradu uspješno su dovršeni planirani opsezi novogradnje usprkos krizi u građevinskom sektoru. Vlasti ističu rast broja završenih socijalnih i povoljnih stanova u raznim gradskim četvrtima. Izvješće je važno za one koji čekaju na socijalni smještaj ili planiraju kupnju nekretnine u metropoli.",
+    "why": "Izvješće pokazuje trenutni tempo rješavanja stambene krize u glavnom gradu.",
+    "bullets": [
+     "Senator Gaebler objavio izvješće za 2026.",
+     "Opseg novogradnje odgovara planovima",
+     "Vlasti posvećuju pažnju priuštivim stanovima"
+    ]
+   },
+   "sr": {
+    "title": "Berlinski senator za finansije podneo izveštaj o stambenoj izgradnji za godinu",
+    "text": "Berlinski senator za urbani razvoj i stanogradnju Gaebler predstavio je pozitivan izveštaj o urađenom u 2026. godini. U prestonici je realizovan planirani obim nove gradnje uprkos krizi u građevinskom sektoru. Vlasti naglašavaju rast broja završenih socijalnih i pristupačnih stanova u različitim delovima grada. Izveštaj je važan za one koji čekaju na socijalni smeštaj ili planiraju kupovinu nekretnine.",
+    "why": "Izveštaj prikazuje trenutni tempo rešavanja stambene krize u prestonici.",
+    "bullets": [
+     "Senator Gaebler objavio izveštaj za 2026.",
+     "Obim nove gradnje prati planove",
+     "Vlasti stavljaju fokus na pristupačne stanove"
+    ]
+   },
+   "bg": {
+    "title": "Бюджетният сенатор на Берлин отчете резултатите от жилищното строителство за годината",
+    "text": "Сенаторът по градското развитие и жилищното строителство на Берлин Габлер представи положителен отчет за свършената работа през 2026 г. В столицата бяха въведени в експлоатация плановите обеми ново жилищно строителство въпреки кризата в бранша. Властите отчитат ръст на завършените социални и достъпни жилища в различни квартали на града. Отчетът е важен за чакащите за социални квартири или планиращите покупка на имот в столицата.",
+    "why": "Отчетът показва текущия темп за справяне с жилищната криза в столицата.",
+    "bullets": [
+     "Сенатор Габлер представи отчет за 2026 г.",
+     "Обемът на новото строителство отговаря на плановете",
+     "Властите обръщат внимание на достъпните жилища"
+    ]
+   },
+   "fr": {
+    "title": "Le sénateur au Budget de Berlin dresse le bilan de la construction de logements pour l'année écoulée",
+    "text": "Le sénateur berlinois chargé du développement urbain et du logement, M. Gabler, a présenté un rapport positif sur le travail accompli au cours de l'année 2026. La capitale a réussi à livrer les volumes prévus de nouveaux logements, malgré la crise dans le secteur de la construction. Les autorités soulignent une augmentation du nombre d'appartements sociaux et abordables achevés dans divers quartiers de la ville. Ce rapport est important pour ceux qui attendent un logement social ou qui prévoient d'acheter un bien immobilier dans la capitale.",
+    "why": "Le rapport montre le rythme actuel de résolution de la crise du logement dans la capitale.",
+    "bullets": [
+     "Le sénateur Gabler a publié son rapport pour 2026",
+     "Les volumes de construction de logements neufs respectent les prévisions",
+     "Les autorités accordent une attention particulière aux appartements abordables"
+    ]
+   },
+   "ku": {
+    "title": "Senatorê Bûdçeyê yê Berlînê encamên avakirina xaniyan a salê ragihand",
+    "text": "Senatorê Pêşxistina Bajar û Avakirina Xaniyan ê Berlînê Gabler raporek erênî li ser xebatên ku di sala 2026an de hatine kirin pêşkêş kir. Tevî qeyrana di sektora avakirinê de, li paytextê hate serketin ku qebareya xaniyên nû yên hatine plankirin werin radestkirin. Desthilatdar balê dikişînin ser zêdebûna hejmara xaniyên civakî û yên bi erzanî yên ku li taxên cûrbecûr ên bajêr hatine qedandin. Ev rapor ji bo kesên ku li benda dorê ne ji bo wergirtina xaniyên civakî an jî yên ku plan dikin li paytextê xaniyan bikirin, girîng e.",
+    "why": "Rapor leza heyî ya çareserkirina qeyrana xaniyan li paytextê nîşan dide.",
+    "bullets": [
+     "Senator Gabler rapora 2026an weşand",
+     "Qebareya xaniyên nû li gorî planan e",
+     "Desthilatdarî balê dikişîne ser xaniyên erzan"
     ]
    }
   },
@@ -289,6 +849,146 @@
      "Technique is designed for young patients",
      "Recovery time after procedures is reduced"
     ]
+   },
+   "tr": {
+    "title": "Hamburg'daki UKE kliniğinde yeni kalp ameliyatı tekniği uygulanmaya başlandı",
+    "text": "Hamburg Üniversite Hastanesi UKE'de doktorlar, genç kalp hastalarının tedavisi için yeni bir cerrahi yöntemi başarıyla uygulamaya koydu. Yenilikçi teknik, ameliyatların daha az travmatik gerçekleşmesini sağlarken hastaların iyileşme süresini de kısaltıyor. Uzmanlar, bu yöntemin karmaşık kardiyovasküler rahatsızlıklarda yüksek etkinlik gösterdiğini belirtiyor. Bu gelişme, bölgede kalp cerrahisi yardımı alması gereken çocuk ve gençlerin aileleri için büyük önem taşıyor.",
+    "why": "Klinikte çocuklarda ve gençlerde görülen karmaşık kalp rahatsızlıklarının tedavis kalitesi artıyor.",
+    "bullets": [
+     "UKE az travmatik cerrahi yöntemi hayata geçirdi",
+     "Teknik genç hastalar için tasarlandı",
+     "İşlem sonrası iyileşme süresi kısalıyor"
+    ]
+   },
+   "ar": {
+    "title": "عيادة UKE في هامبورغ تبدأ تطبيق تقنية جديدة لعمليات القلب",
+    "text": "في مستشفى هامبورغ الجامعي UKE، نجح الأطباء في إدخال طريقة جراحية جديدة لعلاج المرضى الشباب المصابين بعيوب خلقية في القلب. تتيح التقنية المبتكرة إجراء العمليات بجهد جراحي أقل وتختصر فترة التعافي للمرضى. يشير المتخصصون إلى كفاءة الطريقة العالية في الحالات المعقدة لنظام القلب والأوعية الدموية. هذا الإنجاز مهم للعائلات التي لديها أطفال ومراهقون يحتاجون إلى رعاية جراحة القلب في المنطقة.",
+    "why": "يتحسن مستوى علاج أمراض القلب المعقدة لدى الأطفال والشباب في العيادة.",
+    "bullets": [
+     "عيادة UKE تطبق طريقة جراحية أقل تدخلاً",
+     "التقنية مخصصة للمرضى الشباب",
+     "تقليص وقت التعافي بعد الإجراءات"
+    ]
+   },
+   "pl": {
+    "title": "Klinika UKE w Hamburgu zaczęła stosować nową technikę operacji serca",
+    "text": "W klinice uniwersyteckiej w Hamburgu UKE lekarze z powodzeniem wprowadzili nową metodę chirurgiczną leczenia młodych pacjentów z wadami serca. Innowacyjna technika pozwala na przeprowadzanie operacji w sposób mniej inwazyjny i skraca czas powrotu pacjentów do zdrowia. Specjaliści zwracają uwagę na wysoką skuteczność metody przy skomplikowanych patologiach układu krążenia. Osiągnięcie to jest ważne dla rodzin z dziećmi i nastolatkami potrzebującymi opieki kardiochirurgicznej w regionie.",
+    "why": "Podnosi się jakość leczenia złożonych chorób serca u dzieci i młodzieży w klinice.",
+    "bullets": [
+     "UKE wprowadziło małoinwazyjną metodę operacji",
+     "Technika jest przeznaczona dla młodych pacjentów",
+     "Skraca się czas rekonwalescencji po zabiegach"
+    ]
+   },
+   "ro": {
+    "title": "Clinica UKE din Hamburg a început să folosească o nouă tehnică de chirurgie cardiacă",
+    "text": "Medicii din cadrul clinicii universitare UKE din Hamburg au implementat cu succes o nouă metodă chirurgicală pentru tratarea pacienților tineri cu malformații cardiace. Tehnica inovatoare permite efectuarea operațiilor cu o invazivitate redusă și scurtează timpul de recuperare a pacienților. Specialiștii subliniază eficiența ridicată a metodei în patologii cardiovasculare complexe. Această realizare este importantă pentru familiile cu copii și adolescenți care au nevoie de asistență chirurgicală cardiacă în regiune.",
+    "why": "Se îmbunătățește calitatea tratamentului pentru bolile cardiace complexe la copii și tineri în clinică.",
+    "bullets": [
+     "UKE a introdus o metodă chirurgicală mai puțin invazivă",
+     "Tehnica se adresează pacienților tineri",
+     "Timpul de recuperare după proceduri este mai scurt"
+    ]
+   },
+   "fa": {
+    "title": "کلینیک UKE در هامبورگ استفاده از روش نوین جراحی قلب را آغاز کرد",
+    "text": "پزشکان در کلینیک دانشگاهی UKE هامبورگ با موفقیت روش جراحی جدیدی را برای درمان بیماران جوان مبتلا به نقص مادرزادی قلبی به کار گرفتند. این تکنیک نوآورانه امکان انجام عمل‌های جراحی با حداقل تهاجم را فراهم کرده و مدت زمان بهبودی بیماران را کاهش می‌دهد. متخصصان بر اثربخشی بالای این روش در بیماری‌های پیچیده قلبی-عروقی تاکید می‌کنند. این دستاورد برای خانواده‌های داراي کودک و نوجوانی که در منطقه به مراقبت‌های جراحی قلب نیاز دارند، مهم است.",
+    "why": "کیفیت درمان بیماری‌های پیچیده قلبی در کودکان و نوجوانان در این کلینیک بهبود می‌یابد.",
+    "bullets": [
+     "کلینیک UKE روش جراحی کم‌تهاجمی را معرفی کرد",
+     "این تکنیک برای بیماران جوان در نظر گرفته شده است",
+     "زمان بهبودی پس از جراحی کاهش می‌یابد"
+    ]
+   },
+   "es": {
+    "title": "La clínica UKE de Hamburgo empieza a aplicar una nueva técnica de cirugía cardiaca",
+    "text": "Los médicos de la clínica universitaria UKE de Hamburgo han implantado con éxito un nuevo método quirúrgico para tratar a pacientes jóvenes con cardiopatías. Esta técnica innovadora permite realizar operaciones de forma menos invasiva y acorta el tiempo de recuperación de los pacientes. Los especialistas destacan la gran eficacia del método en patologías cardiovasculares complejas. Este avance es importante para las familias con niños y adolescentes que necesitan asistencia de cirugía cardiaca en la región.",
+    "why": "Mejora la calidad del tratamiento de dolencias cardíacas complejas en niños y jóvenes en la clínica.",
+    "bullets": [
+     "UKE introduce un método quirúrgico poco invasivo",
+     "La técnica está dirigida a pacientes jóvenes",
+     "Se reduce el tiempo de recuperación tras las intervenciones"
+    ]
+   },
+   "it": {
+    "title": "La clinica UKE di Amburgo introduce una nuova tecnica per la cardiochirurgia",
+    "text": "Presso la clinica universitaria di Amburgo UKE, i medici hanno introdotto con successo un nuovo metodo chirurgico per il trattamento di pazienti giovani con cardiopatie congenite. Questa tecnica innovativa consente di eseguire interventi con minore invasività e riduce i tempi di recupero dei pazienti. Gli specialisti sottolineano l'alta efficacia del metodo in caso di gravi patologie del sistema cardiovascolare. Questo risultato è importante per le famiglie con bambini e adolescenti che necessitano di cure cardiochirurgiche nella regione.",
+    "why": "Migliora la qualità del trattamento delle patologie cardiache complesse nei bambini e nei giovani presso la clinica.",
+    "bullets": [
+     "L'UKE ha introdotto un metodo chirurgico poco invasivo",
+     "La tecnica è destinata ai pazienti giovani",
+     "Si riducono i tempi di recupero dopo gli interventi"
+    ]
+   },
+   "vi": {
+    "title": "Bệnh viện UKE tại Hamburg bắt đầu áp dụng kỹ thuật mổ tim mới",
+    "text": "Tại bệnh viện đại học Hamburg UKE, các bác sĩ đã áp dụng thành công phương pháp phẫu thuật mới để điều trị cho các bệnh nhân trẻ tuổi mắc bệnh tim bẩm sinh. Kỹ thuật đổi mới này cho phép thực hiện các ca mổ ít xâm lấn hơn và rút ngắn thời gian hồi phục cho bệnh nhân. Các chuyên gia nhấn mạnh hiệu quả cao của phương pháp đối với các bệnh lý tim mạch phức tạp. Thành tựu này rất quan trọng đối với các gia đình có trẻ em và thanh thiếu niên cần được chăm sóc phẫu thuật tim trong khu vực.",
+    "why": "Chất lượng điều trị các bệnh lý tim mạch phức tạp ở trẻ em và thanh thiếu niên tại bệnh viện được nâng cao.",
+    "bullets": [
+     "UKE áp dụng phương pháp phẫu thuật ít xâm lấn",
+     "Kỹ thuật dành cho các bệnh nhân trẻ tuổi",
+     "Rút ngắn thời gian phục hồi sau phẫu thuật"
+    ]
+   },
+   "el": {
+    "title": "Η κλινική UKE στο Αμβούργο άρχισε να εφαρμόζει νέα τεχνική καρδιοχειρουργικών επέμβασεων",
+    "text": "Στην πανεπιστημιακή κλινική UKE του Αμβούργου, οι γιατροί εισήγαγαν με επιτυχία μια νέα χειρουργική μέθοδο για τη θεραπεία νεαρών ασθενών με συγγενείς καρδιοπάθειες. Η καινοτόμος τεχνική επιτρέπει τη διενέργεια επεμβάσεων με μικρότερη τραυματικότητα και μειώνει τον χρόνο αποκατάστασης των ασθενών. Οι ειδικοί επισημαίνουν την υψηλή αποτελεσματικότητα της μεθόδου σε σύνθετες παθολογίες του καρδιαγγειακού συστήματος. Αυτό το επίτευγμα είναι σημαντικό για οικογένειες με παιδιά και εφήβους που χρειάζονται καρδιοχειρουργική περίθαλψη στην περιοχή.",
+    "why": "Βελτιώνεται η ποιότητα θεραπείας σύνθετων καρδιακών παθήσεων σε παιδιά και νέους στην κλινική.",
+    "bullets": [
+     "Το UKE εφάρμοσε μέθοδο ελάχιστης επεμβατικότητας",
+     "Η τεχνική προορίζεται για νεαρούς ασθενείς",
+     "Μειώνεται ο χρόνος αποκατάστασης μετά τις επεμβάσεις"
+    ]
+   },
+   "hr": {
+    "title": "Klinika UKE u Hamburgu počela primjenjivati novu tehniku operacije srca",
+    "text": "Liječnici u hamburškoj sveučilišnoj klinici UKE uspješno su uveli novu kiruršku metodu za liječenje mladih pacijenata sa srčanim manama. Inovativna tehnika omogućuje izvođenje zahvata uz manju traumatizaciju i skraćuje vrijeme oporavka pacijenata. Stručnjaci ističu visoku učinkovitost metode kod složenih patologija kardiovaskularnog sustava. Ovo postignuće važno je za obitelji s djecom i tinejdžerima kojima je potrebna kardiohirurška skrb u regiji.",
+    "why": "Poboljšava se kvaliteta liječenja složenih srčanih bolesti kod djece i mladih u klinici.",
+    "bullets": [
+     "UKE uveo manje invazivnu operativnu metodu",
+     "Tehnika namijenjena mlađim pacijentima",
+     "Kraće vrijeme oporavka nakon zahvata"
+    ]
+   },
+   "sr": {
+    "title": "Klinika UKE u Hamburgu počela primenu nove tehnike operacija srca",
+    "text": "Na hamburškoj univerzitetskoj klinici UKE lekari su uspešno uveli novu hiruršku metodu za lečenje mladih pacijenata sa srčanim manama. Inovativna tehnika omogućava izvođenje zahvata sa manjom traumatizacijom i skraćuje vreme oporavka pacijenata. Stručnjaci ističu visoku efikasnost metode kod složenih kardiovaskularnih oboljenja. Ovo dostignuće je važno za porodice sa decom i tinejdžerima kojima je potrebna kardiohirurška pomoć u regionu.",
+    "why": "Poboljšava se kvalitet lečenja složenih srčanih bolesti kod dece i mladih u klinici.",
+    "bullets": [
+     "UKE uveo metodu sa manjom traumom",
+     "Tehnika prilagođena mlađim pacijentima",
+     "Kraći oporavak posle intervencija"
+    ]
+   },
+   "bg": {
+    "title": "Клиниката UKE в Хамбург започна да прилага нова техника за сърдечни операции",
+    "text": "В университетската клиника UKE в Хамбург лекарите успешно въведоха нов хирургичен метод за лечение на млади пациенти със сърдечни малформации. Иновативната техника позволява извършване на операции с по-малка травматичност и скъсява времето за възстановяване. Специалистите отбелязват високата ефективност на метода при сложни патологии на сърдечно-съдовата система. Това постижение е важно за семейства с деца и тийнейджъри, нуждаещи се от кардиохирургична помощ в региона.",
+    "why": "Повишава се качеството на лечение на сложни сърдечни заболявания при деца и млади хора в клиниката.",
+    "bullets": [
+     "UKE въведе малкоинвазивен оперативен метод",
+     "Техниката е предназначена за млади пациенти",
+     "Съкращава се времето за възстановяване след процедури"
+    ]
+   },
+   "fr": {
+    "title": "La clinique UKE de Hambourg commence à utiliser une nouvelle technique de chirurgie cardiaque",
+    "text": "À la clinique universitaire UKE de Hambourg, les médecins ont introduit avec succès une nouvelle méthode d'intervention chirurgicale pour traiter les jeunes patients souffrant de malformations cardiaques. Cette technique innovante permet de réaliser des opérations de manière moins invasive et de réduire le temps de récupération des patients. Les spécialistes soulignent la haute efficacité de cette méthode face aux pathologies cardiovasculaires complexes. Cette avancée est importante pour les familles avec des enfants et des adolescents ayant besoin de soins en chirurgie cardiaque dans la région.",
+    "why": "La qualité des traitements des maladies cardiaques complexes chez les enfants et les jeunes est améliorée dans la clinique.",
+    "bullets": [
+     "L'UKE a introduit une méthode d'opération peu invasive",
+     "La technique est destinée aux jeunes patients",
+     "Le temps de récupération après les interventions est réduit"
+    ]
+   },
+   "ku": {
+    "title": "Klînîka UKE ya Hamburgê dest bi bikaranîna teknîkeke nû ya emeliyata dil kir",
+    "text": "Li Klînîka Zanîngehê ya Hamburgê UKEyê bijîjkan rêbazeke nû ya emeliyatê ji bo dermankirina nexweşên ciwan ên ku bi nexweşiyên dil re dijîn bi serkeftî dan destpêkirin. Ev teknolojiya nûjen dihêle ku emeliyat bi bandoreke kêm a fizîkî bên kirin û dema saxbûna nexweşan kêm dike. Pispor balê dikişînin ser bandora bilind a vê rêbazê di rewşên aloz ên sîstema dil û damaran de. Ev destkeftî ji bo malbatên ku zarok û ciwanên wan hewcedariya wan bi alîkariya cerahî ya dil li herêmê heye, girîng e.",
+    "why": "Kalîteya dermankirina nexweşiyên dil ên aloz di zarok û ciwanan de li klînîkê zêde dibe.",
+    "bullets": [
+     "UKEyê rêbaza emeliyatê ya bi ziyaneke kêm da destpêkirin",
+     "Teknîk ji bo nexweşên ciwan hatiye çêkirin",
+     "Dema başbûnê piştî pêvajoyan kêm dibe"
+    ]
    }
   },
   "posted": true,
@@ -347,6 +1047,146 @@
      "EU is preparing new short-term rental rules",
      "Property Owners Association warns of risks",
      "Keep an eye on changes in local legislation"
+    ]
+   },
+   "tr": {
+    "title": "Hamburg Ev Sahipleri Derneğinden AB'nin yeni kiralama kurallarına karşı uyarı",
+    "text": "Hamburg Ev Sahipleri Derneği, Avrupa Birliği'nin kısa süreli konut kiralamalarına ilişkin yeni kurallar getirme ihtimalinden duyduğu endişeyi dile getirdi. Kuruluş, ek kısıtlamaların turistler ve yerel halk için uygun fiyatlı daire sayısının azalmasına yol açacağından korkuyor. Yeni düzenlemeler, şehirdeki kiralık konut piyasasını büyük ölçüde değiştirebilir ve mülk sahiplerinin gelirlerini etkileyebilir. Değişiklikler, mülk sahiplerini ve Hamburg'da kiralık ev arayan kiracıları yakından ilgilendiriyor.",
+    "why": "Yeni kurallar şehirdeki konut kiralarının erişilebilirliğini ve maliyetini etkileyebilir.",
+    "bullets": [
+     "AB kısa süreli kiralamalar için yeni kurallar hazırlıyor",
+     "Ev Sahipleri Derneği risklere karşı uyarıyor",
+     "Yerel yasalardaki değişiklikleri takip edin"
+    ]
+   },
+   "ar": {
+    "title": "اتحاد ملاك العقارات في هامبورغ يحذر من قواعد الاتحاد الأوروبي الجديدة للإيجار",
+    "text": "في هامبورغ، أعرب اتحاد ملاك العقارات عن قلقه إزاء احتمال فرض قواعد جديدة للاتحاد الأوروبي تتعلق بتأجير المساكن قصيرة الأجل. تخشى المنظمة أن تؤدي القيود الإضافية إلى تقليل عدد الشقق المتاحة للسياح والمحليين. قد تغير القواعد الجديدة سوق الإيجار في المدينة بشكل كبير وتؤثر على دخل الملاك. التغييرات ستؤثر على أصحاب العقارات والمستأجرين الباحثين عن سكن في هامبورغ.",
+    "why": "القواعد الجديدة قد تؤثر على مدى توفر وتكلفة إيجار المساكن في المدينة.",
+    "bullets": [
+     "الاتحاد الأوروبي يُعد قواعد جديدة للتأجير قصير الأجل",
+     "اتحاد ملاك العقارات يحذر من المخاطر",
+     "تابعوا التغييرات في التشريعات المحلية"
+    ]
+   },
+   "pl": {
+    "title": "Hamburski Związek Właścicieli Nieruchomości ostrzega przed nowymi unijnymi zasadami najmu",
+    "text": "W Hamburgu Związek Właścicieli Nieruchomości wyraził zaniepokojenie w związku z możliwym wprowadzeniem nowych unijnych regulacji dotyczących najmu krótkoterminowego mieszkań. Organizacja obawia się, że dodatkowe ograniczenia doprowadzą do spadku liczby dostępnych mieszkań dla turystów i lokalnych mieszkańców. Nowe przepisy mogą istotnie zmienić rynek najmu w mieście i wpłynąć na dochody właścicieli. Zmiany dotkną właścicieli nieruchomości oraz najemców szukających mieszkań w Hamburgu.",
+    "why": "Nowe przepisy mogą wpłynąć na dostępność i koszty wynajmu mieszkań w mieście.",
+    "bullets": [
+     "UE przygotowuje nowe zasady najmu krótkoterminowego",
+     "Związek Właścicieli Nieruchomości ostrzega przed ryzykiem",
+     "Śledź zmiany w lokalnym prawie"
+    ]
+   },
+   "ro": {
+    "title": "Asociația proprietarilor din Hamburg avertizează cu privire la noile reguli UE pentru închirieri",
+    "text": "În Hamburg, Asociația Proprietarilor și-a exprimat îngrijorarea cu privire la posibila introducere a unor noi reguli ale Uniunii Europene referitoare la închirierea pe termen scurt a locuințelor. Organizația se teme că restricțiile suplimentare vor reduce numărul de apartamente disponibile pentru turiști și localnici. Noile norme ar putea modifica semnificativ piața închirierilor din oraș și ar putea afecta veniturile proprietarilor. Modificările îi vor viza pe proprietarii de imobile și pe chiriașii care își caută o locuință în Hamburg.",
+    "why": "Noile reguli ar putea afecta disponibilitatea și prețul chiriilor în oraș.",
+    "bullets": [
+     "UE pregătește noi reguli pentru închirieri pe termen scurt",
+     "Asociația proprietarilor avertizează asupra riscurilor",
+     "Urmăriți modificările din legislația locală"
+    ]
+   },
+   "fa": {
+    "title": "اتحادیه مالکان هامبورگ نسبت به قوانین جدید اتحادیه اروپا برای اجاره مسکن هشدار داد",
+    "text": "در هامبورگ، اتحادیه مالکان نسبت به احتمال وضع قوانین جدید اتحادیه اروپا در زمینه اجاره کوتاه مدت مسکن ابراز نگرانی کرد. این سازمان نگران است که محدودیت‌های اضافی منجر به کاهش تعداد آپارتمان‌های موجود برای گردشگران و ساکنان محلی شود. این قوانین جدید می‌تواند بازار اجاره را در شهر به طور قابل توجهی تغییر دهد و بر درآمد مالکان تاثیر بگذارد. این تغییرات مالکان املاک و متقاضیان اجاره مسکن در هامبورگ را تحت تاثیر قرار خواهد داد.",
+    "why": "قوانین جدید ممکن است بر دسترسی و قیمت اجاره مسکن در شهر تاثیر بگذارد.",
+    "bullets": [
+     "اتحادیه اروپا قوانین جدیدی برای اجاره کوتاه مدت آماده می‌کند",
+     "اتحادیه مالکان درباره خطرات هشدار می‌دهد",
+     "تغییرات قوانین محلی را دنبال کنید"
+    ]
+   },
+   "es": {
+    "title": "La asociación de propietarios de Hamburgo advierte sobre las nuevas normas de la UE para el alquiler",
+    "text": "En Hamburgo, la Asociación de Propietarios ha expresado su preocupación por la posible introducción de nuevas normas de la Unión Europea sobre el alquiler vacacional. La organización teme que las restricciones adicionales reduzcan el número de pisos disponibles para turistas y locales. Las nuevas normas podrían alterar significativamente el mercado del alquiler en la ciudad y afectar a los ingresos de los propietarios. Los cambios afectarán tanto a los dueños de inmuebles como a los inquilinos que buscan vivienda en Hamburgo.",
+    "why": "Las nuevas normas pueden influir en la disponibilidad y el precio del alquiler en la ciudad.",
+    "bullets": [
+     "La UE prepara nuevas reglas para el alquiler a corto plazo",
+     "La asociación de propietarios advierte de los riesgos",
+     "Esté atento a los cambios en la normativa local"
+    ]
+   },
+   "it": {
+    "title": "L'Associazione dei proprietari immobiliari di Amburgo mette in guardia sulle nuove regole UE per gli affitti",
+    "text": "Ad Amburgo, l'Associazione dei proprietari immobiliari ha espresso preoccupazione per la possibile introduzione di nuove norme dell'Unione Europea riguardanti gli affitti brevi. L'organizzazione teme che ulteriori restrizioni portino a una riduzione del numero di appartamenti disponibili per turisti e residenti locali. Le nuove regole potrebbero modificare in modo significativo il mercato degli affitti in città e influire sui redditi dei proprietari. I cambiamenti riguarderanno sia i proprietari di immobili che gli inquilini in cerca di casa ad Amburgo.",
+    "why": "Le nuove regole potrebbero influenzare la disponibilità e il costo degli alloggi in affitto in città.",
+    "bullets": [
+     "L'UE sta preparando nuove regole per gli affitti brevi",
+     "L'Associazione dei proprietari mette in guardia sui rischi",
+     "Seguite i cambiamenti nella legislazione locale"
+    ]
+   },
+   "vi": {
+    "title": "Hiệp hội chủ sở hữu nhà đất Hamburg cảnh báo về quy định mới của EU đối với việc cho thuê nhà",
+    "text": "Tại Hamburg, Hiệp hội chủ sở hữu nhà đất đã bày tỏ lo ngại về khả năng áp dụng các quy tắc mới của Liên minh Châu Âu liên quan đến cho thuê nhà ngắn hạn. Tổ chức này lo ngại rằng các hạn chế bổ sung sẽ dẫn đến việc giảm số lượng căn hộ có sẵn cho khách du lịch và người dân địa phương. Các quy chuẩn mới có thể làm thay đổi đáng kể thị trường cho thuê trong thành phố và ảnh hưởng đến thu nhập của các chủ nhà. Những thay đổi này sẽ ảnh hưởng đến các chủ sở hữu bất động sản và người thuê nhà đang tìm chỗ ở tại Hamburg.",
+    "why": "Các quy định mới có thể ảnh hưởng đến tính khả dụng và chi phí thuê nhà trong thành phố.",
+    "bullets": [
+     "EU chuẩn bị các quy định mới về cho thuê ngắn hạn",
+     "Hiệp hội chủ nhà cảnh báo về các rủi ro",
+     "Hãy theo dõi các thay đổi trong luật pháp địa phương"
+    ]
+   },
+   "el": {
+    "title": "Η Ένωση Ιδιοκτητών Ακινήτων του Αμβούργου προειδοποιεί για τους νέους κανόνες της ΕΕ σχετικά με τις μισθώσεις",
+    "text": "Στο Αμβούργο, η Ένωση Ιδιοκτητών Ακινήτων εξέφρασε ανησυχία σχετικά με την πιθανή εισαγωγή νέων κανόνων από την Ευρωπαϊκή Ένωση που αφορούν τη βραχυχρόνια μίσθωση κατοικιών. Η οργάνωση φοβάται ότι οι πρόσθετοι περιορισμοί θα οδηγήσουν σε μείωση των διαθέσιμων διαμερισμάτων για τουρίστες και ντόπιους κατοίκους. Οι νέοι κανόνες ενδέχεται να αλλάξουν σημαντικά την αγορά ενοικίασης στην πόλη και να επηρεάσουν τα εισοδήματα των ιδιοκτητών. Οι αλλαγές θα αφορούν ιδιοκτήτες ακινήτων και ενοικιαστές που αναζητούν κατοικία στο Αμβούργο.",
+    "why": "Οι νέοι κανόνες ενδέχεται να επηρεάσουν τη διαθεσιμότητα και το κόστος ενοικίασης κατοικιών στην πόλη.",
+    "bullets": [
+     "Η ΕΕ ετοιμάζει νέους κανόνες για τη βραχυχρόνια μίσθωση",
+     "Η Ένωση Ιδιοκτητών προειδοποιεί για τους κινδύνους",
+     "Παρακολουθήστε τις αλλαγές στη νομοθεσία"
+    ]
+   },
+   "hr": {
+    "title": "Hamburški savez stanodavaca upozorava na nova pravila EU-a o najmu",
+    "text": "U Hamburgu je Savez stanodavaca izrazio zabrinutost zbog mogućeg uvođenja novih pravila Europske unije koja se odnose na kratkoročni najam stanova. Organizacija strahuje da će dodatna ograničenja dovesti do smanjenja broja dostupnih stanova za turiste i lokalno stanovništvo. Nova pravila mogla bi znatno izmijeniti tržište najma u gradu i utjecati na prihode vlasnika. Promjene će pogoditi vlasnike nekretnina i stanare koji traže smještaj u Hamburgu.",
+    "why": "Nova pravila mogu utjecati na dostupnost i cijenu najma stanova u gradu.",
+    "bullets": [
+     "EU priprema nova pravila za kratkoročni najam",
+     "Savez stanodavaca upozorava na rizike",
+     "Pratite promjene u lokalnim propisima"
+    ]
+   },
+   "sr": {
+    "title": "Hamburški savez stanodavaca upozorava na nova pravila EU za zakup",
+    "text": "U Hamburgu je Savez stanodavaca izrazio zabrinutost zbog mogućeg uvođenja novih propisa Evropske unije koji se tiču kratkoročnog izdavanja stanova. Organizacija strahuje da će dodatna ograničenja smanjiti broj dostupnih nekretnina za turiste i lokalno stanovništvo. Nove norme mogu značajno da izmene tržište zakupa u gradu i utiču na prihode vlasnika. Izmene će pogoditi vlasnike nekretnina i stanare koji traže stan u Hamburgu.",
+    "why": "Nova pravila mogu uticati na dostupnost i cenu zakupa stanova u gradu.",
+    "bullets": [
+     "EU priprema nova pravila za kratkoročni zakup",
+     "Savez stanodavaca upozorava na opasnosti",
+     "Pratite izmene u lokalnim propisima"
+    ]
+   },
+   "bg": {
+    "title": "Хамбургският съюз на собствениците предупреждава за нови правила на ЕС относно наемите",
+    "text": "В Хамбург Съюзът на собствениците изрази загриженост във връзка с евентуалното въвеждане на нови правила на Европейския съюз, касаещи краткосрочното отдаване на жилища под наем. Организацията се опасява, че допълнителните ограничения ще доведат до намаляване на броя на достъпните апартаменти за туристи и местни жители. Новите норми могат съществено да променят пазара на наеми в града и да повлияят на приходите на собствениците. Промените ще засегнат собствениците на имоти и наемателите, търсещи жилище в Хамбург.",
+    "why": "Новите правила могат да повлияят на достъпността и цената на жилищните наеми в града.",
+    "bullets": [
+     "ЕС подготвя нови правила за краткосрочните наеми",
+     "Съюзът на собствениците предупреждава за рисковете",
+     "Следете промените в местното законодателство"
+    ]
+   },
+   "fr": {
+    "title": "L'Association des propriétaires de Hambourg met en garde contre les nouvelles règles de l'UE pour la location",
+    "text": "À Hambourg, l'Association des propriétaires a exprimé son inquiétude concernant l'introduction éventuelle de nouvelles règles de l'Union européenne relatives à la location de courte durée. L'organisation craint que des restrictions supplémentaires n'entraînent une baisse du nombre d'appartements disponibles pour les touristes et les résidents locaux. Ces nouvelles normes pourraient modifier considérablement le marché locatif de la ville et impacter les revenus des propriétaires. Ces changements toucheront à la fois les propriétaires immobiliers et les locataires à la recherche d'un logement à Hambourg.",
+    "why": "Les nouvelles règles pourraient impacter l'accessibilité et les prix des loyers dans la ville.",
+    "bullets": [
+     "L'UE prépare de nouvelles règles de location de courte durée",
+     "L'Association des propriétaires met en garde contre les risques",
+     "Restez informés des modifications de la législation locale"
+    ]
+   },
+   "ku": {
+    "title": "Yekîtiya Xwediyên Malan a Hamburgê li ser rêzikên nû yên Yekîtiya Ewropayê yên ji bo kirêdariyê hişyar dike",
+    "text": "Li Hamburgê Yekîtiya Xwediyên Malan li ser îhtîmala danîna rêzikên nû yên Yekîtiya Ewropayê yên têkildarî kirêkirina xaniyan a demkurt fikarên xwe anî ziman. Rêxistin ditirse ku sînorkirinên zêde dê bibin sedema kêmkirina hejmara xaniyên berdest ji bo geştiyar û niştecihên xwecihî. Ev pîvanên nû dikarin bazara kirê ya bajar bi girîngî biguherînin û bandorê li ser dahata xwediyên malan bikin. Guhertin dê bandorê li ser xwediyên milk û kirêdarên ku li Hamburgê li xaniyan digerin bikin.",
+    "why": "Rêzikên nû dikarin bandorê li ser gihîştina xaniyan û buhayên kirê yên li bajêr bikin.",
+    "bullets": [
+     "YE rêzikên nû yên kirêkirina demkurt amade dike",
+     "Yekîtiya Xwediyên Malan li ser xetereyan hişyar dike",
+     "Guhertinên di qanûnên herêmî de bişopînin"
     ]
    }
   },
