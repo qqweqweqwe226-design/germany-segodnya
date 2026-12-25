@@ -1,5 +1,585 @@
 [
  {
+  "id": "53b0b0ba9584ff1a",
+  "city": "nuernberg",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-politsiya-nyurnberga-podvela-spokoynye-itogi-raboty-rozhdestvenskogo-r-53b0",
+  "source": "BSAktuell",
+  "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMXdkVjRMLXR5UmdvaDMwYnNacTZsdzA1cUpjOE5ybVlBQUE3OU9iYkxHSVpSOVpsaG5weHNoM01zWE9sUzY0V2pCWVkzZUhFbnhxWmJxR1VOb2lsS2hrY21FVXYtVzUxT0FpMDdxb1lHTVA5c19zWDZHMzRvMFVjVEJLbVRwdmNyUm5lSUJqNGRSRVdha1ZfR2J1R0QyLV9pMkI4b000emo2aU12SkFZY0hYVmxSWXItalVyYVdqeWY2Qkk?oc=5",
+  "tags": [
+   "безопасность",
+   "ярмарка",
+   "город"
+  ],
+  "cat": "bezopasnost",
+  "rank": 2,
+  "district": "",
+  "src_title": "Nürnberger Christkindlesmarkt 2026: Polizei zieht äußerst positive Bilanz - BSAktuell",
+  "tr": {
+   "ru": {
+    "title": "Полиция Нюрнберга подвела спокойные итоги работы рождественского рынка",
+    "text": "Полиция Нюрнберга подвела итоги дежурства на традиционной рождественской ярмарке Christkindlesmarkt 2026 года. Правоохранители отметили крайне спокойную обстановку на протяжении всех праздничных недель без серьезных происшествий. Концепция усиленной безопасности и присутствие нарядов помогли избежать крупных инцидентов и правонарушений. Организаторы и городские власти также назвали завершившийся сезон успешным.",
+    "why": "Меры безопасности на крупных массовых мероприятиях в городе доказали свою эффективность.",
+    "bullets": [
+     "Полиция Нюрнберга отчиталась о безопасности ярмарки",
+     "Касается гостей города и посетителей массовых мероприятий",
+     "Следите за безопасностью на праздничных площадках города"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "93f22f104816a89f",
+  "city": "nuernberg",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-sboi-v-dvizhenii-poezdov-priveli-k-zaderzhkam-na-zheleznoy-doroge-v-ra-93f2",
+  "source": "inFranken.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUhFdk1qU0x0V24wNExtVllQSkFUb0d6ZEg5YjRaZEVwMEFJMDVLV3RVaUxMa2tERjhES1FBZVdJUTFCMzVPMXlFTjVhYXk5TFRVaFRCZWIzV003dnNWa3ZQdWlTOU43MWVwcy16SzNDN3BodmNkbG00NWtjRnF1T1pWX1RUclhUT2Z2UnRTVmRsd0NfSUZmMkVZa09JRzh4OXhpT0U0TmYwdV9GRmFiTHJSdm5KSFNvOTJFVE9WMXNNQQ?oc=5",
+  "tags": [
+   "поезда",
+   "транспорт",
+   "задержки"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Bahnverkehr im Großraum Nürnberg gestört – Verspätungen und Zugausfälle - inFranken.de",
+  "tr": {
+   "ru": {
+    "title": "Сбои в движении поездов привели к задержкам на железной дороге в районе Нюрнберга",
+    "text": "Железнодорожное сообщение в регионе Нюрнберга оказалось нарушено из-за технических проблем на путях. Пассажиры столкнулись с отменой рейсов и существенными опозданиями пригородных и региональных поездов. Специалисты ведут восстановительные работы для возвращения составов в обычный график. Перевозчики просят пассажиров сверять расписание перед выходом на вокзал.",
+    "why": "Пассажирам железной дороги вокруг Нюрнберга нужно проверять стыковки и статус рейсов.",
+    "bullets": [
+     "Сбои и отмены поездов на узле вокруг Нюрнберга",
+     "Касается пассажиров пригородных и региональных линий",
+     "Проверяйте актуальное расписание в приложении DB перед поездкой"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "929018a02bd63fe9",
+  "city": "hannover",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-v-shtaynhude-pod-gannoverom-provedut-povtornye-vybory-burgomistra-9290",
+  "source": "HAZ",
+  "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHo2LXBkaWF5M3ZIVHd1UEJzbFZHSWZ4ajFUWGJORndIem1EalY0ZUxNTHJ0YUJRR3pTVUt2dGU5a3haQXlPV2xxNTBJTjlPRVZvdWRmOVZSYVBQcThiVTItRTNLazBOeU9QVWFlWnBkVElidlN3aWc5aWg0c2RVOUxwX0R5NkVRYjFMbHRVeXVBcGNKUGF6eDJjSkNVcnl0YVVYZXlTQ2RTVEtoZUpYQTlCQVc3dXdUV3YxN0ZvZzVVam1QajV0MkJnbmNrd9IB6gFBVV95cUxPdURWb05wLWhOOF9tOXpxcmZBc0NBQ0FzYVlPNE5IZ0NlLUtSTXFUYnE0djZQVC1hU0Jyd0FFZjQtemlzclloU0kzMDhiQmE4UWtyUmNHUmY1N1VGaFkxVXc3LWI2dThqb0NZeXVvbndDNzdNekdkZThSZzRVREY1cTdvQmFsOTFsbUN4b2FMV0FmSHh6bmhfR19LdmVheDhsT0ZBUnBCb3FGejcyaUxIRy1WR0Q4NTVKdWhsNHpuMHY4MmFsV2Y5cFFBbENBZVoxdFpCeTJfQ3N5QVMxdFpXa010eU80NEFzYXc?oc=5",
+  "tags": [
+   "выборы",
+   "политика",
+   "общество"
+  ],
+  "cat": "obshchestvo",
+  "rank": 2,
+  "district": "",
+  "src_title": "Ortsbürgermeisterwahl in Steinhude muss wiederholt werden - HAZ",
+  "tr": {
+   "ru": {
+    "title": "В Штайнхуде под Ганновером проведут повторные выборы бургомистра",
+    "text": "Выборы местного бургомистра в населенном пункте Штайнхуде признаны недействительными и будут организованы заново. Причиной такого решения стали выявленные процедурные нарушения при подсчете голосов и проведении голосования. Местные органы власти в ближайшее время назовут дату нового избирательного процесса. До повторного голосования руководство поселком продолжается в переходном режиме.",
+    "why": "Жителям Штайнхуде предстоит снова прийти на избирательные участки.",
+    "bullets": [
+     "Выборы бургомистра в Штайнхуде пройдут повторно",
+     "Касается местных избирателей региона Ганновер",
+     "Следите за объявлением даты нового голосования"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "e4597b223c540598",
+  "city": "hannover",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-politsiya-razyskivaet-prestupnika-posle-strelby-na-ulitse-v-rayone-gan-e459",
+  "source": "Wochenblatt Reporter",
+  "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpORTVYY1VCVmc3ajZWS0VSTXVnb0NLSUNFYkIzaHFpTnBCT0dMaEJvanZRSWI5Q1gtODBNLTNCY2JpOGNrUEtwRW5qOUNqUXpLYVdKTUNseVY0ek1xQm9NdGE2djI4aHN4dlppSVNkb1FLcjRVY1ZSc2lrYS1jYWlFNzY4bVNHOHRPRGNhZElLXzFCZnU0RzZkV1FVNnNWQ3RuVjRSVFlTb1Vpemc?oc=5",
+  "tags": [
+   "криминал",
+   "полиция",
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Tötungsdelikt in Alt-Laatzen: 30-Jähriger erschossen - Wochenblatt Reporter",
+  "tr": {
+   "ru": {
+    "title": "Полиция разыскивает преступника после стрельбы на улице в районе Ганновера",
+    "text": "В городке Альт-Лаатцен под Ганновером неизвестный застрелил 30-летнего мужчину прямо на улице и скрылся. Прибывшие медики констатировали смерть пострадавшего от огнестрельных ранений. Полиция оцепила место преступления и ведет масштабные розыскные мероприятия с привлечением криминалистов. Мотивы нападения и личность стрелка пока устанавливаются.",
+    "why": "Жителям окрестностей Лаатцена следует соблюдать осторожность из-за ведущихся розыскных мер.",
+    "bullets": [
+     "В Альт-Лаатцене на улице застрелили 30-летнего мужчину",
+     "Касается жителей района Лаатцен под Ганновером",
+     "Сообщайте в полицию любую полезную информацию"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "33d6b54a772df0ce",
+  "city": "stuttgart",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-sluchay-s-nedobrosovestnymi-arendatorami-v-shtutgarte-vyzval-spory-o-z-33d6",
+  "source": "Stuttgarter Nachrichten",
+  "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSF82aFhkcm1MZXREYlF6NTh6eDFXUkdqNHlMN0E0a2ZJTGZIOVNPOWZWZUdSYlUyeWV0N19fSy00LUpWVzlOZmhZWDd6eEszeHNfbC1JRmdsZllPc1M2VjRfbnc0ZE5MYnJVdlNUTldST1lQNUZvdnJyT0tnbnNZS1BCa0s0aUtVeU1Zbk92NDdOa1RmZE9tWWR5R3ZQUTV1ajlJLW9vRFEyN0RXOFFzRjNQSzVqVWNGNXZYNWc1WmVSWDBpR2lSNEV0Z25zYnFfNnFHckF0WlFiVEM0dWRnakdSeXZ2anJReDJ1ZnBqdWFfV2xDZGhVUzgwOUJFdzlGbVRCbQ?oc=5",
+  "tags": [
+   "жилье",
+   "аренда",
+   "законы"
+  ],
+  "cat": "zhilye",
+  "rank": 3,
+  "district": "",
+  "src_title": "Mietnomaden-Fall in Stuttgart: Verwüstete Wohnung, verzweifelter Vermieter – „Gesetz bietet mir null Rechte“ - Stuttgarter Nachrichten",
+  "tr": {
+   "ru": {
+    "title": "Случай с недобросовестными арендаторами в Штутгарте вызвал споры о законах",
+    "text": "В Штутгарте владелец жилья столкнулся с полным разорением квартиры после выселения арендаторов, прекративших платить за аренду. Владелец недвижимости публично обратил внимание на многомесячные судебные тяжбы и отсутствие действенных правовых инструментов для защиты хозяев. Ущерб от действий жильцов составил значительную сумму. Ситуация вновь подняла вопрос о балансе прав съемщиков и собственников на рынке аренды.",
+    "why": "Собственникам жилья в регионе приходится тщательнее подходить к проверке платежеспособности жильцов.",
+    "bullets": [
+     "Арендаторы разгромили жилье в Штутгарте и не платили аренду",
+     "Касается владельцев квартир и потенциальных арендаторов",
+     "Оформляйте страховку и проверяйте документы перед сдачей"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "31094d66b17945c8",
+  "city": "stuttgart",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-pozharnye-shtutgarta-spasli-zhiltsov-s-balkona-vo-vremya-pozhara-v-zhi-3109",
+  "source": "TAG24",
+  "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGZzTFVhLXMtdWw5UUNGUmNDUHgzR1N2ZUx4UUtwUExKdlRUblZBS1hwb2tRNzhiMG5XQzcxV1lWYkVMUjB3ejRLRTI2UjhoNXJOQi1sQ1Q2UkQxdFlSMHR0VFF0a3I1emNmbTFhUEdMbXc0QV9zRkU1dEZPNHhITHg2Vk9kemJjMEx2NlBldXhUdU0zX2NTcmE5QXV0Sjlqcl8ySVFjUXdQT2xMaEwxc0NfU281RXBvYW9Ybmpxa2J4Y0FISnhoT3MydkUwVHB3enQ3dG9IVFZmYnc?oc=5",
+  "tags": [
+   "происшествия",
+   "пожар",
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Feuer an Heiligabend in Wohnhaus: Feuerwehr rettet mehrere Personen von Balkon - TAG24",
+  "tr": {
+   "ru": {
+    "title": "Пожарные Штутгарта спасли жильцов с балкона во время пожара в жилом доме",
+    "text": "В сочельник в многоквартирном доме Штутгарта вспыхнул пожар, из-за которого жильцы оказались отрезаны от путей эвакуации. Прибывшие расчеты экстренных служб развернули спасательную операцию и сняли нескольких человек с балкона горящего здания. Пожарным удалось локализовать пламя до его перехода на соседние квартиры. Пострадавшим была оказана первая медицинская помощь на месте происшествия.",
+    "why": "Инцидент напоминает о необходимости соблюдать правила пожарной безопасности в жилых домах в зимний период.",
+    "bullets": [
+     "В Штутгарте потушили пожар в многоквартирном доме",
+     "Касается жильцов пострадавшего здания и соседних домов",
+     "Проверяйте исправность приборов и датчиков дыма"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "3889f5d6cb4e644a",
+  "city": "duesseldorf",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-v-dyusseldorfe-podgotovili-prazdnichnuyu-programmu-na-poslednie-vyhodn-3889",
+  "source": "RP Online",
+  "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbnhBbFpkcTNGYnFHNG5PeFZweHA2UXlha2U0VzRzVENoRXIxMWhtemd1V0hSMzg1cEFwVHVvZXg5MHhkVXk0TGpHWGNEYmVlWUZyVGU1TmtJT3kzOWtWbzA4aEVMZ1NMYWlTR2h0akN0Y19FOE83a2gyYzBQLTkxM0FZTVU3Uk1IUXRpZzZRUEVKejBHbXh0cDlHbnh0aGxuV3BCNlZ0cDZYa2ZFa3VRek5XYnJUQ0g1U3NQbjNZaGMtdHB5T29YTjdsa255WWR3RFU2ZWlXeEY?oc=5",
+  "tags": [
+   "досуг",
+   "события",
+   "культура"
+  ],
+  "cat": "sobytiya",
+  "rank": 2,
+  "district": "",
+  "src_title": "Partys, Comedy und Fangen spielen: Hier feiert Düsseldorf das letzte Wochenende des Jahres – unsere Tipps - RP Online",
+  "tr": {
+   "ru": {
+    "title": "В Дюссельдорфе подготовили праздничную программу на последние выходные года",
+    "text": "Культурные и развлекательные площадки Дюссельдорфа представили список событий на заключительные выходные уходящего года. В программе запланированы вечеринки, стендап-шоу и интерактивные городские игры для молодежи и семей. Мероприятия пройдут на различных площадках города перед началом новогодней ночи. Часть событий требует предварительной брони входных билетов.",
+    "why": "Горожане могут заранее распланировать досуг на предновогодние дни.",
+    "bullets": [
+     "Афиша событий на финальные выходные года в Дюссельдорфе",
+     "Касается жителей города, планирующих отдых",
+     "Покупайте билеты на вечеринки и шоу заранее"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "2e3d962e44d27221",
+  "city": "duesseldorf",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-aviakompaniya-eurowings-predstavila-novye-letnie-napravleniya-iz-dyuss-2e3d",
+  "source": "NRZ",
+  "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3hpOWZRajRieV96LWVKYVhEY0hQcVhES0NPVWxGbDVGV2ZfbGg2MTI1NUxVX1g4UEFaZmRna1EtZlB5LVFaTzVFRE03YlpER1VheTV2NjFPQ2pEVnZSRURfdjVGajN5dk9VdE50ZnNtUWlXcU5SdV9LX1FJa0RNUjM2cjJhTHVUTEpueFJYenp4aDhFZ0o0OUpnRFZTdk80ZEx6MlFtV2xaZWNidDhfUVlfQVBjdjJydEpwUFN3Rk41eHN3d2V3enpLbVp0dw?oc=5",
+  "tags": [
+   "авиация",
+   "туризм",
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Flughafen Düsseldorf: Eurowings-Sommerflugplan 2027 – diese Ziele sind neu - NRZ",
+  "tr": {
+   "ru": {
+    "title": "Авиакомпания Eurowings представила новые летние направления из Дюссельдорфа",
+    "text": "Авиаперевозчик Eurowings включил новые курортные и европейские направления в свое летнее расписание из аэропорта Дюссельдорфа. Расширение маршрутной сети предоставит пассажирам дополнительные прямые рейсы на популярные средиземноморские направления. Продажа билетов на перелеты уже открыта на официальном сайте компании. Аэропорт Дюссельдорфа остается ключевой базой для расширения присутствия авиакомпании в регионе.",
+    "why": "Жители региона получают больше прямых вариантов для летнего отпуска из местного аэропорта.",
+    "bullets": [
+     "Eurowings расширяет летнее расписание полетов из Дюссельдорфа",
+     "Касается путешественников и жителей региона Рейн-Рур",
+     "Проверяйте новые направления на сайте авиакомпании"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "24a8d0c6e3cfed0c",
+  "city": "frankfurt",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-korobki-s-besplatnymi-veschami-na-ulitsah-frankfurta-mogut-obernutsya-24a8",
+  "source": "Frankfurter Rundschau",
+  "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa0xBQkJqMXhDZXlWaUVTZEwxRm9vY3AyOXdKY0dwd0JzTGxvNUV0d19JRGRLRmJxM2RQMHVOd2xGUmlmbGVwQ0JEQ25udmRLcEVXMVU5UEZOZHUyOHV5bjFGNVQzc0VQaTRsd2Mya3NiMXhSOU5WZlVtS0YwUFh1aFpTN2hfUFlvWmxYMk9taHlQSWctcDdVODFNVGdzQWJPQkE?oc=5",
+  "tags": [
+   "город",
+   "штрафы",
+   "законы"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Verschenke-Kiste auf dem Gehweg: Warum Bürgern in Frankfurt ein Bußgeld droht - Frankfurter Rundschau",
+  "tr": {
+   "ru": {
+    "title": "Коробки с бесплатными вещами на улицах Франкфурта могут обернуться штрафом",
+    "text": "Городские власти Франкфурта напомнили жителям о правилах размещения коробок с ненужными вещами на тротуарах. Подобные коробки с надписью «Zu verschenken» формально считаются незаконным использованием общественной территории или несанкционированной свалкой мусора. Если оставленные предметы мешают пешеходам или загрязняют улицу, владельцу грозит денежный штраф от ведомства порядка. Разрешается оставлять вещи только на территории собственного участка или сдавать их в благотворительные пункты.",
+    "why": "Горожане рискуют получить штраф, пытаясь раздать ненужные вещи прямо у своего дома.",
+    "bullets": [
+     "Коробки с вещами на тротуарах Франкфурта грозят штрафом",
+     "Касается тех, кто избавляется от старых вещей через улицу",
+     "Оставляйте вещи только на частной территории или в спецпунктах"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "603435bf0c0fd81c",
+  "city": "frankfurt",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-remontnye-raboty-na-avtobane-a661-pod-frankfurtom-prodlyatsya-do-marta-6034",
+  "source": "News.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNWHpIVTUwRmxlQlBUYlplRlZjRUhpQ3VmcjJ5MUNOc0dSS1JmSmxxbnB1dTNmdlA1M1BlMEVFVUpGcGMxbk1BQnVKbFhJTDBYWWhEUHh2QlFqSXVuRklvMkt5VEozM2pFUnljcjc3b2toZ3otbC1wa2pORGhMNS1wRHI0aENEejd5bzhZOVl5RjFSa1p3V3FwVXhDZURFMC10aTdPZUNuR0JnejhjRUJmYmJaMnNrbktBaFF6c2JDUk8wS0VSRFloQ192SkFHckh2TFA2bk1tSHBYRjIybjFGUkVIeFlFQXFoWmNGeUhPS0FKbzhhMU5sWmVZMDI5LTE3Si0xN182RllfcHNuamplbXBUVFhIVzdqQVhLMUliUG04SmpkOGJSXzYwTDg4Nzgybm52WHJta0x6b0tDRTZ1T1Z0TXlDb3RCeVRKVVQ4akpuNVFnNlNUYkRjQUZJYWNMZWxaS1ZFbjBBOTNvREFjUlEzdXpGVUQ1TzJIazctUnNWSVhxTzJTOUQydWFGNGIxejk0U0FRc1YwSDJycEJBSlFmUQ?oc=5",
+  "tags": [
+   "транспорт",
+   "автомобили",
+   "дороги"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Frankfurt am Main: Dauerbaustelle auf der A661 auf Höhe Kalbach-Riedberg noch bis März 2027 - News.de",
+  "tr": {
+   "ru": {
+    "title": "Ремонтные работы на автобане A661 под Франкфуртом продлятся до марта 2027 года",
+    "text": "Дорожные службы продлили ограничения движения на автобане A661 в районе развязки Kalbach-Riedberg до марта 2027 года. Водителям придется считаться с сужением полос и регулярными заторами на данном участке в обоих направлениях. Работы ведутся в рамках масштабной реконструкции транспортного узла. В часы пик автомобилистам рекомендуют закладывать дополнительное время на поездку.",
+    "why": "Водителям и пассажирам пригородного транспорта стоит учитывать постоянные пробки на севере Франкфурта.",
+    "bullets": [
+     "Дорожные работы на A661 продлятся до весны 2027 года",
+     "Касается всех водителей, использующих развязку Kalbach-Riedberg",
+     "Закладывайте больше времени на дорогу в часы пик"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "e78bff708688807e",
+  "city": "koeln",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-vozobnovyatsya-pryamye-aviareysy-mezhdu-kelnom-i-siriey-e78b",
+  "source": "upday News",
+  "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORWc1WjJSTlJldkVwcGtEanIxMUhJWVUyQ2VyRTJLb3Zyd3J0OG1oZUF0TVZBUS1XRzZ4cS1XdEdzY0NfUDRpUUhxZzR5UmFzTHZsWG1fcHhYSkN3Q3lfVmt5bE9nalBHdXJ3ZnZFb3ZTak5GT3dxVWhZUWU0X3RFbHlvenpwREE5dkhrakZ4cGI3OVI3a3UtTHpPUEVldU1ObE4w?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Erstmals seit 15 Jahren: Leav fliegt wieder von Köln nach Syrien - upday News",
+  "tr": {
+   "ru": {
+    "title": "Возобновятся прямые авиарейсы между Кёльном и Сирией",
+    "text": "Авиасообщение между аэропортом Кёльн/Бонн и Сирией возобновляется впервые за последние 15 лет. Первые пассажирские рейсы уже отправляются из регионального узла. Направление открывается на фоне изменений в международной обстановке. Новость касается пассажиров, планирующих поездки по этому маршруту.",
+    "why": "Появилось новое дальнемагистральное направление из местного аэропорта.",
+    "bullets": [
+     "Полеты возобновлены спустя 15 лет",
+     "Рейсы идут из аэропорта Кёльн/Бонн",
+     "Направление открыто для пассажиров"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "8a1b6ca1abe99b20",
+  "city": "koeln",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-keln-ustroit-masshtabnoe-svetovoe-shou-u-sobora-v-novogodnyuyu-noch-8a1b",
+  "source": "TAG24",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd2ptMjBIMjNuX3RDb3R6U2hTdDdWcFRBY0RTYUxCZUJFT0R4LUdoUU9udVF3OWZIVDBlSWxDemlXeUNoN09fUjFLQVVrVGZUZEN4MndpUndudUQzcTdiN3pTdmtSTXFoNEVqbkxyLURMSVR1S245Qmp4ekpjV3ZUanJLa0RzMVptMV93NzFrN1BQN2R5aElrc3lWNHZhdWRROEV1MU5vV0xkZ1RGQTZaS0ZIUk5fQW43UDd3?oc=5",
+  "tags": [
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 4,
+  "district": "innenstadt",
+  "src_title": "So bunt wird Silvester in Köln: Stadt plant besonderes Lichtspektakel am Dom - TAG24",
+  "tr": {
+   "ru": {
+    "title": "Кёльн устроит масштабное световое шоу у собора в новогоднюю ночь",
+    "text": "Администрация Кёльна готовит специальное визуальное представление с использованием света в центре города на Новый год. Праздничная программа пройдет в районе главного собора вместо привычных массовых гуляний с фейерверками. Городские службы обещают безопасный и яркий праздник для горожан и гостей.",
+    "why": "Центр города предложит новый формат встречи праздника.",
+    "bullets": [
+     "Световое шоу пройдет у Кёльнского собора",
+     "Акцент сделан на безопасность"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 2
+ },
+ {
+  "id": "bbd926f627a1a193",
+  "city": "muenchen",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-myunhen-planiruet-otmenit-finansirovanie-traditsionnogo-obeda-dlya-bez-bbd9",
+  "source": "Abendzeitung München",
+  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmVsMEVLUi1IdFc4dEVIZEw4VUZPa2VDTWhuUEhkN2lwaW9FUk5TTHVHbE1nYTRiQmZJTmJGVjM0cTVybU0wMzNoRjZ0blpiNHFfSUp1NmdYZFZQanJxU3MzOWJsbG1HWC1IdDg4c1FSYmxnZnl2YUpjcFpfRkMyWEV0cHVhaEhMbHZ6Z3hkMkRjRnpjaXNYT090MVUtcm1kNDJObHVYTld3SEx1a0lOVnhzNlk5T2ZSMFE?oc=5",
+  "tags": [
+   "общество"
+  ],
+  "cat": "obshchestvo",
+  "rank": 3,
+  "district": "",
+  "src_title": "Feier für Wohnungslose im Hofbräuhaus: Städtischer Zuschuss soll wegfallen - Abendzeitung München",
+  "tr": {
+   "ru": {
+    "title": "Мюнхен планирует отменить финансирование традиционного обеда для бездомных",
+    "text": "Городские власти Мюнхена намерены прекратить выделение субсидий на проведение праздничного обеда для бездомных в Хофбройхаусе. Решение связано с необходимостью жесткой экономии городского бюджета. Организаторам мероприятия теперь придется искать альтернативные источники финансирования. Вопрос вызвал активные дискуссии среди социальных служб города.",
+    "why": "Социальные проекты в городе сталкиваются с сокращением бюджета.",
+    "bullets": [
+     "Город хочет отменить субсидию",
+     "Праздник проходит в Хофбройхаусе",
+     "Ищутся альтернативные спонсоры"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "eaca29352ad82585",
+  "city": "muenchen",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-gigantskaya-tonneleprohodcheskaya-mashina-nachala-rabotu-v-myunhene-eaca",
+  "source": "TZ",
+  "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZTBhVUZHa0RrNDQzNnB2NkVMWXp4OUd6MGxvZVFuOHl5WVFOVHd4UjFPUDdBUEFkeG14QnNMTE1SQlp1MTQxM25vZXQySUxaVmp2TnJZMXBCeVJMYzl1Q1ZDc3NnR3pkREY3aVRobzVhRVhoaklBLVZQQ05PdlVLc3lZbGRnUkV5ZkJTNFA4UUp5cDExSHVBNkNBNUNHckozeHZpdHFOZkxkUGtKbFRQcUJocnZPZw?oc=5",
+  "tags": [
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Gestatten, Donna Maria! 700-Tonnen-Maschine frisst sich durch den Untergrund - TZ",
+  "tr": {
+   "ru": {
+    "title": "Гигантская тоннелепроходческая машина начала работу в Мюнхене",
+    "text": "Масштабный комплекс весом 700 тонн под названием «Донна Мария» приступил к подземным работам в Мюнхене. Установка задействована в крупном инфраструктурном проекте города. Строители используют тяжелую технику для прокладки подземных коммуникаций. Работы ведутся круглосуточно под контролем специалистов.",
+    "why": "Подземные работы могут вызывать локальный шум в районе стройки.",
+    "bullets": [
+     "Машина весом 700 тонн начала проходку",
+     "Технику задействовали в подземных работах",
+     "Проект важен для инфраструктуры города"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "56d7e273d3a51332",
+  "city": "berlin",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-peregovory-o-sozdanii-koalitsii-v-berline-stolknulis-s-prepyatstviyami-56d7",
+  "source": "SZ.de",
+  "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbjlLS252OHphVTZpZjhWMUp4NEF1cUw4Y0lZWjAxNWtVa3pRQzZDVXUzTHowU1hmRkQyR1NwRVlabjRrb3FrS21XVThfZ011TVJ6dEk2YmNBQTQxOC15em8zeDh2OUNxQ0VvSjM2SEpBNFQzdVJ2bFlna0djenVQeFNUaGU4WTVtNzJ0SWxPMTBzWmdtbUJxR1EwVGpMc3FPblItZzE4dTExcUVIV0lmUVlSY0ljT3Y5UnRONlBYellyOUREUHlxLUNia3p2OFp6NWZucEs5U2ZVMFdZN2pURHkwT1lyTjVPM214Wm9uYk11NmlXOE1ueF9PYXZFR092OE5ORjFqYw?oc=5",
+  "tags": [
+   "общество"
+  ],
+  "cat": "obshchestvo",
+  "rank": 3,
+  "district": "",
+  "src_title": "Regierungsbildung in Berlin - Linke Eralp sieht bei Koalitionsgesprächen noch große Hürde - Politik - SZ.de - SZ.de",
+  "tr": {
+   "ru": {
+    "title": "Переговоры о создании коалиции в Берлине столкнулись с препятствиями",
+    "text": "Переговоры о формировании нового городского правительства в Берлине наткнулись на серьезные политические разногласия. Представители Левой партии указали на существенные трудности при согласовании позиций сторон. Бюджетная ситуация в столице остается главным камнем преткновения для участников коалиции. От итогов переговоров зависит дальнейший курс развития города.",
+    "why": "Политическая неопределенность влияет на решения городского уровня.",
+    "bullets": [
+     "Коалиционные переговоры затормозились",
+     "Главная проблема — дефицит бюджета",
+     "Сроки создания правительства не определены"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "780cff15ccea8e00",
+  "city": "berlin",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-v-berline-predlagayut-reformirovat-pensionnye-vyplaty-v-okrugah-780c",
+  "source": "Der Tagesspiegel",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3liMEwtU1htRS1EUFZhZ2FEZWhmUkJHLWhTRGF2TmVyVVY2RlhvdzZQRUNSb1R3NUpuejlySmRHVkZZOGVHQW1RMnM2RlhPZFhHVWtIVy1KQk1VbWRqeTdPby1IbjdtSG15QWo1aTBxLTB1c2pmZ2ozckhIZ1loekxhMmtIcllac1YzcDhMdmVZQkM5WnJkblVFWUZBS1JMUHdXN0VYd2xqcDl0aWkwbUl0YjRrRVlRb21B?oc=5",
+  "tags": [
+   "работа"
+  ],
+  "cat": "rabota",
+  "rank": 3,
+  "district": "",
+  "src_title": "Bezirksämter: Evers für Reform der Ruhestandsbezüge in den Bezirken - Der Tagesspiegel",
+  "tr": {
+   "ru": {
+    "title": "В Берлине предлагают реформировать пенсионные выплаты в округах",
+    "text": "Глава фракции ХДС Штеффен Эверс выступил за реформу системы пенсионного обеспечения в районных управах Берлина. Предложение направлено на оптимизацию административных расходов и улучшение работы местных органов власти. Обсуждение инициативы проходит на фоне сложных бюджетных переговоров в столице. Изменения коснутся сотрудников бюджетной сферы столицы.",
+    "why": "Администрация города готовится к реформе выплат чиновникам.",
+    "bullets": [
+     "Эверс предложил реформу в округах",
+     "Цель — оптимизация расходов",
+     "Обсуждение проходит в столичных ведомствах"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "e67b10ec7a6dbab5",
+  "city": "hamburg",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-v-gamburge-uskoryat-stroitelstvo-tsenoy-bolshego-shuma-dlya-zhiteley-e67b",
+  "source": "WELT",
+  "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONWJaSk1GeXNlaDRZNFZjU1M1UzhhTFpza3doQmRrT244alFIalZKRjB1YVVtcG9HN2c4MDdjU1l2cFZXQXBxa25XQTd1TFRPRE8xWGpaQncya1c5NFZwYXl0VmhyZnRSMHVMWXEtZnRmdGVVV2Z4eHp0ZnF3QXdoQWxmX3Y3QXQ3UGdjcWRxWFBZRHVrdWVGSGY0aG9NWldJWnplNjJINHpKNXJYMU5UUXBMbGljVFJzRlFsbDRWc1pYVFNJZVZ1SmFWdHMxcktfSHV4TmlGVjk4Y0Vkd3dRMERWWUxudE9xbGJ2aQ?oc=5",
+  "tags": [
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "„Dann muss der Einzelne mehr aushalten bei Baumaßnahmen“ - WELT",
+  "tr": {
+   "ru": {
+    "title": "В Гамбурге ускорят строительство ценой большего шума для жителей",
+    "text": "Сенат Гамбурга предлагает снизить требования к уровню строительного шума ради ускорения темпов возведения объектов. Местные власти считают, что это поможет быстрее решать жилищные вопросы в городе. Однако жителям близлежащих районов придется терпеть больше неудобств от строительных работ. Инициатива направлена на преодоление кризиса на рынке недвижимости.",
+    "why": "Стройки в городе станут громче ради ускорения работ.",
+    "bullets": [
+     "Власти разрешат больше строительного шума",
+     "Цель — ускорить темпы возведения жилья",
+     "Жителям придется терпеть неудобства"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "82c77d7bd32e7525",
+  "city": "hamburg",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-probki-na-avtobanah-i-perepolnennye-poezda-pered-rozhdestvom-82c7",
+  "source": "NDR.de",
+  "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUHk5dlVBWW5GMzRtYnhwTl9qMmp0SktHcWwtcmk1NzM5Qk1qR1ZYckhZOHZDUldvZE9SQkotLU9uVHJPLWJiUEpSc1pVLWs5R0RqSHRPUHJQSERZWmJVd0FHdllkNkxwRHRGQUJIVkpBYU1EOHFUbGlJZ05wOGtQcHh6bUpXdmh3NExXY21YN3Z5RFNudmFZMUx2N3FIYV9ONVpZRHhCLXh3SjZLdDd2UHVLLTZPQTRFdVlXdWRVQXl3V29T?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Volle Autobahnen und wenig Platz in den Zügen: Wo und wann es rund um Weihnachten eng wird - NDR.de",
+  "tr": {
+   "ru": {
+    "title": "Пробки на автобанах и переполненные поезда перед Рождеством",
+    "text": "В преддверии рождественских праздников на немецких дорогах ожидаются серьезные заторы, а в поездах дальнего следования — дефицит свободных мест. Транспортные компании предупреждают о пиковых нагрузках в дни перед праздником. Жителям, планирующим поездки по стране, стоит закладывать больше времени на дорогу или выбирать альтернативные часы отправления.",
+    "why": "Поездки на праздники потребуют больше времени и терпения.",
+    "bullets": [
+     "Ожидаются заторы на автобанах",
+     "В поездах будет мало свободных мест",
+     "Планируйте поездки заранее"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "db474a0eb935031e",
+  "city": "germany",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-izmeneniya-v-sisteme-pensionnogo-obespecheniya-germanii-s-2027-goda-db47",
+  "source": "SOL.DE",
+  "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXkzTkRIWjl4NE9QOVpmMEFWaVFOcV90NnJvQ2Z0X0lrb0QtRkZJWk1CYklzU2NkdDVJS3RHRldXRGJpbHBRb1BlNl9jTy1VbFhMaUpmUlk3QTVzakVDN3FHdDlNRXlkSVQwU0FxLUR6RVZCdXFkdU1EUy1nQTJXNWRWd3g3QWlPcDR2T093M1dCbVMxTWIxZmxxeHE3ZFhlUGd0WXdPZGFKZERsQTNQcS1DNzduZmZaN2l3ci1oT29ZcnJIYjhnZFhn?oc=5",
+  "tags": [
+   "деньги"
+  ],
+  "cat": "dengi",
+  "rank": 4,
+  "district": "",
+  "src_title": "Änderungen bei der Rente 2027: Was Versicherte und Rentner wissen müssen - SOL.DE",
+  "tr": {
+   "ru": {
+    "title": "Изменения в системе пенсионного обеспечения Германии с 2027 года",
+    "text": "В пенсионном законодательстве Германии запланированы важные нововведения на 2027 год. Новые правила затронут как нынешних пенсионеров, так и тех, кто только делает пенсионные взносы. Эксперты советуют заранее ознакомиться с предстоящими корректировками выплат. Информация важна для долгосрочного планирования личного бюджета.",
+    "why": "Правила начисления пенсий изменятся для всех застрахованных.",
+    "bullets": [
+     "Реформа пенсий запланирована на 2027 год",
+     "Изменения коснутся работников и пенсионеров",
+     "Изучите новые условия начислений заранее"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "732f2d57850d42b0",
+  "city": "germany",
+  "date": "2026-12-25T09:54+00:00",
+  "slug": "2026-12-25-stoimost-deutschlandticket-vyrastet-v-2027-godu-732f",
+  "source": "Pasquale Pillitteri",
+  "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2xIZFJvcmo0d0g5ZXFRd2JSYUN5VWpyNmp2cUVfV1FNT0oyRWpWaV9oT0RseTBBbHoyR0lUUlN3Nmlpakp5WEYtWGV6X09PSHVlakg5Y29KUENpTlE2aTNUTWY3aGpObjlORzBDSjlGVVZ4ZW9VbXM1aUlIaW1yV0xKaENmbmp4eDdfUXZ4YmlTbVNQYnhvNW9WTDM?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 5,
+  "district": "",
+  "src_title": "Deutschlandticket 2027 steigt auf 66,80 Euro, DB-Abo läuft am 31. Dezember aus - Pasquale Pillitteri",
+  "tr": {
+   "ru": {
+    "title": "Стоимость Deutschlandticket вырастет в 2027 году",
+    "text": "Цена единого проездного билета по Германии увеличится до 66,80 евро в 2027 году. Одновременно с этим традиционные абонементы от Deutsche Bahn прекратят своё действие 31 декабря. Новые условия коснутся всех регулярных пассажиров общественного транспорта по всей стране. Жителям рекомендуется заранее проверить свои текущие подписки на проезд.",
+    "why": "Проездной станет дороже для всех регулярных пассажиров.",
+    "bullets": [
+     "Цена билета вырастет до 66,80 евро",
+     "Изменения вступят в силу в 2027 году",
+     "Проверьте действующие абонементы от DB"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "1d7e46167c45d428",
   "city": "germany",
   "date": "2026-12-25T06:01+00:00",
