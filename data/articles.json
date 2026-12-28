@@ -24,6 +24,96 @@
      "Адрес здания: Rigaer Straße 94",
      "Собственник принял жесткие меры против жильцов"
     ]
+   },
+   "uk": {
+    "title": "У житловому будинку на Rigaer Straße в Берліні відключили електрику",
+    "text": "У будівлі за адресою Rigaer Straße 94 у районі Friedrichshain власник відключив електропостачання у 24 із 30 квартир. Раніше частину приміщень у цьому будинку вже звільнили. Мешканці решти квартир стикнулися з комунальними проблемами.",
+    "why": "Мешканці будинку залишилися без базових комунальних послуг через дії власника.",
+    "bullets": [
+     "Відключено світло у більшості квартир будинку",
+     "Адреса будівлі: Rigaer Straße 94",
+     "Власник вжив жорстких заходів проти мешканців"
+    ]
+   },
+   "de": {
+    "title": "Strom in Wohnhaus in der Rigaer Straße in Berlin abgestellt",
+    "text": "Im Gebäude Rigaer Straße 94 in Friedrichshain hat der Eigentümer in 24 von 30 Wohnungen den Strom abgestellt. Zuvor waren bereits einige Einheiten im Haus freigezogen worden. Die verbleibenden Mieterinnen und Mieter haben nun mit massiven Problemen zu kämpfen.",
+    "why": "Bewohner des Hauses stehen infolge von Schritten des Eigentümers ohne grundlegende Versorgung da.",
+    "bullets": [
+     "Strom in den meisten Wohnungen des Hauses abgeschaltet",
+     "Adresse des Gebäudes: Rigaer Straße 94",
+     "Eigentümer greift zu drastischen Mitteln gegen Mieter"
+    ]
+   },
+   "en": {
+    "title": "Power cut off in residential building on Rigaer Straße in Berlin",
+    "text": "The owner has cut off electricity to 24 out of 30 apartments in the building at Rigaer Straße 94 in the Friedrichshain district. Several units in the building had already been vacated previously. Residents of the remaining apartments are now facing utility problems.",
+    "why": "Building residents were left without basic utilities due to the owner's actions.",
+    "bullets": [
+     "Electricity cut off in most apartments of the building",
+     "Building address: Rigaer Straße 94",
+     "Owner takes harsh measures against residents"
+    ]
+   },
+   "tr": {
+    "title": "Berlin'in Rigaer Straße bölgesindeki bir apartmanda elektrikler kesildi",
+    "text": "Friedrichshain semtindeki Rigaer Straße 94 adresinde bulunan binanın sahibi, 30 daireden 24'ünün elektriğini kesti. Binadaki bazı daireler daha önce boşaltılmıştı. Kalan dairelerin sakinleri ciddi altyapı sorunlarıyla karşı karşıya.",
+    "why": "Bina sakinleri mülk sahibinin hamlesi nedeniyle temel kamu hizmetlerinden mahrum kaldı.",
+    "bullets": [
+     "Dairelerin çoğunda elektrikler kesildi",
+     "Bina adresi: Rigaer Straße 94",
+     "Mülk sahibi sakinlere karşı sert önlemler aldı"
+    ]
+   },
+   "ar": {
+    "title": "قطع الكهرباء عن مبنى سكني في شارع Rigaer Straße ببرلين",
+    "text": "في المبنى الكائن في رقم 94 بشارع Rigaer Straße في حي Friedrichshain، قام المالك بقطع التيار الكهربائي عن 24 شقة من أصل 30. وكان قد تم إخلاء بعض الشقق في هذا المبنى مسبقاً. ويواجه سكان الشقق المتبقية مشاكل خدمية.",
+    "why": "بقي سكان المبنى بلا خدمات أساسية بسبب تصرفات المالك.",
+    "bullets": [
+     "انقطاع الكهرباء في غالبية شقق المبنى",
+     "عنوان المبنى: Rigaer Straße 94",
+     "المالك اتخذ إجراءات صارمة ضد السكان"
+    ]
+   },
+   "pl": {
+    "title": "Odcięto prąd w budynku mieszkalnym przy Rigaer Straße w Berlinie",
+    "text": "W budynku przy Rigaer Straße 94 w dzielnicy Friedrichshain właściciel odciął dopływ prądu do 24 z 30 mieszkań. Wcześniej część lokali w tym domu została już opróżniona. Mieszkańcy pozostałych lokali zmagają się z problemami komunalnymi.",
+    "why": "Mieszkańcy budynku zostali pozbawieni podstawowych usług komunalnych w wyniku działania właściciela.",
+    "bullets": [
+     "Odcięto prąd w większości mieszkań w budynku",
+     "Adres budynku: Rigaer Straße 94",
+     "Właściciel podjął radykalne kroki wobec mieszkańców"
+    ]
+   },
+   "ro": {
+    "title": "Deconectări de energie electrică într-o clădire rezidențială de pe Rigaer Straße din Berlin",
+    "text": "În clădirea de la adresa Rigaer Straße 94, situată în cartierul Friedrichshain, proprietarul a întrerupt furnizarea energiei electrice în 24 din cele 30 de apartamente. Anterior, o parte dintre spațiile din acest imobil fuseseră deja eliberate. Locatarii apartamentelor rămase se confruntă cu probleme de utilități.",
+    "why": "Locatarii clădirii au rămas fără utilități de bază din cauza acțiunilor proprietarului.",
+    "bullets": [
+     "A fost oprit curentul în majoritatea apartamentelor din clădire",
+     "Adresa imobilului: Rigaer Straße 94",
+     "Proprietarul a luat măsuri dure împotriva locatarilor"
+    ]
+   },
+   "fa": {
+    "title": "قطع برق در یک ساختمان مسکونی در خیابان ریگارشتراسه برلین",
+    "text": "در ساختمان شماره ۹۴ خیابان Rigaer Straße واقع در منطقه فریدریش‌هاین، مالک جریان برق ۲۴ واحد از ۳۰ واحد مسکونی را قطع کرد. پیش‌تر بخشی از واحدهای این ساختمان تخلیه شده بود. ساکنان واحدهای باقی‌مانده اکنون با مشکلات خدمات شهری مواجه هستند.",
+    "why": "ساکنان این ساختمان به دلیل اقدامات مالک از خدمات اولیه شهری محروم شده‌اند.",
+    "bullets": [
+     "قطع برق در بیشتر آپارتمان‌های ساختمان",
+     "آدرس ساختمان: Rigaer Straße 94",
+     "اقدام سختگیرانه مالک علیه ساکنان"
+    ]
+   },
+   "es": {
+    "title": "Cortan la electricidad en un edificio residencial de la Rigaer Straße en Berlín",
+    "text": "En el edificio situado en el número 94 de la Rigaer Straße, en el barrio de Friedrichshain, el propietario cortó el suministro eléctrico en 24 de los 30 apartamentos. Anteriormente, algunas partes de este inmueble ya habían sido desocupadas. Los inquilinos de los pisos restantes se enfrentan a problemas de suministros básicos.",
+    "why": "Los residentes del edificio se quedaron sin servicios básicos debido a las acciones del propietario.",
+    "bullets": [
+     "Se cortó la luz en la mayoría de los apartamentos del edificio",
+     "Dirección del edificio: Rigaer Straße 94",
+     "El propietario tomó medidas drásticas contra los inquilinos"
+    ]
    }
   },
   "posted": true,
@@ -53,6 +143,96 @@
      "Построено всего 16 километров велодорожек",
      "Темпы работ оказались рекордно низкими",
      "Планы властей по развитию сети сорваны"
+    ]
+   },
+   "uk": {
+    "title": "Сенат Берліна суттєво відстає від плану з будівництва велодоріжок",
+    "text": "За рік, що минає, у столиці проклали лише 16 кілометрів нових велосипедних доріжок. Сенат не зміг виконати власні обіцянки та показав найнижчі темпи розвитку велоінфраструктури за останні роки. Організації із захисту прав велосипедистів критикують темпи робіт.",
+    "why": "Пересування на велосипеді містом розвивається повільніше, ніж планувалося.",
+    "bullets": [
+     "Збудовано лише 16 кілометрів велодоріжок",
+     "Темпи робіт виявилися рекордни низькими",
+     "Плани влади з розвитку мережі зірвано"
+    ]
+   },
+   "de": {
+    "title": "Berliner Senat hinkt beim Radwegausbau deutlich hinterher",
+    "text": "Im abgelaufenen Jahr wurden in der Hauptstadt gerade einmal 16 Kilometer neue Radwege gebaut. Der Senat hat damit seine eigenen Versprechen verfehlt und das langsamste Tempo beim Radinfrastrukturausbau seit Jahren hingelegt. ADFC und andere Verbände kritisieren die Bilanz scharf.",
+    "why": "Der Radverkehr in der Stadt entwickelt sich langsamer als geplant.",
+    "bullets": [
+     "Lediglich 16 Kilometer Radwege neu gebaut",
+     "Ausbautempo auf Rekordtief",
+     "Pläne der Politik zur Netzentwicklung verfehlt"
+    ]
+   },
+   "en": {
+    "title": "Berlin Senate falls well behind bike lane construction targets",
+    "text": "Over the past year, only 16 kilometers of new bike lanes were built in the capital. The Senate failed to deliver on its own promises, recording the slowest pace of cycling infrastructure development in recent years. Cycling advocacy groups are critical of the progress.",
+    "why": "Getting around the city by bicycle is developing slower than planned.",
+    "bullets": [
+     "Only 16 kilometers of bike lanes built",
+     "Pace of work hit a record low",
+     "Authorities' network development plans derailed"
+    ]
+   },
+   "tr": {
+    "title": "Berlin Senatosu bisiklet yolu inşaat planının oldukça gerisinde kaldı",
+    "text": "Geride bıraktığımız yılda başkentte yalnızca 16 kilometre yeni bisiklet yolu yapıldı. Senato kendi verdiği sözleri tutamadı ve son yılların en düşük bisiklet altyapısı gelişim hızını kaydetti. Bisikletli hakları savun örgütleri çalışma hızını eleştiriyor.",
+    "why": "Şehirde bisikletle ulaşım planlanandan daha yavaş gelişiyor.",
+    "bullets": [
+     "Sadece 16 kilometre bisiklet yolu inşa edildi",
+     "Çalışma hızı rekor düzeyde düşük çıktı",
+     "Yönetimin ağ kurma planları sekteye uğradı"
+    ]
+   },
+   "ar": {
+    "title": "مجلس الشيوخ في برلين يتخلف بشكل ملحوظ عن خطة بناء مسارات الدراجات",
+    "text": "خلال العام المنصرم، تم إنشاء 16 كيلومتراً فقط من مسارات الدراجات الجديدة في العاصمة. لم يُمكِن مجلس الشيوخ من الوفاء بوعوده وسجل أدنى معدل لتطوير البنية التحتية للدراجات في السنوات الأخيرة. تنتقد منظمات الدفاع عن حقوق راكبي الدراجات وتيرة العمل.",
+    "why": "التنقل بالدراجات في المدينة يتطور ببطء أكبر من المخطط له.",
+    "bullets": [
+     "بناء 16 كيلومتراً فقط من مسارات الدراجات",
+     "وتيرة العمل كانت منخفضة بشكل قياسي",
+     "تعثرت خطط السلطات لتطوير الشبكة"
+    ]
+   },
+   "pl": {
+    "title": "Senat Berlina ma duże opóźnienia w budowie ścieżek rowerowych",
+    "text": "W minionym roku w stolici wytyczono zaledwie 16 kilometrów nowych dróg dla rowerów. Senat nie dotrzymał własnych obietnic i odnotował najwolniejsze tempo rozwoju infrastruktury rowerowej od lat. Organizacje rowerowe krytykują tempo prowadzonych prac.",
+    "why": "Poruszanie się rowerem po mieście rozwija się wolniej niż planowano.",
+    "bullets": [
+     "Powstało zaledwie 16 kilometrów ścieżek rowerowych",
+     "Tempo prac okazało się rekordowo niskie",
+     "Plany władz dotyczące rozbudowy sieci zostały zniweczone"
+    ]
+   },
+   "ro": {
+    "title": "Senatul Berlinului rămâne mult în urmă cu planul de construcție a pistelor pentru biciclete",
+    "text": "În cursul acestui an, în capitală au fost amenajate doar 16 kilometri de piste noi pentru biciclete. Senatul nu și-a putut respecta propriile promisiuni și a înregistrat cel mai slab ritm de dezvoltare a infrastructurii pentru biciclete din ultimii ani. Organizațiile pentru drepturile bicicliștilor critică ritmul lucrărilor.",
+    "why": "Deplasarea cu bicicleta prin oraș se dezvoltă mai lent decât s-a planificat.",
+    "bullets": [
+     "Au fost construiți doar 16 kilometri de piste pentru biciclete",
+     "Ritmul lucrărilor s-a dovedit a fi cel mai scăzut din istorie",
+     "Planurile autorităților privind dezvoltarea rețelei au fost compromise"
+    ]
+   },
+   "fa": {
+    "title": "سنای برلین به شدت از برنامه ساخت مسیرهای دوچرخه‌سواری عقب است",
+    "text": "در سال جاری میلادی تنها ۱۶ کیلومتر مسیر جدید دوچرخه‌سواری در پایتخت احداث شد. سنا نتوانست به وعده‌های خود عمل کند و کندترین روند توسعه زیرساخت‌های دوچرخه‌سواری در سال‌های اخیر را به ثبت رساند. نهادهای حامی حقوق دوچرخه‌سواران از سرعت اجرای پروژه‌ها انتقاد می‌کنند.",
+    "why": "تردد با دوچرخه در شهر کندتر از برنامه پیش‌بینی‌شده در حال پیشرفت است.",
+    "bullets": [
+     "ساخت تنها ۱۶ کیلومتر مسیر دوچرخه‌سواری",
+     "کاهش بی‌سابقه سرعت اجرای کار",
+     "ناکامی مقامات در اجرای برنامه‌های توسعه شبکه"
+    ]
+   },
+   "es": {
+    "title": "El Senado de Berlín se queda muy atrás en sus planes de carriles bici",
+    "text": "En el último año, la capital solo construyó 16 kilómetros de nuevos carriles para bicicletas. El Senado no pudo cumplir sus propias promesas y registró el ritmo más lento de desarrollo de infraestructura ciclista en los últimos años. Las organizaciones de defensa de los ciclistas critican el ritmo de las obras.",
+    "why": "Los desplazamientos en bicicleta por la ciudad avanzan más lento de lo previsto.",
+    "bullets": [
+     "Se han construido solo 16 kilómetros de carriles bici",
+     "El ritmo de las obras ha sido históricamente bajo",
+     "Los planes de las autoridades para ampliar la red se han frustrado"
     ]
    }
   },
@@ -84,6 +264,96 @@
      "Предложен срок в семь дней для срочных случаев",
      "Кассы настаивают на улучшении инициативы"
     ]
+   },
+   "uk": {
+    "title": "Лікарняні каси критикують терміни запису до профільних лікарів",
+    "text": "Міністерство охорони здоров'я пропонує зобов'язати медичні страхові компанії забезпечувати пацієнтам запис до вузьких фахівців за сім робочих днів у термінових випадках. Головна спілка обов'язкових лікарняних кас вважає цю гарантію недостатньою та пропонує власні доопрацювання. Обговорення реформи триває на федеральному рівні.",
+    "why": "Пацієнти зможуть швидше потрапляти до профільних лікарів за медичними показаннями.",
+    "bullets": [
+     "МОЗ планує прискорити запис до лікарень",
+     "Запропоновано термін у сім днів для термінових випадків",
+     "Каси наполягають на поліпшенні ініціативи"
+    ]
+   },
+   "de": {
+    "title": "Krankenkassen kritisieren Vorgaben für Facharzttermine",
+    "text": "Das Bundesgesundheitsministerium schlägt vor, gesetzliche Krankenkassen zu verpflichten, Versicherten in dringenden Fällen innerhalb von sieben Werktagen einen Termin bei Fachärzten zu vermitteln. Der GKV-Spitzenverband hält diese Garantie jedoch für unzureichend und bringt eigene Nachbesserungen ins Gespräch. Die Reform wird derzeit auf Bundesebene diskutiert.",
+    "why": "Patienten sollen bei medizinischer Notwendigkeit schneller Fachärzte aufsuchen können.",
+    "bullets": [
+     "Gesundheitsministerium will Terminvergabe beschleunigen",
+     "Sieben-Tage-Frist für dringende Fälle vorgeschlagen",
+     "Kassen fordern Nachbesserungen an der Initiative"
+    ]
+   },
+   "en": {
+    "title": "Health insurance funds criticize wait times for specialist appointments",
+    "text": "The Ministry of Health is proposing to require health insurance companies to secure appointments for patients with medical specialists within seven business days in urgent cases. The National Association of Statutory Health Insurance Funds considers this guarantee insufficient and is proposing its own amendments. Discussion of the reform continues at the federal level.",
+    "why": "Patients will be able to see medical specialists faster based on medical necessity.",
+    "bullets": [
+     "Ministry of Health plans to speed up doctor appointments",
+     "Seven-day timeframe proposed for urgent cases",
+     "Insurance funds insist on improving the initiative"
+    ]
+   },
+   "tr": {
+    "title": "Sağlık sigortası fonlarından uzman doktor randevu sürelerine eleştiri",
+    "text": "Sağlık Bakanlığı, sağlık sigortası şirketlerinin acil durumlarda hastaların yedi iş günü içinde uzman doktorlardan randevu alabilmesini sağlamasını zorunlu kılmayı öneriyor. Zorunlu sağlık sigortası fonlarının ana birliği bu güvencenin yetersiz olduğunu düşünüyor ve kendi eklemelerini öneriyor. Reform tartışmaları federal düzeyde devam ediyor.",
+    "why": "Hastalar tıbbi gerekçelerle uzman doktorlara daha hızlı ulaşabilecek.",
+    "bullets": [
+     "Sağlık Bakanlığı doktor randevularını hızlandırmayı planlıyor",
+     "Acil durumlar için yedi günlük bir süre önerildi",
+     "Sigorta fonları girişimin iyileştirilmesinde ısrarcı"
+    ]
+   },
+   "ar": {
+    "title": "صناديق التأمين الصحي تنتقد المهل الزمنية لحجز المواعيد لدى الأطباء المختصين",
+    "text": "تخترق وزارة الصحة إلزام شركات التأمين الصحي بتمكين المرضى من حجز مواعيد لدى الأطباء الأخصائيين في غضون سبعة أيام عمل في الحالات العاجلة. يرى الاتحاد الرئيسي لصناديق التأمين الصحي الإلزامي أن هذا الضمان غير كافٍ ويقترح تعديلاته الخاصة. تستمر مناقشة الإصلاح على المستوى الفيدرالي.",
+    "why": "سيتمكن المرضى من الوصول إلى الأطباء المختصين بشكل أسرع وفقاً للحالات الطبية.",
+    "bullets": [
+     "وزارة الصحة تخطط لتسريع حجز المواعيد الطبية",
+     "اقتراح مهلة سبعة أيام للحالات العاجلة",
+     "الصناديق تصر على تحسين المبادرة"
+    ]
+   },
+   "pl": {
+    "title": "Kasy chorych krytykują terminy oczekiwania na wizytę u lekarzy specjalistów",
+    "text": "Ministerstwo Zdrowia proponuje zobowiązanie ubezpieczycieli zdrowotnych do zapewnienia pacjentom terminów u lekarzy specjalistów w ciągu siedmiu dni roboczych w nagłych przypadkach. Główny związek powszechnych kas chorych uznaje tę gwarancję za niewystarczającą i proponuje własne poprawki. Dyskusja nad reformą trwa na szczeblu federalnym.",
+    "why": "Pacjenci będą mogli szybciej trafiać do lekarzy specjalistów ze względów medycznych.",
+    "bullets": [
+     "Ministerstwo Zdrowia planuje przyspieszyć rejestrację do lekarzy",
+     "Zaproponowano siedmiodniowy termin w nagłych przypadkach",
+     "Kasy chorych domagają się ulepszenia inicjatywy"
+    ]
+   },
+   "ro": {
+    "title": "Casele de asigurări de sănătate critică termenele de programare la medicii specialiști",
+    "text": "Ministerul Sănătății propune ca societățile de asigurări medicale să fie obligate să le garanteze pacienților programarea la un medic specialist în termen de șapte zile lucrătoare în cazuri urgente. Uniunea principală a caselor de asigurări de sănătate obligatorii consideră această garanție insuficientă și propune propriile amendamente. Dezbaterea reformei continuă la nivel federal.",
+    "why": "Pacienții vor putea ajunge mai repede la medicii specialiști pe baza indicațiilor medicale.",
+    "bullets": [
+     "Ministerul Sănătății intenționează să accelereze programările la medici",
+     "A fost propus un termen de șapte zile pentru cazurile urgente",
+     "Casele de asigurări insistă asupra îmbunătățirii acestei inițiative"
+    ]
+   },
+   "fa": {
+    "title": "انتقاد صندوق‌های بیمه درمان از زمان‌بندی نوبت‌دهی به پزشکان متخصص",
+    "text": "وزارت بهداشت پیشنهاد می‌کند شرکت‌های بیمه درمانی موظف شوند در موارد اورژانسی، امکان رزرو نوبت پزشک متخصص را ظرف هفت روز کاری برای بیماران فراهم کنند. اتحادیه اصلی صندوق‌های بیمه درمانی اجباری این ضمانت‌نامه را ناکافی می‌داند و اصلاحات پیشنهادی خود را مطرح کرده است. بحث پیرامون این اصلاحات در سطح فدرال ادامه دارد.",
+    "why": "بیماران بر اساس نیازهای پزشکی می‌توانند سریع‌تر به پزشکان متخصص دسترسی پیدا کنند.",
+    "bullets": [
+     "برنامه وزارت بهداشت برای سرعت‌بخشیدن به نوبت‌دهی پزشکان",
+     "پیشنهاد مهلت هفت روزه برای موارد اورژانسی",
+     "پافشاری صندوق‌های بیمه بر بهبود این طرح"
+    ]
+   },
+   "es": {
+    "title": "Las mutuas de salud critican los plazos para conseguir cita con médicos especialistas",
+    "text": "El Ministerio de Sanidad propone obligar a las aseguradoras médicas a garantizar a los pacientes una cita con un especialista en un plazo de siete días laborables en casos urgentes. La principal asociación de cajas de seguro médico obligatorio considera esta garantía insuficiente y propone sus propias enmiendas. El debate sobre la reforma continúa a nivel federal.",
+    "why": "Los pacientes podrán acudir más rápido a los médicos especialistas según indicaciones médicas.",
+    "bullets": [
+     "Sanidad planea agilizar las citas médicas",
+     "Se propone un plazo de siete días para casos urgentes",
+     "Las mutuas insisten en mejorar la iniciativa"
+    ]
    }
   },
   "posted": true,
@@ -114,6 +384,96 @@
      "Врачи просят дать регионам право на запреты",
      "Изменения требуют поправок в закон"
     ]
+   },
+   "uk": {
+    "title": "Медики Німеччини вимагають дозволити заборони на піротехніку",
+    "text": "Загальнонаціональна заборона на використання піротехніки в новорічну ніч поки що не планується. Федеральна лікарняна палата наполягає на наданні регіональній владі права самостійно вводити такі заборони. Для цього знадобиться зміна чинного законодавства про вибухові речовини.",
+    "why": "У деяких регіонах правила запуску феєрверків можуть змінитися.",
+    "bullets": [
+     "Єдиної заборони на піротехніку поки що не буде",
+     "Лікарі просять дати регіонам право на заборони",
+     "Зміни вимагають поправок до закону"
+    ]
+   },
+   "de": {
+    "title": "Ärzteschaft in Deutschland fordert rechtliche Grundlage für Böllerverbote",
+    "text": "Ein bundesweites Böllerverbot zu Silvester ist vorerst nicht geplant. Die Bundesärztekammer drängt jedoch darauf, den regionalen Behörden das Recht zu geben, solche Verbote eigenständig zu erlassen. Dafür wäre eine Änderung des Sprengstoffgesetzes nötig.",
+    "why": "In einigen Regionen könnten sich die Regeln für das Zünden von Feuerwerk ändern.",
+    "bullets": [
+     "Kein generelles Böllerverbot in Sicht",
+     "Ärzte fordern Befugnisse für Regionen",
+     "Änderungen erfordern Anpassung des Sprengstoffgesetzes"
+    ]
+   },
+   "en": {
+    "title": "German medical association demands authority to ban fireworks",
+    "text": "A nationwide ban on fireworks for New Year's Eve is not planned for now. The German Medical Association is insisting that regional authorities be given the right to introduce such bans independently. This would require an amendment to the current Explosives Act.",
+    "why": "Rules for launching fireworks may change in certain regions.",
+    "bullets": [
+     "No universal ban on fireworks for now",
+     "Doctors ask to give regions the right to issue bans",
+     "Changes require amendments to the law"
+    ]
+   },
+   "tr": {
+    "title": "Alman doktorlardan havai fişek yasaklarına izin verilmesi talebi",
+    "text": "Yılbaşı gecesi için ülke çapında bir havai fişek yasağı henüz planlanmıyor. Federal Tabipler Birliği, bölgesel yönetimlere bu tür yasakları kendilerinin uygulama yetkisinin verilmesinde ısrarcı. Bunun için yürürlükteki patlayıcı maddeler yasasında değişiklik yapılması gerekecek.",
+    "why": "Bazı bölgelerde havai fişek atma kuralları değişebilir.",
+    "bullets": [
+     "Havai fişeklere yönelik genel bir yasak henüz olmayacak",
+     "Doktorlar bölgelere yasak koyma yetkisi verilmesini istiyor",
+     "Değişiklikler yasal düzenleme gerektiriyor"
+    ]
+   },
+   "ar": {
+    "title": "الأطباء في ألمانيا يطالبون بالسماح بفرص حظر الألعاب النارية",
+    "text": "لا تخطط الحكومة لحظر شامل على استخدام الألعاب النارية في ليلة رأس السنة حتى الآن. تصر نقابة الأطباء الفيدرالية على منح السلطات الإقليمية الحق في فرض مثل هذا الحظر من تلقاء نفسها. يتطلب ذلك تعديل قانون المواد المتفجرة المعمول به.",
+    "why": "قد تتغير قواعد إطلاق الألعاب النارية في بعض المناطق.",
+    "bullets": [
+     "لن يكون هناك حظر موحد على الألعاب النارية حتى الآن",
+     "الأطباء يطالبون بمنح المناطق صلاحية الحظر",
+     "التعديلات تتطلب تغييرات في القانون"
+    ]
+   },
+   "pl": {
+    "title": "Lekarze w Niemczech domagają się zezwolenia na zakazy dotyczące pirotechniki",
+    "text": "Ogólnokrajowy zakaz używania pirotechniki w sylwestra nie jest na razie planowany. Federalna Izba Lekarska domaga się przyznania władzom regionalnym prawa do samodzielnego wprowadzania takich zakazów. W tym celu konieczna będzie zmiana obowiązującej ustawy o materiałach wybuchowych.",
+    "why": "W niektórych regionach zasady puszczania sztucznych ogni mogą ulec zmianie.",
+    "bullets": [
+     "Jednolitego zakazu pirotechniki na razie nie będzie",
+     "Lekarze chcą, aby regiony miały prawo do wprowadzania zakazów",
+     "Zmiany wymagają nowelizacji ustawy"
+    ]
+   },
+   "ro": {
+    "title": "Medicii din Germania cer permisiunea pentru interzicerea articolelor pirotehnice",
+    "text": "O interdicție națională privind utilizarea articolelor pirotehnice în noaptea de Anul Nou nu este planificată deocamdată. Colegiul Federal al Medicilor insistă ca autoritățile regionale să primească dreptul de a impune singure astfel de interdicții. Acest lucru va necesita modificarea legislației actuale privind substanțele explozive.",
+    "why": "În unele regiuni, regulile privind lansarea focurilor de artificii s-ar putea schimba.",
+    "bullets": [
+     "Nu va exista deocamdată o interdicție unică pentru articolele pirotehnice",
+     "Medicii cer acordarea dreptului de interdicție pentru regiuni",
+     "Modificările necesită revizuirea legii"
+    ]
+   },
+   "fa": {
+    "title": "پزشکان آلمان خواستار اعطای اختیار ممنوعیت استفاده از مواد محترقه شدند",
+    "text": "ممنوعیت سراسری استفاده از مواد محترقه در شب سال نو فعلاً در دستور کار نیست. سازمان نظام پزشکی فدرال اصرار دارد که به مقامات ایالتی حق داده شود تا خودشان چنین ممنوعیت‌هایی را اعمال کنند. این امر مستلزم تغییر قوانین فعلی مربوط به مواد منفجره است.",
+    "why": "قوانین مربوط به پرتاب آتش‌بازی ممکن است در برخی مناطق تغییر کند.",
+    "bullets": [
+     "فعلاً خبری از ممنوعیت واحد مواد محترقه نیست",
+     "پزشکان خواستار اعطای اختیار ممنوعیت به استان‌ها شدند",
+     "این تغییرات نیازمند اصلاح قانون است"
+    ]
+   },
+   "es": {
+    "title": "Los médicos en Alemania exigen permitir prohibiciones de pirotecnia",
+    "text": "Por ahora no se planea una prohibición nacional del uso de pirotecnia en Nochevieja. La Asociación Médica Federal insiste en otorgar a las autoridades regionales el derecho de imponer tales prohibiciones por sí mismas. Esto requerirá modificar la legislación vigente sobre sustancias explosivas.",
+    "why": "Las normas sobre el lanzamiento de fuegos artificiales podrían cambiar en algunas regiones.",
+    "bullets": [
+     "Todavía no habrá una prohibición única de la pirotecnia",
+     "Los médicos piden dar a las regiones el poder de prohibir",
+     "Los cambios requieren enmiendas a la ley"
+    ]
    }
   },
   "posted": true,
@@ -143,6 +503,96 @@
      "Завершается действие старых ценовых правил",
      "Новый лимит цен введут только шестого января",
      "Учитывайте возможный рост цен на заправках"
+    ]
+   },
+   "uk": {
+    "title": "Зміни цін на пальне через закінчення терміну дії знижок",
+    "text": "Наприкінці року в Німеччині закінчується дія паливної знижки та правила 12 годин. Новий граничний рівень цін на бензин почне діяти лише з 6 січня. Водіям варто зважати на часовий розрив під час планування поїздок та заправок на свята.",
+    "why": "На початку січня можливі тимчасові коливання цін на автозаправках країни.",
+    "bullets": [
+     "Завершується дія старих цінових правил",
+     "Новий ліміт цін запровадять лише шостого січня",
+     "Зважайте на можливе зростання цін на заправках"
+    ]
+   },
+   "de": {
+    "title": "Kraftstoffpreise verändern sich nach Auslaufen von Regelungen zum Jahreswechsel",
+    "text": "Zum Jahresende laufen in Deutschland bestimmte befristete Regelungen und Tankrabatte aus. Eine neue Obergrenze für Benzinpreise greift erst ab dem 6. Januar. Autofahrer sollten diese zeitliche Lücke bei der Reise- und Tankplanung über die Feiertage berücksichtigen.",
+    "why": "Anfang Januar kann es zu kurzfristigen Preisschwankungen an den Tankstellen kommen.",
+    "bullets": [
+     "Bisherige Preisregeln laufen aus",
+     "Neues Preislimit greift erst am 6. Januar",
+     "Mögliche Preissprünge beim Tanken einplanen"
+    ]
+   },
+   "en": {
+    "title": "Fuel prices shift as discounts and regulations expire",
+    "text": "At the end of the year, certain fuel discounts and pricing regulations are expiring in Germany. A new price limit for gasoline will only take effect on January 6. Drivers should take this time gap into account when planning trips and refueling during the holidays.",
+    "why": "Temporary price fluctuations at gas stations across the country are possible in early January.",
+    "bullets": [
+     "Previous pricing rules are coming to an end",
+     "New price limit will not be introduced until January 6",
+     "Factor in potential price increases at gas stations"
+    ]
+   },
+   "tr": {
+    "title": "İndirimlerin sona ermesi nedeniyle akaryakıt fiyatlarında değişiklikler",
+    "text": "Yıl sonunda Almanya'da akaryakıt indirimi ve 12 saat kuralı yürürlükten kalkıyor. Benzinde yeni azami fiyat seviyesi ancak 6 Ocak'tan itibaren geçerli olacak. Sürücülerin tatilde seyahat ve akaryakıt planlaması yaparken bu zaman boşluğunu dikkate alması gerekiyor.",
+    "why": "Ocak ayının başında ülkedeki benzin istasyonlarında geçici fiyat dalgalanmaları yaşanabilir.",
+    "bullets": [
+     "Eski fiyat kurullarının süresi doluyor",
+     "Yeni fiyat limiti sadece 6 Ocak'ta yürürlüğe girecek",
+     "Benzin istasyonlarındaki olası fiyat artışlarını hesaba katın"
+    ]
+   },
+   "ar": {
+    "title": "تغيرات في أسعار الوقود بسبب انتهاء صلاحية التخفيضات",
+    "text": "مع نهاية العام، ينتهي العمل بتخفيض الوقود وقاعدة الـ 12 ساعة في ألمانيا. سيبدأ تطبيق الحد الأقصى الجديد لأسعار بنزين السيارات اعتباراً من السادس من يناير فقط. يجب على السائقين مراعاة الفجوة الزمنية عند التخطيط للرحلات والتزود بالوقود خلال العطلات.",
+    "why": "من المحتمل حدوث تقلبات مؤقتة في الأسعار بمحطات الوقود في البلاد أوائل يناير.",
+    "bullets": [
+     "انتهاء العمل بقواعد الأسعار القديمة",
+     "سيتم فرض حد أقصى جديد للأسعار في السادس من يناير فقط",
+     "يجب أخذ الارتفاع المحتمل في الأسعار بالمحطات بعين الاعتبار"
+    ]
+   },
+   "pl": {
+    "title": "Zmiany cen paliw w związku z wygaśnięciem ulg",
+    "text": "Pod koniec roku w Niemczech kończy się obowiązywanie ulgi paliwowej oraz zasady 12 godzin. Nowy limit cenowy benzyny zacznie obowiązywać dopiero od 6 stycznia. Kierowci powinni wziąć pod uwagę tę przerwę czasową, planując podróże i tankowanie w święta.",
+    "why": "Na początku stycznia na stacjach benzynowych w kraju możliwe są tymczasowe wahania cen.",
+    "bullets": [
+     "Wygasają stare zasady kształtowania cen",
+     "Nowy limit cen zostanie wprowadzony dopiero szóstego stycznia",
+     "Należy wziąć pod uwagę możliwy wzrost cen na stacjach"
+    ]
+   },
+   "ro": {
+    "title": "Modificări ale prețurilor la carburanți din cauza expirării reducerilor",
+    "text": "La sfârșitul anului, Germania pune capăt reducerii la carburanți și regulii celor 12 ore. Noul nivel maxim al prețurilor la benzină va intra în vigoare abia din 6 ianuarie. Șoferii ar trebui să ia în considerare acest decalaj temporal atunci când își planifică călătoriile și alimentările în perioada sărbătorilor.",
+    "why": "La începutul lunii ianuarie sunt posibile fluctuații temporare de preț la benzinăriile din țară.",
+    "bullets": [
+     "Sechelele vechilor reguli de preț ajung la final",
+     "Noua limită de preț va fi introdusă abia pe 6 ianuarie",
+     "Luați în calcul posibilele scumpiri la benzinării"
+    ]
+   },
+   "fa": {
+    "title": "تغییر قیمت سوخت به دلیل پایان یافتن مهلت تخفیف‌ها",
+    "text": "در پایان سال جاری، تخفیف سوخت و قانون ۱۲ ساعته در آلمان به کار خود پایان می‌دهند. سقف جدید قیمت بنزین تنها از ششم ژانویه اجرایی خواهد شد. رانندگان باید این فاصله زمانی را هنگام برنامه‌ریزی سفرهای خود و سوخت‌گیری در ایام تعطیلات در نظر داشته باشند.",
+    "why": "نوسانات موقت قیمت در پمپ‌بنزین‌های کشور در اوایل ژانویه محتمل است.",
+    "bullets": [
+     "پایان اعتبار قوانین قدیمی قیمت‌گذاری",
+     "اعمال سقف جدید قیمت از ششم ژانویه",
+     "توجه به افزایش احتمالی قیمت‌ها در پمپ‌بنزین‌ها"
+    ]
+   },
+   "es": {
+    "title": "Cambios en los precios de los carburantes por el fin de los descuentos",
+    "text": "A finales de año terminan en Alemania el descuento en los carburantes y la regla de las 12 horas. El nuevo límite máximo de precios de la gasolina no entrará en vigor hasta el 6 de enero. Los conductores deben tener en cuenta esta brecha temporal al planificar sus viajes y repostajes durante las fiestas.",
+    "why": "A principios de enero son posibles fluctuaciones temporales de precios en las gasolineras del país.",
+    "bullets": [
+     "Finalizan las antiguas normas de precios",
+     "El nuevo límite de precios se introducirá el 6 de enero",
+     "Tenga en cuenta la posible subida de precios en las estaciones de servicio"
     ]
    }
   },
@@ -235,6 +685,36 @@
      "Mieszane sygnały dotyczące inflacji i rynku pracy",
      "Uwzględnienie zmienności przy planowaniu budżetu"
     ]
+   },
+   "ro": {
+    "title": "Noile date macroeconomice din SUA au pus pe gânduri investitorii din cauza inflației și a pieței muncii",
+    "text": "Ultimele statistici privind rata inflației, starea pieței muncii și randamentul obligațiunilor de stat din SUA au ajuns pe piețele financiare. Experții numesc acești indicatori un semnal ambiguu, deoarece aceștia indică simultan o încetinire a creșterii prețurilor și menținerea forței economiei. Astfel de date îngreunează prognozarea pașilor următori ai Rezervei Federale în privința ratelor dobânzilor. Investitorii din întreaga lume își reevaluează riscurile pe fondul incertitudinii.",
+    "why": "Fluctuațiile economiei americane se reflectă pe piețele financiare globale și asupra cursurilor de schimb.",
+    "bullets": [
+     "Publicarea noilor date macroeconomice din SUA",
+     "Semnale mixte privind inflația și piața muncii",
+     "Luarea în considerare a volatilității la planificarea bugetului"
+    ]
+   },
+   "fa": {
+    "title": "داده‌های کلان جدید ایالات متحده سرمایه‌گذاران را درباره تورم و بازار کار دچار تردید کرد",
+    "text": "آخرین آمارهای مربوط به نرخ تورم، وضعیت بازار کار و بازده اوراق قرضه دولتی در ایالات متحده به بازارهای مالی رسید. کارشناسان این شاخص‌ها را سیگنالی مبهم می‌دانند، زیرا به طور همزمان به کاهش سرعت رشد قیمت‌ها و پایداری اقتصاد اشاره دارند. این داده‌ها پیش‌بینی گام‌های بعدی فدرال رزرو در خصوص نرخ بهره را دشوار می‌کند. سرمایه‌گذاران در سراسر جهان در سایه این نااطمینانی در حال ارزیابی مجدد ریسک‌ها هستند.",
+    "why": "نوسانات اقتصاد آمریکا بر بازارهای مالی جهانی و نرخ ارز تأثیر می‌گذارد.",
+    "bullets": [
+     "انتشار داده‌های کلان تازه ایالات متحده",
+     "سیگنال‌های متناقض درباره تورم و بازار کار",
+     "لزوم توجه به نوسانات در برنامه‌ریزی بودجه"
+    ]
+   },
+   "es": {
+    "title": "Los nuevos datos macroeconómicos de EE. UU. desconciertan a los inversores por la inflación y el mercado laboral",
+    "text": "Las últimas estadísticas sobre la tasa de inflación, el estado del mercado laboral y la rentabilidad de los bonos estatales en EE. UU. han llegado a los mercados financieros. Los expertos califican estos indicadores de señal ambigua, ya que apuntan simultáneamente a una desaceleración del crecimiento de los precios y a la fortaleza persistente de la economía. Estos datos dificultan la previsión de los próximos pasos de la Reserva Federal en cuanto a los tipos de interés. Los inversores de todo el mundo están reevaluando los riesgos en un contexto de incertidumbre.",
+    "why": "Las fluctuaciones de la economía estadounidense se reflejan en los mercados financieros mundiales y en los tipos de cambio.",
+    "bullets": [
+     "Publicación de nuevos datos macroeconómicos de EE. UU.",
+     "Señales mixtas sobre inflación y mercado laboral",
+     "Tener en cuenta la volatilidad al planificar el presupuesto"
+    ]
    }
   },
   "posted": true,
@@ -325,6 +805,36 @@
      "Koniec okresu superzysków BMW, VW i Mercedesa",
      "Zaostrzenie konkurencji na światowym rynku motoryzacyjnym",
      "Śledzenie doniesień o cięciu kosztów przez koncerny"
+    ]
+   },
+   "ro": {
+    "title": "Experții au anunțat sfârșitul perioadei de supraprofituri pentru industria auto germană",
+    "text": "Analiștii financiari ai revistei Der Aktionär au publicat o prognoză dură privind principalii constructori auto germani BMW, Volkswagen și Mercedes-Benz. Potrivit evaluărilor experților, câștigurile ușoare și cifrele record de pe piață au apus din cauza concurenței acerbe și a scăderii cererii. Producătorii auto vor fi nevoiți să își remodeleze strategiile în contextul tranziției către noile tehnologii și al scăderii marjelor de profit. Acest lucru ar putea afecta locurile de muncă și atractivitatea investițională a acestor companii.",
+    "why": "Situația din industria auto afectează economia Germaniei și mii de locuri de muncă.",
+    "bullets": [
+     "Sfârșitul perioadei de supraprofituri pentru BMW, VW și Mercedes",
+     "Intensificarea concurenței pe piața auto globală",
+     "Urmărirea știrilor privind reducerea costurilor în cadrul concernelor"
+    ]
+   },
+   "fa": {
+    "title": "کارشناسان از پایان دوران سودهای کلان برای خودروسازی آلمان خبر دادند",
+    "text": "تحلیلگران مالی مجله Der Aktionär پیش‌بینی سرسختانه‌ای را درباره خودروسازان بزرگ آلمانی یعنی بی‌ام‌و، فولکس‌واگن و مرسدس بنز منتشر کردند. بر اساس ارزیابی کارشناسان، روزگار درآمدزایی آسان و رکوردهای بازار به دلیل رقابت شدید و کاهش تقاضا به سر آمده است. خودروسازان مجبور خواهند شد استراتژی‌های خود را در شرایط گذار به فناوری‌های جدید و کاهش حاشیه سود بازسازی کنند. این وضعیت می‌تواند مشاغل و جذابیت سرمایه‌گذاری این شرکت‌ها را تحت تأثیر قرار دهد.",
+    "why": "وضعیت صنعت خودروسازی بر اقتصاد آلمان و هزاران شغل تأثیر می‌گذارد.",
+    "bullets": [
+     "پایان دوران سودهای کلان بی‌ام‌و، فولکس‌واگن و مرسدس",
+     "تشدید رقابت در بازار جهانی خودرو",
+     "پیگیری اخبار مربوط به کاهش هزینه‌های این خودروسازان"
+    ]
+   },
+   "es": {
+    "title": "Los expertos anuncian el fin del período de súper beneficios para la industria del motor alemana",
+    "text": "Los analistas financieros de la revista Der Aktionär han publicado un duro pronóstico sobre los principales fabricantes de automóviles alemanes: BMW, Volkswagen y Mercedes-Benz. Según las evaluaciones de los expertos, las ganancias fáciles y las cifras récord en el mercado han quedado atrás debido a la dura competencia y la caída de la demanda. Los fabricantes de automóviles tendrán que reestructurar sus estrategias en un contexto de transición hacia las nuevas tecnologías y reducción de márgenes. Esto podría afectar a los puestos de trabajo y al atractivo de inversión de estas empresas.",
+    "why": "La situación en la industria del motor afecta a la economía alemana y a miles de puestos de trabajo.",
+    "bullets": [
+     "Fin del período de súper beneficios para BMW, VW y Mercedes",
+     "Mayor competencia en el mercado automotriz mundial",
+     "Seguir las noticias sobre la reducción de costes de los consorcios"
     ]
    }
   },
@@ -417,6 +927,36 @@
      "Ocena wyników handlu dla inwestorów indywidualnych",
      "W razie potrzeby rewizja portfela inwestycyjnego"
     ]
+   },
+   "ro": {
+    "title": "Bilanțul anului financiar: cine a câștigat și cine a pierdut la bursă",
+    "text": "Analiștii au tras linie după un nou an de tranzacționare pe piețele de acțiuni, aur și petrol, stabilind principalele tendințe de rentabilitate a activelor. Anul trecut a adus o volatilitate semnificativă investitorilor care și-au plasat banii în materii prime și titluri de valoare ale marilor companii. Experții evaluează perspectivele evoluției ulterioare a cotațiilor în condițiile unei situații macroeconomice în schimbare. Datele obținute îi ajută pe investitorii privați să își corecteze strategiile pentru viitor.",
+    "why": "Tendințele pieței influențează direct randamentul investițiilor și economiile cetățenilor.",
+    "bullets": [
+     "Analiza randamentului acțiunilor, aurului și petrolului pe parcursul anului",
+     "Evaluarea rezultatelor tranzacționării pentru investitorii privați",
+     "Revizuirea portofoliului de investiții dacă este cazul"
+    ]
+   },
+   "fa": {
+    "title": "نتایج سال مالی: چه کسانی در بورس برنده و چه کسانی بازنده شدند",
+    "text": "تحلیلگران با بررسی سال معاملاتی در بازارهای سهام، طلا و نفت، روندهای اصلی سوددهی دارایی‌ها را مشخص کردند. سال گذشته نوسانات قابل‌توجهی را برای سرمایه‌گذارانی که دارایی‌های خود را در بخش مواد اولیه و اوراق بهادار شرکت‌های بزرگ سرمایه‌گذاری کرده بودند، به همراه داشت. کارشناسان چشم‌انداز آینده قیمت‌ها را در شرایط متغیر کلان اقتصادی ارزیابی می‌کنند. داده‌های به‌دست‌آمده به سرمایه‌گذاران خرد کمک می‌کند تا استراتژی‌های خود را برای آینده اصلاح کنند.",
+    "why": "روندهای بازار مستقیماً بر بازدهی سرمایه‌گذاری‌ها و پس‌انداز شهروندان تأثیر می‌گذارد.",
+    "bullets": [
+     "تحلیل سوددهی سهام، طلا و نفت در طول سال",
+     "ارزیابی نتایج معاملات برای سرمایه‌گذاران خرد",
+     "بازنگری در سبد سرمایه‌گذاری در صورت نیاز"
+    ]
+   },
+   "es": {
+    "title": "Balance del año financiero: quién ganó y quién perdió en las bolsas",
+    "text": "Los analistas hicieron balance del año bursátil en los mercados de acciones, oro y petróleo, determinando las principales tendencias de rentabilidad de los activos. El año pasado trajo una volatilidad significativa a los inversores que colocaron su dinero en materias primas y valores de grandes empresas. Los expertos evalúan las perspectivas de futuros movimientos de cotización en medio de una situación macroeconómica cambiante. Los datos obtenidos ayudan a los inversores particulares a ajustar sus estrategias para el futuro.",
+    "why": "Las tendencias del mercado afectan directamente a la rentabilidad de las inversiones y a los ahorros de los ciudadanos.",
+    "bullets": [
+     "Análisis de la rentabilidad anual de acciones, oro y petróleo",
+     "Evaluación de los resultados bursátiles para inversores particulares",
+     "Revisar la cartera de inversión si es necesario"
+    ]
    }
   },
   "posted": true,
@@ -507,6 +1047,36 @@
      "Śmierć dowódcy Hezbollahu Abu Isy",
      "Pierwszy izraelski atak pod wodzą premiera Eisenkota",
      "Oczekiwanie na możliwe wzmocnienie środków bezpieczeństwa"
+    ]
+   },
+   "ro": {
+    "title": "Hezbollah a confirmat uciderea șefului său de stat major într-un atac israelian",
+    "text": "Conducerea mișcării Hezbollah a confirmat oficial moartea șefului statului major al organizației, Abu Issa, în urma unui atac israelian de precizie. Acest incident a reprezentat primul atac de acest fel din ultimele luni și prima operațiune militară condusă de noul prim-ministru Eisenkot. Moartea comandantului de rang înalt ar putea declanșa un nou val de escaladare în Orientul Mijlociu. Părțile își adresează amenințări reciproce și își plasează forțele în stare de alertă ridicată.",
+    "why": "Escaladarea conflictului din Orientul Mijlociu ar putea afecta securitatea globală.",
+    "bullets": [
+     "Moartea comandantului Hezbollah Abu Issa",
+     "Primul atac israelian sub conducerea premierului Eisenkot",
+     "Așteptarea unei posibile intensificări a măsurilor de securitate"
+    ]
+   },
+   "fa": {
+    "title": "حزب‌الله شهادت رئیس ستاد خود در حمله اسرائیل را تایید کرد",
+    "text": "رهبری جنبش حزب‌الله رسماً شهادت ابوعیسی، رئیس ستاد این سازمان را در پی حمله هدفمند اسرائیل تایید کرد. این حادثه نخستین حمله از این نوع در ماه‌های اخیر و نخستین عملیات نظامی تحت هدایت ایزنکوت، نخست‌وزیر جدید محسوب می‌شود. کشته‌شدن این فرمانده ارشد می‌تواند به دور جدیدی از تنش‌زایی در خاورمیانه منجر شود. طرفین یکدیگر را به تهدید متقابل پرداخته و نیروهای خود را در حالت آماده‌باش کامل قرار داده‌اند.",
+    "why": "تشدید مناقشه در خاورمیانه می‌تواند بر امنیت جهانی تأثیر بگذارد.",
+    "bullets": [
+     "شهادت ابوعیسی، از فرماندهان حزب‌الله",
+     "نخستین حمله اسرائیل تحت رهبری نخست‌وزیر ایزنکوت",
+     "انتظار افزایش احتمالی اقدامات امنیتی"
+    ]
+   },
+   "es": {
+    "title": "Hezbolá confirma la muerte de su jefe de Estado Mayor en un ataque israelí",
+    "text": "La dirección del movimiento Hezbolá confirmó oficialmente la muerte del jefe de Estado Mayor de la organización, Abu Issa, como resultado de un ataque selectivo israelí. Este incidente marca el primer ataque de este tipo en los últimos meses y la primera operación militar bajo la dirección del nuevo primer ministro, Eisenkot. La muerte de este alto comandante podría desencadenar una nueva espiral de escalada en Oriente Medio. Ambas partes intercambian amenazas y ponen a sus fuerzas en alerta máxima.",
+    "why": "La escalada del conflicto en Oriente Medio podría afectar a la seguridad mundial.",
+    "bullets": [
+     "Muerte del comandante de Hezbolá Abu Issa",
+     "Primer ataque israelí bajo el mandato del primer ministro Eisenkot",
+     "Se espera un posible endurecimiento de las medidas de seguridad"
     ]
    }
   },
@@ -599,6 +1169,36 @@
      "Starcia uczestników demonstracji z policją",
      "Uwzględnienie zamknięć ulic przy planowaniu podróży"
     ]
+   },
+   "ro": {
+    "title": "Noi proteste antiguvernamentale în Israel",
+    "text": "Pentru a treia sâmbătă consecutiv, în orașele din Israel au avut loc manifestații masive ale oponenților guvernului actual, care au degenerat în confruntări cu poliția. Cu puțin timp înainte de proteste, fostul prim-ministru Benjamin Netanyahu făcuse apel public la cetățeni să iasă în stradă. Protestatarii își exprimă dezacordul față de actuala orientare politică a cabinetului de miniștri. Forțele de ordine folosesc mijloace speciale pentru a dispersa mulțimea.",
+    "why": "Instabilitatea politică din țară menține un nivel ridicat de tensiune în societate.",
+    "bullets": [
+     "Proteste masive împotriva guvernului în Israel",
+     "Confruntări între manifestanți și poliție",
+     "Țineți cont de blocajele de trafic atunci când vă planificați deplasările"
+    ]
+   },
+   "fa": {
+    "title": "برگزاری تظاهرات ضد دولتی جدید در اسرائیل",
+    "text": "برای سومین شنبه متوالی، شهرهای اسرائیل صحنه تظاهرات گسترده مخالفان دولت فعلی بود که به درگیری با پلیس کشیده شد. بنیامین نتانیاهو، نخست‌وزیر پیشین، اندکی پیش از این اعتراضات به طور عمومی از شهروندان خواسته بود به خیابان‌ها بیایند. معترضان نارضایتی خود را از رویکرد سیاسی جاری کابینه ابراز می‌کنند. نیروهای امنیتی برای مهار جمعیت از ابزارهای ویژه استفاده می‌کنند.",
+    "why": "بی‌ثباتی سیاسی در کشور سطح بالایی از تنش را در جامعه حفظ می‌کند.",
+    "bullets": [
+     "اعتراضات گسترده ضد دولتی در اسرائیل",
+     "درگیری شرکت‌کنندگان تظاهرات با پلیس",
+     "توجه به مسدود بودن خیابان‌ها در برنامه‌ریزی سفرها"
+    ]
+   },
+   "es": {
+    "title": "Nuevas protestas antigubernamentales en Israel",
+    "text": "Por tercer sábado consecutivo, las ciudades de Israel acogieron manifestaciones masivas de opositores al actual gobierno, que degeneraron en enfrentamientos con la policía. Poco antes de las protestas, el ex primer ministro Benjamín Netanyahu había hecho un llamamiento público a los ciudadanos para que salieran a la calle. Los manifestantes expresan su desacuerdo con el rumbo político actual del gabinete. Las fuerzas de seguridad utilizan medios antidisturbios para contener a la multitud.",
+    "why": "La inestabilidad política en el país mantiene un alto nivel de tensión en la sociedad.",
+    "bullets": [
+     "Protestas masivas contra el gobierno en Israel",
+     "Enfrentamientos entre manifestantes y policía",
+     "Tenga en cuenta los cortes de tráfico al planificar sus desplazamientos"
+    ]
    }
   },
   "posted": true,
@@ -690,6 +1290,36 @@
      "Krytyka działań władz ze strony demokratów",
      "Śledzenie oficjalnych oświadczeń MSZ"
     ]
+   },
+   "ro": {
+    "title": "SUA transferă avioane militare și nave mai aproape de Cuba",
+    "text": "Administrația americană sporește presiunea asupra Cubei prin transferul de avioane cisternă și nave de război în imediata apropiere a insulei. Aceste acțiuni au atras critici din partea democraților americani, care îl avertizează pe președinte cu privire la riscurile escaladării conflictului. Autoritățile cubaneze își declară hotărârea de a contracara presiunile externe. Situația atrage atenția observatorilor internaționali din cauza potențialei creșteri a tensiunilor în regiune.",
+    "why": "Evenimentul afectează situația internațională și ar putea duce la complicații diplomatice.",
+    "bullets": [
+     "Desfășurarea de avioane militare și nave americane",
+     "Critica acțiunilor autorităților din partea democraților",
+     "Urmărirea declarațiilor oficiale ale Ministerului de Externe"
+    ]
+   },
+   "fa": {
+    "title": "ایالات متحده هواپیماهای نظامی و کشتی‌های جنگی خود را به کوبا نزدیک‌تر کرد",
+    "text": "دولت آمریکا با اعزام هواپیماهای سوخت‌رسان و کشتی‌های رزمی به نزدیکی این جزیره، فشارها بر کوبا را افزایش می‌دهد. این اقدامات با انتقاد دموکرات‌های آمریکایی مواجه شده که به رئیس‌جمهور درباره خطرات تشدید درگیری هشدار داده‌اند. مقامات کوبا بر عزم خود برای مقابله با فشارهای خارجی تأکید می‌کنند. این وضعیت به دلیل احتمال افزایش تنش در منطقه، توجه ناظران بین‌المللی را به خود جلب کرده است.",
+    "why": "این رویداد بر فضای بین‌المللی تأثیر گذاشته و می‌تواند به پیچیدگی‌های دیپلماتیک منجر شود.",
+    "bullets": [
+     "جابجایی هواپیماهای نظامی و کشتی‌های آمریکایی",
+     "انتقاد دموکرات‌ها از اقدامات دولت",
+     "پیگیری مواضع رسمی وزارت امور خارجه"
+    ]
+   },
+   "es": {
+    "title": "EE. UU. desplaza aviones militares y buques de guerra más cerca de Cuba",
+    "text": "La administración estadounidense está aumentando la presión sobre Cuba mediante el despliegue de aviones nodriza y buques de guerra en las inmediaciones de la isla. Estas acciones han provocado críticas por parte de los demócratas estadounidenses, que advierten al presidente sobre los riesgos de una escalada del conflicto. Las autoridades cubanas afirman su determinación de resistir la presión externa. La situación atrae la atención de los observadores internacionales debido al posible aumento de la tensión en la región.",
+    "why": "El acontecimiento afecta a la situación internacional y podría provocar complicaciones diplomáticas.",
+    "bullets": [
+     "Despliegue de aviones militares y buques de EE. UU.",
+     "Críticas de los demócratas a las acciones del gobierno",
+     "Seguir las declaraciones oficiales del Ministerio de Exteriores"
+    ]
    }
   },
   "posted": true,
@@ -779,6 +1409,36 @@
      "Mobilna szkoła dla psów",
      "Usługi z dojazdem na terenie Essen",
      "Doświadczenie lokalnego przedsiębiorcy"
+    ]
+   },
+   "ro": {
+    "title": "Povestea unui dresor de câini din Essen care lucrează cu patrupede",
+    "text": "Tristan, în vârstă de treizeci de ani, din Essen, conduce o școală mobilă de dresaj canin, ajutându-i pe proprietari să se descurce cu animalele lor de companie în deplasare. Specialistul lucrează direct pe teritoriul clienților, învățând animalele comenzile de bază. Această afacere neobișnuită se bucură de o mare popularitate printre locuitorii orașului.",
+    "why": "Un exemplu interesant de afacere locală de succes în oraș.",
+    "bullets": [
+     "Școală mobilă pentru câini",
+     "Servicii cu deplasare în Essen",
+     "Experiența unui antreprenor local"
+    ]
+   },
+   "fa": {
+    "title": "داستان یک مربی سگ در اسن که با حیوانات کار می‌کند",
+    "text": "تریستان، ۳۰ ساله اهل اسن، یک مدرسه سیار تربیت سگ را اداره می‌کند و به صاحبان حیوانات خانگی کمک می‌کند تا با حیوانات خود در محل ارتباط برقرار کنند. این متخصص مستقیماً در محل مشتریان کار کرده و دستورات اولیه را به حیوانات می‌آموزد. این کسب‌وکار غیرمتعارف با استقبال گسترده شهروندان مواجه شده است.",
+    "why": "نمونه‌ای جالب از یک کسب‌وکار محلی موفق در شهر.",
+    "bullets": [
+     "مدرسه سیار سگ‌ها",
+     "ارائه خدمات با اعزام به محل در اسن",
+     "تجربه یک کارآفرین محلی"
+    ]
+   },
+   "es": {
+    "title": "La historia de un adiestrador de perros en Essen que trabaja con canes",
+    "text": "Tristan, de treinta años y residente en Essen, dirige una escuela móvil de adiestramiento canino, ayudando a los dueños a lidiar con sus mascotas a domicilio. El especialista trabaja directamente en casa de los clientes, enseñando a los animales las órdenes básicas. Este negocio tan poco convencional goza de gran popularidad entre los habitantes de la ciudad.",
+    "why": "Un interesante ejemplo de negocio local exitoso en la ciudad.",
+    "bullets": [
+     "Escuela canina móvil",
+     "Servicios a domicilio por Essen",
+     "La experiencia de un emprendedor local"
     ]
    }
   },
@@ -870,6 +1530,36 @@
      "Wybór warunków zwolnienia",
      "Zalecana konsultacja prawna"
     ]
+   },
+   "ro": {
+    "title": "Reducerile de locuri de muncă din Essen: alegerea între acord și concediere",
+    "text": "La uzina din Essen a început un proces de restructurare a personalului, care îi afectează pe angajații companiei Bilstein. Aceștia se confruntă cu o alegere dificilă: să semneze un acord de încetare a contractului sau să aștepte concedierea oficială. Juriștii recomandă să cântărească foarte bine plățile compensatorii înainte de a semna orice document.",
+    "why": "De importanță critică pentru angajații fabrici și familiile acestora.",
+    "bullets": [
+     "Restructurarea personalului în Essen",
+     "Alegerea condițiilor de concediere",
+     "Se recomandă consultanță juridică"
+    ]
+   },
+   "fa": {
+    "title": "کاهش مشاغل در اسن: دوردوراهی توافق یا اخراج",
+    "text": "فرایند تعدیل نیرو در کارخانه اسن آغاز شده و کارکنان شرکت بیلشتاین را تحت تأثیر قرار داده است. کارکنان باید بین امضای توافقنامه فسخ قرارداد یا انتظار برای اخراج رسمی، دست به انتخاب سختی بزنند. حقوقدانان توصیه می‌کنند پیش از امضای هرگونه مدرکی، مزایای پایان کار را بهدقت سبک‌س سنگین کنید.",
+    "why": "برای کارکنان کارخانه و خانواده‌هایشان بسیار حیاتی است.",
+    "bullets": [
+     "تعدیل نیرو در اسن",
+     "انتخاب شرایط اخراج",
+     "توصیه به دریافت مشاوره حقوقی"
+    ]
+   },
+   "es": {
+    "title": "Recortes de empleo en Essen: la difícil elección entre acuerdo y despido",
+    "text": "La planta de Essen ha iniciado un proceso de reducción de plantilla que afecta a los empleados de la empresa Bilstein. Los trabajadores se enfrentan a una decisión difícil: firmar un acuerdo de rescisión de contrato o esperar un despido oficial. Los abogados aconsejan sopesar detenidamente las indemnizaciones antes de firmar ningún documento.",
+    "why": "Crucial para los empleados de la fábrica y sus familias.",
+    "bullets": [
+     "Reducción de plantilla en Essen",
+     "Elección de las condiciones de despido",
+     "Se recomienda asesoramiento legal"
+    ]
    }
   },
   "posted": true,
@@ -959,6 +1649,36 @@
      "Zamknięcie znanego klubu",
      "Strata dla nocnego życia miasta",
      "Decyzję podjęli właściciel lokalu"
+    ]
+   },
+   "ro": {
+    "title": "Dortmund pierde un local emblematic pentru viața de noapte",
+    "text": "Locuitorii din Dortmund se confruntă cu închiderea unui local popular din oraș, care timp de ani de zile a contribuit la conturarea culturii locale de agrement. Potrivit proprietarilor, decizia a fost grea, dar continuarea activității a devenit imposibilă. Acest eveniment marchează sfârșitul unei ere pentru viața de noapte din cartier.",
+    "why": "O veste tristă pentru amatorii de distracție din oraș.",
+    "bullets": [
+     "Închiderea unui club cunoscut",
+     "O pierdere pentru viața de noapte a orașului",
+     "Decizia a fost luată de proprietarii localului"
+    ]
+   },
+   "fa": {
+    "title": "دورتموند یکی از پاتوق‌های نمادین شبانه خود را از دست می‌دهد",
+    "text": "ساکنان دورتموند با خبر تعطیلی یک مکان پرطرفدار شهری روبرو شده‌اند که سال‌ها فرهنگ تفریحی محلی را شکل داده بود. به گفته مالکان، این تصمیم بسیار دشوار بوده، اما ادامه فعالیت دیگر مقدور نبوده است. این رویداد پایان یک دوران برای زندگی شبانه این منطقه به شمار می‌رود.",
+    "why": "خبری ناراحت‌کننده برای شب‌زنده‌داران و طرفداران تفریحات شهری.",
+    "bullets": [
+     "تعطیلی یک کلوپ معروف",
+     "خسارتی به زندگی شبانه شهر",
+     "تصمیم‌گیری توسط مالکان مجموعه"
+    ]
+   },
+   "es": {
+    "title": "Dortmund pierde un local emblemático de su vida nocturna",
+    "text": "Los vecinos de Dortmund se enfrentan al cierre de un establecimiento muy popular que durante años marcó la cultura de ocio local. Según los propietarios, la decisión ha sido difícil, pero continuar la actividad ya no era posible. Este acontecimiento marca el fin de una era para la vida nocturna del barrio.",
+    "why": "Una noticia triste para los aficionados al ocio nocturno en la ciudad.",
+    "bullets": [
+     "Cierre de un club conocido",
+     "Una pérdida para la vida nocturna de la ciudad",
+     "La decisión fue tomada por los propietarios del local"
     ]
    }
   },
@@ -1050,6 +1770,36 @@
      "Dotyczy mieszkańców Bremy",
      "Drzewka należy zostawić przy drodze"
     ]
+   },
+   "ro": {
+    "title": "Programul de colectare a brazilor de Crăciun în Bremen",
+    "text": "Serviciile de salubritate din Bremen și Bremerhaven au publicat programul de colectare și reciclare a brazilor de Crăciun după sărbători. Locuitorii trebuie să scoată pomii la data indicată, la marginea drumului în cartierul lor. Această acțiune ajută la eliminarea ecologică a bradului de sărbători, evitând mizeria din curți.",
+    "why": "Foarte util proprietarilor de locuințe pentru eliminarea corectă a brazilor.",
+    "bullets": [
+     "Au fost publicate datele de colectare a brazilor",
+     "Vizează locuitorii din Bremen",
+     "Pomi trebuie lăsați la marginea drumului"
+    ]
+   },
+   "fa": {
+    "title": "برنامه جمع‌آوری درختان کریسمس در برمن",
+    "text": "خدمات شهری برمن و برمرهافن برنامه جمع‌آوری و بازیافت درختان کریسمس پس از تعطیلات را منتشر کردند. ساکنان باید درختان را در تاریخ مشخص‌شده در کنار خیابان محله خود قرار دهند. این اقدام به دفع سازگار با محیط زیست درختان جشن کمک می‌کند تا از انباشت زباله در حیاط‌ها جلوگیری شود.",
+    "why": "دانستن آن برای صاحب‌خانه‌ها جهت دفع صحیح درختان مفید است.",
+    "bullets": [
+     "انتشار تاریخ‌های جمع‌آوری درختان",
+     "مربوط به ساکنان برمن",
+     "ضرورت قرار دادن درختان کنار جاده"
+    ]
+   },
+   "es": {
+    "title": "Calendario de retirada de árboles de Navidad en Bremen",
+    "text": "Los servicios municipales de Bremen y Bremerhaven han publicado el calendario de recogida y reciclaje de los árboles de Navidad tras las fiestas. Los vecinos deben sacar los abetos a la calle en la fecha indicada en su zona. Esta iniciativa ayuda a deshacerse de los árboles festivos de forma ecológica y sin ensuciar los patios.",
+    "why": "Útil para los propietarios de viviendas para reciclar correctamente los árboles.",
+    "bullets": [
+     "Publicadas las fechas de recogida de árboles",
+     "Afecta a los residentes de Bremen",
+     "Los árboles deben dejarse junto a la acera"
+    ]
    }
   },
   "posted": true,
@@ -1139,6 +1889,36 @@
      "Rana kłuta na placu Neumarkt",
      "Poszkodowany w szpitalu",
      "Sprawca jest poszukiwany"
+    ]
+   },
+   "ro": {
+    "title": "Atac cu cuțitul în Piața Neumarkt din Dresda",
+    "text": "În Dresda, în Piața Neumarkt, un necunoscut a atacat cu cuțitul un bărbat de 24 de ani. Victima a fost transportată la clinică pentru îngrijiri medicale, în timp ce agresorul a fugit de la locul faptei. Poliția efectuează căutări active pentru a-l găsi pe atacator și le cere martorilor să contacteze autoritățile.",
+    "why": "Fiți precauți în centrul orașului și raportați poliției orice detaliu.",
+    "bullets": [
+     "Înjunghiere în Neumarkt",
+     "Victima a fost spitalizată",
+     "Agresorul este dat în urmărire"
+    ]
+   },
+   "fa": {
+    "title": "حمله با چاقو در میدان نویمارکت درسدن",
+    "text": "در درسدن و در میدان نویمارکت، فردی ناشناس با چاقو به مردی ۲۴ ساله حمله کرد. فرد مصدوم برای دریافت خدمات پزشکی به بیمارستان منتقل شد و ضارب از محل حادثه گریخت. پلیس در حال جستجوی فعالانه برای یافتن مهاجم است و از شاهدان واقعه می‌خواهد با نهادهای مربوطه تماس بگیرند.",
+    "why": "در مرکز شهر هوشیار باشید و جزئیات را به پلیس گزارش دهید.",
+    "bullets": [
+     "حادثه چاقوکشی در نویمارکت",
+     "مصدوم به بیمارستان منتقل شد",
+     "مهاجم تحت تعقیب است"
+    ]
+   },
+   "es": {
+    "title": "Apuñalamiento en la plaza Neumarkt de Dresde",
+    "text": "En Dresde, en la plaza Neumarkt, un desconocido agredió con un cuchillo a un joven de 24 años. La víctima fue trasladada a un hospital para recibir asistencia médica, mientras que el atacante huyó del lugar. La policía busca activamente al agresor y pide a los testigos que se pongan en contacto con las autoridades.",
+    "why": "Tenga precaución en el centro de la ciudad e informe a la policía si tiene detalles.",
+    "bullets": [
+     "Agresión con arma blanca en Neumarkt",
+     "La víctima ha sido hospitalizada",
+     "El agresor está en busca y captura"
     ]
    }
   },
@@ -1230,6 +2010,36 @@
      "Połączenie teorii i praktyki",
      "Gwarancja zatrudnienia"
     ]
+   },
+   "ro": {
+    "title": "Studii plătite la Dresda: educație duală",
+    "text": "Studenții din Dresda pot câștiga un salariu regulat încă din timpul facultății, datorită programelor de învățământ dual. Acest format permite combinarea cursurilor teoretice de la universitate cu munca practică în cadrul companiilor din oraș. Aceasta reduce presiunea financiară asupra tinerilor și garantează un loc de muncă după obținerea diplomei.",
+    "why": "O oportunitate excelentă pentru viitorii studenți de a îmbina studiile cu veniturile.",
+    "bullets": [
+     "Salariu în timpul studiilor universitare",
+     "Îmbinarea teoriei cu practica",
+     "Garantarea angajării"
+    ]
+   },
+   "fa": {
+    "title": "تحصیل همراه با حقوق در درسدن: آموزش دوگانه",
+    "text": "دانشجویان در درسدن به لطف برنامه‌های آموزشی دوگانه می‌توانند حتی در دوران تحصیل در دانشگاه حقوق ثابتی دریافت کنند. این شیوه به افراد اجازه می‌دهد درس‌های تئوری دانشگاه را با کار عملی در شرکت‌های شهر ترکیب کنند. این امر فشار مالی بر دوش جوانان را کاهش داده و اشتغال آن‌ها را پس از فارغ‌التحصیلی تضمین می‌کند.",
+    "why": "فرصتی عالی برای داوطلبان ورود به دانشگاه جهت ترکیب تحصیل و کسب درآمد.",
+    "bullets": [
+     "دریافت حقوق حین تحصیل در دانشگاه",
+     "ترکیب تئوری و عمل",
+     "تضمین اشتغال"
+    ]
+   },
+   "es": {
+    "title": "Estudios remunerados en Dresde: formación dual",
+    "text": "Los estudiantes de Dresde pueden recibir un sueldo regular mientras estudian gracias a los programas de formación dual. Este formato permite combinar las clases teóricas en la universidad con el trabajo práctico en empresas de la ciudad. Esto reduce la carga financiera de los jóvenes y garantiza un puesto de trabajo tras obtener el título.",
+    "why": "Una gran oportunidad para los futuros universitarios de combinar estudios e ingresos.",
+    "bullets": [
+     "Sueldo durante los estudios universitarios",
+     "Combinación de teoría y práctica",
+     "Garantía de inserción laboral"
+    ]
    }
   },
   "posted": true,
@@ -1320,6 +2130,36 @@
      "Dziedzina: budownictwo masywne i hybrydowe",
      "Program rusza w 2027 roku"
     ]
+   },
+   "ro": {
+    "title": "O nouă catedră profesorală la HTWK din Leipzig",
+    "text": "Universitatea Tehnică HTWK din Leipzig introduce o poziție specială de profesor în domeniul construcțiilor masive și hibride. Noua catedră va deveni funcțională în 2027, beneficiind de sprijinul financiar al unei fundații. Acest lucru va consolida baza de cercetare a universității în domeniul tehnologiilor moderne de construcții.",
+    "why": "Important pentru studenți și pentru dezvoltarea științei construcțiilor în regiune.",
+    "bullets": [
+     "A fost introdusă o nouă catedră de profesor",
+     "Domeniu: construcții masive și hibride",
+     "Programul începe în 2027"
+    ]
+   },
+   "fa": {
+    "title": "کرسی استادی جدید در دانشگاه اچ‌تی‌دابلیو‌کا لایپزیگ",
+    "text": "دانشگاه صنعتی اچ‌تی‌دابلیو‌کا (HTWK) در لایپزیگ پست استادی ویژه‌ای را در زمینه سازه‌های حجیم و ترکیبی ایجاد می‌کند. این کرسی جدید به لطف حمایت مالی یک بنیاد در سال ۲۰۲۷ فعالیت خود را آغاز خواهد کرد. این اقدام پایه پژوهشی دانشگاه را در حوزه فناوری‌های مدرن ساخت‌وساز تقویت می‌کند.",
+    "why": "برای دانشجویان و توسعه علم ساخت‌وساز در منطقه اهمیت دارد.",
+    "bullets": [
+     "ایجاد کرسی استادی جدید",
+     "حوزه کاری: سازه‌های حجیم و ترکیبی",
+     "آغاز برنامه در سال ۲۰۲۷"
+    ]
+   },
+   "es": {
+    "title": "Nueva plaza de profesor en la HTWK de Leipzig",
+    "text": "La Universidad Técnica HTWK de Leipzig introduce un puesto de profesor especializado en construcción masiva e híbrida. La nueva plaza entrará en funcionamiento en 2027 gracias al apoyo financiero de una fundación. Esto reforzará la base investigadora de la universidad en el ámbito de las tecnologías modernas de construcción.",
+    "why": "Importante para los estudiantes y el desarrollo de la ciencia de la construcción en la región.",
+    "bullets": [
+     "Introducción de una nueva plaza de profesor",
+     "Especialidad: construcción masiva e híbrida",
+     "El programa arranca en 2027"
+    ]
    }
   },
   "posted": true,
@@ -1408,6 +2248,36 @@
      "Urodził się pierwszy noworoczny maluch",
      "Wydarzenie miało miejsce w Lipsku",
      "Rodzina otrzymała gratulacje"
+    ]
+   },
+   "ro": {
+    "title": "Primul bebeluș al noului an s-a născut la Leipzig",
+    "text": "În Leipzig a venit pe lume primul bebeluș din acest an, născut în perioada sărbătorilor de iarnă. Evenimentul a fost o surpriză plăcută pentru părinți și pentru personalul maternității. Numele și datele exacte ale nou-născutului nu au fost făcute publice pe scară largă, însă familia primește felicitări.",
+    "why": "O știre locală emoționantă despre începutul noului an.",
+    "bullets": [
+     "S-a născut primul bebeluș din noul an",
+     "Evenimentul a avut loc la Leipzig",
+     "Familia a primit felicitări"
+    ]
+   },
+   "fa": {
+    "title": "نخستین نوزاد سال نو در لایپزیگ متولد شد",
+    "text": "نخستین نوزاد امسال که در تعطیلات سال نو متولد شده، در لایپزیگ چشم به جهان گشود. این رویداد غافلگیری دلپذیری برای والدین و کارکنان زایشگاه بود. نام و جزئیات دقیق نوزاد به طور گسترده اعلام نشده، اما خانواده او پذیرای تبریک‌ها هستند.",
+    "why": "خبری شهری و احساسی درباره آغاز سال نو.",
+    "bullets": [
+     "تولد نخستین نوزاد سال نو",
+     "این رویداد در لایپزیگ رخ داد",
+     "خانواده نوزاد تبریک دریافت کردند"
+    ]
+   },
+   "es": {
+    "title": "Nace el primer bebé del año nuevo en Leipzig",
+    "text": "El primer recién nacido de este año ha venido al mundo en Leipzig durante el periodo de las fiestas navideñas. El acontecimiento ha sido una agradable sorpresa para los padres y el personal de la maternidad. El nombre y los datos exactos del bebé no se han hecho públicos de forma generalizada, pero la familia está recibiendo felicitaciones.",
+    "why": "Una emotiva noticia local sobre el comienzo del año nuevo.",
+    "bullets": [
+     "Nace el primer bebé del año",
+     "El acontecimiento tuvo lugar en Leipzig",
+     "La familia ha recibido felicitaciones"
     ]
    }
   },
@@ -1499,6 +2369,36 @@
      "Sprawdzanie prędkości hulajnóg",
      "Mandaty za tuning i brak ubezpieczenia"
     ]
+   },
+   "ro": {
+    "title": "Poliția din Nürnberg a pornit pe urmele trotinetelor modificate ilegal",
+    "text": "Forțele de ordine din Nürnberg efectuează controale împotriva proprietarilor de trotinete cu software modificat. Cu ajutorul unor echipamente tehnice speciale, poliția verifică direct pe stradă viteza maximă a vehiculelor electrice. Conducerea unor dispozitive deblocate, care depășesc viteza legală admisă, se pedepsește cu amenzi mari. De asemenea, ceiova fi trași la răspundere pentru lipsa asigurării.",
+    "why": "Amatorii de viteză pe trotinete electrice riscă acum amenzi usturătoare.",
+    "bullets": [
+     "Racii ale poliției pe drumuri",
+     "Verificarea vitezei trotinetelor prin intermediul echipamentelor",
+     "Amenzi pentru modificări ilegale și lipsa asigurării"
+    ]
+   },
+   "fa": {
+    "title": "پلیس نورنبرگ به سراغ اسکوترهای دستکاری‌شده غیرقانونی رفت",
+    "text": "نیروهای انتظامی نورنبرگ دست به اجرای طرح‌های نظارتی علیه دارندگان اسکوترهایی با نرم‌افزارهای دستکاری‌شده زده‌اند. پلیس با کمک تجهیزات فنی ویژه، حداکثر سرعت وسایل نقلیه الکتریکی را مستقیماً در خیابان بررسی می‌کند. سوار شدن بر دستگاه‌های قفل‌شکسته که سرعتی بیشتر از حد مجاز دارند، با جریمه‌های سنگینی همراه است. متخلفان همچنین باید پاسخگوی نداشتن بیمه باشند.",
+    "why": "طرفداران سرعت بالا با اسکوترهای برقی اکنون با جریمه‌های سنگینی روبرو هستند.",
+    "bullets": [
+     "گشت‌های پلیس در سطح خیابان‌ها",
+     "بررسی سرعت اسکوترها با تجهیزات فنی",
+     "جریمه به خاطر تیونینگ و نداشتن بیمه"
+    ]
+   },
+   "es": {
+    "title": "La policía de Núremberg va tras los patinetes trucados ilegalmente",
+    "text": "Las fuerzas de seguridad de Núremberg realizan controles contra los propietarios de patinetes con software modificado. Con la ayuda de equipos técnicos especiales, la policía comprueba la velocidad máxima de los vehículos eléctricos directamente en la calle. Conducir dispositivos desbloqueados que superan la velocidad legal permitida conlleva multas cuantiosas. Los infractores también tendrán que responder por la falta de seguro.",
+    "why": "Los aficionados a la velocidad en patinete eléctrico se enfrentan ahora a multas considerables.",
+    "bullets": [
+     "Controles policiales en carretera",
+     "Comprobación de la velocidad de los patinetes in situ",
+     "Multas por modificación ilegal y falta de seguro"
+    ]
    }
   },
   "posted": true,
@@ -1588,6 +2488,36 @@
      "Podrożało sprzątanie ulic",
      "Nowe stawki wejdą w życie",
      "Sprawdź rachunki za czynsz"
+    ]
+   },
+   "ro": {
+    "title": "Tarifele de curățenie stradală din Nürnberg vor crește în noul an",
+    "text": "Locuitorii din Nürnberg vor trebui să plătească mai mult anul viitor pentru serviciile municipale de curățenie și salubrizare a străzilor. Autoritățile orașului au aprobat noi tarife pentru taxele comunale, luând în considerare inflația și creșterea costurilor cu personalul. Modificările îi vor viza pe toți proprietarii de imobile și chiriașii ale căror costuri sunt incluse în întreținere. Sumele exacte vor fi menționate în facturile din ianuarie.",
+    "why": "Cheltuielile de întreținere pentru orășeni vor crește ușor.",
+    "bullets": [
+     "S-a scumpit curățenia stradală",
+     "Noile tarife vor intra în vigoare",
+     "Verificați facturile de la întreținere"
+    ]
+   },
+   "fa": {
+    "title": "تعرفه‌های نظافت خیابان‌ها در نورنبرگ در سال جدید افزایش می‌یابد",
+    "text": "ساکنان نورنبرگ در سال پیش رو باید هزینه‌های بیشتری برای خدمات نظافت خیابان‌ها و معابر شهری بپردازند. مقامات شهر با در نظر گرفتن تورم و هزینه‌های پرسنلی، تعرفه‌های جدیدی را برای عوارض شهری تصویب کرده‌اند. این تغییرات شامل حال همه مالکان املاک و مستاجرانی خواهد شد که هزینه‌هایشان در شارژ ساختمان محاسبه می‌شود. مبالغ دقیق پرداختی در قبض‌های ماه ژانویه درج خواهد شد.",
+    "why": "هزینه‌های خدماتی شهروندان کمی افزایش خواهد یافت.",
+    "bullets": [
+     "گران شدن نظافت خیابان‌ها",
+     "اجرایی شدن تعرفه‌های جدید",
+     "بررسی قبض‌های هزینه‌های جانبی"
+    ]
+   },
+   "es": {
+    "title": "Las tarifas de limpieza viaria en Núremberg subirán el próximo año",
+    "text": "Los vecinos de Núremberg tendrán que pagar más el próximo año por los servicios municipales de limpieza de calles y zonas públicas. Las autoridades de la ciudad han aprobado nuevas tarifas de tasas municipales teniendo en cuenta la inflación y el aumento de los costes de personal. Los cambios afectarán a todos los propietarios de viviendas y a los inquilinos cuyos gastos estén incluidos en los recibos de la comunidad. Las cantidades exactas se indicarán en las facturas de enero.",
+    "why": "Los gastos comunitarios para los ciudadanos aumentarán ligeramente.",
+    "bullets": [
+     "Encarecimiento de la limpieza viaria",
+     "Entrada en vigor de las nuevas tarifas",
+     "Revise los recibos de la comunidad"
     ]
    }
   },
@@ -1679,6 +2609,36 @@
      "Wyświetlanie opóźnień online",
      "Pomaga w dokładniejszym planowaniu podróży"
     ]
+   },
+   "ro": {
+    "title": "Noi panouri cu orarul în timp real au apărut în stațiile din Hanovra",
+    "text": "Compania de transport Üstra a instalat în Hanovra panouri electronice moderne destinate pasagerilor. Noile ecrane afișează informații actualizate privind întârzierile mijloacelor de transport în comun, în timp real. Dispozitivele funcționează pe baza unui sistem actualizat de monitorizare a tramvaielor și autobuzelor. Acest lucru ar trebui să îi ajute pe călători să își planifice mai precis călătoriile prin oraș.",
+    "why": "Acum va fi mai ușor să aflați despre întârzierile mijloacelor de transport direct din stații.",
+    "bullets": [
+     "Noi panouri Üstra în stații",
+     "Afișarea online a întârzierilor",
+     "Ajută la o mai bună planificare a călătoriilor"
+    ]
+   },
+   "fa": {
+    "title": "تابلوهای جدید زمان‌سنجی لحظه‌ای در ایستگاه‌های هانوفر نصب شد",
+    "text": "شرکت حمل‌ونقل اوسترا (Üstra) نمایشگرهای الکترونیکی مدرنی را برای مسافران در هانوفر نصب کرده است. این صفحه‌نمایش‌های جدید اطلاعات به‌روزی درباره تاخیرهای وسایل حمل‌ونقل عمومی به صورت لحظه‌ای نشان می‌دهند. این دستگاه‌ها با اتکا به سیستم به‌روزرسانی‌شده ردیابی قطارهای شهری و اتوبوس‌ها کار می‌کنند. این امر باید به مسافران کمک کند تا سفرهای خود را در سطح شهر با دقت بیشتری برنامه‌ریزی کنند.",
+    "why": "اکنون اطلاع از تاخیرهای وسایل نقلیه در ایستگاه‌ها ساده‌تر خواهد شد.",
+    "bullets": [
+     "تابلوهای جدید اوسترا در ایستگاه‌ها",
+     "نمایش آنلاین تاخیرها",
+     "کمک به برنامه‌ریزی دقیق‌تر سفرها"
+    ]
+   },
+   "es": {
+    "title": "Nuevos paneles en tiempo real en las paradas de Hannover",
+    "text": "La empresa de transportes Üstra ha instalado en Hannover modernos paneles electrónicos para los pasajeros. Las nuevas pantallas muestran información actualizada sobre los retrasos del transporte público en tiempo real. Los dispositivos funcionan con un sistema actualizado de seguimiento de tranvías y autobuses. Esto debería ayudar a los pasajeros a planificar con mayor precisión sus trayectos por la ciudad.",
+    "why": "Ahora será más fácil enterarse de los retrasos del transporte en las propias paradas.",
+    "bullets": [
+     "Nuevos paneles de Üstra en las paradas",
+     "Visualización de retrasos online",
+     "Ayuda a planificar los trayectos con mayor precisión"
+    ]
    }
   },
   "posted": true,
@@ -1767,6 +2727,36 @@
      "Autobusy zastąpiły pociągi S4",
      "Koszty osiągnęły 800 euro na pasażera",
      "Schemat transportowy uznany za nierentowny"
+    ]
+   },
+   "ro": {
+    "title": "Înlocuirea trenurilor cu autobuze pe linia S4 din Hanovra s-a dovedit prea scumpă",
+    "text": "Organizarea unor rute temporare de autobuz în locul trenurilor urbane S4 din Hanovra a generat costuri financiare serioase. Conform estimărilor specialiștilor, costul transportului per pasager s-a ridicat la aproximativ 800 de euro. Experții cataloghează această măsură drept un eșec economic, din cauza eficienței scăzute și a cheltuielilor mari plătite companiilor de transport. Pasagerii s-au plâns de disconfort și de durata mare a călătoriei.",
+    "why": "Demonstrează ineficiența soluțiilor temporare de transport în cazul înlocuirii trenurilor.",
+    "bullets": [
+     "Autobuzele au înlocuit trenurile S4",
+     "Costurile au ajuns la 800 de euro de pasager",
+     "Schema de transport a fost declarată neprofitabilă"
+    ]
+   },
+   "fa": {
+    "title": "جایگزینی اتوبوس‌ها به جای قطارهای خط S4 در هانوفر بسیار پرهزینه تمام شد",
+    "text": "راه‌اندازی خطوط موقت اتوبوس به جای قطارهای شهری S4 در هانوفر، هزینه‌های مالی سنگینی به همراه داشته است. بر اساس برآوردهای کارشناسان، هزینه جابجایی برای هر مسافر حدود ۸۰۰ یورو محاسبه شده است. کارشناسان به دلیل کارایی پایین و هزینه‌های گزاف پرداختی به شرکت‌های حمل‌ونقل، این اقدام را یک شکست اقتصادی می‌دانند. مسافران از ناراحتی و طولانی شدن زمان سفر شکایت داشتند.",
+    "why": "نشان‌دهنده ناکارآمدی راهکارهای موقت حمل‌ونقل هنگام جایگزینی قطارها است.",
+    "bullets": [
+     "اتوبوس‌ها جایگزین قطارهای S4 شدند",
+     "هزینه‌ها به ۸۰۰ یورو به ازای هر مسافر رسید",
+     "طرح حمل‌ونقل زیان‌ده اعلام شد"
+    ]
+   },
+   "es": {
+    "title": "Sustituir los trenes por autobuses en la línea S4 en Hannover ha salido demasiado caro",
+    "text": "El establecimiento de rutas temporales de autobús en sustitución de los trenes de cercanías S4 en Hannover ha supuesto un grave coste financiero. Según los cálculos de los especialistas, el coste de transporte por pasajero ascendió a unos 800 euros. Los expertos califican esta medida de fracaso económico debido a su baja eficacia y a los elevados gastos destinados a las empresas de transporte. Los pasajeros se quejaron de las molestias y de la larga duración del trayecto.",
+    "why": "Pone de manifiesto la ineficacia de las soluciones de transporte temporales al sustituir los trenes.",
+    "bullets": [
+     "Los autobuses sustituyen a los trenes S4",
+     "Los costes alcanzaron los 800 euros por pasajero",
+     "El sistema de transporte se considera deficitario"
     ]
    }
   },
@@ -1858,6 +2848,36 @@
      "Zniżki na meble tapicerowane",
      "Akcja trwa do wyczerpania zapasów"
     ]
+   },
+   "ro": {
+    "title": "Magazinul de mobilă Multipolster din Stuttgart a anunțat închiderea",
+    "text": "Cunoscutul magazin de mobilă Multipolster din Stuttgart organizează o lichidare de stocuri de amploare în legătură cu viitoarea închidere a punctului de lucru. Clienților li se oferă reduceri mari la întreaga gamă de mobilier tapițat și accesorii rămasă în stoc. Lichidarea de stoc va continua până la golirea completă a spațiilor de depozitare. Locuitorii din zonă pot achiziționa articole pentru locuință la prețuri reduse.",
+    "why": "O oportunitate bună de a cumpăra mobilă la reducere înainte ca magazinul să se închidă.",
+    "bullets": [
+     "Lichidare totală de stoc din cauza închiderii",
+     "Reduceri la mobilierul tapițat",
+     "Campania este valabilă până la epuizarea stocurilor"
+    ]
+   },
+   "fa": {
+    "title": "فروشگاه مبل مولتی‌پولستر در اشتوتگارت خبر از تعطیلی داد",
+    "text": "فروشگاه بزرگ مبلمان مولتی‌پولستر در اشتوتگارت به دلیل تعطیلی قریب‌الوقوع این شعبه، حراج گسترده‌ای را برگزار کرده است. تخفیف‌های چشمگیری روی تمامی اجناس باقی‌مانده شامل مبلمان راحتی و لوازم جانبی به مشتریان پیشنهاد می‌شود. این حراج تا تخلیه کامل انبارهای فروشگاه ادامه خواهد داشت. ساکنان محلی می‌توانند لوازم منزل را با قیمت‌های پایین‌تری تهیه کنند.",
+    "why": "فرصتی عالی برای خرید مبلمان تخفیف‌دار پیش از بسته شدن فروشگاه.",
+    "bullets": [
+     "حراج کامل به دلیل تعطیلی",
+     "تخفیف روی مبلمان راحتی",
+     "این طرح تا پایان موجودی انبارها برقرار است"
+    ]
+   },
+   "es": {
+    "title": "La tienda de muebles Multipolster en Stuttgart anuncia su cierre",
+    "text": "La gran tienda de muebles Multipolster en Stuttgart está llevando a cabo una gran liquidación debido a su inminente cierre. Se ofrecen grandes descuentos a los clientes en todo el surtido restante de muebles tapizados y accesorios. La liquidación de stock durará hasta que se vacíen por completo los almacenes. Los vecinos pueden adquirir artículos para el hogar a precios reducidos.",
+    "why": "Una buena oportunidad para comprar muebles con descuento antes de que cierre la tienda.",
+    "bullets": [
+     "Gran liquidación por cese de actividad",
+     "Descuentos en muebles tapizados",
+     "La oferta es válida hasta agotar existencias"
+    ]
    }
   },
   "posted": true,
@@ -1948,6 +2968,36 @@
      "Jedna osoba nie żyje, pięć rannych",
      "Możliwe korki i opóźnienia"
     ]
+   },
+   "ro": {
+    "title": "Un accident grav a blocat traficul pe autostrada din apropiere de Stuttgart",
+    "text": "Pe autostrada A8, în zona Leonberg de lângă Stuttgart, a avut loc un accident rutier major. În urma coliziunii, o persoană și-a pierdut viața, iar alte cinci au fost rănite grav sau ușor. La fața locului s-a format un câmp masiv de resturi, iar traficul a fost sever perturbat. Serviciile de urgență și poliția au acționat în zonă timp de mai multe ore.",
+    "why": "Șoferii trebuie să ia în considerare întârzieri și ambuteiaje pe acest tronson de autostradă.",
+    "bullets": [
+     "Accident pe autostrada A8",
+     "O persoană decedată, cinci răniți",
+     "Posibile ambuteiaje și întârzieri"
+    ]
+   },
+   "fa": {
+    "title": "تصادف مرگبار ترافیک اتوبان اطراف اشتوتگارت را مسدود کرد",
+    "text": "یک تصادف رانندگی سنگین در اتوبان A8 در منطقه لئونبرگ در نزدیکی اشتوتگارت رخ داد. بر اثر این سانحه، یک نفر جان باخت و پنج نفر دیگر با شدت‌های مختلف مصтуح شدند. میدان وسیعی از قطعات متلاشی‌شده در محل حادثه ایجاد شد و جریان ترافیک به‌طور قابل‌توجهی مختل گردید. نیروهای امدادی و پلیس ساعت‌ها در محل مشغول فعالیت بودند.",
+    "why": "رانندگان باید تاخیرها و ترافیک احتمالی در این محدوده از اتوبان را در نظر داشته باشند.",
+    "bullets": [
+     "تصادف در اتوبان A8",
+     "یک کشته، پنج مجروح",
+     "احتمال ترافیک و تاخیر"
+    ]
+   },
+   "es": {
+    "title": "Un accidente mortal bloquea el tráfico en la autopista cerca de Stuttgart",
+    "text": "Se ha producido un grave accidente de tráfico en la autopista A8, en la zona de Leonberg, cerca de Stuttgart. Como consecuencia del siniestro, una persona ha fallecido y otras cinco han resultado heridas de diversa consideración. En el lugar de los hechos se ha formado una enorme extensión de restos y la circulación se ha visto muy afectada. Los servicios de emergencia y la policía han trabajado en la zona durante varias horas.",
+    "why": "Los conductores deben prever retrasos y retenciones en este tramo de la vía.",
+    "bullets": [
+     "Accidente en la autopista A8",
+     "Un muerto y cinco heridos",
+     "Posibles retenciones y retrasos"
+    ]
    }
   },
   "posted": true,
@@ -2036,6 +3086,36 @@
      "Samoloty odleciały bez walizek",
      "Dotyczy lotów linii Condor i Eurowings",
      "Bagage zostanie dostarczony później"
+    ]
+   },
+   "ro": {
+    "title": "Probleme cu bagajele pe aeroportul din Düsseldorf înaintea sărbătorilor",
+    "text": "Aeroportul din Düsseldorf s-a confruntat cu perturbații majore în procesarea bagajelor. Companiile aeriene Condor și Eurowings au operat o parte din zboruri fără valizele pasagerilor la bord. Cauza o constituie defecțiunile tehnice și deficitul de personal din perioada de vârf de dinaintea sărbătorilor. Bagajele uitate vor fi livrate ulterior proprietarilor prin intermediul serviciilor de logistică.",
+    "why": "Pasagerii acestor zboruri vor fi nevoiți să aștepte separat livrarea bunurilor personale.",
+    "bullets": [
+     "Avioane decolate fără valize",
+     "Sunt vizate zborurile Condor și Eurowings",
+     "Bagajele vor fi livrate pasagerilor mai târziu"
+    ]
+   },
+   "fa": {
+    "title": "مشکلات بار در فرودگاه دوسلدورف در آستانه تعطیلات",
+    "text": "اختلالات جدی در پردازش چمدان‌ها در فرودگاه دوسلدورف رخ داد. شرکت‌های هواپیمایی کوندور (Condor) و یورووینگز (Eurowings) بخشی از پروازهای خود را بدون چمدان مسافران در هواپیما انجام دادند. دلیل این امر نواقص فنی و کمبود پرسنل در دوران اوج پیش از تعطیلات بوده است. خدمات لجستیک وعده داده‌اند که چمدان‌های جا مانده را بعداً به دست صاحبانشان برسانند.",
+    "why": "مسافران این پروازها مجبور خواهند بود تحویل وسایل خود را به طور جداگانه منتظر بمانند.",
+    "bullets": [
+     "پرواز هواپیماها بدون چمدان",
+     "تأثیر بر پروازهای کوندور و یورووینگز",
+     "تحویل بعدی چمدان‌ها به مسافران"
+    ]
+   },
+   "es": {
+    "title": "Problemas con el equipaje en el aeropuerto de Düsseldorf antes de las fiestas",
+    "text": "Se han registrado graves incidencias en la gestión de equipajes en el aeropuerto de Düsseldorf. Las aerolíneas Condor y Eurowings han operado parte de sus vuelos sin las maletas de los pasajeros a bordo. El motivo han sido los fallos técnicos y la escasez de personal en pleno periodo punta previo a las fiestas. Los servicios logísticos han prometido entregar el equipaje olvidado a sus propietarios más tarde.",
+    "why": "Los pasajeros de estos vuelos tendrán que esperar la entrega de sus pertenencias por separado.",
+    "bullets": [
+     "Aviones que despegaron sin maletas",
+     "Afectados los vuelos de Condor y Eurowings",
+     "El equipaje se entregará a los pasajeros más tarde"
     ]
    }
   },
@@ -2127,6 +3207,36 @@
      "Oczyść drzewko z ozdób",
      "Sprawdź datę dla swojego rejonu"
     ]
+   },
+   "ro": {
+    "title": "Serviciul de salubritate din Düsseldorf a publicat programul de colectare a brazilor de Crăciun",
+    "text": "Compania Awista a anunțat datele pentru colectarea brazilor de Crăciun în Düsseldorf pentru anul următor. Serviciile municipale vor ridica brazii festivi din toate cartierele orașului conform unui program stabilit. Locuitorii trebuie să scoată la timp brazii pe trotuar, fără nicio decorațiune sau beteală. Zilele exacte pentru fiecare cartier în parte pot fi consultate pe site-ul oficial al instituției.",
+    "why": "Vă ajută să scăpați de vechiul brad fără amenzi și bătăi de cap.",
+    "bullets": [
+     "Awista colectează brazii conform programului",
+     "Îndepărtați toată beteala de pe copac",
+     "Verificați data pentru cartierul dumneavoastră"
+    ]
+   },
+   "fa": {
+    "title": "سرویس خدمات شهری دوسلدورف برنامه جمع‌آوری درختان کریسمس را منتشر کرد",
+    "text": "شرکت آویستا (Awista) تاریخ‌های جمع‌آوری درختان کریسمس در دوسلدورف برای سال آینده را اعلام کرد. خدمات شهری، درختان جشن را در تمام مناطق شهر طبق برنامه زمان‌بندی‌شده جمع‌آوری خواهند کرد. ساکنان باید درختان را به موقع و بدون هیچ‌گونه تزئینات و روبانی کنار خیابان بگذارند. روزهای دقیق برای هر محله خاص را می‌توان در وب‌سایت رسمی این نهاد پیدا کرد.",
+    "why": "به خلاص شدن از دست درخت کهنه بدون جریمه و دردسر کمک می‌کند.",
+    "bullets": [
+     "جمع‌آوری درختان توسط Awista طبق برنامه",
+     "پاکسازی تمام تزئینات از روی درخت",
+     "بررسی تاریخ مربوط به محله خود"
+    ]
+   },
+   "es": {
+    "title": "El servicio municipal de Düsseldorf publica el calendario de recogida de árboles de Navidad",
+    "text": "La empresa Awista ha anunciado las fechas para la retirada de los árboles de Navidad en Düsseldorf de cara al próximo año. Los servicios municipales se llevarán los abetos festivos de todos los distritos de la ciudad según el calendario establecido. Los residentes deben sacar los árboles a la acera a su debido tiempo y sin ningún tipo de adorno oeshop o guirnalda. Los días exactos para cada barrio concreto se pueden consultar en la página web oficial del organismo.",
+    "why": "Ayuda a deshacerse del viejo árbol sin multas ni complicaciones.",
+    "bullets": [
+     "Awista retira los árboles según el calendario",
+     "Retire toda la decoración del árbol",
+     "Consulte la fecha para su barrio"
+    ]
    }
   },
   "posted": true,
@@ -2215,6 +3325,36 @@
      "Koncerty i imprezy w mieście",
      "Mecz drużyny Löwen",
      "Kup bilety z wyprzedzeniem"
+    ]
+   },
+   "ro": {
+    "title": "Unde ieșim la Frankfurt în perioada sărbătorilor de iarnă",
+    "text": "Frankfurtul a pregătit un program cultural bogat pentru sfârșitul lunii decembrie. Locuitorii și vizitatorii orașului pot participa la petreceri de Anul Nou, concerte festive, spectacole la operă și la meciul de pe teren propriu al echipei de hochei Löwen. Evenimentele se desfășoară în diverse locații din tot orașul înaintea sărbătorilor. Organizatorii recomandă achiziționarea biletelor în avans din cauza cererii ridicate.",
+    "why": "O selecție utilă de opțiuni pentru cei care nu s-au hotărât încă cum să-și petreacă zilele de sărbătoare.",
+    "bullets": [
+     "Concerte și petreceri în oraș",
+     "Meciul echipei Löwen",
+     "Cumpărați bilete din avans"
+    ]
+   },
+   "fa": {
+    "title": "کجا در فرانکفورت در تعطیلات سال نو برویم",
+    "text": "فرانکفورت برنامه فرهنگی غنی برای اواخر ماه دسامبر تدارک دیده است. ساکنان و بازدیدکنندگان شهر می‌توانند در مهمانی‌های سال نو، کنسرت‌های جشن، اجراها در سالن اپرا و مسابقه خانگی تیم هاکی لوون (Löwen) شرکت کنند. این رویدادها در آستانه تعطیلات در مکان‌های مختلفی در سراسر شهر برگزار می‌شوند. برگزارکنندگان به دلیل تقاضای بالا توصیه می‌کنند بلیت‌ها را از قبل تهیه کنید.",
+    "why": "مجموعه‌ای مفید از گزینه‌ها برای کسانی که هنوز تصمیم نگرفته‌اند روزهای تعطیل را چگونه بگذرانند.",
+    "bullets": [
+     "کنسرت‌ها و مهمانی‌ها در شهر",
+     "مسابقه تیم Löwen",
+     "خرید پیش از موعد بلیت‌ها"
+    ]
+   },
+   "es": {
+    "title": "Qué hacer en Frankfurt durante las fiestas navideñas",
+    "text": "Frankfurt ha preparado un nutrido programa cultural para finales de diciembre. Los residentes y visitantes de la ciudad pueden asistir a fiestas de Año Nuevo, conciertos festivos, funciones en la ópera y al partido en casa del equipo de hockey Löwen. Los eventos se reparten por varios puntos de toda la ciudad en vísperas de las fiestas. Los organizadores recomiendan adquirir las entradas con antelación debido a la gran demanda.",
+    "why": "Una selección útil de opciones para quienes aún no han decidido cómo pasar los días festivos.",
+    "bullets": [
+     "Conciertos y fiestas en la ciudad",
+     "Partido del equipo Löwen",
+     "Compre las entradas con antelación"
     ]
    }
   },
@@ -2306,6 +3446,36 @@
      "Wzmocnione środki bezpieczeństwa",
      "Weź pod uwagę zakazy używania fajerwerków"
     ]
+   },
+   "ro": {
+    "title": "Frankfurt se pregătește de Anul Nou cu efective sporite de poliție",
+    "text": "Orașele din landul Hessa se pregătesc la scară largă pentru noaptea de Revelion. În Frankfurt, 490 de angajați ai serviciilor de pompieri și urgență vor fi de serviciu. Acest indicator depășește de două ori numărul obișnuit de gardă pe timp de zi. Măsurile includ patrule suplimentare, interdicții privind utilizarea articolelor pirotehnice în anumite zone și protecția animalelor.",
+    "why": "În noaptea dintre ani vor fi mult mai multe sirene și controale pe străzile orașului.",
+    "bullets": [
+     "490 de salvatori de serviciu",
+     "Măsuri de securitate consolidate",
+     "Luați în considerare interdicțiile privind pirotehnica"
+    ]
+   },
+   "fa": {
+    "title": "فرانکفورت با حضور پررنگ‌تر نیروهای پلیس برای سال نو آماده می‌شود",
+    "text": "شهرهای ایالت هسن تدارکات گسترده‌ای برای شب سال نو دیده‌اند. خود شهر فرانکفورت شاهد حضور ۴۹۰ نفر از نیروهای آتش‌نشانی و خدمات امدادی در شیفت‌های کاری خواهد بود. این رقم بیش از دو برابر تعداد عادی روزانه افراد در حال آماده‌باش است. این اقدامات شامل گشت‌های اضافی، ممنوعیت استفاده از مواد محترقه در مناطق خاص و حفاظت از حیوانات است.",
+    "why": "در شب سال نو، آژیرها و بازرسی‌های بسیار بیشتری در خیابان‌های شهر وجود خواهد داشت.",
+    "bullets": [
+     "۴۹۰ امدادگر در حال آماده‌باش",
+     "اقداماتی امنیتی تشدیدشده",
+     "توجه به ممنوعیت‌های وسایل آتش‌بازی"
+    ]
+   },
+   "es": {
+    "title": "Frankfurt se prepara para Nochevieja con un despliegue policial reforzado",
+    "text": "Las ciudades del estado de Hesse se preparan a fondo para la celebración de la Nochevieja. En la propia Frankfurt, 490 efectivos de los bomberos y de los servicios de emergencia estarán de servicio. Esta cifra duplica con creces la dotación diaria habitual de guardia. Las medidas incluyen patrullas adicionales, la prohibición del uso de material pirotécnico en determinadas zonas y la protección de los animales.",
+    "why": "Durante la noche de fiesta habrá muchas más sirenas y controles en las calles de la ciudad.",
+    "bullets": [
+     "490 efectivos de emergencias de guardia",
+     "Medidas de seguridad reforzadas",
+     "Atención a las prohibiciones de pirotecnia"
+    ]
    }
   },
   "posted": true,
@@ -2396,6 +3566,36 @@
      "Dotyczy pracowników najemnych i przedsiębiorstw w Kolonii",
      "Skontaktuj się z działem kadr, aby aktywować świadczenie"
     ]
+   },
+   "ro": {
+    "title": "La Köln s-au explicat regulile privind compensarea cheltuielilor de masă pentru angajați",
+    "text": "Angajatorii din Köln au primit clarificări privind procedura de acordare a indemnizației de masă pentru angajați, scutită de taxe. Programul Essenszuschuss permite companiilor să deconteze cheltuielile de masă ale personalului în cantine sau restaurante la tarife fixe. Măsura are drept scop sprijinirea sectorului gastronomic al orașului și creșterea veniturilor reale ale angajaților fără majorarea bazei de impozitare. Beneficiul poate fi utilizat atât prin bonuri digitale, cât și prin contracte directe cu unitățile de alimentație publică.",
+    "why": "Angajații firmelor din Köln pot solicita angajatorului o indemnizație salarială suplimentară neimpozabilă.",
+    "bullets": [
+     "A fost clarificată procedura subvențiilor de masă pentru angajați",
+     "Vizează salariații și companiile din Köln",
+     "Contactați departamentul de resurse umane pentru activarea beneficiului"
+    ]
+   },
+   "fa": {
+    "title": "قوانین جبران هزینه‌های غذای کارکنان در کلن تشریح شد",
+    "text": "کارفرمایان کلن در مورد روند اعطای کمک‌هزینه غذای معاف از مالیات به کارکنان توضیحاتی دریافت کردند. برنامه Essenszuschuss به شرکت‌ها اجازه می‌دهد هزینه‌های ناهار پرسنل در غذاخوری‌ها یا رستوران‌ها را با نرخ‌های ثابت جبران کنند. این اقدام با هدف حمایت از بخش رستوران‌داری شهر و افزایش درآمد واقعی کارکنان بدون افزایش پایه مالیاتی انجام شده است. استفاده از این مزیت هم از طریق فیش‌های دیجیتال و هم قراردادهای مستقیم با مراکز غذایی امکان‌پذیر است.",
+    "why": "کارکنان شرکت‌های کلن می‌توانند از کارفرمای خود یک کمک‌هزینه حقوق اضافی معاف از مالیات درخواست کنند.",
+    "bullets": [
+     "روشن شدن روند یارانه‌های غذایی کارکنان",
+     "مربوط به کارمندان و شرکت‌های کلن",
+     "برای فعال‌سازی مزایا با بخش منابع انسانی تماس بگیرید"
+    ]
+   },
+   "es": {
+    "title": "Colonia aclara las normas sobre la compensación de gastos de manutención para los empleados",
+    "text": "Los empleadores de Colonia han recibido directrices sobre el procedimiento para conceder un complemento salarial exento de impuestos destinado a las comidas de los empleados. El programa Essenszuschuss permite a las empresas sufragar los gastos de comida del personal en cantinas o restaurantes a tarifas fijas. La medida pretende apoyar al sector gastronómico de la ciudad e incrementar los ingresos netos de los trabajadores sin elevar la base impositiva. Esta ventaja puede aplicarse tanto mediante vales digitales como a través de contratos directos con locales de restauración.",
+    "why": "Los empleados de las empresas de Colonia pueden solicitar a su empleador un complemento salarial adicional libre de impuestos.",
+    "bullets": [
+     "Aclarado el procedimiento de los subsidios de comida para empleados",
+     "Afecta a los trabajadores por cuenta ajena y a las empresas de Colonia",
+     "Contacte con recursos humanos para solicitar la prestación"
+    ]
    }
   },
   "posted": true,
@@ -2485,6 +3685,36 @@
      "Monachium rozstrzygnie losy wniosku olimpijskiego wiosną",
      "Dotyczy mieszkańców miasta i podatników",
      "Śledź decyzje rady miasta"
+    ]
+   },
+   "ro": {
+    "title": "München se pregătește pentru etapa de primăvară a luptei pentru organizarea Jocurilor Olimpice",
+    "text": "Administrația orașului München așteaptă sosirea primăverii pentru a promova candidatura la organizarea Jocurilor Olimpice. Anterior, proiectul a stârnit controverse printre ecologiști și fracțiunile politice din cauza costurilor potențiale. În primăvară se va ști dacă inițiativa va trece în faza consultărilor oficiale și a referendumului.",
+    "why": "O posibilă depunere a candidaturii va atrage lucrări majore de infrastructură și dezbateri în cadrul unui referendum local.",
+    "bullets": [
+     "München va stabili soarta candidaturii olimpice în primăvară",
+     "Vizează locuitorii orașului și contribuabilii",
+     "Urmăriți deciziile consiliului municipal"
+    ]
+   },
+   "fa": {
+    "title": "مونیخ برای مرحله بهاری تلاش جهت میزبانی المپیک آماده می‌شود",
+    "text": "شهرداری مونیخ منتظر فرا رسیدن بهار است تا درخواست میزبانی بازی‌های المپیک را پیش ببرد. پیش از این، این پروژه به دلیل هزینه‌های احتمالی جنجال‌هایی را میان مدافعان محیط‌زیست و جناح‌های سیاسی برانگیخته بود. در بهار مشخص خواهد شد که آیا این ابتکار عمل وارد مرحله مشاوره رسمی و همه‌پرسی می‌شود یا خیر.",
+    "why": "نامزدی احتمالی مستلزم پروژه‌های عمرانی زیرساختی گسترده و بحث و گفتگو در همه‌پرسی شهری خواهد بود.",
+    "bullets": [
+     "تعیین تکلیف درخواست المپیکی مونیخ در بهار",
+     "مربوط به شهروندان و مالیات‌دهندگان",
+     "پیگیر تصمیمات شورای شهر باشید"
+    ]
+   },
+   "es": {
+    "title": "Múnich se prepara para la fase primaveral de su carrera olímpica",
+    "text": "El ayuntamiento de Múnich espera la llegada de la primavera para impulsar su candidatura a los Juegos Olímpicos. Anteriormente, el proyecto generó polémica entre los ecologistas y los grupos políticos debido a los costes potenciales. En primavera se sabrá si la iniciativa pasa a la fase de consultas oficiales y referéndum.",
+    "why": "Una posible presentación de la candidatura conllevará obras públicas a gran escala y un debate en referéndum local.",
+    "bullets": [
+     "Múnich decidirá el destino de su candidatura olímpica en primavera",
+     "Afecta a los ciudadanos y contribuyentes",
+     "Siga de cerca las decisiones del ayuntamiento"
     ]
    }
   },
@@ -2577,6 +3807,36 @@
      "Dotyczy widzów pokazów w Maxvorstadt",
      "Przybywaj na wydarzenia wcześniej z powodu kontroli"
     ]
+   },
+   "ro": {
+    "title": "Activiștii au încercat să perturbe premieră de la Circus Krone",
+    "text": "Aktiviștii pentru drepturile animalelor au organizat un protest în timpul premierei de la Circus Krone din München, pe Marsstraße. Mai mulți activiști au desfășurat pancarte împotriva folosirii animalelor sălbatice în manej și au scandat lozinci în fața sălii de spectacol. Serviciul de securitate i-a evacuat prompt pe protestatari din clădire, după care spectacolul a continuat în mod normal. Poliția a înregistrat datele participanților la incident.",
+    "why": "Spectatorii care merg la circ ar trebui să ia în considerare posibile întârzieri la intrare din cauza controalelor sporite.",
+    "bullets": [
+     "Protest la premieră la Circus Krone",
+     "Vizează spectatorii din cartierul Maxvorstadt",
+     "Veniți la evenimente din timp din cauza controalelor"
+    ]
+   },
+   "fa": {
+    "title": "تلاش فعالان برای بر هم زدن اجرای افتتاحیه در سیرک کرونه",
+    "text": "حامیان حقوق حیوانات در جریان نمایش افتتاحیه در سیرک کرونه (Circus Krone) مونیخ واقع در خیابان مارس‌اشتراسه (Marsstraße) دست به اعتصاب زدند. چند فعال پلاکاردهایی علیه استفاده از حیوانات وحشی در رینگ سیرک باز کردند و در مقابل تماشاگران شعار دادند. نیروهای امنیتی به سرعت متخلفان را از ساختمان خارج کردند و پس از آن برنامه به روال عادی ادامه یافت. پلیس مشخصات شرکت‌کنندگان در این حادثه را ثبت کرد.",
+    "why": "بازدیدکنندگان از برنامه‌های سیرک باید تاخیرهای احتمالی در ورودی به دلیل کنترل‌های تشدیدشده را در نظر داشته باشند.",
+    "bullets": [
+     "اعتراض در مراسم افتتاحیه سیرک کرونه",
+     "مربوط به مخاطبان در منطقه مکس‌فورشتات",
+     "به دلیل بازرسی‌ها زودتر در محل حاضر شوید"
+    ]
+   },
+   "es": {
+    "title": "Activistas intentan boicotear el estreno en el Circus Krone",
+    "text": "Activistas defensores de los derechos de los animales se han manifestado durante la función de estreno en el Circus Krone de Múnich, situado en la calle Marsstraße. Varios manifestantes desplegaron pancartas contra el uso de animales salvajes en la pista y corearon consignas frente al público. El servicio de seguridad desalojó rápidamente a los infractores del edificio, tras lo cual la representación continuó con normalidad. La policía tomó los datos de los implicados en el incidente.",
+    "why": "Los asistentes a los espectáculos circenses deben prever posibles retrasos en la entrada debido a los controles reforzados.",
+    "bullets": [
+     "Protesta durante el estreno en el Circus Krone",
+     "Afecta a los espectadores en Maxvorstadt",
+     "Llegue a los eventos con antelación debido a los controles"
+    ]
    }
   },
   "posted": true,
@@ -2666,6 +3926,36 @@
      "W berlińskich noclegowniach brakuje miejsc dla osób na wózkach",
      "Dotyczy służb socjalnych i bezdomnych o ograniczonej mobilności",
      "Informacje o dostępnych ośrodkach uzyskasz w Kältehilfe"
+    ]
+   },
+   "ro": {
+    "title": "Berlinul a anunțat un deficit de adăposturi și grupuri sanitare accesibile pentru persoanele cu dizabilități",
+    "text": "Serviciile sociale din Berlin se confruntă cu o lipsă acută de aziluri adaptate pentru persoanele fără adăpost care se deplasează în scaune cu rotile. Potrivit cantinelor sociale și centrelor de igienă, între 10 și 20 la sută dintre vizitatori au mobilitate redusă. În oraș practic nu există adăposturi dotate cu rampă și zone sanitare amenajate pentru această categorie de persoane. Inițiativele voluntare fac apel la Senat să aloce fonduri pentru crearea unui mediu accesibil.",
+    "why": "Problema subliniază necesitatea adaptării infrastructurii sociale urbane la nevoile cetățenilor cu mobilitate redusă.",
+    "bullets": [
+     "Adăposturile din Berlin duc lipsă de locuri pentru utilizatorii de scaune cu rotile",
+     "Vizează serviciile sociale și oamenii străzii cu mobilitate redusă",
+     "Informații despre centrele accesibile pot fi obținute prin Kältehilfe"
+    ]
+   },
+   "fa": {
+    "title": "برلین از کمبود پناهگاه‌ها و توالت‌های مناسب برای معلولان خبر داد",
+    "text": "نهادهای اجتماعی برلین با کمبود شدید اقامتگاه‌های مناسب‌سازی‌شده برای افراد بی‌سرپناهی که از صندلی چرخدار استفاده می‌کنند، مواجه هستند. بر اساس آمارهای مراکز توزیع غذا و خدمات بهداشتی، بین ۱۰ تا ۲۰ درصد از مراجعان دارای محدودیت حرکتی هستند. در این شهر عملاً هیچ پناهگاهی با رمپ و مناطق بهداشتی مجهز برای این دسته از افراد وجود ندارد. ابتکارات مردمی و داوطلبانه از سنای شهر خواسته‌اند بودجه‌ای را برای ایجاد محیطی دسترس‌پذیر اختصاص دهد.",
+    "why": "این مسئله بر لزوم تطبیق زیرساخت‌های اجتماعی شهری با نیازهای شهروندان کم‌توان تأکید می‌کند.",
+    "bullets": [
+     "کمبود جایگاه برای افراد ویلچری در پناهگاه‌های برلین",
+     "مربوط به نهادهای اجتماعی و بی‌سرپناهان کم‌توان",
+     "اطلاعات درباره مراکز قابل دسترس را از Kältehilfe جویا شوید"
+    ]
+   },
+   "es": {
+    "title": "Berlín denuncia la escasez de refugios y baños accesibles",
+    "text": "Los servicios sociales de Berlín se enfrentan a una aguda escasez de albergues adaptados para personas sin hogar que se desplazan en silla de ruedas. Según los comedores sociales y centros de higiene, entre el 10 y el 20 por ciento de los visitantes tienen movilidad reducida. Prácticamente no existen en la ciudad refugios con rampas y zonas sanitarias equipadas para este colectivo. Las iniciativas de voluntariado piden al Senado que destine financiación para crear un entorno accesible.",
+    "why": "El problema pone de manifiesto la necesidad de adaptar la infraestructura social urbana a las necesidades de los ciudadanos con movilidad reducida.",
+    "bullets": [
+     "Faltan plazas para usuarios de sillas de ruedas en los albergues de Berlín",
+     "Afecta a los servicios sociales y a las personas sin hogar con movilidad reducida",
+     "Consulte información sobre centros accesibles a través de Kältehilfe"
     ]
    }
   },
@@ -2757,6 +4047,36 @@
      "Dotyczy kinomanów i gości Berlina",
      "Załóż konto w systemie biletowym z wyprzedzeniem"
     ]
+   },
+   "ro": {
+    "title": "Începerea vânzării biletelor pentru Festivalul de Film Berlinale a fost programată pentru februarie",
+    "text": "Organizatorii Festivalului Internațional de Film de la Berlin, Berlinale, au anunțat calendarul vânzărilor în avans a biletelor și prețurile pentru proiecții. Vânzarea oficială a biletelor pentru public va începe în februarie prin intermediul platformelor online ale festivalului. Cinefililor li se vor propune atât bilete individuale pentru proiecțiile de premieră, cât și abonamente pentru secțiunile speciale ale programului. Evenimentele vor avea loc, ca de obicei, în cinematografele centrale ale orașului.",
+    "why": "Spectatorii ar trebui să se înregistreze din timp în sistemul de bilete, deoarece proiecțiile populare sunt epuizate în câteva minute.",
+    "bullets": [
+     "Vânzarea biletelor pentru Berlinale se va deschide în februarie",
+     "Vizează cinefilii și vizitatorii Berlinului",
+     "Creați-vă din timp un cont în sistemul de bilete"
+    ]
+   },
+   "fa": {
+    "title": "آغاز بلیت‌فروشی جشنواره فیلم برلیناله برای ماه فوریه برنامه‌ریزی شد",
+    "text": "برگزارکنندگان جشنواره بین‌المللی فیلم برلین (برلیناله) تقویم پیش‌فروش بلیت‌ها و قیمت سانس‌ها را اعلام کردند. فروش رسمی بلیت برای مخاطبان در ماه فوریه از طریق سرویس‌های آنلاین جشنواره آغاز خواهد شد. به سینما دوستان هم بلیت‌های انفرادی برای نمایش‌های افتتاحیه و هم بلیت‌های فصلی برای بخش‌های ویژه برنامه پیشنهاد می‌شود. این رویدادها طبق سنت همیشگی در سینماهای مرکزی شهر برگزار خواهند شد.",
+    "why": "تماشاگران باید از قبل در سیستم بلیت‌فروشی ثبت‌نام کنند زیرا نمایش‌های محبوب در عرض چند دقیقه فروخته می‌شوند.",
+    "bullets": [
+     "آغاز بلیت‌فروشی برلیناله در ماه فوریه",
+     "مربوط به دوستداران سینما و مهمانان برلین",
+     "از قبل در سیستم بلیت‌فروشی حساب کاربری بسازید"
+    ]
+   },
+   "es": {
+    "title": "El inicio de la venta de entradas para la Berlinale se fija en febrero",
+    "text": "Los organizadores del Festival Internacional de Cine de Berlín, la Berlinale, han anunciado el calendario de venta anticipada de entradas y los precios de las proyecciones. La venta oficial de entradas para el público general comenzará en febrero a través de las plataformas online del festival. A los cinéfilos se les ofrecerán tanto entradas individuales para las proyecciones de estreno como abonos para secciones especiales del programa. Los eventos se celebrarán tradicionalmente en las salas de cine del centro de la ciudad.",
+    "why": "Los espectadores deben registrarse con antelación en el sistema de venta, ya que las proyecciones populares se agotan en pocos minutos.",
+    "bullets": [
+     "La venta de entradas para la Berlinale se abrirá en febrero",
+     "Afecta a los aficionados al cine y visitantes de Berlín",
+     "Cree una cuenta en el sistema de venta de entradas con antelación"
+    ]
    }
   },
   "posted": true,
@@ -2846,6 +4166,36 @@
      "Wyznaczono miejsca zabaw noworocznych w Wandsbek",
      "Dotyczy mieszkańców dzielnicy Wandsbek",
      "Weź pod uwagę lokalne przepisy dotyczące fajerwerków"
+    ]
+   },
+   "ro": {
+    "title": "Sărbătorirea Anului Nou în Hamburg: program pentru cartierul Wandsbek",
+    "text": "În cartierul Wandsbek au fost stabilite locațiile și formatele pentru organizarea sărbătorilor de Anul Nou. Serviciile municipale și organizatorii au pregătit evenimente locale pentru locuitorii care doresc să sărbătorească Anul Nou în propriul cartier, fără a face o călătorie în centru. Programul include zone publice cu restricții privind utilizarea articolelor pirotehnice de dragul siguranței participanților. Transportul public din cartier va circula după un program special.",
+    "why": "Locuitorii din nord-estul Hamburgului își pot planifica seara de sărbătoare în limitele sectorului lor.",
+    "bullets": [
+     "Au fost stabilite locurile pentru festivitățile de Anul Nou în Wandsbek",
+     "Vizează locuitorii cartierului Wandsbek",
+     "Luați în considerare regulile locale privind pirotehnica"
+    ]
+   },
+   "fa": {
+    "title": "جشن سال نو در هامبورگ: برنامه‌های منطقه واندس‌بک",
+    "text": "مکان‌ها و قالب‌های برگزاری جشن‌های سال نو در منطقه واندس‌بک (Wandsbek) تعیین شد. خدمات شهری و برگزارکنندگان، رویدادهای محلی را برای ساک دوستانی که می‌خواهند سال نو را در محله خود و بدون سفر به مرکز شهر جشن بگیرند، تدارک دیده‌اند. این برنامه شامل مناطق عمومی با محدودیت‌هایی در استفاده از مواد محترقه به خاطر ایمنی شرکت‌کنندگان است. حمل‌ونقل عمومی این منطقه بر اساس جدول زمانی ویژه‌ای کار خواهد کرد.",
+    "why": "ساکنان شمال شرقی هامبورگ می‌توانند شب جشن خود را در محدوده منطقه خود برنامه‌ریزی کنند.",
+    "bullets": [
+     "تعیین مکان‌های جشن سال نو در Wandsbek",
+     "مربوط به ساکنان منطقه Wandsbek",
+     "قوانین محلی مربوط به مواد آتش‌بازی را در نظر بگیرید"
+    ]
+   },
+   "es": {
+    "title": "Celebración de Año Nuevo en Hamburgo: programa para el distrito de Wandsbek",
+    "text": "Se han determinado las ubicaciones y los formatos para la celebración de las fiestas de Año Nuevo en el distrito de Wandsbek. Los servicios municipales y los organizadores han preparado actos locales para los residentes que deseen celebrar el Año Nuevo en su propio barrio sin tener que desplazarse al centro. El programa incluye zonas públicas con restricciones en el uso de material pirotécnico en aras de la seguridad de los asistentes. El transporte público del distrito funcionará con un horario especial.",
+    "why": "Los residentes del noreste de Hamburgo pueden planificar su noche festiva dentro de los límites de su distrito.",
+    "bullets": [
+     "Determinados los lugares de celebración en Wandsbek",
+     "Afecta a los residentes del distrito de Wandsbek",
+     "Tenga en cuenta las normas locales sobre pirotecnia"
     ]
    }
   },
@@ -2938,6 +4288,36 @@
      "Dotyczy mieszkańców dzielnicy Eimsbüttel",
      "Śledź konsultacje społeczne dotyczące projektu"
     ]
+   },
+   "ro": {
+    "title": "Proiectul de construcții de pe Kieler Straße din Hamburg a fost modificat",
+    "text": "Autoritățile orașului Hamburg au prezentat planurile revizuite pentru dezvoltarea teritoriului de pe Kieler Straße, în urma disputelor legate de înălțimea clădirilor. Proiectanții au reevaluat parametrii etajelor pentru a integra noile imobile în arhitectura existentă din cartierul Eimsbüttel. Pe teren este planificată construirea de spații rezidențiale și comerciale, ținându-se cont de dorințele localnicilor. Planul actualizat a fost înaintat spre aprobare consiliului districtual.",
+    "why": "Planurile vor determina densitatea construcțiilor și apariția de noi locuințe de-a lungul unei artere de circulație majore.",
+    "bullets": [
+     "A fost revizuită înălțimea clădirilor de pe Kieler Straße",
+     "Vizează locuitorii cartierului Eimsbüttel",
+     "Urmăriți dezbaterile publice pe marginea proiectului"
+    ]
+   },
+   "fa": {
+    "title": "طرح ساخت‌وساز در امتداد خیابان کیلر اشتراسه در هامبورگ تغییر کرد",
+    "text": "مقامات شهر هامبورگ پس از بحث و جدل بر سر ارتفاع ساختمان‌ها، برنامه‌های اصلاح‌شده‌ای را برای توسعه محوطه خیابان کیلر اشتراسه (Kieler Straße) ارائه دادند. طراحان پارامترهای تعداد طبقات را بازنگری کردند تا ساختمان‌های جدید را با بافت پیرامونی منطقه آیمزبوتل (Eimsbüttel) هماهنگ کنند. ساخت فضاهای مسکونی و تجاری با در نظر گرفتن خواسته‌های ساکنان محلی در این قطعه زمین برنامه‌ریزی شده است. طرح به‌روزرسانی‌شده برای تایید به شورای منطقه فرستاده شده است.",
+    "why": "این برنامه‌ها تراکم ساخت‌وساز و ظهور مسکن جدید در امتداد یک شریان حمل‌ونقل اصلی را تعیین خواهد کرد.",
+    "bullets": [
+     "بازنگری ارتفاع ساختمان‌ها در Kieler Straße",
+     "مربوط به ساکنان منطقه Eimsbüttel",
+     "جلسات استماع عمومی طرح را دنبال کنید"
+    ]
+   },
+   "es": {
+    "title": "Modifican el proyecto urbanístico de la Kieler Straße en Hamburgo",
+    "text": "Las autoridades de la ciudad de Hamburgo han presentado los planes revisados para el desarrollo de los terrenos de la Kieler Straße tras las disputas sobre la altura de los edificios. Los planificadores han rediseñado los parámetros de altura para integrar los nuevos inmuebles en el entorno arquitectónico del distrito de Eimsbüttel. En la parcela está prevista la construcción de espacios residenciales y comerciales, teniendo en cuenta los deseos de los vecinos. El plan actualizado ha sido remitido al consejo de distrito para su aprobación.",
+    "why": "Los planes determinarán la densidad urbanística y la creación de nuevas viviendas a lo largo de esta importante arteria de tráfico.",
+    "bullets": [
+     "Revisada la altura de los edificios en la Kieler Straße",
+     "Afecta a los residentes del distrito de Eimsbüttel",
+     "Siga de cerca las audiencias públicas del proyecto"
+    ]
    }
   },
   "posted": true,
@@ -3027,6 +4407,36 @@
      "Zamknięto ponad 50 świątyń katolickich",
      "Dotyczy wiernych katolickich w różnych regionach",
      "Sprawdź adresy najbliższych czynnych parafii"
+    ]
+   },
+   "ro": {
+    "title": "Peste 50 de biserici catolice s-au închis în Germania în ultimul an",
+    "text": "Biserica Catolică din Germania a scos din uz peste cincizeci de lăcașuri de cult în ultimul an. Principalele motive sunt scăderea numărului de enoriași și lipsa fondurilor pentru întreținerea costisitoare a clădirilor istorice. O parte din spațiile eliberate vor fi transformate în centre comunitare, locuințe sau vor fi vândute. Procesul de închidere a parohiilor continuă în întreaga țară.",
+    "why": "Enoriașii bisericilor închise vor fi nevoiți să caute alte lăcașuri funcționale în vecinătate.",
+    "bullets": [
+     "Peste 50 de lăcașuri catolice închise",
+     "Afectează enoriașii catolici din diferite regiuni",
+     "Verificați adresele celor mai apropiate parohii active"
+    ]
+   },
+   "fa": {
+    "title": "بیش از ۵۰ کلیسای کاتولیک در آلمان ظرف یک سال تعطیل شدند",
+    "text": "کلیسای کاتولیک در آلمان طی سال گذشته بیش از پنجاه ساختمان مذهبی را از رده خارج کرد. دلایل اصلی این تصمیم، کاهش شمار مؤمنان و کمبود بودجه برای نگهداری پرهزینه اماکن تاریخی است. بخشی از فضاهای آزادشده قرار است به مراکز عمومی یا مسکن تبدیل شده و یا به فروش برسند. روند تعطیلی این جوامع مدنی در سراسر کشور ادامه دارد.",
+    "why": "مؤمنان کلیساهای تعطیل‌شده باید به دنبال مکان‌های مذهبی فعال دیگر در محله خود باشند.",
+    "bullets": [
+     "تعطیلی بیش از ۵۰ کلیسای کاتولیک",
+     "شامل حال مؤمنان کاتولیک در مناطق مختلف",
+     "آدرس نزدیک‌ترین کلیساهای فعال را بررسی کنید"
+    ]
+   },
+   "es": {
+    "title": "Más de 50 iglesias católicas cerraron en Alemania en un año",
+    "text": "La Iglesia católica en Alemania ha dejado de utilizar más de cincuenta templos durante el último año. Los motivos principales son la disminución de feligreses y la falta de fondos para el costoso mantenimiento de los edificios históricos. Parte de los espacios liberados se planea convertir en centros comunitarios, viviendas o venderlos. El proceso de cierre de parroquias continúa en todo el país.",
+    "why": "Los feligreses de las iglesias cerradas tendrán que buscar otros templos abiertos en el vecindario.",
+    "bullets": [
+     "Más de 50 templos católicos cerrados",
+     "Afecta a los feligreses católicos de varias regiones",
+     "Consulta las direcciones de las parroquias activas más cercanas"
     ]
    }
   },
@@ -3119,6 +4529,36 @@
      "Dotyczy początkujących specjalistów i stażystów",
      "Weź pod uwagę tę kwotę przy wyborze programu Ausbildung"
     ]
+   },
+   "ro": {
+    "title": "Salariul minim pentru stagiari în Germania va fi de cel puțin 764 de euro pe lună",
+    "text": "Ucenicii din producție și companii din Germania vor primi garantat cel puțin 764 de euro în primul an de formare. Pragul stabilit prin lege determină nivelul minim al plăților înainte de deducerea impozitelor și contribuțiilor. Suma netă exactă va depinde de clasa de impozitare și de asigurarea specifică a stagiarului. Această regulă protejează tinerii specialiști de tarifele sub nivelul pieței la începutul carierei.",
+    "why": "Familiile cu studenți și elevi care aleg sistemul dual de învățământ își vor putea planifica bugetul cu mai multă precizie.",
+    "bullets": [
+     "S-a introdus un minim garantat de la 764 de euro",
+     "Vizează tinerii specialiști și stagiarii",
+     "Luați în calcul această sumă când alegeți un program Ausbildung"
+    ]
+   },
+   "fa": {
+    "title": "حداقل دستمزد کارآموزی در آلمان از ۷۶۴ یورو در ماه آغاز می‌شود",
+    "text": "کارآموزان در بخش تولید و شرکت‌های آلمان در سال اول آموزش خود حداقل ۷۶۴ یورو به صورت تضمینی دریافت خواهند کرد. آستانه تعیین‌شده قانونی، حداقل میزان پرداخت پیش از کسر مالیات و عوارض را مشخص می‌کند. مبلغ دقیق خالص دریافتی به کلاس مالیاتی و بیمه مشخص کارآموز بستگی دارد. این قانون از متخصصان جوان در شروع مسیر شغلی در برابر نرخ‌های ناعادلانه محافظت می‌کند.",
+    "why": "خانواده‌های دارای دانشجو و دانش‌آموز که سیستم آموزش دوگانه را انتخاب می‌کنند، می‌توانند بودجه خود را دقیق‌تر برنامه‌ریزی کنند.",
+    "bullets": [
+     "معرفی حداقل مبلغ تضمین‌شده ۷۶۴ یورویی",
+     "مربوط به متخصصان جوان و کارآموزان",
+     "این مبلغ را هنگام انتخاب دوره Ausbildung در نظر بگیرید"
+    ]
+   },
+   "es": {
+    "title": "La remuneración mínima para aprendices en Alemania será de al menos 764 euros al mes",
+    "text": "Los aprendices en la industria y empresas en Alemania recibirán garantizados al menos 764 euros en su primer año de formación. El umbral establecido por ley determina el monto mínimo de pago antes de impuestos y cotizaciones. La cantidad neta exacta dependerá de la clase fiscal y del seguro específico del aprendiz. La norma protege a los jóvenes profesionales de tarifas reducidas al inicio de su carrera.",
+    "why": "Las familias con estudiantes y jóvenes que elijan la formación dual podrán planificar su presupuesto con mayor precisión.",
+    "bullets": [
+     "Se introduce un mínimo garantizado desde 764 euros",
+     "Afecta a jóvenes profesionales y aprendices",
+     "Ten en cuenta esta cantidad al elegir un programa de Ausbildung"
+    ]
    }
   },
   "posted": true,
@@ -3209,6 +4649,36 @@
      "Zmieniają się taryfy komunalne i składki ubezpieczeniowe",
      "Dotyczy wszystkich pracujących i płatników rachunków",
      "Sprawdź aktualne paski wypłat"
+    ]
+   },
+   "ro": {
+    "title": "Salarii, asigurări de sănătate și electricitate: modificări cheie în Germania",
+    "text": "În Germania intră în vigoare noi reguli care afectează veniturile angajaților, contribuțiile la asigurările de sănătate și facturile la energie electrică. Reformele au rolul de a atenua povara financiară asupra consumatorilor pe fondul inflației și al modificării tarifelor. Locuitorii ar trebui să își verifice fluturașii de salariu și contractele pentru utilități. Noile reglementări vizează majoritatea gospodăriilor din țară.",
+    "why": "Schimbările vor afecta în mod direct bugetul lunar al majorității familiilor din Germania.",
+    "bullets": [
+     "Se schimbă tarifele pentru utilități și contribuțiile la asigurări",
+     "Vizează toți angajații și plătitorii de facturi",
+     "Verificați notele de plată actualizate"
+    ]
+   },
+   "fa": {
+    "title": "دستمزدها، بیمه درمانی و برق: تغییرات کلیدی در آلمان",
+    "text": "قوانین جدیدی در آلمان به اجرا درمی‌آیند که درآمد کارمندان، حق بیمه درمانی و قبوض برق را تحت تأثیر قرار می‌دهند. هدف از این اصلاحات، تعدیل فشار مالی بر مصرف‌کنندگان در پس‌زمینه تورم و تغییر تعرفه‌هاست. ساکنان باید فیش‌های حقوقی و قراردادهای خدمات شهری خود را بررسی کنند. این مقررات جدید بیشتر خانوارهای کشور را در بر می‌گیرد.",
+    "why": "این تغییرات به‌طور مستقیم بر بودجه ماهانه بیشتر خانواده‌ها در آلمان تأثیر خواهد گذاشت.",
+    "bullets": [
+     "تغییر تعرفه‌های خدمات شهری و حق بیمه",
+     "مربوط به تمام شاغلان و پرداخت‌کنندگان قبوض",
+     "فیش‌های محاسبه هزینه‌های خود را به‌روز بررسی کنید"
+    ]
+   },
+   "es": {
+    "title": "Salarios, seguro médico y electricidad: cambios clave en Alemania",
+    "text": "Entran en vigor en Alemania nuevas normas que afectan los ingresos de los trabajadores, las cotizaciones al seguro médico y las facturas de electricidad. Las reformas buscan ajustar la carga financiera de los consumidores frente a la inflación y la variación de tarifas. Los residentes deben revisar sus nóminas y los contratos de servicios públicos. Las novedades afectan a la mayoría de los hogares del país.",
+    "why": "Los cambios afectarán directamente el presupuesto mensual de la mayoría de las familias en Alemania.",
+    "bullets": [
+     "Cambian las tarifas de servicios y las cotizaciones de seguros",
+     "Afecta a todos los trabajadores y pagadores de facturas",
+     "Revisa tus recibos de cálculo actualizados"
     ]
    }
   },
