@@ -1,5 +1,319 @@
 [
  {
+  "id": "0e933656015f67c8",
+  "city": "koeln",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-keln-rasshiryaet-zony-zapreta-na-zapusk-petard-v-novogodnyuyu-noch-0e93",
+  "source": "Radio Köln",
+  "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGkxZERNdVRybWEtUDlfUEFpLU5GWExtbDJzY1hHeEFIREV3Zl9zLVZKY2w5UTdWUzVmeFBhZmtHQlhXN0ZfLXlxTEJYeGlvaEtLOUNVbEVNanlUWE1MVXZzWERoMFJMOVlaRFNlSTRTRG1aX2NMbVpCSVJaVjR4ak1FSzk?oc=5",
+  "tags": [
+   "безопасность",
+   "законы"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "innenstadt",
+  "src_title": "Stadt weitet Böllerverbotszonen aus - Radio Köln",
+  "tr": {
+   "ru": {
+    "title": "Кёльн расширяет зоны запрета на запуск петард в новогоднюю ночь",
+    "text": "Городские власти Кёльна увеличили количество территорий, где категорически запрещено использовать пиротехнику в период новогодних праздников. Новые ограничения вводятся на ряде популярных площадей и уязвимых для пожаров участках. Нарушителям запрета грозят крупные штрафы от полиции.",
+    "why": "Нельзя запускать фейерверки в центральных зонах города.",
+    "bullets": [
+     "Расширены зоны запрета салютов",
+     "За нарушение грозит штраф",
+     "Проверьте карту разрешенных мест"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "b7af8c5d15143772",
+  "city": "koeln",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-glavnyy-vokzal-kelna-zakroyut-na-masshtabnyy-remont-v-yanvare-b7af",
+  "source": "RUHR24",
+  "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemZMbnNQbjFrSUkxRExsTTZvSHlqcHAyOG81QVY5ZjB4NndMZEdMY3dhdkZibFdac1c3MkloTUdMdFREVS1BVXNkWTVsclFjanhsa3BDM0R2LTJRVWFENXM5U1dseG1rdHdNZW1WV2kxVHdJbm9LVHl2ZHo2RHFJWEVFbi1QeXZVT3lUNHdMQXB3SUhZRVI1c1puY2J0TWRnWXFuQ0QwXzhNUEU?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 5,
+  "district": "innenstadt",
+  "src_title": "Hbf Köln vor XXL-Sperrung im Januar: DB nennt neue Einschränkungen - RUHR24",
+  "tr": {
+   "ru": {
+    "title": "Главный вокзал Кёльна закроют на масштабный ремонт в январе",
+    "text": "Главный железнодорожный вокзал Кёльна готовится к масштабному закрытию в январе следующего года из-за проведения ремонтных работ на путях. Железнодорожный концерн DB уже опубликовал обновленный список ограничений и отмен поездов. Пассажирам дальнего и регионального следования придется пересаживаться на альтернативные маршруты.",
+    "why": "Будут серьезные изменения в расписании поездов дальнего следования.",
+    "bullets": [
+     "Вокзал закроют в январе",
+     "Поезда пойдут в обход",
+     "Проверяйте расписание заранее"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "79f47cdbdb290742",
+  "city": "muenchen",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-univermag-galeria-v-myunhene-prodolzhit-rabotu-dolshe-zaplanirovannogo-79f4",
+  "source": "Augsburger Allgemeine",
+  "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmlGSlRRN1kzdFM5eFJDU3FnUmV4OTFrVVhLSy05YWVmdm5mRk1YdGNUZk9pVFBfSWlmZDR4LWRxOGJnMVNDUjdEMzU3RFk1ZXg5VFpoeFFrTVJzMXRsR3h3WHk3OXU3ZnViT1REdDFWdHFjbU4tRElLeDVuLVRxZDc0MnZ5NTFnNG52SS0wMFR1bXdTRHBqeWEwa01haXROQ1FYNmVOSUpEckhrVHVVbDVvb1Ztajl4SHRVcTRramlYLVUxeXE4MzdvYw?oc=5",
+  "tags": [
+   "город",
+   "покупки"
+  ],
+  "cat": "gorod",
+  "rank": 2,
+  "district": "",
+  "src_title": "Nach Galeria-Insolvenz: Traditionsstandort in München bleibt länger offen als gedacht - Augsburger Allgemeine",
+  "tr": {
+   "ru": {
+    "title": "Универмаг Galeria в Мюнхене продолжит работу дольше запланированного",
+    "text": "Традиционный филиал торговой сети Galeria в Мюнхене останется открытым дольше изначально объявленных сроков после процедуры банкротства компании. Покупатели смогут посещать универмаг в течение дополнительных месяцев. Руководство приняло такое решение для реализации оставшихся товарных запасов.",
+    "why": "Популярный магазин в центре продолжит работать еще некоторое время.",
+    "bullets": [
+     "Магазин не закроется сразу",
+     "Продлен срок работы филиала",
+     "Товары распродаются дольше"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "ef38fbf084889db4",
+  "city": "muenchen",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-s-bany-do-aeroporta-myunhena-otmeneny-do-poludnya-ponedelnika-ef38",
+  "source": "Augsburger Allgemeine",
+  "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZXd0ZUtSdUNMQXNsdnRCSl8zRlAwSTc3cmxveVZXcXdLNFNwcEhNMmZqdkRhV1BtOE5haG1zUzR5Zy1YbGJ3OURSZUFsV0VGSmExOWZNQWtKTU0yREVxaXNTYUI1YlBTTDdPR0FNUWZCSU5zZnJBdXhma2o0X19CQ0Y4dkRFaVI0MU5kQm9xQ29MTnFXSFpwNkctWkw0VW9QenJuSTZBdlhDQU9ualVNUV9taHBNV1QyR1R5TGh3RzJhcVJiTnFhbndGLXNyUHpSOTdiYWFFRDNMa2FsTXA2N3h4UnJldG5oeFRsMFN0WUFMMG5TQlE?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 5,
+  "district": "",
+  "src_title": "S-Bahnen zum Münchner Flughafen fallen bis Montagmittag aus – Schienenersatzverkehr eingerichtet - Augsburger Allgemeine",
+  "tr": {
+   "ru": {
+    "title": "С-баны до аэропорта Мюнхена отменены до полудня понедельника",
+    "text": "Движение городских электричек S-Bahn до аэропорта Мюнхена полностью приостановлено до полудня понедельника из-за ремонтных работ. Для пассажиров организован специальный компенсационный транспорт Schienenersatzverkehr с автобусами. Путешественникам рекомендуется закладывать дополнительное время на дорогу до терминалов.",
+    "why": "Нужно использовать автобусы вместо поездов по пути в аэропорт.",
+    "bullets": [
+     "Электрички до аэропорта не ходят",
+     "Запущены автобусы взамен поездов",
+     "Выезжайте в аэропорт заранее"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "2941efaad9393dc7",
+  "city": "berlin",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-demonstratsiya-proshla-ot-brandenburgskih-vorot-k-posolstvu-ssha-v-ber-2941",
+  "source": "Merkur.de",
+  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjgwVHZFN1pIeFBQeWphTVY1X2R0Z3hnQ3B1ekw5ZUVzUTl5bFc3SnhfU1hZUFo1WXRLUVU0cnRaRnVhRlJHNmJVSV9hMlpzcnJGRXVDcVJhVVpnR0dNUXBzQWVPMVRORHFrSGhZaE1mR1lBU0gzN3RYSzJFenUzcVNkd01Sd1dvRHNLcGhBNmdIdkpnNWpUWXBteGIwR2czSEZoWkpMYw?oc=5",
+  "tags": [
+   "транспорт",
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 3,
+  "district": "mitte",
+  "src_title": "Nach US-Angriff auf Kuba: 1.200 Menschen ziehen vom Brandenburger Tor zur US-Botschaft in Berlin - Merkur.de",
+  "tr": {
+   "ru": {
+    "title": "Демонстрация прошла от Бранденбургских ворот к посольству США в Берлинии",
+    "text": "Участники акции протестовали против недавнего военного удара американских сил. Полиция сопровождала шествие, фиксируя временные перекрытия движения в центре города.",
+    "why": "Возможны задержки транспорта в центре из-за протестных акций.",
+    "bullets": [
+     "Прошел марш около 1200 человек",
+     "Акция у посольства США",
+     "Возможны пробки в центре"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 1
+ },
+ {
+  "id": "4ae0b2113f6ec729",
+  "city": "berlin",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-v-berline-i-brandenburge-nachalas-trehdnevnaya-prodazha-petard-4ae0",
+  "source": "n-tv.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa0N2QWZQSmVLcjlGR2dQTFdTNHoxZ0FKZlpfOEN6c3BpVXpIRE9MTDJyTFVINms0aGtaQWFPTjFoWFQ3b2tkRGN2cU93bXdJaGVMUDh2Umo3ZlhKUjJnNXBoWkUwUV9mbk9FVUdUbEhFcGYwYzNXejZyWGFvQkxCcTFyZDZGcFk4WkljM01pZkloZzFCQXJ5c3lvVmdzNVBUdUVLeWxIdVBpeENHcE55VVprTVAtai1IdThHZUVpVldaZw?oc=5",
+  "tags": [
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 3,
+  "district": "",
+  "src_title": "Berlin & Brandenburg: Silvester-Böller und Raketen an drei Tagen im Verkauf - n-tv.de",
+  "tr": {
+   "ru": {
+    "title": "В Берлине и Бранденбурге началась трехдневная продажа петард",
+    "text": "Магазины в Берлине и окрестностях открыли продажи новогодней пиротехники в установленные законом сроки. Приобрести ракеты, петарды и фейерверки можно будет в течение трех дней до наступления праздника. Власти и спасательные службы призывают жителей строго соблюдать правила безопасности.",
+    "why": "Можно купить пиротехнику только в эти дни перед праздником.",
+    "bullets": [
+     "Стартовали продажи пиротехники",
+     "Торговля идет три дня",
+     "Помните о правилах пожарной безопасности"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "7587d14804ee95d6",
+  "city": "hamburg",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-dozhd-i-shtormovoy-veter-ozhidayut-gamburg-v-novogodnyuyu-noch-7587",
+  "source": "STERN.de",
+  "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQa2Y1ZVZhaHBDMC14MkNScWRwRWJONmtTZk9vWm5Za2NZWG41WGNSamVZYjRyODBVZkVkYkVxeUpNVXdsdy00WkhJbFZpZzVDQ0xuUGtxbzJCUmlfa3BISGFwdXVXbVR5eXVKZFNFZk5mak9CN2NpTktzaTdwOUhJT3FFbzQ3YmR5VjdqQ0xwcTVjcU53VGQ0dWFRZFJqNmZmdzVJRDhyYUhWZ203LTZMeDFXM1dOODBOY2NlVHdVT2pLVW85eVhkYV80dDVwRDdJYXRmd1hERk9OSEhzdTV6c2l0UlZPOGM0MWx1Yk50ejhUMmk1WU5pZWdR?oc=5",
+  "tags": [
+   "погода"
+  ],
+  "cat": "gorod",
+  "rank": 4,
+  "district": "",
+  "src_title": "Wetter zum Jahreswechsel: Regen und Sturm zu Silvester im Norden – so wird Neujahr - STERN.de",
+  "tr": {
+   "ru": {
+    "title": "Дождь и штормовой ветер ожидают Гамбург в новогоднюю ночь",
+    "text": "Неблагоприятная погода придет на север Германии в канун новогодних праздников. Метеорологи советуют учитывать штормовые условия при планировании праздничных мероприятий на улице.",
+    "why": "Погода может испортить планы на празднование на открытом воздухе.",
+    "bullets": [
+     "Прогнозируются дождь и шторм",
+     "Погода ухудшится к новому году",
+     "Одевайтесь теплее и следите за прогнозом"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 1
+ },
+ {
+  "id": "b867d50e8efefb40",
+  "city": "hamburg",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-v-gamburge-startovali-ofitsialnye-prodazhi-novogodney-pirotehniki-b867",
+  "source": "NDR.de",
+  "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOEpEVVIwblU2REdxRk1KMWdSbnZBdDdiLTJKVFhBYzNtUm1pWHg3MkNISzNWTllrYy15T0xQMEhZNk5QWFYwSnRWMHhBbzFTd0wwQk1wUWVCTy1ycWhpcEVKenV0Ukt1Uml6aHEweG5Bd05XVnRiY2R2clo0RTFUd3YwNDQ?oc=5",
+  "tags": [
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 3,
+  "district": "",
+  "src_title": "Feuerwerksverkauf startet in Hamburg - NDR.de",
+  "tr": {
+   "ru": {
+    "title": "В Гамбурге стартовали официальные продажи новогодней пиротехники",
+    "text": "Жители Гамбурга выстроились в очереди у магазинов с первыми часами начала разрешенных продаж пиротехники. Торговля фейерверками и петардами продлится всего три дня перед наступлением нового года. В городе продолжаются споры о целесообразности использования ракет и возможных ограничениях.",
+    "why": "Открылись точки продажи пиротехники с ограничением по времени.",
+    "bullets": [
+     "Начались продажи петард и фейерверков",
+     "Купить товар можно три дня",
+     "Соблюдайте правила запуска"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "a528cffe5a79e494",
+  "city": "germany",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-izmeneniya-dlya-rabotnikov-na-minidzhob-v-germanii-s-novogo-goda-a528",
+  "source": "Nacionale",
+  "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSG93SW1ScEdnNHllN2FRb291TnI2YkZpOURSZHdxS2t4TFZQcmZQVzJiWlZ5eXpmSTVyc2xMcnFoM2tHQzBfQmJfWkFtVE0xREp3OFVvRkcwejhYX1lSRWpEQ1d1ZzhLMy1TZ2x3dnVkUlBqSm9uellZM2FEaV9hTEUtclhZZm1OTnNkdGlyaXhEWE9ycHBUblAyMldHMnRPVldLc3hmMTlPVFVaNnc?oc=5",
+  "tags": [
+   "работа",
+   "деньги"
+  ],
+  "cat": "rabota",
+  "rank": 4,
+  "district": "",
+  "src_title": "Was ändert sich 2027 für Minijobber? Die Grenze steigt auf 633 Euro, der Mindestlohn auf 14,60 Euro - Nacionale",
+  "tr": {
+   "ru": {
+    "title": "Изменения для работников на миниджоб в Германии с нового года",
+    "text": "Лимит заработка для работников на миниджоб в Германии увеличится до 633 евро в месяц. Одновременно с этим минимальная заработная плата в стране поднимется до 14,60 евро в час. Новые финансовые условия вступят в силу с началом следующего года.",
+    "why": "Вырастут допустимый заработок и минимальная ставка оплаты труда.",
+    "bullets": [
+     "Лимит миниджоба вырастет до 633 евро",
+     "Минимальная ставка станет 14,60 евро",
+     "Изменения вступят в силу в 2027 году"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "af1fb4c9f0251c9c",
+  "city": "germany",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-shtormovoe-preduprezhdenie-poryvy-vetra-v-germanii-dostignut-100-km-ch-af1f",
+  "source": "BILD",
+  "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZHd4OTNLbnM1bE52allQbWRfbmNqSzBBdlBLQ01GTGNlSzdNQ2YyQ2Y1UUdUQkt6RUk2MjV3cVNRMUowbVZ3aGFsM2lSLUtJZTgtM2MtTzBOSWJOdTJQNkhLMmpieEUxQ010eWNqNmdfYW5vRnBnbmZmYTZQYWRwVEQtaDROc25JeWNjdWlEc2tlSUdZWlpUbkVuOUFGS0oyekM3QUZkNjNoMXVLbC0ySDFBTQ?oc=5",
+  "tags": [
+   "погода"
+  ],
+  "cat": "gorod",
+  "rank": 4,
+  "district": "",
+  "src_title": "Wetter-Wende: Böen bis 100 km/h! Sturm trifft Deutschland - BILD",
+  "tr": {
+   "ru": {
+    "title": "Штормовое предупреждение: порывы ветра в Германии достигнут 100 км/ч",
+    "text": "Резкая смена погодных условий принесла в Германию сильный шторм с опасными порывами ветра до 100 километров в час. Неблагоприятные метеорологические явления охвачат большую часть регионов страны. Жителям рекомендуется убрать с балконов незакрепленные предметы и соблюдать осторожность на улице.",
+    "why": "Штормовой ветер может представлять опасность на дорогах и во время прогулок.",
+    "bullets": [
+     "Ожидаются порывы до 100 км/ч",
+     "Шторм затронет всю страну",
+     "Закройте окна и балконы"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "fe991f230d29865e",
+  "city": "germany",
+  "date": "2026-12-29T06:36+00:00",
+  "slug": "2026-12-29-start-prodazh-pirotehniki-k-novomu-godu-po-vsey-germanii-fe99",
+  "source": "tagesschau.de",
+  "source_url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
+  "tags": [
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 3,
+  "district": "",
+  "src_title": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
+  "tr": {
+   "ru": {
+    "title": "Старт продаж пиротехники к Новому году по всей Германии",
+    "text": "Продажа фейерверков и петард официально началась в Германии ранним утром перед праздниками. Возле магазинов выстроились очереди из желающих приобрести пиротехнику для встречи Нового года. На фоне старта продаж в стране вновь активизировались дискуссии о возможном введении запрета на запуск ракет. Актуальные правила разрешают торговлю только в течение трех дней.",
+    "why": "Можно законно купить праздничную пиротехнику в магазинах.",
+    "bullets": [
+     "Открылись продажи пиротехники",
+     "Торговля продлится три дня",
+     "Учитывайте правила безопасности"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "04e73de0a85c2805",
   "city": "berlin",
   "date": "2026-12-27T13:50+00:00",
