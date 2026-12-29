@@ -26,7 +26,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 83
  },
  {
   "id": "b7af8c5d15143772",
@@ -54,7 +55,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 84
  },
  {
   "id": "79f47cdbdb290742",
@@ -83,7 +85,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 83
  },
  {
   "id": "ef38fbf084889db4",
@@ -111,7 +114,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 84
  },
  {
   "id": "2941efaad9393dc7",
@@ -140,8 +144,9 @@
     ]
    }
   },
-  "posted": false,
-  "fc_removed": 1
+  "posted": true,
+  "fc_removed": 1,
+  "msg_id": 94
  },
  {
   "id": "4ae0b2113f6ec729",
@@ -169,7 +174,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 95
  },
  {
   "id": "7587d14804ee95d6",
@@ -197,8 +203,9 @@
     ]
    }
   },
-  "posted": false,
-  "fc_removed": 1
+  "posted": true,
+  "fc_removed": 1,
+  "msg_id": 90
  },
  {
   "id": "b867d50e8efefb40",
@@ -226,7 +233,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 91
  },
  {
   "id": "a528cffe5a79e494",
@@ -255,7 +263,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 91
  },
  {
   "id": "af1fb4c9f0251c9c",
@@ -283,7 +292,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 92
  },
  {
   "id": "fe991f230d29865e",
@@ -311,7 +321,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 93
  },
  {
   "id": "04e73de0a85c2805",
