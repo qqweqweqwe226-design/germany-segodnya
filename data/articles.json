@@ -1,5 +1,263 @@
 [
  {
+  "id": "593d14fdcb474a1a",
+  "city": "koeln",
+  "date": "2026-12-30T14:03+00:00",
+  "slug": "2026-12-30-politsiya-kelna-soobschaet-o-stychkah-i-primenenii-pirotehniki-593d",
+  "source": "Bad Honnef heute",
+  "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGwwamg0bGJIbEg1OG5xSFpmUFpFb2pnMWVnX25TUTRBT2l2R0N5Z1doR0xVVTIzVldpSElxaGNuN3lmQ3p4OEhXckVGNk1wS0tlQ3Z1ZTVETW8zV2ZqZXVueFE2X1QxMG1IRTNaX0JLWWZ0RUJJdVQ4OHJBLWVkSEhjN0xxSkZCbm5JSTBEMm5Ydw?oc=5",
+  "tags": [
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "innenstadt",
+  "src_title": "Pyrotechnik: Polizei meldet Angriffe auf Einsatzkräfte in Köln - Bad Honnef heute",
+  "tr": {
+   "ru": {
+    "title": "Полиция Кёльна сообщает о стычках и применении пиротехники",
+    "text": "Кёльнская полиция зафиксировала первые случаи агрессии и нападений на оперативные службы с использованием пиротехники. Во время дежурства в разных частях города в сторону патрулей неоднократно бросали петарды. Власти призывают граждан к благоразумию и напоминают об уголовной ответственности за насилие против спасателей. Городские службы переведены на усиленный режим работы.",
+    "why": "Ситуация на улицах города требует повышенной бдительности от прохожих.",
+    "bullets": [
+     "Зафиксированы нападения на сотрудников служб спасения",
+     "В сторону патрулей бросали мощные петарды",
+     "Полиция патрулирует город в усиленном режиме"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "cb85ef3ef1c41bc2",
+  "city": "koeln",
+  "date": "2026-12-30T14:03+00:00",
+  "slug": "2026-12-30-napadenie-s-pirotehnikoy-na-politseyskih-v-rayone-meshenih-cb85",
+  "source": "News.de",
+  "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdy1wZmtpc0ZhbVpsa042N2hodTN0RG9KZFVxOUVrLUhOMXZ3b0RkUHlRS0ZjNXk2bE40Q05xeU9MMEFXSUJQSUdaempVQklOd1o1U3RmejZEUGZhSmdoM3o4S2stY3NQU29RZ1B3TEY2S2NQS282WHZvd0drTzVkMFZvdm5MV3FDb3M2OUhyNnFoTEJWZ3ZZYmw5aFN1MGdzZmRyUm05WHRFeXBncmI4?oc=5",
+  "tags": [
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "rodenkirchen",
+  "src_title": "Polizei-News Köln, 30.12.26: K Angriff mit Feuerwerkskörpern auf Polizeikräfte in Köln-Meschenich - News.de",
+  "tr": {
+   "ru": {
+    "title": "Нападение с пиротехникой на полицейских в районе Мешених",
+    "text": "В Кёльне в районе Мешених группа лиц совершила нападение на сотрудников полиции с использованием пиротехнических изделий. Правоохранители пресекали беспорядки, когда в их сторону полетели мощные петарды и ракеты. Пострадавших среди стражей порядка удалось избежать благодаря защитной экипировке. Нападавших разыскивают по горячим следам с привлечением дополнительных сил.",
+    "why": "Жителям стоит избегать массовых скоплений молодежи в этом районе.",
+    "bullets": [
+     "Инцидент произошел в кёльнском районе Мешених",
+     "В сторону полиции запускали пиротехнику",
+     "Ведется поиск злоумышленников"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "fd6310e6cdb44b36",
+  "city": "muenchen",
+  "date": "2026-12-30T14:03+00:00",
+  "slug": "2026-12-30-sud-ostavil-v-sile-prigovor-po-delu-ob-ubiystve-v-parkinge-myunhena-fd63",
+  "source": "Abendzeitung München",
+  "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQl9ZSm5jamg4RVlGY0dyT2pyUHQ2d0JScFBLeXV6U2N1aXhxY2ZWNVNyUkVjdlo2ZGYyU3YycmpaMFNVVHB6em1HSkw0dk43ZWJVZkgxclV2aUE1dzlKXzl5c3RTc2dIYmV5ak83a2JpVEpadFVoNjdlNmNadGNNbG5semZTSjZPWVlCYnhqeXlqdFZtb0FXZnVESkVNZjlWSGpQQlJBakhEaW9RRjhOaHN3UkpfVERL?oc=5",
+  "tags": [
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 2,
+  "district": "",
+  "src_title": "\"Parkhaus-Mord\" in München: Prozess wird nicht neu aufgerollt - Abendzeitung München",
+  "tr": {
+   "ru": {
+    "title": "Суд оставил в силе приговор по делу об убийстве в паркинге Мюнхена",
+    "text": "Верховный суд постановил не пересматривать громкое дело об убийстве в парковочном комплексе Мюнхена. Защита осужденного требовала возобновления процесса из-за новых обстоятельств, но ходатайство было отклонено. Решение суда является окончательным и дальнейшему обжалованию не подлежит. Преступление вызвало большой резонанс среди местных жителей несколько лет назад.",
+    "why": "Юридическая точка в громком уголовном деле поставлена окончательно.",
+    "bullets": [
+     "Суд отказался пересматривать дело об убийстве",
+     "Приговор оставлен в неизменном виде",
+     "Решение окончательное и не подлежит апелляции"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "3299bd746bc8dcbf",
+  "city": "muenchen",
+  "date": "2026-12-30T14:03+00:00",
+  "slug": "2026-12-30-strogie-pravila-zapuska-novogodnih-feyerverkov-v-myunhene-3299",
+  "source": "t-online – München",
+  "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLVlCSUxnSHFhM3MycW9RVGl4cktaYTRkMTNBeDNZck5sMVNEMUF2TFNFZTF4MHRUZnZ5SXJ2UkZvRTNZYjJTMjd6b09WWDRNclN3Znloc3NZd0kzaVQtZk8wQVVPbU9wOXdGcVRmUGl3Rm0zYk1YNFhibGY4SHQzWFZ2X1ZPaGt5LVFUdUdENDk4ME9pV1cxTGVUNHFXNUp2ZEg5bVBtQnJHZjR1cHdrTy1PZlk5V2dYSnBkMkNGeXdrYUk3SUhrRFdwLUNTdFE?oc=5",
+  "tags": [
+   "законы",
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "altstadt",
+  "src_title": "50.000 Euro Strafe: Diese Regeln zum Silverster-Böllern in München sollten Sie kennen - t-online – München",
+  "tr": {
+   "ru": {
+    "title": "Строгие правила запуска новогодних фейерверков в Мюнхене",
+    "text": "Запретельные зоны установлены в исторических местах и вблизи деревянных построек для предотвращения пожаров. Использование несертифицированных петард также строго преследуется полицией. Стражи порядка патрулируют улицы в усиленном режиме.",
+    "why": "Нарушение правил запуска фейерверков грозит огромными штрафами.",
+    "bullets": [
+     "За незаконную пиротехнику грозит штраф до 50 000 евро",
+     "Запрет действует в историческом центре и у старых зданий",
+     "Полиция патрулирует улицы в усиленном режиме"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 1
+ },
+ {
+  "id": "0e3d63a69e73f6c9",
+  "city": "berlin",
+  "date": "2026-12-30T14:03+00:00",
+  "slug": "2026-12-30-arhitekturnaya-ekskursiya-po-poselku-brits-v-berline-0e3d",
+  "source": "Rausgegangen",
+  "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeThDMjhnZC0tbXY3cTZJZXFXb2dWMkNNNkxrZnVQdzJObHc3UDZmekFBTDVoSVZDaC00b2NUUDRkWk4zZjczdl9rR0U1LWc5SlFwMmJXV1FPYTk2Q2F3TUp5eEpTR2lhbHFqLXBTczZMaTBkVjVpcUVDNU5jY3lWUGRnM0hpeFNPZ21wYTNwWGt4Z1EtM3hPbmdB?oc=5",
+  "tags": [
+   "события",
+   "жильё"
+  ],
+  "cat": "sobytiya",
+  "rank": 2,
+  "district": "",
+  "src_title": "Hufeisensiedlung in Britz: Architektur-Führung durch Bruno Tauts Welterbe am 07.01.2027 in Berlin - Rausgegangen",
+  "tr": {
+   "ru": {
+    "title": "Архитектурная экскурсия по поселку Бриц в Берлине",
+    "text": "Участникам покажут уникальные жилые комплексы, спроектированные архитектором Бруно Таутом и внесенные в список Всемирного наследия ЮНЕСКО. Гид расскажет об истории создания этого образца социального жилья двадцатых годов. Прогулка пройдет на открытом воздухе.",
+    "why": "Интересная возможность узнать больше об архитектурном наследии города.",
+    "bullets": [
+     "Маршрут проходит по объекту ЮНЕСКО в Брице",
+     "Требуется предварительная запись на прогулку"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 2
+ },
+ {
+  "id": "cd78a922f75afaf0",
+  "city": "berlin",
+  "date": "2026-12-30T14:03+00:00",
+  "slug": "2026-12-30-srochnaya-evakuatsiya-torgovogo-tsentra-v-berline-iz-za-sireny-cd78",
+  "source": "Berliner Kurier",
+  "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXBUTUpYUEZma05jMHU4ZEV6eHRabUd1bmNKLVdZZVNWZE1IcG1RTm1OeGh2VEJTTmtVTXZUWDZIQWh5ZjJHZF9ZanZ0bnQ3Vzd1RERVcDhYc3c2SWF5Q0R4MnI1V2FsUGVfWkp6bHZXbHlyemZNdlRIbHFwQmJiazZLQTVNWWkwdl9SMnlRSmVpalhGMGwyYksyM2dOR2xHNzhTQ25Ud0dvU2Vmb0trTVlXSlEwMWM0RHFwN3I0TVdYek0?oc=5",
+  "tags": [
+   "безопасность",
+   "события"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "",
+  "src_title": "„Gebäude sofort verlassen!“ Sirenenalarm in Berlin: Beliebte Shopping-Mall evakuiert - Berliner Kurier",
+  "tr": {
+   "ru": {
+    "title": "Срочная эвакуация торгового центра в Берлине из-за сирены",
+    "text": "В популярном торговом центре Берлина сработала пожарная тревога, сопровождавшаяся автоматическим голосовым оповещением об эвакуации. Посетителей и персонал попросили немедленно покинуть здание из соображений безопасности. На место происшествия оперативно прибыли экстренные службы для проверки помещений. Причины срабатывания сигнализации уточняются.",
+    "why": "Покупателям следует избегать этот район до окончания проверки здания.",
+    "bullets": [
+     "В торговом центре сработала сирена тревоги",
+     "Людей срочно эвакуировали на улицу",
+     "На месте работают экстренные службы"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "455b976575097b46",
+  "city": "hamburg",
+  "date": "2026-12-30T14:03+00:00",
+  "slug": "2026-12-30-layner-queen-anne-otpravitsya-v-krugosvetnoe-puteshestvie-iz-gamburga-455b",
+  "source": "fvw|TravelTalk",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEh2N0pOR1doc1N4LUxDSXBfTDZCdV9mRDhBcVh1UUljWjRNeVI2ZFRKOW4wblFFZHdhZzI5WXdXM0ZpZ25NNy1qOThTSnhrSmc4R21EU000cXZMWTMwaHRiNlpieHBOWUxBY1NudWp0S1NtR1NHdEZFWjZzNTU1cFNfVEgyYXBzYWVQUjRHTndIdUxyUnl3M3Q0OEZyNWdvemNnbjN6bHU1Y0xKdTEtX2pHQ0JqR1pRV05j?oc=5",
+  "tags": [
+   "события",
+   "транспорт"
+  ],
+  "cat": "sobytiya",
+  "rank": 3,
+  "district": "mitte",
+  "src_title": "Am 5. Januar 2027: Queen Anne begibt sich auf Weltreise ab Hamburg - fvw|TravelTalk",
+  "tr": {
+   "ru": {
+    "title": "Лайнер Queen Anne отправится в кругосветное путешествие из Гамбурга",
+    "text": "Круизный лайнер Queen Anne компании Cunard начнет свое большое путешествие из порта Гамбурга 5 января 2027 года. Судно отправится в масштабную кругосветную экспедицию с заходом в различные порты мира. Отправление состоится с терминала HafenCity, куда соберутся сотни туристов и любителей морских судов. Поездка рассчитана на несколько месяцев дальнего плавания.",
+    "why": "В день отправления лайнера в порту ожидаются большие скопления людей и туристов.",
+    "bullets": [
+     "Лайнер отплывает из Гамбурга 5 января 2027 года",
+     "Старт состоится в терминале порта HafenCity",
+     "Круиз продлится несколько месяцев"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "7eebc473a0e215ff",
+  "city": "hamburg",
+  "date": "2026-12-30T14:03+00:00",
+  "slug": "2026-12-30-zapret-na-pirotehniku-na-vokzalah-gamburga-bremena-i-gannovera-7eeb",
+  "source": "Hasepost",
+  "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjlTMzQ2anBDUkJfcXYyazZ6MERQbUVPaTJfSW40V0NxWmdHLVJTbkJmaVRBWlMtVjNiNmhXWi1ia3AtLWM4elpHSkVvYWh6U2ZHRmktXzZXVjZCNTNOWWk4T3JSMDBHRzlUWGEzekduVEt0MW5CX2xid0szUnplVWVEMm9mQndlUnhQOE05bzVJVXBxRjNCS1FUQTBsTk0tWnktQ3lVcXJXX1FyckVld1VjUkZqSWp5?oc=5",
+  "tags": [
+   "транспорт",
+   "безопасность"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "mitte",
+  "src_title": "Bremen, Hannover und Hamburg: Feuerwerksverbot am Hauptbahnhof gilt auch für Durchreisende - Hasepost",
+  "tr": {
+   "ru": {
+    "title": "Запрет на пиротехнику на вокзалах Гамбурга, Бремена и Ганновера",
+    "text": "Федеральная полиция напомнила о строгом запрете на использование и пронос пиротехники на главных вокзалах крупных городов. Ограничения в Гамбурге, Бремене и Ганновере распространяются абсолютно на всех граждан, включая транзитных пассажиров. Нарушение правил грозит крупными штрафами и изъятием опасных предметов. Меры приняты для обеспечения безопасности пассажиров в праздничные дни.",
+    "why": "Транзитным пассажирам нельзя провозить пиротехнику через вокзал.",
+    "bullets": [
+     "Запрет действует на территории главных вокзалов",
+     "Правило распространяется на транзитных пассажиров",
+     "Нарушителям грозят штрафы и изъятие петард"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "0fe7e9fcd0765e0a",
+  "city": "germany",
+  "date": "2026-12-30T14:03+00:00",
+  "slug": "2026-12-30-pogodnye-itogi-2026-goda-rekordnoe-teplo-i-defitsit-osadkov-0fe7",
+  "source": "tagesschau.de",
+  "source_url": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html",
+  "tags": [
+   "погода"
+  ],
+  "cat": "gorod",
+  "rank": 4,
+  "district": "",
+  "src_title": "Wetterbilanz 2026: Hitzerekorde, Temperaturtiefpunkt und Schneechaos",
+  "tr": {
+   "ru": {
+    "title": "Погодные итоги 2026 года: рекордное тепло и дефицит осадков",
+    "text": "Прошедший 2026 год в Германии отметился экстремальными погодными условиями с рекордами тепла выше 35 градусов и резким дефицитом осадков. Метеорологи зафиксировали необычайно много солнечных часов в течение года, а также снежную зиму. В целом суммарный объем осадков оказался значительно ниже многолетней нормы. Изменения климата затрагивают водные ресурсы и сельское хозяйство по всей стране.",
+    "why": "Экстремальные погодные условия влияют на сельское хозяйство и тарифы на воду.",
+    "bullets": [
+     "Зафиксированы температурные рекорды выше 35 градусов",
+     "Количество осадков оказалось ниже среднего уровня",
+     "Наблюдался дефицит влаги в почве"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "ffa179425ee4e8a5",
   "city": "bremen",
   "date": "2026-12-30T06:00+00:00",
