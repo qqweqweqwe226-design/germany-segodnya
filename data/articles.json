@@ -1,5 +1,178 @@
 [
  {
+  "id": "6a8c3929ffccbd3d",
+  "city": "koeln",
+  "date": "2026-12-31T09:56+00:00",
+  "slug": "2026-12-31-podorozhanie-biletov-dlya-passazhirov-obschestvennogo-transporta-v-nrw-6a8c",
+  "source": "DerWesten",
+  "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0lzeTRZd3ZZRzRuekZSNHhjY1NlZHR2VFZsZVkybkV0d3JYSkNuLU14ZGkyMkJzaU5US1hrYnNxa28zTnVtRHgyLW9qN3BWdEFLZjh5aUJ1NjBnS2VEbGlyM25IN2VTZXdlbHJ2N1hVYzhmbHZuVEpxbEZYY3NCbUdWZ1FaZmJmUmN3RVpoY1owaDJSbi0wUWtSdHRhZ2s0UWNrNTA4WkMzSHR2?oc=5",
+  "tags": [
+   "транспорт",
+   "цены"
+  ],
+  "cat": "dengi",
+  "rank": 4,
+  "district": "",
+  "src_title": "Tickets werden teurer! Wo Pendler in NRW jetzt tiefer in die Tasche greifen müssen - DerWesten",
+  "tr": {
+   "ru": {
+    "title": "Подорожание билетов для пассажиров общественного транспорта в NRW",
+    "text": "Жители региона Северный Рейн-Вестфалия столкнутся с очередным повышением цен на проездные билеты. Новые тарифы вступят в силу в рамках ежегодной индексации стоимости услуг местных транспортных ассоциаций. Изменения затронут как ежедневных пассажиров, так и тех, кто пользуется разовыми поездками. Покупка проездных заранее по старой цене больше невозможна.",
+    "why": "Поездки на общественном транспорте станут дороже.",
+    "bullets": [
+     "Тарифы на проезд вырастут",
+     "Изменения затрагивают весь регион",
+     "Закладывайте больше денег на билеты"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "b8682e0b5b1878fc",
+  "city": "koeln",
+  "date": "2026-12-31T09:56+00:00",
+  "slug": "2026-12-31-prodlennyy-grafik-raboty-obschestvennogo-transporta-kelna-v-novogodnyu-b868",
+  "source": "Radio Erft",
+  "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUNJQ0l0SU9aY2hYbFRac0lCNGd5bEJWaG5VaUdSX0NaSDNqemc0MUx4Ym1Sd1Y2TmtKMFZDN0prWTNPRGlOeHVUajRQRkxlb0xreTJxaC1FbGs5dUtweDdSV3FQc3FuQzZVcDFuS3d5N1huZkx2bkRTcDI4WXhpY3p0ang?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Silvester in Köln: KVB fährt länger - Radio Erft",
+  "tr": {
+   "ru": {
+    "title": "Продленный график работы общественного транспорта Кёльна в новогоднюю ночь",
+    "text": "Транспортная компания KVB в Кёльне организует работу поездов и автобусов по расширенному расписанию в новогоднюю ночь. Дополнительные рейсы помогут жителям и гостям города безопасно добраться до мест празднования и вернуться домой. Подробное расписание движения на праздники уже опубликовано на официальном сайте компании. Пассажирам рекомендуется заранее планировать свои поездки.",
+    "why": "Вы сможете дольше пользоваться транспортом в праздничную ночь.",
+    "bullets": [
+     "KVB увеличивает число рейсов",
+     "Транспорт ходит дольше обычного",
+     "Проверьте праздничное расписание заранее"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "8f6df7f94c21f8c3",
+  "city": "muenchen",
+  "date": "2026-12-31T09:56+00:00",
+  "slug": "2026-12-31-utechka-dannyh-v-stadtwerke-muenchen-8f6d",
+  "source": "SZ.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVmRiSmdxcWstcGlxdDh4Z25vdlZTaU1EZVdxRVRmUERDaktnZU5MdUZWdExMU0NYWDZLYjAwa01DMW44YjlUenhDOWUzVGhxUTlxLW9GbGYtNHN0cGtiVzdGY1JSeDhCYUdHemVqLUdxV3N0bHFkRm5Ha09GMHJSdGhkQ05mcWIyUzkyZjJQek9VdFRNOFhDM0lld0ptcUV2a2N0M29rbFdMaUdQenZoU1k5TkJmdmFDdC1aYU1UdjI?oc=5",
+  "tags": [
+   "безопасность",
+   "город"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "",
+  "src_title": "Stadtwerke München: Unberechtigter Zugriff auf E-Mail-Verteiler – was Betroffene wissen müssen - SZ.de",
+  "tr": {
+   "ru": {
+    "title": "Утечка данных в Stadtwerke München",
+    "text": "Коммунальное предприятие Stadtwerke München сообщило о несанкционированном доступе к своему списку рассылки электронной почты. Специалисты уже расследуют инцидент и принимают меры безопасности для защиты персональных данных клиентов. Подробные инструкции направлены всем затронутым пользователям на e-mail. Жителям рекомендуется сохранять бдительность при получении подозрительных писем.",
+    "why": "Ваши личные данные могли попасть в руки злоумышленников.",
+    "bullets": [
+     "Произошел несанкционированный доступ",
+     "Затронуты адреса рассылки SWM",
+     "Проверьте почту на наличие уведомлений"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "dd4bcf1b5319ab2e",
+  "city": "berlin",
+  "date": "2026-12-31T09:56+00:00",
+  "slug": "2026-12-31-sudba-zakryvayuschihsya-klubov-berlina-dd4b",
+  "source": "rbb24.de",
+  "source_url": "https://www.rbb24.de/kultur/beitrag/2026/12/clubkultur-clubraeume-berlin-nachtleben-schwuz-renate-watergate.html",
+  "tags": [
+   "события",
+   "город"
+  ],
+  "cat": "sobytiya",
+  "rank": 3,
+  "district": "",
+  "src_title": "Clubkultur in Berlin: Wem gehört die Nacht?",
+  "tr": {
+   "ru": {
+    "title": "Судьба закрывающихся клубов Берлина",
+    "text": "За последние годы в Берлине закрылось множество известных клубов, таких как Watergate, Schwuz и Griessmühle. Власти и общественность активно обсуждают будущее пустующих помещений в различных районах города. Этот вопрос касается сохранения уникальной ночной культуры и музыкальной идентичности столицы. Конкретные решения по каждому зданию принимаются индивидуально.",
+    "why": "Культурная карта и облик ночных районов города меняются.",
+    "bullets": [
+     "Многие клубы прекратили работу",
+     "Помещения ищут новое применение",
+     "Следите за развитием проектов в районах"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "1a791da68b2730b6",
+  "city": "hamburg",
+  "date": "2026-12-31T09:56+00:00",
+  "slug": "2026-12-31-reforma-voditelskih-prav-v-germanii-1a79",
+  "source": "Hamburg Magazin",
+  "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSFhBajlGZzVQT20tdGFoU3NfV3hiV09vcjNhSVloVi1tVGJBVE1nQkI5ZndweXZvNmFzeHA2aEF2Z2JTb2pZdVZOYWJmSkNvczdwU0IwYnI2WEstN0VaZ3VpSGxsSkgtLW56enMwaExVbkltdzBPVjZIUUVQVVhLd0l1R01RdGc3?oc=5",
+  "tags": [
+   "документы",
+   "транспорт"
+  ],
+  "cat": "dokumenty",
+  "rank": 4,
+  "district": "",
+  "src_title": "Führerscheinreform: Günstiger und digital - Hamburg Magazin",
+  "tr": {
+   "ru": {
+    "title": "Реформа водительских прав в Германии",
+    "text": "В Германии планируют существенно удешевить и полностью перевести в цифровой формат процесс получения водительских удостоверений. Новые правила призваны снизить бюрократическую нагрузку на автошколы и кандидатов. Изменения коснутся всех будущих водителей по всей стране. Точные сроки вступления нововведений в силу будут объявлены позднее.",
+    "why": "Сдавать на права станет проще и дешевле.",
+    "bullets": [
+     "Процесс станет дешевле и цифровым",
+     "Нововведения коснутся автошкол",
+     "Ждите официального старта реформы"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "de87d8f9c4cd2b56",
+  "city": "hamburg",
+  "date": "2026-12-31T09:56+00:00",
+  "slug": "2026-12-31-federalnye-sredstva-na-remont-telebashni-v-gamburge-de87",
+  "source": "Hamburger Abendblatt",
+  "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVmlRSTZNRGVWS3hxdTBDQjY0SGtEMmNrUmFFc3BMRzNETmNLTDZJOWxkNU1KdWY3dmNHVHFyTDNwNjlKakJwQzVZQzhJYXRCTnp1VmNCVWVIejhxSjZxbi1nQXpwZVo2QlkzZnZ6SmdDaWJPQ1JKRE9GdjJXWWdsclRBY1c0X3hvTnFsVzctVk9JVGthV295YlZhQl82LVVQNXhJbHAyaVlkNjBya3gzR0paM0ZPc3BmdmtaU0NkWW9qRVpqaU5tc1RuNV9GREVUVENVdlBXOXZqZG9PazZQQVdGSXhpaGtLZFA1NklIV0MwMkdtWXZfdTlfUE55VXRR?oc=5",
+  "tags": [
+   "события",
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Fernsehturm-Wiedereröffnung: Bund bewilligt 18,6 Millionen Euro für Sanierung - Hamburger Abendblatt",
+  "tr": {
+   "ru": {
+    "title": "Федеральные средства на ремонт телебашни в Гамбурге",
+    "text": "Федеральное правительство Германии выделило 18,6 миллиона евро на ремонт и подготовку к повторному открытию известной телевизионной башни в Гамбурге. Эти средства пойдут на необходимые строительные работы, чтобы сделать объект безопасным для посещения. Дата завершения всех этапов восстановления пока не называется. Проект имеет важное значение для восстановления городской достопримечательности.",
+    "why": "Город получит обновленную смотровую площадку и новую достопримечательность.",
+    "bullets": [
+     "Выделено 18,6 млн евро от государства",
+     "Цель — ремонт и открытие башни",
+     "Следите за графиком строительных работ"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "ff925d129f653cfc",
   "city": "germany",
   "date": "2026-12-31T06:02+00:00",
