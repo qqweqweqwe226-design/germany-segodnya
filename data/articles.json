@@ -26,7 +26,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 97
  },
  {
   "id": "b8682e0b5b1878fc",
@@ -54,7 +55,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 98
  },
  {
   "id": "8f6df7f94c21f8c3",
@@ -83,7 +85,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 98
  },
  {
   "id": "dd4bcf1b5319ab2e",
@@ -112,7 +115,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 108
  },
  {
   "id": "1a791da68b2730b6",
@@ -141,7 +145,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 105
  },
  {
   "id": "de87d8f9c4cd2b56",
@@ -170,7 +175,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 106
  },
  {
   "id": "ff925d129f653cfc",
