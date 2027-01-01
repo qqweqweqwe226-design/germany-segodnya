@@ -2626,7 +2626,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 104
  },
  {
   "id": "6a8c3929ffccbd3d",
