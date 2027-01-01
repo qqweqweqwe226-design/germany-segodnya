@@ -610,5 +610,41 @@
    "dortmund": 2,
    "essen": 2
   }
+ },
+ "2027-01-01": {
+  "ch": {
+   "germany": 3,
+   "hamburg": 8,
+   "berlin": 2,
+   "muenchen": 2,
+   "koeln": 2,
+   "frankfurt": 2,
+   "duesseldorf": 2,
+   "stuttgart": 2,
+   "hannover": 2,
+   "nuernberg": 2,
+   "leipzig": 2,
+   "dresden": 2,
+   "bremen": 2,
+   "dortmund": 2,
+   "essen": 2
+  },
+  "chat": {
+   "germany": 4,
+   "hamburg": 4,
+   "berlin": 2,
+   "muenchen": 2,
+   "koeln": 2,
+   "frankfurt": 2,
+   "duesseldorf": 2,
+   "stuttgart": 2,
+   "hannover": 2,
+   "nuernberg": 2,
+   "leipzig": 2,
+   "dresden": 2,
+   "bremen": 2,
+   "dortmund": 2,
+   "essen": 2
+  }
  }
 }
