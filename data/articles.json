@@ -1,5 +1,2606 @@
 [
  {
+  "id": "9d9e5eec587762f8",
+  "city": "germany",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-nalogovaya-sluzhba-germanii-udvaivaet-protsentnuyu-stavku-9d9e",
+  "source": "Börse Online",
+  "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjNTRjBLOWd4Z2JYVUZvRTI1aE5iYTBzV3dRNmV1ajRIcjJ5dU1UQjJIeFZYX2JLVnJ5ZmNnbmZQUUQ0LVpxM2NOOWJ0UV9xbGFTZnhnMWJsa1Rub1JyRDU1aG0xMFFKWU54YUc2RklJM1pUN3B3Z2xHNXlISGFpbmZjYXRNdXZDMzNqY0ROd1U3dXkwWWJFUXhzUms4djhtTjYwX1lWcUh6X280eXJPTE5EOG1UaDZYajFiZVd2U2p2VmVfU3NxLTkwejd4LTM0Smc?oc=5",
+  "tags": [
+   "налоги",
+   "деньги"
+  ],
+  "cat": "finansy",
+  "rank": 4,
+  "district": "",
+  "src_title": "Warnung an Steuerzahler: Fiskus verdoppelt ab 2027 diesen Zinssatz - Börse Online",
+  "tr": {
+   "ru": {
+    "title": "Налоговая служба Германии удваивает процентную ставку",
+    "text": "Налоговые органы ФРГ повышают процентную ставку по задолженностям перед бюджетом в два раза. Изменение вступает в силу и затрагивает граждан, которые вовремя не уплатили налоги или получили переплату от государства. Новая ставка применяется к недоимкам и возвратам по итогам проверок. Налогоплательщикам следует внимательно следить за сроками подачи деклараций и оплаты счетов.",
+    "why": "Увеличивает финансовые потери при просрочке налоговых платежей.",
+    "bullets": [
+     "Ставка по налоговым долгам выросла вдвое",
+     "Касается должников перед фискальными органами",
+     "Следите за сроками уплаты налогов"
+    ]
+   },
+   "uk": {
+    "title": "Податкова служба Німеччини подвоює відсоткову ставку",
+    "text": "Податкові органи ФРН підвищують відсоткову ставку за заборгованостями перед бюджетом удвічі. Зміна набуває чинності та зачіпає громадян, які вчасно не сплатили податки або отримали переплату від держави. Нова ставка застосовується до недоїмок і повернень за підсумками перевірок. Платникам податків слід уважно стежити за термінами подання декларацій та оплати рахунків.",
+    "why": "Збільшує фінансові втрати у разі прострочення податкових платежів.",
+    "bullets": [
+     "Ставка за податковими боргами зросла вдвічі",
+     "Стосується боржників перед фіскальними органами",
+     "Стежте за термінами сплати податків"
+    ]
+   },
+   "de": {
+    "title": "Finanzamt verdoppelt den Zinssatz",
+    "text": "Die Finanzämter in Deutschland verdoppeln den Zinssatz für Steuerschulden. Die Änderung tritt in Kraft und betrifft Bürger, die ihre Steuern nicht rechtzeitig gezahlt oder eine Überzahlung vom Staat erhalten haben. Der neue Zinssatz gilt für Steuernachzahlungen und Erstattungen nach Betriebsprüfungen. Steuerpflichtige sollten die Fristen für die Abgabe von Erklärungen und Rechnungen genau im Blick behalten.",
+    "why": "Erhöht die finanziellen Verluste bei verspäteten Steuerzahlungen.",
+    "bullets": [
+     "Zinssatz für Steuerschulden hat sich verdoppelt",
+     "Betrifft Steuerschuldner beim Finanzamt",
+     "Behalten Sie die Zahlungsfristen im Blick"
+    ]
+   },
+   "en": {
+    "title": "German tax office doubles interest rate",
+    "text": "Tax authorities in Germany are doubling the interest rate on tax debts. The change takes effect and affects citizens who failed to pay their taxes on time or received an overpayment from the state. The new rate applies to tax arrears and refunds following audits. Taxpayers should carefully monitor deadlines for filing returns and paying bills.",
+    "why": "Increases financial losses if tax payments are overdue.",
+    "bullets": [
+     "Interest rate on tax debts has doubled",
+     "Affects debtors facing tax authorities",
+     "Monitor tax payment deadlines closely"
+    ]
+   },
+   "tr": {
+    "title": "Almanya Vergi Dairesi faiz oranını iki katına çıkarıyor",
+    "text": "Almanya vergi daireleri, vergi borçlarına uygulanan faiz oranını iki katına çıkarıyor. Yürürlüğe giren bu değişiklik, vergilerini zamanında ödemeyen veya devletten fazla ödeme alan vatandaşları doğrudan etkiliyor. Yeni oran, yapılan denetimler sonucundaki vergi eksikliklerine ve iadelere uygulanacak. Mükelleflerin beyanname ve ödeme sürelerini dikkatle takip etmesi gerekiyor.",
+    "why": "Geciken vergi ödemelerinde mali kaybı artırır.",
+    "bullets": [
+     "Vergi borcu faiz oranı iki katına çıktı",
+     "Vergi dairesine borcu olanları kapsıyor",
+     "Vergi ödeme tarihlerini mutlaka kontrol edin"
+    ]
+   },
+   "ar": {
+    "title": "مصلحة الضرائب الألمانية تضاعف سعر الفائدة",
+    "text": "ترفع السلطات الضريبية في ألمانيا سعر الفائدة على المتأخرات الضريبية للضعف. يدخل هذا الإجراء حيز التنفيذ ليؤثر على المواطنين الذين تخلفوا عن سداد الضرائب في موعدها أو تلقوا مبالغ زائدة من الدولة. يُطبق المعدل الجديد على المستحقات المتأخرة والمبالغ المستردة الناتجة عن عمليات التدقيق المالي. ينبغي لدافعي الضرائب متابعة المواعيد النهائية لتقديم الإقرارات وسداد الفواتير بدقة.",
+    "why": "يزيد من الأعباء المالية عند التأخر في سداد الضرائب.",
+    "bullets": [
+     "مضاعفة الفائدة على الديون الضريبية",
+     "يسري على المدينين للدوائر المالية",
+     "تابعوا مواعيد سداد الضرائب بدقة"
+    ]
+   },
+   "pl": {
+    "title": "Niemiecki urząd skarbowy podwaja stawkę odsetek",
+    "text": "Niemieckie organy podatkowe podwajają stawkę odsetek od zaległości budżetowych. Zmiana wchodzi w życie i obejmuje osoby, które nie zapłaciły podatków w terminie lub otrzymały nadpłatę od państwa. Nowa stawka ma zastosowanie zarówno do zaległości podatkowych, jak i zwrotów będących wynikiem kontroli skarbowych. Podatnicy powinni pilnować terminów składania deklaracji oraz opłacania należności.",
+    "why": "Zwiększa koszty finansowe w przypadku opóźnień w płatnościach podatkowych.",
+    "bullets": [
+     "Stawka odsetek podatkowych wzrosła dwukrotnie",
+     "Dotyczy osób z zaległościami wobec fiskusa",
+     "Pamiętaj o terminowym opłacaniu podatków"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "finansy"
+ },
+ {
+  "id": "ccee04e7769092ff",
+  "city": "germany",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-hss-trebuet-avtomaticheskoy-kompensatsii-inflyatsionnogo-naloga-ccee",
+  "source": "Lippische Landes-Zeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHZoeHVyX0JOcEhkalNnc1hUZjRyQlp1M1V2Z0NZaThaWHNxbEQ4ZWt1UUdEX3U3LVRZZkNxa3dGUzN5Sklrbi1YX09HOVM0UGhLUUhxY1lIcG5XVVlJOHpTTE5tdHppcmw2a3pJRVBTWUdRa1JvQUVvTzBfVUEyNnlpOGhFVE5TbW1DRVdQN2Vibkw3elo3REtFeDEzOG9Fb2JiRDVaaFFzbGhMVDZDQzlORzJDQVk?oc=5",
+  "tags": [
+   "налоги",
+   "деньги"
+  ],
+  "cat": "mir",
+  "rank": 3,
+  "district": "",
+  "src_title": "CSU fordert automatischen Ausgleich der kalten Progression - Lippische Landes-Zeitung",
+  "tr": {
+   "ru": {
+    "title": "ХСС требует автоматической компенсации инфляционного налога",
+    "text": "Руководство партии ХСС настаивает на внедрении механизма автоматической компенсации так называемого холодного прогресса. Эта мера призвана защитить налогоплательщиков от роста налоговой нагрузки из-за инфляции и повышения зарплат. Политики предлагают ежегодно корректировать шкалу подоходного налога в соответствии с реальным ростом цен. Инициатива направлена на поддержку средних доходов населения Германии.",
+    "why": "Может повлиять на размер подоходного налога и чистый доход работников в будущем.",
+    "bullets": [
+     "Предложен автоматический перерасчет налоговой шкалы",
+     "Цель — защита от инфляционного роста налогов",
+     "Инициатива находится на стадии обсуждения в политике"
+    ]
+   },
+   "uk": {
+    "title": "ХСС вимагає автоматичної компенсації інфляційного податку",
+    "text": "Керівництво партії ХСС наполягає на впровадженні механізму автоматичної компенсації так званого холодного прогресу. Цей захід покликаний захистити платників податків від зростання податкового навантаження через інфляцію та підвищення зарплат. Політики пропонують щорічно коригувати шкалу прибуткового податку відповідно до реального зростання цін. Ініціатива спрямована на підтримку середніх доходів населення Німеччини.",
+    "why": "Може вплинути на розмір прибуткового податку та чистий дохід працівників у майбутньому.",
+    "bullets": [
+     "Запропоновано автоматичний перерахунок податкової шкали",
+     "Мета — захист від інфляційного зростання податків",
+     "Ініціатива перебуває на стадії політичного обговорення"
+    ]
+   },
+   "de": {
+    "title": "CSU fordert automatischen Ausgleich der kalten Progression",
+    "text": "Die CSU-Spitze drängt auf die Einführung eines Mechanismus zum automatischen Ausgleich der kalten Progression. Diese Maßnahme soll Steuerzahler vor einer höheren Steuerlast durch Inflation und Gehaltserhöhungen schützen. Die Politiker schlagen vor, den Einkommensteuertarif jährlich an den tatsächlichen Preisanstieg anzupassen. Die Initiative zielt darauf ab, die mittleren Einkommen in Deutschland zu unterstützen.",
+    "why": "Könnte künftig die Einkommensteuer und das Nettoeinkommen der Arbeitnehmer beeinflussen.",
+    "bullets": [
+     "Automatische Anpassung des Steuertarifs vorgeschlagen",
+     "Ziel ist der Schutz vor inflationsbedingten Steuererhöhungen",
+     "Initiative befindet sich in der politischen Diskussion"
+    ]
+   },
+   "en": {
+    "title": "CSU demands automatic compensation for bracket creep",
+    "text": "The CSU leadership is pushing for the introduction of a mechanism to automatically compensate for bracket creep. This measure is designed to protect taxpayers from a higher tax burden caused by inflation and salary increases. Politicians propose adjusting the income tax scale annually in line with actual price increases. The initiative aims to support middle incomes in Germany.",
+    "why": "Could affect income tax and employees' net income in the future.",
+    "bullets": [
+     "Automatic adjustment of the tax scale proposed",
+     "Goal is protection from inflation-driven tax hikes",
+     "Initiative is under political discussion"
+    ]
+   },
+   "tr": {
+    "title": "CSU enflasyon kaynaklı vergi yükü için otomatik dengeleme talep ediyor",
+    "text": "CSU yönetimi, gizli vergi artışı olarak bilinen 'kalte Progression' etkisini otomatik dengeleyecek bir mekanizmanın hayata geçirilmesinde ısrar ediyor. Bu önlem, vergi mükelleflerini enflasyon ve maaş artışları sebebiyle artan vergi baskısından korumayı amaçlıyor. Siyasiler, gelir vergisi dilimlerinin her yıl reel fiyat artışlarına göre ayarlanmasını öneriyor. Girişim, Almanya'daki orta gelir grubunu desteklemeyi hedefliyor.",
+    "why": "İlerleyen dönemde gelir vergisini ve çalışanların net gelirini etkileyebilir.",
+    "bullets": [
+     "Vergi dilimlerinin otomatik güncellenmesi önerildi",
+     "Amaç: Enflasyon kaynaklı vergi artışını önlemek",
+     "Girişim şu an siyasi tartışma aşamasında"
+    ]
+   },
+   "ar": {
+    "title": "الاتحاد الاجتماعي المسيحي (CSU) يطالب بتعويض تلقائي عن ضريبة التضخم",
+    "text": "تصر قيادة حزب CSU على اعتماد آلية للتعويض التلقائي عما يُعرف بالتصاعد البارد في شرائح الضرائب. تهدف هذه الخطوة إلى حماية دافعي الضرائب من زيادة العبء الضريبي الناتجة عن التضخم وارتفاع الأجور. ويقترح السياسيون تعديل شرائح ضريبة الدخل سنوياً بما يتوافق مع الارتفاع الحقيقي للأسعار، لدعم أصحاب الدخول المتوسطة في ألمانيا.",
+    "why": "قد يؤثر على قيمة ضريبة الدخل وصافي أجور العاملين في المستقبل.",
+    "bullets": [
+     "اقتراح تعديل تلقائي لشرائح الضرائب",
+     "الهدف هو الحماية من ضرائب التضخم",
+     "المبادرة لا تزال قيد النقاش السياسي"
+    ]
+   },
+   "pl": {
+    "title": "CSU domaga się automatycznej waloryzacji progów podatkowych",
+    "text": "Kierownictwo partii CSU nalega na wprowadzenie automatycznego mechanizmu niwelującego tzw. zimną progresję. Rozwiązanie to ma chronić podatników przed wzrostem obciążeń fiskalnych wynikającym z inflacji i podwyżek pensji. Politycy proponują coroczną korektę progów podatku dochodowego w oparciu o realny wzrost cen. Inicjatywa ma wesprzeć osoby o średnich dochodach w Niemczech.",
+    "why": "Może wpłynąć na wysokość podatku dochodowego i dochód netto pracowników w przyszłości.",
+    "bullets": [
+     "Zaproponowano automatyczną korektę skali podatkowej",
+     "Cel: ochrona przed podatkowymi skutkami inflacji",
+     "Projekt jest obecnie przedmiotem debat politycznych"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "mir"
+ },
+ {
+  "id": "efa1e6433ecd477a",
+  "city": "germany",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-dopolnitelnye-vznosy-v-bolnichnye-kassy-ostanutsya-stabilnymi-efa1",
+  "source": "Lippische Landes-Zeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1dvcGVCM0kyNWtpTEdvazdSOGNrRjVObmJ0dUNoU0dGSlh4aUpKbUQ5Xzlqb0lqNWQ0SUNRRkVJSDFrTEJ2Q2pNTWZZOW9ZSVVCUExXV1hEY3RrdHBzd2tlMGlaN05TY21oNVhLUTlMc2p0T3d3MU1sSk5NQ0hzaVp5a2hxQmYzdElIUXY4NVVERjdHX0Y5cTZKT0xnUGFBVWd6WmZOZWZTdlU5RjJ6UkN3?oc=5",
+  "tags": [
+   "здоровье",
+   "деньги"
+  ],
+  "cat": "mir",
+  "rank": 4,
+  "district": "",
+  "src_title": "Krankenkassen: Zusatzbeiträge bleiben insgesamt stabil - Lippische Landes-Zeitung",
+  "tr": {
+   "ru": {
+    "title": "Дополнительные взносы в больничные кассы останутся стабильными",
+    "text": "Медицинские страховые компании Германии сохраняют дополнительные взносы на прежнем уровне. Большинству застрахованных граждан не стоит опасаться резкого повышения расходов на медицину в ближайшее время. Финансовая ситуация в системе обязательного медстрахования стабилизировалась благодаря мерам экономии. Изменения зависят от конкретной кассы, поэтому стоит проверить актуальные тарифы.",
+    "why": "Позволяет заранее оценить расходы на медицинское страхование в новом году.",
+    "bullets": [
+     "Дополнительные взносы не растут",
+     "Касается всех застрахованных в gesetzliche Krankenkasse",
+     "Проверьте уведомление вашей больничной кассы"
+    ]
+   },
+   "uk": {
+    "title": "Додаткові внески до лікарняних кас залишаться стабільними",
+    "text": "Медичні страхові компанії Німеччини зберігають додаткові внески на колишньому рівні. Більшості застрахованих громадян не варто побоюватися різкого підвищення витрат на медицину найближчим часом. Фінансова ситуація в системі обов'язкового медстрахування стабілізувалася завдяки заходам економії. Зміни залежать від конкретної каси, тому варто перевірити актуальні тарифи.",
+    "why": "Дозволяє заздалегідь оцінити витрати на медичне страхування в новому році.",
+    "bullets": [
+     "Додаткові внески не зростають",
+     "Стосується всіх застрахованих у gesetzliche Krankenkasse",
+     "Перевірте сповіщення вашої лікарняної каси"
+    ]
+   },
+   "de": {
+    "title": "Zusatzbeiträge der Krankenkassen bleiben stabil",
+    "text": "Die gesetzlichen Krankenkassen in Deutschland halten ihre Zusatzbeiträge auf dem bisherigen Niveau. Die meisten Versicherten müssen in nächster Zeit keine drastisch steigernden Gesundheitskosten befürchten. Die finanzielle Lage in der gesetzlichen Krankenversicherung hat sich dank Sparmaßnahmen stabilisiert. Die Änderungen hängen von der jeweiligen Kasse ab, daher lohnt sich ein Blick auf die aktuellen Tarife.",
+    "why": "Ermöglicht eine frühzeitige Einschätzung der Krankenversicherungskosten im neuen Jahr.",
+    "bullets": [
+     "Zusatzbeiträge steigen nicht",
+     "Betrifft alle Versicherten in der gesetzlichen Krankenkasse",
+     "Prüfen Sie die Benachrichtigung Ihrer Krankenkasse"
+    ]
+   },
+   "en": {
+    "title": "Additional health insurance contributions to remain stable",
+    "text": "Public health insurance companies in Germany are keeping their additional contributions at the previous level. Most insured citizens do not need to fear a sharp rise in healthcare costs in the near future. The financial situation in the statutory health insurance system has stabilized thanks to cost-saving measures. Changes depend on the specific fund, so it is worth checking current rates.",
+    "why": "Allows for an early estimate of health insurance expenses in the new year.",
+    "bullets": [
+     "Additional contributions are not rising",
+     "Affects all insured in the statutory health insurance",
+     "Check your health insurance provider's notice"
+    ]
+   },
+   "tr": {
+    "title": "Sağlık sigortası ek primleri sabit kalacak",
+    "text": "Almanya'daki sağlık sigortası şirketleri ek primleri mevcut seviyesinde tutuyor. Sigortalıların büyük çoğunluğunun yakın zamanda sağlık harcamalarında ani bir artış beklemesine gerek yok. Tasarruf tedbirleri sayesinde yasal sağlık sigortası sistemindeki mali durum dengelendi. Nihai değişiklikler sigorta kasasına göre değişebileceğinden güncel tarifeleri kontrol etmekte fayda var.",
+    "why": "Yeni yıldaki sağlık sigortası giderlerini önceden öngörmeyi sağlar.",
+    "bullets": [
+     "Ek primlerde artış yok",
+     "Tüm gesetzliche Krankenkasse sigortalılarını kapsıyor",
+     "Bağlı olduğunuz kasanın bildirimini kontrol edin"
+    ]
+   },
+   "ar": {
+    "title": "الاشتراكات الإضافية في صناديق التأمين الصحي ستبقى ثابتة",
+    "text": "تبقي شركات التأمين الصحي في ألمانيا على الاشتراكات الإضافية عند مستواها السابق دون تغيير. لن يضطر معظم المؤمن عليهم للقلق بشأن ارتفاع مفاجئ في تكاليف الرعاية الصحية في الفترة القريبة. واستقر الوضع المالي في نظام التأمين الصحي الإلزامي بفضل إجراءات الترشيد. وتعتمد التغييرات على كل صندوق على حدة، لذا يُنصح بالتحقق من التعريفات الحالية.",
+    "why": "يتيح تقدير نفقات التأمين الصحي للعام الجديد بشكل مسبق.",
+    "bullets": [
+     "لا زيادة في الاشتراكات الإضافية",
+     "يشمل جميع المؤمن عليهم في gesetzliche Krankenkasse",
+     "تحققوا من إخطارات صندوق التأمين الخاص بكم"
+    ]
+   },
+   "pl": {
+    "title": "Dodatkowe składki na kasy chorych pozostaną stabilne",
+    "text": "Niemieckie kasy chorych utrzymują dodatkowe składki na dotychczasowym poziomie. Większość ubezpieczonych nie musi obawiać się gwałtownego wzrostu kosztów opieki medycznej w najbliższym czasie. Sytuacja finansowa w systemie powszechnego ubezpieczenia zdrowotnego ustabilizowała się dzięki wprowadzonym oszczędnościom. Ostateczne stawki zależą jednak od konkretnej kasy, dlatego warto sprawdzić aktualną taryfę.",
+    "why": "Pozwala z wyprzedzeniem oszacować koszty ubezpieczenia zdrowotnego w nowym roku.",
+    "bullets": [
+     "Dodatkowe składki nie wzrosną",
+     "Dotyczy ubezpieczonych w gesetzliche Krankenkasse",
+     "Warto sprawdzić powiadomienie ze swojej kasy chorych"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "mir"
+ },
+ {
+  "id": "a3bb397bda846899",
+  "city": "essen",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-meditsinskie-kassy-v-essene-uroven-vznosov-a3bb",
+  "source": "Radio Essen",
+  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOTY4cmFFWm9YcHJxdVdNTi1ydmNfclVXQ0Y5TGxLcHhmU3h6dk9nMm5rVk11Z1paeS12U0E4U0VvcURQbV9pbWlaSk9lZTZmNjgwU3JHMVkwMXZoNGNOay0zRlJkZzNNLTd2OVFScTh0RjgzNUpnbHlrVUp1ZXBOV1psbTFHU25veUh2ZUFmY3ZSWkZJLTdN?oc=5",
+  "tags": [
+   "цены",
+   "здоровье"
+  ],
+  "cat": "dengi",
+  "rank": 3,
+  "district": "",
+  "src_title": "Krankenkassen: Zusatzbeiträge bleiben insgesamt stabil - Radio Essen",
+  "tr": {
+   "ru": {
+    "title": "Медицинские кассы в Эссене: уровень взносов",
+    "text": "Больничные кассы Эссена объявили о сохранении стабильного уровня дополнительных взносов для застрахованных лиц. Финансовые показатели большинства региональных фондов остались на прежнем уровне после пересмотра бюджетов. Изменения не приведут к резкому росту расходов граждан на обязательное медицинское страхование. Работающие по найму и пенсионеры продолжат платить по привычным тарифам.",
+    "why": "Медицинская страховка пока не станет дороже для жителей.",
+    "bullets": [
+     "Дополнительные взносы не вырастут",
+     "Тарифы касс остаются стабильными",
+     "Изменения касаются всех застрахованных"
+    ]
+   },
+   "uk": {
+    "title": "Медичні каси в Ессені: рівень внесків",
+    "text": "Лікарняні каси Ессена оголосили про збереження стабільного рівня додаткових внесків для застрахованих осіб. Фінансові показники більшості регіональних фондів залишилися на колишньому рівні після перегляду бюджетів. Зміни не призведуть до різкого зростання витрат громадян на обов'язкове медичне страхування. Працюючі за наймом та пенсіонери продовжуватимуть платити за звичними тарифами.",
+    "why": "Медична страховка поки що не стане дорожчою для мешканців.",
+    "bullets": [
+     "Додаткові внески не зростуть",
+     "Тарифи кас залишаються стабільними",
+     "Зміни стосуються всіх застрахованих"
+    ]
+   },
+   "de": {
+    "title": "Krankenkassen in Essen: Beitragshöhe",
+    "text": "Die Krankenkassen in Essen haben angekündigt, das Niveau der Zusatzbeiträge für Versicherte stabil zu halten. Die Finanzkennzahlen der meisten regionalen Kassen blieben nach Haushaltsprüfungen unverändert. Die Änderungen werden nicht zu einem sprunghaften Anstieg der Bürgerkosten für die gesetzliche Krankenversicherung führen. Arbeitnehmer und Rentner zahlen weiterhin nach den gewohnten Tarifen.",
+    "why": "Die Krankenversicherung wird für die Einwohner vorerst nicht teurer.",
+    "bullets": [
+     "Zusatzbeiträge steigen nicht",
+     "Kassentarife bleiben stabil",
+     "Änderungen betreffen alle Versicherten"
+    ]
+   },
+   "en": {
+    "title": "Health insurance funds in Essen: contribution levels",
+    "text": "Health insurance funds in Essen have announced they will keep the level of additional contributions stable for insured persons. The financial figures of most regional funds remained unchanged following budget reviews. The changes will not lead to a sharp increase in citizens' expenses for statutory health insurance. Employees and pensioners will continue to pay familiar rates.",
+    "why": "Health insurance will not become more expensive for residents for now.",
+    "bullets": [
+     "Additional contributions will not rise",
+     "Fund rates remain stable",
+     "Changes apply to all insured persons"
+    ]
+   },
+   "tr": {
+    "title": "Essen'deki sağlık sigortaları: Prim oranları",
+    "text": "Essen'deki sağlık sigortası kasaları, sigortalılar için ek prim oranlarının sabit kalacağını duyurdu. Bütçe revizyonlarının ardından bölgedeki çoğu fonun mali göstergeleri mevcut seviyesini korudu. Bu durum, vatandaşların zorunlu sağlık sigortası harcamalarında ani bir yükselişe yol açmayacak. Çalışanlar ve emekliler alışık oldukları tarifeler üzerinden ödeme yapmaya devam edecek.",
+    "why": "Sağlık sigortası bölge sakinleri için şimdilik pahalanmayacak.",
+    "bullets": [
+     "Ek primler artmayacak",
+     "Kasa tarifeleri sabit kalıyor",
+     "Değişiklik tüm sigortalıları ilgilendiriyor"
+    ]
+   },
+   "ar": {
+    "title": "صناديق التأمين الصحي في Essen: مستوى الاشتراكات",
+    "text": "أعلنت صناديق التأمين الصحي في Essen عن استقرار الاشتراكات الإضافية للمؤمن عليهم. ظلت المؤشرات المالية لمعظم الصناديق المحلية عند مستواها السابق بعد مراجعة الميزانيات. ولن تؤدي هذه الإجراءات إلى زيادة حادة في تكاليف التأمين الصحي الإلزامي، حيث سيواصل الموظفون والمتقاعدون الدفع وفقاً للتعريفات المعتادة.",
+    "why": "لن ترتفع تكلفة التأمين الصحي لسكان المدينة في الوقت الحالي.",
+    "bullets": [
+     "عدم زيادة الاشتراكات الإضافية",
+     "بقاء رسوم الصناديق مستقرة",
+     "التغييرات تخص كافة المشمولين بالتأمين"
+    ]
+   },
+   "pl": {
+    "title": "Kasy chorych w Essen: poziom składek",
+    "text": "Kasy chorych w Essen poinformowały o utrzymaniu stabilnego poziomu dodatkowych składek dla ubezpieczonych. Po weryfikacji budżetów wskaźniki finansowe większości lokalnych funduszy pozostały bez zmian. Nie spowoduje to gwałtownego wzrostu wydatków mieszkańców na obowiązkowe ubezpieczenie zdrowotne. Pracownicy i emeryci będą nadal płacić według dotychczasowych stawek.",
+    "why": "Koszty ubezpieczenia zdrowotnego na razie nie wzrosną dla mieszkańców.",
+    "bullets": [
+     "Brak podwyżek dodatkowych składek",
+     "Taryfy kas chorych pozostają stabilne",
+     "Decyzja dotyczy wszystkich ubezpieczonych"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c2eb295d35b850c1",
+  "city": "essen",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-glavnye-dorozhnye-zatory-i-stroyki-v-essene-c2eb",
+  "source": "WAZ",
+  "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2ZqdjNsbWlLZnZ6N3czV1hORW96Um9SU3M5VGlFclBFVGhRNzB2NjZhTF84NG5LQ1htaWFoVVVXSENINzR6UGJKcU9NeDkzNUloTDBVY1Z2VGJOQmtlY19veUNaNEQxSVB4MHdPNnpXSi10QVNwZWhwZHNsemp0cnE1OTQwMy1KNjlEX2lTNFB6RURFQ2pBeS1RYXBFTnJTWnpIaEZLbHBMNlc5dkI1NHlabHoteGZRTEQ0X1l1aHM?oc=5",
+  "tags": [
+   "транспорт",
+   "город"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Die größten Baustellen 2027: Hier droht im neuen Jahr Stau in Essen - WAZ",
+  "tr": {
+   "ru": {
+    "title": "Главные дорожные заторы и стройки в Эссене",
+    "text": "Администрация Эссена опубликовала перечень крупнейших дорожных строек наступившего года. Водителям и пассажирам общественного транспорта следует готовиться к регулярным заторам на ключевых магистралях города. Дорожные службы планируют масштабную замену коммуникаций и ремонт мостов. Жителям рекомендуется пересесть на электрички или заранее планировать объездные пути.",
+    "why": "Поможет избежать ежедневных пробок на главных дорогах города.",
+    "bullets": [
+     "Составлен список главных строек года",
+     "Ожидаются пробки на ключевых дорогах",
+     "Планируйте поездки заранее"
+    ]
+   },
+   "uk": {
+    "title": "Головні дорожні затори та будівництва в Ессені",
+    "text": "Адміністрація Ессена опублікувала перелік найбільших дорожніх будівництв року, що настало. Водіям та пасажирам громадського транспорту слід готуватися до регулярних заторів на ключових магістралях міста. Дорожні служби планують масштабну заміну комунікацій та ремонт мостів. Мешканцям рекомендується пересісти на електрички або заздалегідь планувати об'їзні шляхи.",
+    "why": "Допоможе уникнути щоденних корків на головних дорогах міста.",
+    "bullets": [
+     "Складено список головних будівель року",
+     "Очікуються затори на ключових дорогах",
+     "Плануйте поїздки заздалегідь"
+    ]
+   },
+   "de": {
+    "title": "Die wichtigsten Baustellen und Verkehrsstaus in Essen",
+    "text": "Die Stadtverwaltung Essen hat eine Übersicht der größten Straßenbaustellen des kommenden Jahres veröffentlicht. Autofahrer und Fahrgäste des öffentlichen Nahverkehrs müssen sich auf regelmäßige Staus auf den wichtigsten Magistralen der Stadt einstellen. Die Straßenverkehrsdienste planen einen umfassenden Austausch von Versorgungsleitungen und Brückeninstandsetzungen. Den Einwohnern wird empfohlen, auf S-Bahnen umzusteigen oder Umleitungen frühzeitig zu planen.",
+    "why": "Hilft, tägliche Staus auf den Hauptverkehrsstraßen der Stadt zu vermeiden.",
+    "bullets": [
+     "Liste der wichtigsten Baustellen erstellt",
+     "Staus auf Hauptverkehrsstraßen erwartet",
+     "Planen Sie Fahrten im Voraus"
+    ]
+   },
+   "en": {
+    "title": "Major traffic jams and roadworks in Essen",
+    "text": "The city administration of Essen has published a list of the largest road construction projects for the coming year. Drivers and public transport passengers should prepare for regular traffic jams on the city's key thoroughfares. Road services are planning extensive utility replacements and bridge repairs. Residents are advised to switch to suburban trains or plan detour routes in advance.",
+    "why": "Will help avoid daily traffic jams on the city's main roads.",
+    "bullets": [
+     "List of major construction sites compiled",
+     "Traffic jams expected on key roads",
+     "Plan trips in advance"
+    ]
+   },
+   "tr": {
+    "title": "Essen'de ana yol çalışmaları ve trafik yoğunluğu",
+    "text": "Essen belediyesi yeni yılın en kapsamlı yol yapım çalışmalarının listesini yayımladı. Sürücülerin ve toplu taşıma yolcularının kentin ana arterlerinde yaşanabilecek düzenli trafik sıkışıklıklarına hazırlıklı olması gerekiyor. Yol ekipleri geniş çaplı altyapı yenilemeleri ve köprü onarımları planlıyor. Şehir sakinlerine banliyö trenlerini tercih etmeleri veya alternatif rotalar belirlemeleri tavsiye ediliyor.",
+    "why": "Şehrin ana yollarındaki günlük trafik sıkışıklıklarından kaçınmaya yardımcı olur.",
+    "bullets": [
+     "Yılın en büyük şantiyeleri listelendi",
+     "Ana yollarda trafik sıkışıklığı bekleniyor",
+     "Yolculuklarınızı önceden planlayın"
+    ]
+   },
+   "ar": {
+    "title": "أبرز الاختناقات المرورية وأعمال الطرق في Essen",
+    "text": "نشرت بلدية Essen قائمة بأكبر مشاريع صيانة الطرق للعام الجديد. ويُنصح السائقون ومستخدمو وسائل النقل العام بالاستعداد لازدحامات مرورية متكررة على الطرق الرئيسية في المدينة. وتخطط مصالح الطرق لتجديد واسع لشبكات البنية التحتية وصيانة الجسور. يُوصى السكان باستخدام قطارات الضواحي أو التخطيط لمسارات بديلة مسبقاً.",
+    "why": "تساعد على تجنب الازدحامات اليومية على الطرق الرئيسية.",
+    "bullets": [
+     "قائمة بأهم مواقع العمل لهذا العام",
+     "توقعات بازدحام الشرايين الرئيسية",
+     "خططوا لمساراتكم مسبقاً"
+    ]
+   },
+   "pl": {
+    "title": "Essen: kluczowe remonty i utrudnienia na drogach",
+    "text": "Władze Essen opublikowały wykaz największych remontów drogowych na nadchodzący rok. Kierowcy oraz pasażerowie transportu publicznego muszą liczyć się z regularnymi zatorami na głównych arteriach miasta. Drogowcy planują kompleksową wymianę sieci komunalnych i modernizację mostów. Mieszkańcom zaleca się korzystanie z kolei podmiejskiej lub wcześniejsze wyznaczanie tras objazdowych.",
+    "why": "Pomoże uniknąć codziennych korków na głównych ulicach miasta.",
+    "bullets": [
+     "Lista najważniejszych prac drogowych w roku",
+     "Możliwe zatory na głównych trasach",
+     "Zaplanuj podróż z wyprzedzeniem"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "3d16be8a66217ac9",
+  "city": "dortmund",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-podgotovka-fanatov-k-turniram-v-dortmunde-3d16",
+  "source": "Ruhr Nachrichten",
+  "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUHEyQk5qOUdXenhwaDUxNDRXTTBDdDZ4TGxSNld6Z2lVTGxFR1hIZEZWWUZuNExSQTdibGNDenVYN19QRS1YNnJtZnVUNmNsb1hhYVRUdk9tYTVObmgwNmpTNjRmenpFRlJzY1ZXYUczbktpSGI1U0xQSDAtVVI5MVlRb0hoMGJ2VkRLdjZUVmgxM016dTJRZmczanJ1SkJqLTQzekV0aW9YN3VPejBsZlhKZFRHVDFVaDRubGU2OFhZX2c5akExLVNHSlV3QzVlYW5rNlUxemlYbUtfT196RXloWEU0cmhHQWc?oc=5",
+  "tags": [
+   "спорт",
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 2,
+  "district": "",
+  "src_title": "Kruckel und Brechten begeistern mit ihren Fans Hunderte Stunden für große Hallen-Choreos - Ruhr Nachrichten",
+  "tr": {
+   "ru": {
+    "title": "Подготовка фанатов к турнирам в Дортмунде",
+    "text": "Жители городских кварталов Круккель и Брехтен потратили сотни часов на создание масштабных хореографий для спортивных соревнований. Подготовка объединила множество болельщиков, создавших уникальные визуальные перформансы для залов. Местные клубы отмечают высокую активность и преданность фанатских сообществ. Мероприятия привлекают сотни зрителей в районы проведения турниров.",
+    "why": "Ожидается много шума и активности болельщиков в залах.",
+    "bullets": [
+     "Фанаты подготовили масштабные шоу",
+     "Задействованы клубы Круккеля и Брехтена",
+     "Соревнования собирают сотни зрителей"
+    ]
+   },
+   "uk": {
+    "title": "Підготовка фанатів до турнірів у Дортмунді",
+    "text": "Мешканці міських кварталів Круккель та Брехтен витратили сотні годин на створення масштабних хореографій для спортивних змагань. Підготовка об'єднала безліч уболівальників, які створили унікальні візуальні перформанси для залів. Місцеві клуби відзначають високу активність та відданість фанатських спільнот. Заходи приваблюють сотні глядачів до районів проведення турнірів.",
+    "why": "Очікується багато шуму та активності вболівальників у залах.",
+    "bullets": [
+     "Фанати підготували масштабні шоу",
+     "Задіяні клуби Круккеля та Брехтена",
+     "Змагання збирають сотні глядачів"
+    ]
+   },
+   "de": {
+    "title": "Fans bereiten sich auf Turniere in Dortmund vor",
+    "text": "Bewohner der Stadtteile Kruckel und Brachten haben Hunderte Stunden in die Erstellung aufwendiger Choreografien für Sportwettkämpfe investiert. Die Vorbereitung brachte viele Fans zusammen, die einzigartige visuelle Darbietungen für die Hallen geschaffen haben. Lokale Vereine loben das hohe Engagement und die Loyalität der Fancharts. Die Veranstaltungen locken Hunderte von Zuschauern in die Turnierbezirke.",
+    "why": "Es wird viel Lärm und Fan-Aktivität in den Hallen erwartet.",
+    "bullets": [
+     "Fans haben aufwendige Shows vorbereitet",
+     "Vereine aus Kruckel und Brachten beteiligt",
+     "Wettkämpfe ziehen Hunderte Zuschauer an"
+    ]
+   },
+   "en": {
+    "title": "Fans prepare for tournaments in Dortmund",
+    "text": "Residents of the Kruckel and Brachten districts spent hundreds of hours creating elaborate choreographies for sports competitions. The preparation united many fans who created unique visual performances for the venues. Local clubs note the high activity and loyalty of the fan communities. Events are attracting hundreds of spectators to the tournament districts.",
+    "why": "Lots of noise and fan activity expected in the venues.",
+    "bullets": [
+     "Fans prepared large-scale shows",
+     "Kruckel and Brachten clubs involved",
+     "Competitions attract hundreds of spectators"
+    ]
+   },
+   "tr": {
+    "title": "Dortmund'da taraftarların salon turnuvası hazırlıkları",
+    "text": "Kruckel ve Brechten mahalle sakinleri, spor karşılaşmaları için geniş kapsamlı koreografiler hazırlamak adına yüzlerce saat harcadı. Bu hazırlık süreci, salonlar için özel görsel şovlar tasarlayan çok sayıda taraftarı bir araya getirdi. Yerel kulüpler, taraftar topluluklarının yoğun ilgisini ve bağlılığını takdir ediyor. Etkinlikler, turnuvaların düzenlendiği salonlara yüzlerce izleyici çekiyor.",
+    "why": "Salonlarda taraftarların coşkulu ve gürültülü desteği bekleniyor.",
+    "bullets": [
+     "Taraftarlar büyük gösteriler hazırladı",
+     "Kruckel ve Brechten kulüpleri devrede",
+     "Karşılaşmalar yüzlerce izleyiciyi çekiyor"
+    ]
+   },
+   "ar": {
+    "title": "استعدادات المشجعين للبطولات في Dortmund",
+    "text": "أمضى سكان حيي Kruckel وBrechten مئات الساعات في تصميم وتنفيذ لوحات تشجيعية ضخمة للبطولات الرياضية. وجمعت هذه الاستعدادات الكثير من الجماهير لتقديم عروض بصرية متميزة داخل الصالات. وأشادت الأندية المحلية بالحماس الكبير ووفاء روابط المشجعين. وتجذب هذه الفعاليات مئات المشاهدين إلى مناطق إقامة المباريات.",
+    "why": "توقعات بأجواء حماسية وصاخبة من المشجعين داخل الصالات.",
+    "bullets": [
+     "عروض تشجيعية ضخمة أعدها الجمهور",
+     "مشاركة أندية Kruckel وBrechten",
+     "البطولات تستقطب مئات المشاهدين"
+    ]
+   },
+   "pl": {
+    "title": "Przygotowania kibiców do turniejów w Dortmundzie",
+    "text": "Mieszkańcy dzielnic Kruckel i Brechten poświęcili setki godzin na przygotowanie opraw meczowych na zawody sportowe. Prace zjednoczyły wielu kibiców, którzy stworzyli wyjątkowe prezentacje wizualne na hale sportowe. Lokalne kluby podkreślają ogromne zaangażowanie i pasję społeczności kibicowskich. Wydarzenia te przyciągają setki widzów na trybuny.",
+    "why": "W halach można spodziewać się głośnego i aktywnego dopingu kibiców.",
+    "bullets": [
+     "Kibice przygotowali wielkie oprawy",
+     "Zaangażowane kluby z Kruckel i Brechten",
+     "Zawody gromadzą setki widzów"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "d65feef768b4afc5",
+  "city": "dortmund",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-dolgosrochnyy-remont-i-perekrytie-avtobana-a45-vozle-dortmunda-d65f",
+  "source": "News.de",
+  "source_url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQM1pFaldRdHdLeVZTNzBneXJmLVNDS25rNWktcmtCOE1OUnRVSHRMT01VT1VLQUJ5RnZxZWJoN1FhT1NBVnZmb0hwX0hKN1MybkFtU0pMbjZGWDY2aUtjakRPMGN3U2JEMWlUemdSR0FLTWJ3SHZXdEE0cGJSZ3M0M1VzU1cwT05wcGg4Nnp1VlJRUWl1SG82eGpKeTAzX2NWUGFFcWFCOW9QLUtTeTJkMXJkNE1MaGljVEtDQ3ctODJpUC1CcnRSRjFrc2FMaHRLTGFjWkd1WXItbnQ0cnQxaThzMW5GM2xKdzl4QkNRTzRORW9yaFlXQ2JHbmVmcWVIYXE1OUx0b0MyQmU3WVQ1WWlfejFjRkVrc3NqMlQ0TVFHZ2VLOXZhejhZdjEtTUYxSWZYakM0VHhUNllubWp5eGJRTl9HM1BVN09mZXIwNFRMVWNLaXVQLVRkQTZjZw?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 5,
+  "district": "",
+  "src_title": "Dortmund / Schwerte: Dauerbaustelle mit Sperrung auf der A45 nahe Hörde noch bis Januar 2030 - News.de",
+  "tr": {
+   "ru": {
+    "title": "Долгосрочный ремонт и перекрытие автобана A45 возле Дортмунда",
+    "text": "Водителей в районе Дортмунда и Шверте ждут многолетние ограничения движения на автобане A45 около Хёрде. Участок дороги останется частично перекрытым из-за масштабных строительных работ до января 2030 года. Автомобистам необходимо закладывать дополнительное время на поездки и использовать пути объезда. Ограничения серьезно повлияют на ежедневный трафик в агломерации.",
+    "why": "Серьезная пробка и долгие ограничения для всех водителей.",
+    "bullets": [
+     "Ремонт автобана A45 продлится до 2030 года",
+     "Ограничения действуют возле Хёрде",
+     "Используйте пути объезда"
+    ]
+   },
+   "uk": {
+    "title": "Довгостроковий ремонт та перекриття автобану A45 біля Дортмунда",
+    "text": "Водіїв у районі Дортмунда та Шверте чекають багаторічні обмеження руху на автобані A45 поблизу Хёрде. Ділянка дороги залишиться частково перекритою через масштабні будівельні роботи до січня 2030 року. Автомобілістам необхідно закладати додатковий час на поїздки та використовувати шляхи об'їзду. Обмеження серйозно вплинуть на щоденний трафік в агломерації.",
+    "why": "Серйозний корок та тривалі обмеження для всіх водіїв.",
+    "bullets": [
+     "Ремонт автобану A45 триватиме до 2030 року",
+     "Обмеження діють поблизу Хёрде",
+     "Використовуйте шляхи об'їзду"
+    ]
+   },
+   "de": {
+    "title": "Langfristige Sanierung und Vollsperrung der Autobahn A45 bei Dortmund",
+    "text": "Autofahrer im Raum Dortmund und Schwerte müssen sich auf mehrjährige Verkehrseinschränkungen auf der Autobahn A45 in der Nähe von Hörde einstellen. Der Straßenabschnitt bleibt wegen umfangreicher Bauarbeiten bis Januar 2030 teilweise gesperrt. Kraftfahrer sollten zusätzliche Fahrzeit einplanen und Umleitungsstrecken nutzen. Die Einschränkungen werden den täglichen Verkehr in der Region stark belasten.",
+    "why": "Erheblicher Stau und langfristige Einschränkungen für alle Autofahrer.",
+    "bullets": [
+     "A45-Sanierung dauert bis 2030",
+     "Einschränkungen im Bereich Hörde",
+     "Nutzen Sie Umleitungsstrecken"
+    ]
+   },
+   "en": {
+    "title": "Long-term repairs and closure of the A45 motorway near Dortmund",
+    "text": "Drivers in the Dortmund and Schwerte area face multi-year traffic restrictions on the A45 motorway near Hörde. The road section will remain partially closed due to extensive construction work until January 2030. Motorists need to allow extra travel time and use detour routes. The restrictions will heavily impact daily traffic in the metropolitan area.",
+    "why": "Major traffic jams and long-term restrictions for all drivers.",
+    "bullets": [
+     "A45 repairs to last until 2030",
+     "Restrictions in effect near Hörde",
+     "Use detour routes"
+    ]
+   },
+   "tr": {
+    "title": "Dortmund yakınlarındaki A45 otoyolunda uzun vadeli bakım ve kapanma",
+    "text": "Dortmund ve Schwerte bölgesindeki sürücüleri, Hörde yakınlarındaki A45 otoyolunda uzun yıllar sürecek trafik kısıtlamaları bekliyor. Kapsamlı yol çalışmaları nedeniyle ilgili bölüm Ocak 2030'a kadar kısmen trafiğe kapalı kalacak. Sürücülerin yolculuk sürelerini uzatmaları ve alternatif güzergâhları kullanmaları gerekiyor. Kısıtlamalar bölgedeki günlük trafiği ciddi ölçüde etkileyecek.",
+    "why": "Tüm sürücüler için uzun süreli aksaklıklar ve yoğun trafik oluşturur.",
+    "bullets": [
+     "A45 otoyolu çalışması 2030'a kadar sürecek",
+     "Kısıtlamalar Hörde yakınında uygulanıyor",
+     "Alternatif güzergâhları tercih edin"
+    ]
+   },
+   "ar": {
+    "title": "أعمال صيانة طويلة الأمد وإغلاق للطريق السريع A45 قرب Dortmund",
+    "text": "يواجه السائقون في منطقتي Dortmund وSchwerte قيوداً مرورية ستستمر لسنوات على الطريق السريع A45 قرب Hörde. سيظل هذا الجزء من الطريق مغلقاً جزئياً بسبب أعمال البناء والتجديد الواسعة حتى يناير 2030. ويتعين على السائقين تخصيص وقت إضافي لتنقلاتهم واعتماد طرق بديلة، حيث ستؤثر هذه القيود بشكل كبير على حركة السير اليومية في المنطقة.",
+    "why": "اختناقات مرورية حادة وقيود طويلة الأمد لجميع السائقين.",
+    "bullets": [
+     "صيانة A45 تستمر حتى عام 2030",
+     "القيود سارية بالقرب من Hörde",
+     "يُنصح بسلوك الطرق البديلة"
+    ]
+   },
+   "pl": {
+    "title": "Długoterminowy remont i utrudnienia na autostradzie A45 koło Dortmundu",
+    "text": "Kierowców w rejonie Dortmundu i Schwerte czekają wieloletnie ograniczenia w ruchu na autostradzie A45 w pobliżu Hörde. Z powodu szeroko zakrojonych prac budowlanych odcinek ten pozostanie częściowo zamknięty aż do stycznia 2030 roku. Zmotoryzowani powinni zaplanować dodatkowy czas na dojazdy i korzystać z objazdów. Utrudnienia znacząco wpłyną na codzienny ruch w całej aglomeracji.",
+    "why": "Poważne korki i wieloletnie utrudnienia dla wszystkich kierowców.",
+    "bullets": [
+     "Remont autostrady A45 potrwa do 2030 roku",
+     "Utrudnienia na wysokości Hörde",
+     "Zalecane korzystanie z objazdów"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "0af1ef267c8673f0",
+  "city": "bremen",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-glavnye-sobytiya-i-izmeneniya-v-bremene-0af1",
+  "source": "buten un binnen",
+  "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWNDeXAwZTJjSDVueHRnZ1Bxb1BWdEVWNW1HRm5uQWM3SGhXcmhpZzQyNk5NLXVLMUp4ZkJLSk1vQUU5UFdvT1Iyam5ZQXloYjhTU0IzUEpJQmJJWThKaUxVZzFuRG1Zd2xNdjdERmNHWlRPNmRMbmZUekZUVjdEVndPdDV0RTk3TG9IWWNYWDVCak11ZlUzMUdBcElNYm9jTV9zUU1RRTBBQk0?oc=5",
+  "tags": [
+   "транспорт",
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 4,
+  "district": "",
+  "src_title": "Wahlen, Baustellen, Konzerte: Was 2027 wichtig wird im Land Bremen - buten un binnen",
+  "tr": {
+   "ru": {
+    "title": "Главные события и изменения в Бремене",
+    "text": "Сенат Бремена опубликовал список ключевых событий, выборов и дорожных работ наступившего года. Жителей региона ждут масштабные инфраструктурные проекты и крупные культурные мероприятия. Власти заранее предупреждают о возможных неудобствах из-за строительных площадок. Эта информация поможет жителям заранее скорректировать свои маршруты и планы.",
+    "why": "Важно для понимания того, как изменятся транспортные маршруты.",
+    "bullets": [
+     "Запланированы крупные стройки",
+     "Объявлены даты важных выборов",
+     "Ожидаются культурные фестивали"
+    ]
+   },
+   "uk": {
+    "title": "Головні події та зміни у Бремені",
+    "text": "Сенат Бремена опублікував список ключових подій, виборів та дорожніх робіт наступилого року. Жителів регіону чекають масштабні інфраструктурні проєкти та великі культурні заходи. Влада заздалегідь попереджає про можливі незручності через будівельні майданчики. Ця інформація допоможе жителям заздалегідь скоригувати свої маршрути та плани.",
+    "why": "Важливо для розуміння того, як зміняться транспортні маршрути.",
+    "bullets": [
+     "Заплановано великі будівництва",
+     "Оголошено дати важливих виборів",
+     "Очікуються культурні фестивалі"
+    ]
+   },
+   "de": {
+    "title": "Wichtige Ereignisse und Veränderungen in Bremen",
+    "text": "Der Bremer Senat hat eine Liste der wichtigsten Termine, Wahlen und Baumaßnahmen für das kommende Jahr veröffentlicht. Auf die Einwohner der Region warten große Infrastrukturprojekte und bedeutende Kulturveranstaltungen. Die Behörden warnen im Voraus vor möglichen Unannehmlichkeiten durch Baustellen. Diese Informationen helfen den Bürgern, ihre Wege und Pläne rechtzeitig anzupassen.",
+    "why": "Wichtig, um zu verstehen, wie sich die Verkehrsströme verändern werden.",
+    "bullets": [
+     "Großprojekte geplant",
+     "Termine für wichtige Wahlen bekannt gegeben",
+     "Kulturfestivals erwartet"
+    ]
+   },
+   "en": {
+    "title": "Key events and changes in Bremen",
+    "text": "The Bremen Senate has published a list of key events, elections, and roadworks for the coming year. Residents of the region face major infrastructure projects and large cultural events. Authorities are warning in advance about possible inconveniences due to construction sites. This information will help residents adjust their routes and plans ahead of time.",
+    "why": "Important for understanding how transport routes will change.",
+    "bullets": [
+     "Major construction projects planned",
+     "Dates for important elections announced",
+     "Cultural festivals expected"
+    ]
+   },
+   "tr": {
+    "title": "Bremen'de öne çıkan gelişmeler ve değişiklikler",
+    "text": "Bremen Senatosu, yeni yıla ait önemli etkinliklerin, seçimlerin ve yol çalışmalarının listesini paylaştı. Bölge sakinlerini kapsamlı altyapı projeleri ve büyük kültürel organizasyonlar bekliyor. Yetkililer, inşaat alanları nedeniyle oluşabilecek aksaklıklara karşı şimdiden uyarıda bulunuyor. Bu bilgiler, vatandaşların seyahat planlarını ve rotalarını önceden düzenlemelerine yardımcı olacak.",
+    "why": "Ulaşım güzergâhlarındaki değişiklikleri önceden bilmek açısından önemlidir.",
+    "bullets": [
+     "Büyük şantiye projeleri planlandı",
+     "Önemli seçim tarihleri açıklandı",
+     "Kültür festivalleri düzenlenecek"
+    ]
+   },
+   "ar": {
+    "title": "أهم الأحداث والتغييرات المرتقبة في Bremen",
+    "text": "أعلن مجلس شيوخ Bremen عن قائمة بأبرز الأحداث والمواعيد الانتخابية وأعمال الطرق للعام الجديد. وينتظر سكان الولاية مشاريع بنية تحتية كبيرة وفعاليات ثقافية بارزة. وتحذر السلطات مسبقاً من احتمالية حدوث صعوبات مرورية ناجمة عن ورش البناء. وتساعد هذه التحديثات السكان على تعديل خططهم ومسارات تنقلاتهم مسبقاً.",
+    "why": "معلومات مهمة لمعرفة التغييرات في مسارات النقل والتنقل.",
+    "bullets": [
+     "مشاريع بناء ضخمة قيد التنفيذ",
+     "إعلان مواعيد استحقاقات انتخابية هامة",
+     "مهرجانات ثقافية مرتقبة"
+    ]
+   },
+   "pl": {
+    "title": "Kluczowe wydarzenia i zmiany w Bremie",
+    "text": "Senat Bremy opublikował zestawienie najważniejszych wydarzeń, wyborów oraz planowanych remontów drogowych na ten rok. Na mieszkańców regionu czekają duże inwestycje infrastrukturalne i istotne imprezy kulturalne. Władze z wyprzedzeniem uprzedzają o możliwych utrudnieniach związanych z placami budowy. Informacje te pomogą mieszkańcom zaplanować trasy i codzienne obowiązki.",
+    "why": "Ważne informacje ułatwiające orientację w zmianach tras transportowych.",
+    "bullets": [
+     "Zaplanowano duże inwestycje budowlane",
+     "Ogłoszono terminy ważnych wyborów",
+     "W planach festiwale kulturalne"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "0cd74481ce1a1f91",
+  "city": "bremen",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-pogoda-v-bremene-v-pervyy-den-goda-0cd7",
+  "source": "buten un binnen",
+  "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVlOZzFEa0ZDZzJmbXFESk0zYUpjdFJlX09EM1dhMkNzR0NhRGxVai1ZSF8xNklHdGVtLVE4WGsyUy00WjVCWVNteTlIZ0NVRGFHSHRFNjdhZVNJTUJHR0JHQmRRcmZPenJqSUVxZzlZU09hRm81alJwN2FiOW1MZGdXUUtwTHdORzAtcGdfSERwVmxSbkF1RElaZmc2VmRk?oc=5",
+  "tags": [
+   "погода"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "So wird das Wetter in Bremen und Umgebung zum Start ins neue Jahr - buten un binnen",
+  "tr": {
+   "ru": {
+    "title": "Погода в Бремене в первый день года",
+    "text": "Метеорологи представили прогноз погоды для Бремена и окрестностей на начало нового года. Жителей региона ждут типичные для января температуры и переменная облачность. Данные помогут правильно выбрать одежду для прогулок и праздничных мероприятий на свежем воздухе. Дорожные службы предупреждают о возможных утренних туманах.",
+    "why": "Поможет одеться по погоде для выхода на улицу.",
+    "bullets": [
+     "Опубликован прогноз на праздники",
+     "Возможны осадки и туман",
+     "Температура соответствует сезону"
+    ]
+   },
+   "uk": {
+    "title": "Погода у Бремені у перший день року",
+    "text": "Метеорологи представили прогноз погоди для Бремена та околиць на початок нового року. Жителів регіону чекають типові для січня температури та мінлива хмарність. Дані допоможуть правильно вибрати одяг для прогулянок та святкових заходів просто неба. Дорожні служби попереджають про можливі ранкові тумани.",
+    "why": "Допоможе одягнутися за погодою для виходу на вулицю.",
+    "bullets": [
+     "Опубліковано прогноз на свята",
+     "Можливі опади та туман",
+     "Температура відповідає сезону"
+    ]
+   },
+   "de": {
+    "title": "Wetter in Bremen am Neujahrstag",
+    "text": "Meteorologen haben die Wettervorhersage für Bremen und Umgebung zum Jahresauftakt vorgelegt. Die Menschen in der Region erwartet typisches Januarwetter mit wechselnder Bewölkung. Die Daten helfen bei der Wahl der richtigen Kleidung für Spaziergänge und Outdoor-Feierlichkeiten. Der Straßendienst warnt vor möglichen morgendlichen Nebelfeldern.",
+    "why": "Hilft dabei, sich für den Gang nach draußen passend anzuziehen.",
+    "bullets": [
+     "Prognose für die Feiertage veröffentlicht",
+     "Niederschlag und Nebel möglich",
+     "Temperaturen entsprechen der Jahreszeit"
+    ]
+   },
+   "en": {
+    "title": "Weather in Bremen on the first day of the year",
+    "text": "Meteorologists have presented the weather forecast for Bremen and surrounding areas for the start of the new year. Residents of the region face typical January temperatures and variable cloud cover. The data will help in choosing the right clothing for walks and outdoor holiday events. Road services are warning of possible morning fog.",
+    "why": "Will help you dress appropriately for going outside.",
+    "bullets": [
+     "Forecast for the holidays published",
+     "Precipitation and fog possible",
+     "Temperatures are typical for the season"
+    ]
+   },
+   "tr": {
+    "title": "Yılın ilk gününde Bremen'de hava durumu",
+    "text": "Meteorologlar, Bremen ve çevresi için yılın ilk gününe dair hava tahmin raporunu paylaştı. Bölge genelinde ocak ayına uygun sıcaklıklar ve parçalı bulutlu bir gökyüzü bekleniyor. Bu tahminler, açık havadaki yürüyüşler ve yeni yıl etkinlikleri için uygun kıyafet seçilmesine yardımcı olacak. Trafik ekipleri ise sabah saatlerinde görülebilecek sise karşı uyarıyor.",
+    "why": "Dışarı çıkarken hava koşullarına uygun giyinmeyi sağlar.",
+    "bullets": [
+     "Tatil dönemi hava tahmini yayımlandı",
+     "Yağış ve sis olasılığı bulunuyor",
+     "Sıcaklıklar mevsim normallerinde"
+    ]
+   },
+   "ar": {
+    "title": "الطقس في Bremen في اليوم الأول من العام الجديد",
+    "text": "قدم خبراء الأرصاد الجوية توقعات الطقس لمدينة Bremen والمناطق المحيطة بها مع بداية العام الجديد. ينتظر سكان المنطقة درجات حرارة معتادة لشهر يناير وسماء غائمة جزئياً. وتساعد هذه البيانات على اختيار الملابس المناسبة للتنزه والمشاركة في الفعاليات الخارجية. كما تنبه مصالح المرور إلى احتمال تشكل الضباب في ساعات الصباح.",
+    "why": "تساعد على ارتداء ملابس مناسبة للأجواء قبل الخروج.",
+    "bullets": [
+     "نشر التوقعات لفترة العطلات",
+     "احتمال هطول أمطار وتشكل الضباب",
+     "درجات حرارة مطابقة لمعدلات الموسم"
+    ]
+   },
+   "pl": {
+    "title": "Pogoda w Bremie w pierwszy dzień nowego roku",
+    "text": "Synoptycy przedstawili prognozę pogody dla Bremy i okolic na początek nowego roku. Mieszkańcy regionu powinni spodziewać się typowych dla stycznia temperatur oraz umiarkowanego zachmurzenia. Dane meteorologiczne ułatwią odpowiedni dobór ubioru na spacery i imprezy plenerowe. Służby drogowe ostrzegają przed możliwymi porannymi mgłami.",
+    "why": "Ułatwi dobór odzieży adekwatnej do aury przed wyjściem z domu.",
+    "bullets": [
+     "Opublikowano prognozę na okres świąteczno-noworoczny",
+     "Możliwe opady oraz mgła",
+     "Temperatury typowe dla tej pory roku"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c0e2f0ad4871b85f",
+  "city": "dresden",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-gde-treniruetsya-i-s-kem-igraet-dynamo-dresden-c0e2",
+  "source": "Sächsische Zeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaVhiWXBwcnN6RjItSDZKQWlLaHFFWlRKMUlaQVZvSWZ4SDRNUUJSLW1HUG9nYTFLNHh6WFZCZlB6MWVhLUxmVEgzS1FPd0Z4Y3NIZG9jLXNtOUJiMVkwTjVhSzlsZk9zMHo3VnQza2tEQTJwOXVGTEJPSFk3QUpTODhfbkd4QVp5Z3Q2RC1ZSGlKTmR0TmxrVXB4ZmVXR1d6bUwxQ3RJTW1UZ1BKbzRiYWFoU3dveVQzTDl2WHJEbGQ0QXhGZ2tNUnFGMG1kMTNGOVFRN05tMEPSAfQBQVVfeXFMTXdRT25OVGRwd2gyMEo2UlFXM2tVWnZtcnEyakNIRDd1TGJocE5HZ1NVdlZ5aVBtbjdaNWJseUVrVm04WERSTk9SeHlBRVpObGtvb2ZUQlV1QUtKOV9Ydkhib3FkbE1WZEZsM0ZNcEswMTl5bWhLUXVqdmVYeGZzXzN2ZDZDQi14NlpqSnZLLW1reTU2am0tLW1BekpGU2UtRDZjaE1yUzBkTGNRZzFnRmJMcVNFWTFHaUR6QnAtS0l2Nm54V0I5ZHJocE9qMnhmamg0aUlBM2U1Y05oVlk4bVlmM3hXTWE5SXJGbGlKQU1oY2FHdQ?oc=5",
+  "tags": [
+   "спорт"
+  ],
+  "cat": "sport",
+  "rank": 2,
+  "district": "",
+  "src_title": "Wo Dynamo Dresden trainiert – und gegen wen die Schwarz-Gelben testen - Sächsische Zeitung",
+  "tr": {
+   "ru": {
+    "title": "Где тренируется и с кем играет Dynamo Dresden",
+    "text": "Футбольный клуб Dynamo Dresden объявил расписание тренировок и товарищеских матчей на зимний период. Тренерский штаб запланировал серию контрольных встреч для подготовки команды к продолжению сезона. Поклонники клуба могут посетить открытые занятия на клубной базе. Расписание игр поможет спланировать посещение стадиона.",
+    "why": "Полезно фанатам клуба для планирования посещения матчей.",
+    "bullets": [
+     "Опубликовано зимнее расписание",
+     "Запланированы товарищеские матчи",
+     "Часть тренировок открыта"
+    ]
+   },
+   "uk": {
+    "title": "Де тренується та з ким грає Dynamo Dresden",
+    "text": "Футбольний клуб Dynamo Dresden оголосив розклад тренувань та товариських матчів на зимовий період. Тренерський штаб запланував серію контрольних зустрічей для підготовки команди до продовження сезону. Шанувальники клубу можуть відвідати відкриті заняття на клубній базі. Розклад ігор допоможе спланувати відвідування стадіону.",
+    "why": "Корисно фанатам клубу для планування відвідування матчів.",
+    "bullets": [
+     "Опубліковано зимовий розклад",
+     "Заплановано товариські матчі",
+     "Частина тренувань відкрита"
+    ]
+   },
+   "de": {
+    "title": "Wo Dynamo Dresden trainiert und gegen wen sie spielen",
+    "text": "Der Fußballverein Dynamo Dresden hat den Trainings- und Testspielplan für die Winterpause bekannt gegeben. Der Trainerstab hat eine Reihe von Testspielen angesetzt, um die Mannschaft auf die Fortsetzung der Saison vorzubereiten. Fans des Klubs können öffentliche Trainingseinheiten auf dem Vereinsgelände besuchen. Der Spielplan hilft bei der Planung von Stadionbesuchen.",
+    "why": "Nützlich für Vereinsfans zur Planung von Stadionbesuchen.",
+    "bullets": [
+     "Winterspielplan veröffentlicht",
+     "Testspiele geplant",
+     "Einige Trainingseinheiten sind öffentlich"
+    ]
+   },
+   "en": {
+    "title": "Where Dynamo Dresden trains and who they play against",
+    "text": "Football club Dynamo Dresden has announced its training schedule and friendly matches for the winter period. The coaching staff has scheduled a series of test matches to prepare the team for the continuation of the season. Fans of the club can attend open training sessions at the club grounds. The game schedule will help plan stadium visits.",
+    "why": "Useful for club fans when planning match visits.",
+    "bullets": [
+     "Winter schedule published",
+     "Friendly matches planned",
+     "Some training sessions are open to the public"
+    ]
+   },
+   "tr": {
+    "title": "Dynamo Dresden nerede antrenman yapıyor ve kiminle oynuyor?",
+    "text": "Futbol kulübü Dynamo Dresden, kış dönemi antrenman programını ve hazırlık maçları takvimini açıkladı. Teknik heyet, sezonun kalan kısmına hazırlanmak amacıyla bir dizi deneme maçı planladı. Takımın taraftarları, kulüp tesislerinde düzenlenecek halka açık antrenmanları takip edebilecek. Maç takvimi, stadyum ziyaretlerini organize etmeyi kolaylaştıracak.",
+    "why": "Kulüp taraftarlarının maç planlaması yapması için faydalı.",
+    "bullets": [
+     "Kış takvimi açıklandı",
+     "Hazırlık maçları planlandı",
+     "Bazı antrenmanlar taraftara açık"
+    ]
+   },
+   "ar": {
+    "title": "أين يتدرب Dynamo Dresden ومع من يلعب؟",
+    "text": "أعلن نادي Dynamo Dresden لكرة القدم عن جدول تدريباته ومبارياته الودية للفترة الشتوية. ونظم الطاقم الفني سلسلة من اللقاءات الودية لإعداد الفريق لاستئناف منافسات الموسم. ويمكن لمشجعي النادي حضور الحصص التدريبية المفتوحة في مقر تدريب الفريق، ما يساعدهم على ترتيب حضورهم إلى الملعب.",
+    "why": "مفيد لمشجعي النادي للتخطيط لحضور المباريات.",
+    "bullets": [
+     "نشر الجدول الشتوي",
+     "مباريات ودية مقررة",
+     "جزء من التدريبات مفتوح للجمهور"
+    ]
+   },
+   "pl": {
+    "title": "Gdzie trenuje i z kim zagra Dynamo Dresden",
+    "text": "Klub piłkarski Dynamo Dresden przedstawił harmonogram treningów oraz meczów towarzyskich na okres zimowy. Sztab szkoleniowy zaplanował serię spotkań kontrolnych, aby przygotować drużynę do dalszej części sezonu. Kibice będą mieli okazję obejrzeć wybrane otwarte sesje treningowe w bazie klubu. Terminarz ułatwi zaplanowanie wizyty na stadionie.",
+    "why": "Przydatne dla kibiców planujących wyjazdy na mecze.",
+    "bullets": [
+     "Opublikowano zimowy harmonogram",
+     "Zaplanowano mecze kontrolne",
+     "Część treningów jest otwarta dla kibiców"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "11bf093a473aabfa",
+  "city": "dresden",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-uborka-ulits-drezdena-posle-novogodney-nochi-11bf",
+  "source": "Radio Dresden",
+  "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN3VuTE80LTgyZGtValp2ejZoMnpPUzU2VnNxUUJpaGxaVGJON0d5QmM5bllpLW1aYW1NR0FwMVE1SjAxTndSSnE2VHltYnlrREJaX210bi1CWTRsMFVBOUVWZjRGN0NGZWFPVjdUMm9LSGtqVTFqMDdRb2hMeHVETnFyQjBlSWtSR01LSFAybGdNcGwwRVl4R2hhX2Rzc05wQ2c?oc=5",
+  "tags": [
+   "город",
+   "события"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Stadtreinigung startet Großeinsatz gegen Silvestermüll - Radio Dresden",
+  "tr": {
+   "ru": {
+    "title": "Уборка улиц Дрездена после новогодней ночи",
+    "text": "Городская служба уборки Дрездена вывела на улицы дополнительные бригады для ликвидации последствий праздничной ночи. Коммунальщики очищают центральные улицы и популярные площадки от пиротехнического мусора и упаковки. Работы ведутся в усиленном режиме с раннего утра. Жителям рекомендуется соблюдать осторожность на дорогах в местах работы спецтехники.",
+    "why": "Улицы города оперативно очищают от гор мусора после праздника.",
+    "bullets": [
+     "Началась массовая уборка мусора",
+     "Задействованы усиленные бригады",
+     "Убирают пиротехнику и стекло"
+    ]
+   },
+   "uk": {
+    "title": "Прибирання вулиць Дрездена після новорічної ночі",
+    "text": "Міська служба прибирання Дрездена вивела на вулиці додаткові бригади для ліквідації наслідків святкової ночі. Комунальники очищають центральні вулиці та популярні майданчики від піротехнічного сміття та упаковки. Роботи ведуться у посиленому режимі з раннього ранку. Мешканцям рекомендується дотримуватися обережності на дорогах у місцях роботи спецтехніки.",
+    "why": "Вулиці міста оперативно очищають від гір сміття після свята.",
+    "bullets": [
+     "Почалося масове прибирання сміття",
+     "Задіяні посилені бригади",
+     "Прибирають піротехніку та скло"
+    ]
+   },
+   "de": {
+    "title": "Straßenreinigung in Dresden nach der Neujahrsnacht",
+    "text": "Der Stadtreinigungsdienst in Dresden hat zusätzliche Teams auf die Straßen geschickt, um die Spuren der Silvesternacht zu beseitigen. Die städtischen Mitarbeiter reinigen zentrale Straßen und beliebte Plätze von Feuerwerksmüll und Verpackungen. Die Arbeiten laufen seit den frühen Morgenstunden auf Hochtouren. Bewohnern wird geraten, an den Einsatzorten der Spezialfahrzeuge vorsichtig zu sein.",
+    "why": "Die Straßen der Stadt werden nach dem Feiertag schnell von Müllbergen befreit.",
+    "bullets": [
+     "Massenhafte Müllbeseitigung hat begonnen",
+     "Verstärkte Einsatzkräfte unterwegs",
+     "Pyrotechnik und Glas werden geräumt"
+    ]
+   },
+   "en": {
+    "title": "Street cleaning in Dresden after New Year's Eve",
+    "text": "Dresden's municipal cleaning service has deployed additional crews to the streets to clear away the aftermath of New Year's Eve. City workers are cleaning central streets and popular squares of pyrotechnic waste and packaging. Work has been running on high alert since early morning. Residents are advised to exercise caution on the roads where special equipment is operating.",
+    "why": "City streets are being quickly cleared of mountains of trash after the holiday.",
+    "bullets": [
+     "Mass garbage cleanup has begun",
+     "Reinforced crews deployed",
+     "Fireworks debris and glass being cleared"
+    ]
+   },
+   "tr": {
+    "title": "Dresden sokaklarında yılbaşı gecesi sonrası temizlik",
+    "text": "Dresden belediyesi temizlik ekipleri, kutlamaların ardından oluşan çöpleri kaldırmak için sahaya ek personeller sevk etti. Ekipler, kentin ana caddelerini ve meydanlarını havai fişek atıklarından ve ambalajlardan arındırıyor. Sabahın erken saatlerinden itibaren çalışmalar yoğun şekilde yürütülüyor. Sürücülerin ve yayaların iş makinelerinin çalıştığı noktalarda dikkatli olması isteniyor.",
+    "why": "Şehir sokakları kutlama sonrası biriken çöp yığınlarından hızla arındırılıyor.",
+    "bullets": [
+     "Kapsamlı temizlik çalışmaları başladı",
+     "Takviye ekipler sahaya indi",
+     "Havai fişek artıkları ve camlar toplanıyor"
+    ]
+   },
+   "ar": {
+    "title": "تنظيف شوارع Dresden بعد ليلة رأس السنة",
+    "text": "دفعت مصلحة النظافة في مدينة Dresden بفرق إضافية للتعامل مع مخلفات ليلة الاحتفالات. ويعمل عمال النظافة على إزالة بقايا الألعاب النارية والعبوات الفارغة من الشوارع الرئيسية والساحات الحيوية. وتتواصل الأعمال بوتيرة مكثفة منذ الصباح الباكر، مع دعوة المواطنين لتوخي الحذر على الطرقات في أماكن وجود الآليات المتخصصة.",
+    "why": "تنظيف شوارع المدينة بسرعة من أكوام المخلفات بعد الاحتفالات.",
+    "bullets": [
+     "بدء حملة واسعة لإزالة القمامة",
+     "مشاركة فرق عمل إضافية",
+     "جمع مخلفات الألعاب النارية والزجاج"
+    ]
+   },
+   "pl": {
+    "title": "Sprzątanie ulic Drezna po nocy sylwestrowej",
+    "text": "Miejskie służby komunalne w Dreźnie skierowały na ulice dodatkowe ekipy, aby uprzątnąć pozostałości po nocy sylwestrowej. Pracownicy oczyszczają główne arterie i popularne place z resztek fajerwerków, opakowań oraz szkła. Działania prowadzone są w trybie wzmożonym od wczesnych godzin porannych. Mieszkańcom zaleca się ostrożność w miejscach pracy ciężkiego sprzętu.",
+    "why": "Ulice miasta są szybko oczyszczane ze stert powystrzałowych odpadów.",
+    "bullets": [
+     "Rozpoczęto masowe sprzątanie śmieci",
+     "W akcji biorą udział wzmocnione brygady",
+     "Usuwane są resztki pirotechniki i szkło"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "1620b04f40316edc",
+  "city": "leipzig",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-rost-tsen-v-leyptsige-chto-podorozhaet-1620",
+  "source": "LVZ - Leipziger Volkszeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObHpJNmdpbkZYRUl5NlEyZ2lqdHEtOU5qaFp4MC1HNFRTVjBMVWQzV2xvd3ZiN21KS2lPZ1ZkM09kd2Qtb3RQRVlZR0Mxa2Z6bnJDUkx1VXk1VUpoQ3VUTHAtSUpLVGZjQzhFdG83bkVlVEt2ek9lWTlqM2ozQTl5bW91VW0wUmlMQUhNeUxSTDJZMFZSM1RoeWE4QndGN3pseVg1aktoTmNjOF9mbTBGd29qYTVjYnJkcWxPUmJKTlN3aW1vUk5wMk1WRG1hdmg0WTdUbzduSU1RVE5uTXlj0gH7AUFVX3lxTFBORTd2YTdLX0k4WXRyN3hlWkxNdGpuZWZ6QlBfLXNiNVB1QVBZVHplQ0ZheTdNTHlwajNnNk11b2FOdjM2Q0E0QzdkZzNOOHVhME1aQnpyVGw2bE5FaTdxV3dwUVhheS1yMWlINWk4NWZGNklKa0RzZFFreGM1cG1oWGRrdXkzNVFMSVNSY0xaYnZaa3ljUU5DcW1zTmY3SFpLLUdmVmhUUnoxbmJDY2hseERVcVJvem9ldmJFVEo4Y0g4aFdUVncwT19qVGNIZ3V3UGJTdTRpSnVTTkxSMXd2Und6cjYzQW5mQW9QTkR6SDFkbUNpalh0ajRN?oc=5",
+  "tags": [
+   "цены",
+   "транспорт"
+  ],
+  "cat": "dengi",
+  "rank": 4,
+  "district": "",
+  "src_title": "Müllgebühren, Bewohnerparken, Deutschlandticket – das wird 2027 in Leipzig teurer - LVZ - Leipziger Volkszeitung",
+  "tr": {
+   "ru": {
+    "title": "Рост цен в Лейпциге: что подорожает",
+    "text": "В Лейпциге с наступлением нового планового периода вырастут тарифы на вывоз мусора и парковку для местных жителей. Изменения коснутся городской инфраструктуры и стоимости проездных билетов. Местные власти закладывают эти расходы в новый бюджет для поддержания коммунальных услуг. Жителям стоит заранее учитывать новые траты при планировании семейного бюджета.",
+    "why": "Затраты на коммунальные услуги и транспорт заметно вырастут.",
+    "bullets": [
+     "Вырастут сборы за вывоз мусора",
+     "Подорожает парковка для жильцов",
+     "Изменится стоимость проезда"
+    ]
+   },
+   "uk": {
+    "title": "Зростання цін у Лейпцигу: що подорожчає",
+    "text": "У Лейпцигу з настанням нового планового періоду зростуть тарифи на вивезення сміття та паркування для місцевих жителів. Зміни торкнуться міської інфраструктури та вартості проїзних квитків. Місцева влада закладає ці витрати у новий бюджет для підтримання комунальних послуг. Жителям варто заздалегідь враховувати нові витрати під час планування сімейного бюджету.",
+    "why": "Витрати на комунальні послуги та транспорт помітно зростуть.",
+    "bullets": [
+     "Зростуть збори за вивезення сміття",
+     "Подорожчає паркування для мешканців",
+     "Зміниться вартість проїзду"
+    ]
+   },
+   "de": {
+    "title": "Preiserhöhungen in Leipzig: Was teurer wird",
+    "text": "In Leipzig steigen mit Beginn des neuen Planungszeitraums die Gebühren für Müllentsorgung und Anwohnerparken. Die Änderungen betreffen die städtische Infrastruktur sowie die Ticketpreise im Nahverkehr. Die lokale Verwaltung kalkuliert diese Ausgaben in den neuen Haushalt ein, um die kommunalen Dienstleistungen aufrechtzuerhalten. Einwohner sollten die neuen Kosten bei ihrer Familienbudgetierung frühzeitig berücksichtigen.",
+    "why": "Die Kosten für Versorgung und Verkehr werden spürbar steigen.",
+    "bullets": [
+     "Müllgebühren steigen",
+     "Anwohnerparken wird teurer",
+     "Fahrpreise ändern sich"
+    ]
+   },
+   "en": {
+    "title": "Price increases in Leipzig: what will get more expensive",
+    "text": "In Leipzig, waste collection fees and resident parking rates will rise with the start of the new planning period. Changes will affect urban infrastructure and public transport ticket prices. Local authorities are factoring these expenses into the new budget to maintain municipal services. Residents should factor the new costs into their family budgets in advance.",
+    "why": "Utility and transport costs will noticeably increase.",
+    "bullets": [
+     "Waste collection fees to rise",
+     "Resident parking becomes more expensive",
+     "Transit fares will change"
+    ]
+   },
+   "tr": {
+    "title": "Leipzig'de fiyat artışları: Neler pahalanacak?",
+    "text": "Leipzig'de yeni dönemle birlikte çöp toplama ve mahalle sakini otopark ücretlerine zam geliyor. Değişiklikler şehir altyapısını ve toplu taşıma bilet fiyatlarını da doğrudan etkileyecek. Yerel yönetim, belediye hizmetlerinin aksamadan sürmesi için bu maliyetleri yeni bütçeye ekledi. İlçe sakinlerinin aile bütçelerini planlarken bu artışları göz önünde bulundurması tavsiye ediliyor.",
+    "why": "Belediye hizmetleri ve ulaşım harcamaları belirgin şekilde artacak.",
+    "bullets": [
+     "Çöp toplama bedelleri yükseliyor",
+     "Bölge sakinleri için otopark ücreti artıyor",
+     "Bilet fiyatları değişecek"
+    ]
+   },
+   "ar": {
+    "title": "ارتفاع الأسعار في Leipzig: ما الذي ستزيد تكلفته؟",
+    "text": "مع بدء الدورة المالية الجديدة، ستشهد Leipzig ارتفاعاً في رسوم جمع النفايات ومواقف السيارات الخاصة بالسكان. وستطال هذه التغييرات البنية التحتية للمدينة وأسعار تذاكر وسائل النقل العام. وأدرجت السلطات المحلية هذه التكاليف في الميزانية الجديدة لضمان استمرار تقديم الخدمات الأساسية. ويُنصح السكان بمراعاة هذه الزيادات عند تنظيم ميزانياتهم الأسرية.",
+    "why": "ارتفاع ملحوظ في تكاليف الخدمات البلدية والمواصلات.",
+    "bullets": [
+     "زيادة رسوم جمع النفايات",
+     "ارتفاع أسعار مواقف السيارات للسكان",
+     "تعديل في أسعار تذاكر المواصلات"
+    ]
+   },
+   "pl": {
+    "title": "Wzrost cen w Lipsku: co podrożeje?",
+    "text": "Wraz z nowym okresem rozliczeniowym w Lipsku wzrosną opłaty za wywóz śmieci oraz abonamenty parkingowe dla mieszkańców. Zmiany obejmą także infrastrukturę miejską i ceny biletów komunikacji publicznej. Władze miasta uwzględniły wyższe koszty w nowym budżecie, aby utrzymać dotychczasowy standard usług komunalnych. Mieszkańcy powinni uwzględnić nowe wydatki w domowych budżetach.",
+    "why": "Wydatki na usługi komunalne i transport zauważalnie wzrosną.",
+    "bullets": [
+     "Wzrosną opłaty za wywóz śmieci",
+     "Droższy parking dla mieszkańców",
+     "Zmiana cen biletów komunikacji miejskiej"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "90728c522cd1b24e",
+  "city": "leipzig",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-meditsinskaya-pomosch-v-leyptsige-v-novogodnie-prazdniki-9072",
+  "source": "TAG24",
+  "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSklya1dPUkFJSHJQMEhTUk9WR0o2c0V6eFBrYTIwWnBrejljcmJnQnpiRzRYcldtOGVPMEFDc1NfZHpfa0UzWHlMcWNSVTlWTHBEWWxzeUpvVnJvckhaTUVkbnNDYjZxRnpCUXNaenRWTmxqbW5BenMzanpkekhQUW12VTE3cVRNNktrNXY4SHFPT1RxamZTdGt4b1UwSS1VLW11WVR6ZFpodi1TSzJRT3g1V1djeWR5RU9MalNR?oc=5",
+  "tags": [
+   "здоровье"
+  ],
+  "cat": "zdorovye",
+  "rank": 4,
+  "district": "",
+  "src_title": "Notfall am Neujahrstag? Diese Ärzte und Apotheken haben in Leipzig geöffnet - TAG24",
+  "tr": {
+   "ru": {
+    "title": "Медицинская помощь в Лейпциге в новогодние праздники",
+    "text": "Жители Лейпцига могут узнать график работы дежурных врачей и аптек в первый день нового года. Экстренные службы и профильные специалисты опубликовали список точек для оказания срочной медицинской помощи. Информация актуальна для всех, кому понадобится консультация врача или покупка лекарств 1 января. Своевременный поиск открытой аптеки сэкономит время при внезапных проблемах со здоровьем.",
+    "why": "Поможет быстро найти работающего врача или аптеку в праздничный день.",
+    "bullets": [
+     "Составлен график дежурных врачей",
+     "Работают дежурные аптеки города",
+     "Проверьте адрес перед поездкой"
+    ]
+   },
+   "uk": {
+    "title": "Медична допомога в Лейпцигу у новорічні свята",
+    "text": "Мешканці Лейпцига можуть дізнатися графік роботи чергових лікарів та аптек у перший день нового року. Екстрені служби та профільні фахівці опублікували перелік пунктів невідкладної медичної допомоги. Інформація стане в пригоді всім, кому 1 січня знадобиться консультація лікаря чи ліки. Пошук відкритої чергової аптеки заздалегідь заощадить час у разі раптового погіршення самопочуття.",
+    "why": "Допоможе швидко знайти чергового лікаря або відкриту аптеку у святковий день.",
+    "bullets": [
+     "Опубліковано графік чергових лікарів",
+     "У місті працюють чергові аптеки",
+     "Перевірте адресу перед візитом"
+    ]
+   },
+   "de": {
+    "title": "Ärztliche Versorgung in Leipzig an Neujahr",
+    "text": "Leipzigerinnen und Leipziger können sich über den Notdienst der Praxen und Apotheken am Neujahrstag informieren. Rettungsdienste und Fachstellen haben eine Übersicht über geöffnete Anlaufstellen für dringende medizinische Fälle bereitgestellt. Dies ist wichtig für alle, die am 1. Januar ärztliche Hilfe oder Medikamente benötigen. Wer vorab eine Notdienstapotheke heraussucht, spart im Ernstfall wertvolle Zeit.",
+    "why": "Hilft dabei, an Feiertagen schnell geöffnete Arztpraxen und Apotheken zu finden.",
+    "bullets": [
+     "Notdienstplan für Praxen steht fest",
+     "Notdienstapotheken geöffnet",
+     "Adresse vorab überprüfen"
+    ]
+   },
+   "en": {
+    "title": "Medical care in Leipzig over the New Year holiday",
+    "text": "Leipzig residents can check the on-call schedules for doctors and pharmacies on New Year's Day. Emergency services and healthcare specialists have published a list of urgent care facilities. This information is essential for anyone needing a medical consultation or prescription on January 1. Checking which on-call pharmacy is open beforehand can save crucial time if an unexpected health issue arises.",
+    "why": "Helps you quickly locate an open clinic or on-call pharmacy on a public holiday.",
+    "bullets": [
+     "On-call doctor schedule available",
+     "Emergency pharmacies open across town",
+     "Verify the address before heading out"
+    ]
+   },
+   "tr": {
+    "title": "Leipzig'de yılbaşı tatilinde tıbbi yardım",
+    "text": "Le Leipzig sakinleri, yeni yılın ilk gününde nöbetçi doktorların ve eczanelerin çalışma saatlerini öğrenebilirler. Acil durum servisleri ve ilgili uzmanlar, acil tıbbi yardım alınabilecek noktaların bir listesini yayınladı. Bu bilgiler, 1 Ocak'ta doktor konsültasyonuna ihtiyaç duyacak veya ilaç satın alacak herkes için geçerlidir. Açık bir eczaneyi zamanında bulmak, ani sağlık sorunları yaşandığında zamandan tasarruf sağlar.",
+    "why": "Tatil gününde çalışan bir doktoru veya eczaneyi hızlıca bulmanızı sağlar.",
+    "bullets": [
+     "Nöbetçi doktorların programı hazırlandı",
+     "Şehrin nöbetçi eczaneleri açık",
+     "Yola çıkmadan önce adresi kontrol edin"
+    ]
+   },
+   "ar": {
+    "title": "المساعدة الطبية في لايبزيغ خلال عطلة رأس السنة",
+    "text": "يمكن لسكان لايبزيغ معرفة ساعات العمل للأطباء المناوبين والصيدليات في أول أيام السنة الجديدة. نشرت خدمات الطوارئ والأخصائيون المعنيون قائمة بننقاط تقديم المساعدة الطبية العاجلة. هذه المعلومات مهمة لكل من يحتاج إلى استشارة طبية أو شراء الأدوية في 1 يناير. البحث عن صيدلية مفتوحة في الوقت المناسب سيوفر الوقت في حال حدوث مشاكل صحية مفاجئة.",
+    "why": "سيساعدك في العثور بسرعة على طبيب أو صيدلية تعمل في أيام العطلات.",
+    "bullets": [
+     "تم إعداد جدول الأطباء المناوبين",
+     "صيدليات المدينة المناوبية تعمل",
+     "تحقق من العنوان قبل الانطلاق"
+    ]
+   },
+   "pl": {
+    "title": "Pomoc medyczna w Lipsku w święta noworoczne",
+    "text": "Mieszkańcy Lipska mogą sprawdzić godziny pracy lekarzy dyżurnych i aptek w pierwszy dzień nowego roku. Służby ratunkowe i specjaliści z różnych dziedzin opublikowali listę miejsc, w których można uzyskać pilną pomoc medyczną. Informacja jest przydatna dla każdego, kto 1 stycznia będzie potrzebował konsultacji lekarskiej lub zakupu leków. Terminowe znalezienie otwartej apteki pozwoli zaoszczędzić czas w przypadku nagłych problemów ze zdrowiem.",
+    "why": "Pomoże szybko znaleźć pracującego lekarza lub aptekę w dniu świątecznym.",
+    "bullets": [
+     "Sporządzono grafik lekarzy dyżurnych",
+     "Działają miejskie apteki dyżurne",
+     "Sprawdź adres przed wyjazdem"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "1b4b549e2f12d87f",
+  "city": "nuernberg",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-masshtabnaya-dvuhletnyaya-stroyka-nachinaetsya-v-nyurnberge-v-yanvare-1b4b",
+  "source": "t-online – Nürnberg",
+  "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1VVZWpnVFpDaHM1c2pWc05JQkFOMmhIXzl5M0xDYXdEMUdla1VWYjd3SEF2eElMZzBlWF8zcTc1cEVmMENnRGwzd1djbWNZRmtyaE5qSVpJWklJYUVpV3FvNzVoODNOYWdoUWtKQTlXcF93ejY2WkxDanZ5N29yOWhIV0c1RXN3QWt1bVJzMVRoYm1uWkk2YlhHUWdfcW1sQW04b2NKSWxFLW84MEpZMlhpVkZ0eHpsY0h5UGlueHhmUVV3aHRnZWtGNlA?oc=5",
+  "tags": [
+   "транспорт",
+   "город"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Zwei Jahre Großbaustelle: Das kommt ab Januar auf Nürnberger zu - t-online – Nürnberg",
+  "tr": {
+   "ru": {
+    "title": "Масштабная двухлетняя стройка начинается в Нюрнберге в январе",
+    "text": "Жителей Нюрнберга ждет старт крупного инфраструктурного проекта, который продлится ближайшие два года. На городских дорогах и в ряде кварталов вводятся серьезные ограничения движения из-за строительных работ. Коммунальные службы просят заранее планировать маршруты объезда. Временные неудобства затронут как автомобилистов, так и пассажиров общественного транспорта.",
+    "why": "Долгосрочные дорожные работы изменят привычные маршруты движения.",
+    "bullets": [
+     "Начало работ в январе",
+     "Стройка продлится два года",
+     "Используйте схемы объезда"
+    ]
+   },
+   "uk": {
+    "title": "У січні в Нюрнберзі стартує масштабне дворічне будівництво",
+    "text": "На мешканців Нюрнберга чекає запуск великого інфраструктурного проєкту, який триватиме найближчі два роки. На дорогах міста та в окремих кварталах вводяться серйозні обмеження руху через будівельні роботи. Комунальні служби закликають заздалегідь планувати об'їзні маршрути. Тимчасові незручності торкнуться як автомобілістів, так і пасажирів громадського транспорту.",
+    "why": "Тривалі дорожні роботи суттєво змінять звичні маршрути по місту.",
+    "bullets": [
+     "Початок робіт у січні",
+     "Будівництво триватиме два роки",
+     "Користуйтеся схемами об'їзду"
+    ]
+   },
+   "de": {
+    "title": "Zweijährige Großbaustelle startet im Januar in Nürnberg",
+    "text": "In Nürnberg beginnt in Kürze ein umfangreiches Infrastrukturprojekt, das die Stadt über die nächsten zwei Jahre begleiten wird. Wegen der anstehenden Bauarbeiten treten auf mehreren Straßen und in ausgewählten Quartieren erhebliche Verkehrseinschränkungen in Kraft. Die Stadtverwaltung rät, Umleitungen frühzeitig einzuplanen. Von den Beeinträchtigungen sind Autofahrende ebenso wie Fahrgäste des ÖPNV betroffen.",
+    "why": "Langfristige Baustellen verändern die gewohnten Verkehrsrouten.",
+    "bullets": [
+     "Baubeginn im Januar",
+     "Bauzeit auf zwei Jahre angesetzt",
+     "Ausweichrouten nutzen"
+    ]
+   },
+   "en": {
+    "title": "Major two-year construction project kicks off in Nuremberg this January",
+    "text": "Nuremberg residents are facing the start of a major infrastructure project set to last for the next two years. Significant traffic restrictions will take effect on city roads and across several districts due to the construction work. Public works officials urge commuters to plan alternate routes in advance. The disruptions will affect both drivers and public transit passengers.",
+    "why": "Long-term roadworks will disrupt usual driving and transit routes.",
+    "bullets": [
+     "Work begins in January",
+     "Project to last two years",
+     "Use recommended detours"
+    ]
+   },
+   "tr": {
+    "title": "Nürnberg'de Ocak ayında iki yıllık büyük inşaat başlıyor",
+    "text": "Nürnberg sakinlerini önümüzdeki iki yıl sürecek büyük bir altyapı projesinin başlangıcı bekliyor. İnşaat çalışmaları nedeniyle şehir yollarında ve bazı mahallelerde ciddi trafik kısıtlamaları getiriliyor. Belediye hizmetleri, alternatif güzergahların önceden planlanmasını rica ediyor. Geçici rahatsızlıklar hem sürücüleri hem de toplu taşıma yolcularını etkileyecektir.",
+    "why": "Uzun süreli yol çalışmaları alışılagelmiş güzergahları değiştirecek.",
+    "bullets": [
+     "Ocak ayında çalışmalar başlıyor",
+     "İnşaat iki yıl sürecek",
+     "Alternatif güzergahları kullanın"
+    ]
+   },
+   "ar": {
+    "title": "بدء أعمال بناء واسعة النطاق لمدة عامين في نورمبرغ في يناير",
+    "text": "سكان نورمبرغ على موعد مع انطلاق مشروع بنية تحتية ضخم يستمر للعامين القادمين. سيتم فرض قيود مرورية كبيرة على طرق المدينة وفي عدد من الأحياء بسبب أعمال البناء. تطلب خدمات البلديات التخطيط المسبق لطرق التفافية. ستؤثر الإزعاجات المؤقتة على سائقي السيارات وراكبي وسائل النقل العام على حد سواء.",
+    "why": "أعمال الطرق طويلة الأجل ستغير مسارات الحركة المعتادة.",
+    "bullets": [
+     "بدء الأعمال في يناير",
+     "سيستمر البناء لمدة عامين",
+     "استخدم مخططات الطرق الالتفافية"
+    ]
+   },
+   "pl": {
+    "title": "W Norymberdze w styczniu rozpoczyna się wielka, dwuletnia budowa",
+    "text": "Mieszkańców Norymbergi czeka początek dużego projektu infrastrukturalnego, który potrwa najbliższe dwa lata. Na drogach miejskich i w kilku dzielnicach wprowadzono poważne ograniczenia w ruchu z powodu prac budowlanych. Służby komunalne prosi o wcześniejsze zaplanowanie tras objazdowych. Tymczasowe utrudnienia dotkną zarówno kierowców, jak i pasażerów komunikacji miejskiej.",
+    "why": "Długoterminowe prace drogowe zmienią dotychczasowe trasy przejazdu.",
+    "bullets": [
+     "Początek prac w styczniu",
+     "Budowa potrwa dwa lata",
+     "Korzystaj z objazdów"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "90cd5f62c409baec",
+  "city": "nuernberg",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-aeroport-nyurnberga-predostavil-ubezhische-sobakam-ot-feyerverkov-90cd",
+  "source": "DIE ZEIT",
+  "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXNpN0k3SGdISnU1SGUxeU9jMXZTcEdScmVadmowY09QMjlNRzhKVHRxYzF1RVhYeUh4OGVRQ3ZzVW9YMkpiSjhDbG9sQkh4U3BxZGJoelVoVVpvNmVESVNicnVfb1pldGEwc1BiRjlWWmZyMWlJclA0My1FMFNQYzdJX2ZMenU5cEV5MklmRGJVOUtW?oc=5",
+  "tags": [
+   "события",
+   "животные"
+  ],
+  "cat": "obshchestvo",
+  "rank": 2,
+  "district": "",
+  "src_title": "Jahreswechsel mit Tier: Flughafen Nürnberg bietet Hunden Schutz vor Feuerwerk - DIE ZEIT",
+  "tr": {
+   "ru": {
+    "title": "Аэропорт Нюрнберга предоставил убежище собакам от фейерверков",
+    "text": "В аэропорту Нюрнберга организовали специальное тихое пространство для защиты домашних животных от шума новогодних салютов. Места вдали от пиротехнических залпов помогли владельцам оградить собак от сильнейшего стресса. Инициатива пользуется большой популярностью среди местных жителей, стремящихся успокоить своих питомцев. Услуга предоставляется ежегодно в период праздников.",
+    "why": "Владельцы собак смогли защитить питомцев от шумового стресса.",
+    "bullets": [
+     "Тихая зона в аэропорту",
+     "Защита собак от салютов",
+     "Помощь владельцам животных"
+    ]
+   },
+   "uk": {
+    "title": "Аеропорт Нюрнберга надав собакам прихисток від новорічних феєрверків",
+    "text": "В аеропорту Нюрнберга облаштували спеціальний тихий простір, де домашні тварини могли перечекати гуркіт новорічних салютів. Локація далеко від піротехніки допомогла власникам захистити собак від сильного стресу. Ця ініціатива має великий попит серед місцевих жителів, які прагнуть заспокоїти улюбленців. Послугу пропонують щороку під час свят.",
+    "why": "Власники собак змогли вберегти своїх улюбленців від стресу через гучні салюти.",
+    "bullets": [
+     "Тиха зона в аеропорту",
+     "Захист собак від феєрверків",
+     "Допомога власникам тварин"
+    ]
+   },
+   "de": {
+    "title": "Flughafen Nürnberg bietet Hunden Zuflucht vor Silvesterböllern",
+    "text": "Am Flughafen Nürnberg wurde erneut ein ruhiger Rückzugsort eingerichtet, um Haustiere vor dem Lärm des Silvesterfeuerwerks zu schützen. Fernab von Böllern und Raketen konnten Halterinnen und Halter ihren Hunden so extremen Stress ersparen. Das Angebot erfreut sich bei vielen Menschen aus der Region großer Beliebtheit, um ihre Tiere zu beruhigen, und wird jedes Jahr zum Jahreswechsel bereitgestellt.",
+    "why": "Hundehalter konnten ihre Tiere vor massivem Lärmstress bewahren.",
+    "bullets": [
+     "Ruhezone am Flughafen",
+     "Schutz vor Silvesterlärm",
+     "Entlastung für Haustierhalter"
+    ]
+   },
+   "en": {
+    "title": "Nuremberg Airport offers dogs shelter from New Year fireworks",
+    "text": "Nuremberg Airport set up a quiet retreat to shield pets from the deafening noise of New Year's Eve fireworks. Located far away from the pyrotechnics, the designated area helped pet owners keep their dogs safe from severe distress. The initiative is a hit with local residents looking to calm their animals and is offered annually during the festive period.",
+    "why": "Dog owners were able to protect their pets from sound-induced stress.",
+    "bullets": [
+     "Quiet zone at the airport",
+     "Safe haven from fireworks",
+     "Support for pet owners"
+    ]
+   },
+   "tr": {
+    "title": "Nürnberg Havalimanı, köpekleri havai fişeklerden korumak için sığınak sağladı",
+    "text": "Nürnberg Havalimanı'nda, evcil hayvanları yılbaşı havai fişeklerinin gürültüsünden korumak için özel sessiz bir alan düzenlendi. Piroteknik gösterilerden uzak noktalar, sahiplerinin köpekleri aşırı stresi önlemesine yardımcı oldu. Bu girişim, evcil hayvanlarını sakinleştirmek isteyen yerel halk arasında büyük ilgi görüyor. Hizmet, tatil döneminde her yıl sağlanmaktadır.",
+    "why": "Köpek sahipleri evcil hayvanlarını gürültü stresinden koruyabildi.",
+    "bullets": [
+     "Havalimanında sessiz alan",
+     "Köpekleri havai fişeklerden koruma",
+     "Evcil hayvan sahiplerine yardım"
+    ]
+   },
+   "ar": {
+    "title": "مطار نورمبرغ يوفر ملاذاً للكلاب من الألعاب النارية",
+    "text": "تم تنظيم مساحة هادئة خاصة في مطار نورمبرغ لحماية الحيوانات الأليفة من ضوضاء ألعاب رأس السنة النارية. ساعدت الأماكن البعيدة عن العروض البيروتقنية المالكين في حماية الكلاب من التوتر الشديد. تحظى المبادرة بشعبية كبيرة بين السكان المحليين الذين يسعون لتهدئة حيواناتهم الأليفة. تُقدم هذه الخدمة سنوياً خلال فترة العطلات.",
+    "why": "تمكن أصحاب الكلاب من حماية حيواناتهم الأليفة من توتر الضوضاء.",
+    "bullets": [
+     "منطقة هادئة في المطار",
+     "حماية الكلاب من الألعاب النارية",
+     "مساعدة أصحاب الحيوانات الأليفة"
+    ]
+   },
+   "pl": {
+    "title": "Lotnisko w Norymberdze zapewniło psom schronienie przed fajerwerkami",
+    "text": "Na lotnisku w Norymberdze zorganizowano specjalną, cichą strefę chroniącą zwierzęta domowe przed hałasem noworocznych petard. Miejsca z dala od pokazów pirotechnicznych pomogły właścicielom uchronić psy przed silnym stresem. Inicjatywa cieszy się dużą popularnością wśród mieszkańców, którzy chcą uspokoić swoje zwierzaki. Usługa jest świadczona co roku w okresie świątecznym.",
+    "why": "Właściciele psów mogli chronić swoje zwierzaki przed stresem wywołanym hałasem.",
+    "bullets": [
+     "Cicha strefa na lotnisku",
+     "Ochrona psów przed fajerwerkami",
+     "Pomoc dla właścicieli zwierząt"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "df20ac2757d70d04",
+  "city": "hannover",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-shtormovoy-veter-i-snegopad-prishli-v-gannover-v-pervyy-den-goda-df20",
+  "source": "Newsflash24",
+  "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM0R1Z213STNwLUgtMXNoTkdlZjQ0UjYwdGo2b0tiS3UtSlcySG1pRldOMEFhRDBYR005eU4zZmVkcWlFTXJGSW9pY3N6bFRkWm9XNHJhV2dkeGwtUmRhTFJhZjlsblRFazd3Tkw2OG91bHpjclpxMWlRcVotd3Z4d2NsTXRVbXBRT1Uxc3dRdnB3eTNCOG5zX01WRTFFRTdmXzc2bFB3eVhNV1VIb3pBTlZOZE1SeGk2UllyT3c0TUxiTU1ZbjZnMEJyNEtMZlNCclE?oc=5",
+  "tags": [
+   "погода",
+   "безопасность"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "Starke Windböen und Schneefall prägen Neujahrswetter in Hannover - Newsflash24",
+  "tr": {
+   "ru": {
+    "title": "Штормовой ветер и снегопад пришли в Ганновер в первый день года",
+    "text": "Жителей Ганновера в первый день января встретила резкая смена погоды с сильными порывами ветра и выпадением снега. Метеорологи предупреждают о возможных заносах на дорогах и падении веток из-за шторма. Коммунальные службы переведены в режим повышенной готовности для расчистки улиц. Пешеходам и водителям следует соблюдать осторожность.",
+    "why": "Неблагоприятная погода может осложнить передвижение по городу.",
+    "bullets": [
+     "Сильный ветер и снег",
+     "Риск гололедицы на дорогах",
+     "Будьте осторожны на улице"
+    ]
+   },
+   "uk": {
+    "title": "Шквальний вітер і снігопад накрили Ганновер у перший день року",
+    "text": "На мешканців Ганновера у перший день січня чекала різка зміна погоди з сильними поривами вітру та снігом. Синоптики попереджають про можливі замети на дорогах і небезпеку падіння гілок через шторм. Комунальні служби переведено в режим підвищеної готовності для розчищення вулиць. Пішоходам та водіям слід бути вкрай обережними.",
+    "why": "Негода може суттєво ускладнити пересування містом.",
+    "bullets": [
+     "Сильний вітер і сніг",
+     "Загроза ожеледиці на дорогах",
+     "Будьте уважні та обережні на вулиці"
+    ]
+   },
+   "de": {
+    "title": "Sturmböen und Schneefall in Hannover an Neujahr",
+    "text": "Der Jahresauftakt brachte Hannover einen plötzlichen Wetterumschwung mit heftigen Sturmböen und Schneefällen. Der Wetterdienst warnt vor glatten Fahrbahnen, Schneeverwehungen und herabstürzenden Ästen. Die Winterdienste sind in erhöhter Alarmbereitschaft, um die Straßen freizuhalten. Zufußgehende und Autofahrende sollten besonders vorsichtig unterwegs sein.",
+    "why": "Das winterliche Unwetter kann das Vorankommen in der Stadt erschweren.",
+    "bullets": [
+     "Sturmböen und Schneefall",
+     "Glatteisgefahr auf den Straßen",
+     "Vorsicht im Freien geboten"
+    ]
+   },
+   "en": {
+    "title": "Gale-force winds and snow hit Hanover on New Year's Day",
+    "text": "Hanover awoke on January 1 to a sudden spell of harsh winter weather, marked by powerful wind gusts and heavy snowfall. Meteorologists have warned of slippery roads, snowdrifts, and falling branches caused by the storm. Road maintenance crews are on high alert to clear the streets. Pedestrians and motorists are advised to exercise extreme caution.",
+    "why": "Severe weather conditions may disrupt city travel.",
+    "bullets": [
+     "High winds and snowfall",
+     "Risk of black ice and snowdrifts",
+     "Take extra care outdoors"
+    ]
+   },
+   "tr": {
+    "title": "Hannover'e yılın ilk gününde fırtınalı rüzgar ve kar yağışı geldi",
+    "text": "Hannover sakinleri, 1 Ocak'ın ilk gününde şiddetli rüzgar hamleleri ve kar yağışıyla birlikte ani bir hava değişimiyle karşılaştı. Meteorologlar fırtına nedeniyle yollarda olası kar yığınlarına ve dal düşmelerine karşı uyarıyor. Belediye ekipleri sokakları temizlemek için yüksek alarm durumuna geçirildi. Yaya ve sürücülerin dikkatli olması gerekmektedir.",
+    "why": "Elverişsiz hava koşulları şehir içi ulaşımı zorlaştırabilir.",
+    "bullets": [
+     "Şiddetli rüzgar ve kar",
+     "Yollarda buzlanma riski",
+     "Sokaklarda dikkatli olun"
+    ]
+   },
+   "ar": {
+    "title": "رياح عاصفة وتساقط للثلوج تضرب هانوفر في أول أيام السنة",
+    "text": "استقبل سكان هانوفر أول أيام يناير بتغير مفاجئ في الطقس مع هبات رياح قوية وتساقط للثلوج. يحذر خبراء الأرصاد الجوية من احتمال حدوث انزلاقات على الطرق وسقوط الأغصان بسبب العاصفة. تم وضع خدمات البلديات في حالة تأهب قصوى لتنظيف الشوارع. يجب على المشاة والسائقين توخي الحذر.",
+    "why": "قد تصعب الأحوال الجوية غير المواتية التنقل في المدينة.",
+    "bullets": [
+     "رياح قوية وثلوج",
+     "خطر الانزلاق على الطرق",
+     "توخوا الحذر في الشارع"
+    ]
+   },
+   "pl": {
+    "title": "Wiatr sztormowy i opady śniegu dotarły do Hanoweru w pierwszy dzień roku",
+    "text": "Mieszkańców Hanoweru w pierwszy dzień stycznia przywitała nagła zmiana pogody z silnymi porywami wiatru i opadami śniegu. Meteorologowie ostrzegają przed możliwymi zawiejami na drogach i spadającymi gałęziami z powodu sztormu. Służby komunalne zostały postawione w stan gotowości do oczyszczania ulic. Piesi i kierowci powinni zachować ostrożność.",
+    "why": "Niekorzystna pogoda może utrudnić poruszanie się po mieście.",
+    "bullets": [
+     "Silny wiatr i śnieg",
+     "Ryzyko śliskości na drogach",
+     "Zachowaj ostrożność na zewnątrz"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "36d963a4fa9a3b41",
+  "city": "hannover",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-podorozhanie-biletov-na-korotkie-poezdki-v-obschestvennom-transporte-g-36d9",
+  "source": "Netz Trends",
+  "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpWXR2dlVsRjJCQnhMLU5xMG5qdURWM1IwVHRhTEZlR2tEUVJRamQ0V3R6ZG9oVWc3OFNlSTJKa1ZkcFl2eldodEZCUDB6cXVYMERNS0hRVmJxSlJIV3hYaVBpbFpVOGdXREVyeg?oc=5",
+  "tags": [
+   "транспорт",
+   "цены"
+  ],
+  "cat": "dengi",
+  "rank": 4,
+  "district": "",
+  "src_title": "ÜSTRA Hannover: Die Kurzstrecke kostet jetzt 1,90 Euro - Netz Trends",
+  "tr": {
+   "ru": {
+    "title": "Подорожание билетов на короткие поездки в общественном транспорте Ганновера",
+    "text": "Транспортная компания ÜSTRA в Ганновере повысила стоимость проезда на короткие расстояния. Теперь тариф для поездок на несколько остановок составляет 1,90 евро. Изменения затрагивают всех пассажиров городской сети автобусов и трамваев. Билеты по новой цене уже поступили в продажу в терминалах и приложении.",
+    "why": "Поездки на короткие расстояния в городском транспорте стали дороже.",
+    "bullets": [
+     "Тариф вырос до 1,90 евро",
+     "Касается сети ÜSTRA",
+     "Учитывайте новые цены при покупке"
+    ]
+   },
+   "uk": {
+    "title": "У Ганновері подорожчали квитки на короткі поїздки в громадському транспорті",
+    "text": "Транспортна компанія ÜSTRA в Ганновері підвищила вартість проїзду на короткі відстані. Відтепер квиток на коротку поїздку (кілька зупинок) коштує 1,90 євро. Зміни діють для всіх пасажирів міської мережі автобусів і трамваїв. Квитки за новою ціною вже можна придбати в автоматах і через мобільний додаток.",
+    "why": "Короткі поїздки міським транспортом стали дорожчими.",
+    "bullets": [
+     "Тариф зріс до 1,90 євро",
+     "Зміни в мережі ÜSTRA",
+     "Зважайте на нову ціну під час покупки"
+    ]
+   },
+   "de": {
+    "title": "Kurzstrecken im Hannoveraner Nahverkehr werden teurer",
+    "text": "Das Verkehrsunternehmen ÜSTRA in Hannover hat die Fahrpreise für Kurzstreckentickets angehoben. Fahrten über wenige Stationen kosten ab sofort 1,90 Euro. Die Preisanpassung gilt im gesamten städtischen Bus- und Stadtbahnnetz. Tickets zum neuen Tarif sind bereits an den Automaten und in der App erhältlich.",
+    "why": "Fahrten auf kurzen Strecken mit dem Nahverkehr sind teurer geworden.",
+    "bullets": [
+     "Kurzstrecke steigt auf 1,90 Euro",
+     "Gilt im gesamten ÜSTRA-Netz",
+     "Neue Tarife beim Kauf beachten"
+    ]
+   },
+   "en": {
+    "title": "Hanover public transit raises short-trip fares",
+    "text": "Hanover transit operator ÜSTRA has increased the price of short-distance tickets. The Kurzstrecke fare covering a few stops is now set at €1.90. The change applies across the city's bus and light rail network. Tickets at the updated price are already available at ticket vending machines and via the official app.",
+    "why": "Short journeys on local public transit now cost more.",
+    "bullets": [
+     "Short-trip fare raised to €1.90",
+     "Applies across the ÜSTRA network",
+     "Keep new prices in mind when buying"
+    ]
+   },
+   "tr": {
+    "title": "Hannover'in toplu taşımasında kısa mesafe biletlerine zam",
+    "text": "Hannover'deki ÜSTRA transport şirketi, kısa mesafeli yolculukların ücretini artırdı. Artık birkaç duraklık seyahatler için tarife 1,90 euro oldu. Değişiklikler şehir otobüs ve tramvay ağındaki tüm yolcuları etkiliyor. Yeni fiyatlı biletler terminallerde ve uygulamada satışa sunuldu.",
+    "why": "Şehir içi ulaşımda kısa mesafe yolculuklar daha pahalı hale geldi.",
+    "bullets": [
+     "Tarife 1,90 euroya yükseldi",
+     "ÜSTRA ağını kapsıyor",
+     "Satın alırken yeni fiyatları dikkate alın"
+    ]
+   },
+   "ar": {
+    "title": "ارتفاع أسعار تذاكر الرحلات القصيرة في النقل العام في هانوفر",
+    "text": "رفعت شركة النقل أُسترا (ÜSTRA) في هانوفر تكلفة السفر لمسافات قصيرة. أصبح tarif الرحلات لعدة محطات يبلغ الآن 1.90 يورو. تؤثر التغييرات على جميع ركاب شبكة الحافلات والترام في المدينة. تتوفر التذاكر بالسعر الجديد بالفعل في أجهزة التداول التطبيق.",
+    "why": "أصبحت الرحلات القصيرة في وسائل النقل العام أكثر تكلفة.",
+    "bullets": [
+     "ارتفع التعريفة إلى 1.90 يورو",
+     "يخص شبكة أُسترا (ÜSTRA)",
+     "خذ بعين الاعتبار الأسعار الجديدة عند الشراء"
+    ]
+   },
+   "pl": {
+    "title": "Podwyżka cen biletów na krótkie przejazdy w komunikacji miejskiej w Hanowerze",
+    "text": "Przewoźnik ÜSTRA w Hanowerze podwyższył ceny biletów na krótkie dystanse. Teraz taryfa na przejazd na kilku przystankach wynosi 1,90 euro. Zmiany dotycżą wszystkich pasażerów miejskiej sieci autobusów i tramwajów. Bilety w nowej cenie są już w sprzedaży w biletomatach oraz w aplikacji.",
+    "why": "Krótkie podróże komunikacją miejską stały się droższe.",
+    "bullets": [
+     "Taryfa wzrosła do 1,90 euro",
+     "Dotyczy sieci ÜSTRA",
+     "Weź pod uwagę nowe ceny przy zakupie"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "1381ea2386e3d743",
+  "city": "stuttgart",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-yarkie-momenty-i-pobediteli-traditsionnogo-zabega-v-shtutgarte-1381",
+  "source": "Stuttgarter Nachrichten",
+  "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQdk5IdUhwb3oxMW5pLUhlM3hDV2FDeFAtTjNMSDM5WDkyQWhGNGc3Y2RRa3FqNEt3MWFfaTdIVHVHLXc0cGxtT2Zzb1pOakVKbjYxcWJNVXkxS3k4ZkFKTm5RMEpzWUZfMk5SWHJNSnpmOVRBUHdfSUZrVkxUUnhKVnpRZ0JkMXVselQ2U3k4RWlTLUxnb3A1MFZUWVNkb0taVFc4WW5RZi1kcUpXOXlmUVM1cHRvZHU1SHU3SzhRQ1dwVUFoeF9RZzU3azdfMFREZXJ5LU42MDd5Tl80ZjN2eE1sc2pDSFBJMTctYks4U19RbmFrSXpENG5TNFpCT2Rxcm05YVYwUGFMZWVo?oc=5",
+  "tags": [
+   "события",
+   "спорт"
+  ],
+  "cat": "sobytiya",
+  "rank": 2,
+  "district": "",
+  "src_title": "Favoritensiege und bunte Kostüme: Die schönsten Bilder des Stuttgarter Silvesterlaufs - Stuttgarter Nachrichten",
+  "tr": {
+   "ru": {
+    "title": "Яркие моменты и победители традиционного забега в Штутгарте",
+    "text": "В Штутгарте с успехом прошел традиционный новогодний забег, собравший множество участников в красочных костюмах. Спортсмены и любители преодолели дистанцию под аплодисменты зрителей, несмотря на зимнюю погоду. Победители соревнований показали отличные результаты на трассе. Мероприятие завершилось праздничным награждением.",
+    "why": "Горожане приняли участие в популярном спортивном празднике.",
+    "bullets": [
+     "Традиционный новогодний забег",
+     "Участники в ярких костюмах",
+     "Праздничная атмосфера для всех"
+    ]
+   },
+   "uk": {
+    "title": "Яскраві моменти та переможці традиційного забігу в Штутгарті",
+    "text": "У Штутгарті успішно відбувся традиційний новорічний забіг, який зібрав безліч учасників у яскравих костюмах. Спортсмени та аматори подолали дистанцію під оплески глядачів, попри зимову погоду. Переможці змагань продемонстрували чудові результати на трасі. Захід завершився святковою церемонією нагородження.",
+    "why": "Містяни долучилися до популярного спортивного свята.",
+    "bullets": [
+     "Традиційний новорічний забіг",
+     "Учасники в барвистих костюмах",
+     "Святкова атмосфера для всіх"
+    ]
+   },
+   "de": {
+    "title": "Höhepunkte und Sieger beim traditionellen Stuttgarter Silvesterlauf",
+    "text": "In Stuttgart fand erneut der traditionsreiche Silvesterlauf statt, der zahlreiche Teilnehmende in bunten Kostümen anlockte. Trotz des kühlen Winterwetters absolvierten Profis wie Hobbyläufer die Strecke unter dem Beifall des Publikums. Die Bestplatzierten überzeugten mit starken Zeiten. Den feierlichen Abschluss bildete die Siegerehrung.",
+    "why": "Lauffans und Publikum feierten ein beliebtes Sportevent zum Jahresausklang.",
+    "bullets": [
+     "Traditionsreicher Silvesterlauf",
+     "Bunt verkleidete Läuferinnen und Läufer",
+     "Feststimmung an der Strecke"
+    ]
+   },
+   "en": {
+    "title": "Highlights and winners of the traditional Stuttgart New Year run",
+    "text": "Stuttgart hosted its traditional Silvesterlauf, drawing a large crowd of runners in creative, colorful costumes. Despite chilly winter conditions, competitive athletes and hobby runners completed the course to the cheers of enthusiastic spectators. The winners posted impressive times, and the event wrapped up with a festive awards ceremony.",
+    "why": "Locals gathered to celebrate a popular year-end sports tradition.",
+    "bullets": [
+     "Traditional Silvesterlauf event",
+     "Runners in vibrant costumes",
+     "Festive atmosphere for all"
+    ]
+   },
+   "tr": {
+    "title": "Stuttgart'taki geleneksel koşunun renkli anları ve kazananları",
+    "text": "Stuttgart'ta, renkli kostümler giymiş birçok katılımcıyı bir araya getiren geleneksel yılbaşı koşusu başarıyla gerçekleşti. Sporcular ve amatörler, kış havasına rağmen seyircilerin alkışları eşliğinde parkuru tamamladı. Yarışmanın kazananları parkurda harika sonuçlar elde etti. Etkinlik, şenlikli bir ödül töreniyle sona erdi.",
+    "why": "Kent sakinleri popüler bir spor bayramına katıldı.",
+    "bullets": [
+     "Geleneksel yılbaşı koşusu",
+     "Renkli kostümlü katılımcılar",
+     "Herkes için şenlikli bir atmosfer"
+    ]
+   },
+   "ar": {
+    "title": "لحظات مميزة والفائزون في سباق شتوتغارت التقليدي",
+    "text": "أقيم بنجاح في شتوتغارت سباق رأس السنة التقليدي الذي جمع العديد من المشاركين بزي ملون. قطع الرياضيون والهواة المسافة وسط تصفيق المتفرجين، على الرغم من الطقس الشتوي. أظهر الفائزون في المسابقة نتائج ممتازة على المسار. وانتهى الحدث بحفل توزيع جوائز احتفالي.",
+    "why": "شارك المواطنون في مهرجان رياضي شهير.",
+    "bullets": [
+     "سباق رأس السنة التقليدي",
+     "مشاركون بأزياء زاهية",
+     "أجواء احتفالية للجميع"
+    ]
+   },
+   "pl": {
+    "title": "Barwne momenty i zwycięzci tradycyjnego biegu w Stuttgarcie",
+    "text": "W Stuttgarcie z powodzeniem odbył się tradycyjny bieg noworoczny, który zgromadził wielu uczestników w barwnych strojach. Sportowcy i amatorzy pokonali dystans przy oklaskach widzów, mimo zimowej pogody. Zwycięzcy zawodów osiągnęli świetne wyniki na trasie. Impreza zakończyła się świąteчною ceremonią wręczenia nagród.",
+    "why": "Mieszkańci wzięli udział w popularnym święcie sportowym.",
+    "bullets": [
+     "Tradycyjny bieg noworoczny",
+     "Uczestnicy w barwnych strojach",
+     "Świąteczna atmosfera dla wszystkich"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "0caa7340a3ab2ebb",
+  "city": "stuttgart",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-itogi-novogodney-nochi-dlya-ekstrennyh-sluzhb-shtutgarta-0caa",
+  "source": "DIE ZEIT",
+  "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaFQ3UFBoTlVKLXRpdU5yRW1hZjJJRGVTX0ExZlpKQld0ZHR3RkJ3X0FqVmJjTUhRZUxkOEdQM1BXbTkxYy04MHFESEJSalhDZ1hhRzF0YmFDbExOQnRTdUVjeGdMQXBLQXRvcXdaSDJXU2I4Mng0VXJIY183S01nWEduNmMtZlRwUUhKdHg0LUtJTkwzRHc?oc=5",
+  "tags": [
+   "безопасность",
+   "события"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Silvesternacht: Viele Feuerwehreinsätze in Stuttgart zum Jahreswechsel - DIE ZEIT",
+  "tr": {
+   "ru": {
+    "title": "Итоги новогодней ночи для экстренных служб Штутгарта",
+    "text": "Пожарная служба Штутгарта зафиксировала множество выездов во время празднования смены года. Спасатели тушили возгорания, вызванные неосторожным обращением с пиротехникой в разных частях города. Благодаря оперативной работе серьезных разрушений удалось избежать. Нагрузка на дежурные бригады в эту ночь была максимальной.",
+    "why": "Пожарные работали в усиленном режиме из-за запусков фейерверков.",
+    "bullets": [
+     "Многочисленные вызовы пожарных",
+     "Возгорания из-за пиротехники",
+     "Службы справились с нагрузкой"
+    ]
+   },
+   "uk": {
+    "title": "Підсумки новорічної ночі для екстрених служб Штутгарта",
+    "text": "Пожежна служба Штутгарта зафіксувала значну кількість викликів під час святкування Нового року. Рятувальники ліквідовували займання, спричинені необережним використанням піротехніки в різних частинах міста. Завдяки швидкій реакції серйозних руйнувань вдалося уникнути. Навантаження на чергові бригади цієї ночі було максимальним.",
+    "why": "Пожежники працювали в посиленому режимі через масові запуски салютів.",
+    "bullets": [
+     "Численні виклики пожежних",
+     "Займання через піротехніку",
+     "Служби впоралися з навантаженням"
+    ]
+   },
+   "de": {
+    "title": "Silvesterbilanz der Stuttgarter Einsatzkräfte",
+    "text": "Die Stuttgarter Feuerwehr blickt auf eine arbeitsreiche Silvesternacht mit zahlreichen Einsätzen zurück. Über das gesamte Stadtgebiet verteilt rückten die Einsatzkräfte zu Bränden aus, die durch unsachgemäßen Umgang mit Feuerwerkskörpern ausgelöst worden waren. Dank des schnellen Eingreifens konnten größere Schäden verhindert werden. Die Bereitschaftsdienste waren voll ausgelastet.",
+    "why": "Die Feuerwehr stand wegen Silvesterbränden im Dauereinsatz.",
+    "bullets": [
+     "Zahlreiche Feuerwehr-Einsätze",
+     "Brände durch Pyrotechnik",
+     "Einsatzkräfte meisterten Spitzenlast"
+    ]
+   },
+   "en": {
+    "title": "Stuttgart emergency services review busy New Year's Eve",
+    "text": "The Stuttgart Fire Department reported a high volume of emergency calls over the turn of the year. Firefighters were called out across the city to extinguish blazes sparked by the reckless handling of fireworks. Rapid response teams managed to prevent major property damage despite the operational workload peaking during the night.",
+    "why": "First responders faced intense demand due to fireworks incidents.",
+    "bullets": [
+     "High number of fire brigade callouts",
+     "Fires caused by pyrotechnics",
+     "Crews managed heavy caseload"
+    ]
+   },
+   "tr": {
+    "title": "Stuttgart'ın acil servisleri için yılbaşı gecesinin bilançosu",
+    "text": "Stuttgart İtfaiyesi, yıl değişimi kutlamaları sırasında çok sayıda müdahale kaydetti. Kurtarma görevlileri, şehrin farklı bölgelerinde piroteknik ürünlerin dikkatsizce kullanılmasından kaynaklanan yangınları söndürdü. Hızlı çalışmalar sayesinde büyük yıkımlar önlendi. Nöbetçi ekiplerin bu geceki iş yükü maksimum düzeydeydi.",
+    "why": "İtfaiyeciler havai fişek atımları nedeniyle yoğun mesai yaptı.",
+    "bullets": [
+     "Çok sayıda itfaiye çağrısı",
+     "Piroteknik kaynaklı yangınlar",
+     "Ekipler yoğunlukla başa çıktı"
+    ]
+   },
+   "ar": {
+    "title": "حصيلة ليلة رأس السنة لخدمات الطوارئ في شتوتغارت",
+    "text": "سجلت فرقة الإطفاء في شتوتغارت العديد من التدخلات خلال احتفالات تغيير السنة. أخمد رجال الإنقاذ حرائق ناجمة عن التعامل غير الحذر مع الألعاب النارية في أجزاء مختلفة من المدينة. بفضل العمل السريع، تم تجنب حدوث أضرار جسيمة. كان العبء على الفرق المناوبة في تلك الليلة في حده الأقصى.",
+    "why": "عمل رجال الإطفاء في وضع مكثف بسبب إطلاق الألعاب النارية.",
+    "bullets": [
+     "مكالمات إطفاء عديدة",
+     "حرائق بسبب الألعاب النارية",
+     "تعاملت الخدمات مع العبء"
+    ]
+   },
+   "pl": {
+    "title": "Bilans sylwestrowej nocy dla służb ratunkowych w Stuttgarcie",
+    "text": "Straż pożarna w Stuttgarcie odnotowała liczne wyjazdy podczas obchodów powitania nowego roku. Ratownicy gasili pożary wywołane nieostrożnym obchodzeniem się z pirotechniką w różnych częściach miasta. Dzięki sprawnej akcji udało się uniknąć poważnych zniszczeń. Obciążenie dyżurujących brygad tej nocy było maksymalne.",
+    "why": "Strażacy pracowali w trybie wzmożonym z powodu odpalania fajerwerków.",
+    "bullets": [
+     "Licznę wezwania straży pożarnej",
+     "Pożary spowodowane pirotechniką",
+     "Służby poradziły sobie z obciążeniem"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "8c452e9237a7f335",
+  "city": "duesseldorf",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-politseyskaya-operatsiya-i-zapusk-pirotehniki-v-tsentre-dyusseldorfa-8c45",
+  "source": "RP Online",
+  "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU1d0X1BXQzdWZnVWWFMycHlMb1M2aVNhbEJQRlFoQkJaN0owWWItck04ZFZDeWFfcTdaTF9xM1VCekg5TWdGX2VMQ1V0cjNjVXF1dmhzcG1ySmZDWXpCOThHbnJVTDVDakxlRENxY0pwd0xQRVRoTFBCNTdBa296eDhJb1R4Z01WRUVxNTB4VUwtbnJHRWpwUmktTmJUUWR4dElCN085aUtCMWI0ZUQ2TUpRMTNDVi1jek9yWVJoN2F1RGU2bnc?oc=5",
+  "tags": [
+   "безопасность",
+   "события"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Silvester in Düsseldorf: Großer Andrang in der Altstadt – Raketen fliegen am Rheinufer in die Menge - RP Online",
+  "tr": {
+   "ru": {
+    "title": "Полицейская операция и запуск пиротехники в центре Дюссельдорфа",
+    "text": "В новогоднюю ночь в старой части Дюссельдорфа и на набережной Рейна произошел крупный инцидент с запуском петард в толпу. Из-за большого скопления людей и опасных ситуаций полиции пришлось провести масштабную операцию. Правоохранители пресекали правонарушения и следили за безопасностью на улицах. Пострадавшим была оказана необходимая помощь.",
+    "why": "Массовые гуляния в центре сопровождались нарушениями порядка.",
+    "bullets": [
+     "Инцидент в Альтштадте",
+     "Петарды бросали в толпу",
+     "Работал усиленный наряд полиции"
+    ]
+   },
+   "uk": {
+    "title": "Поліцейська операція та феєрверки в центрі Дюссельдорфа",
+    "text": "У новорічну ніч в історичній частині Дюссельдорфа та на набережній Рейну стався серйозний інцидент: петарди кидали просто в натовп. Через велике скупчення людей і загрозу їхній безпеці поліція розгорнула масштабну операцію. Правоохоронці зупиняли правопорушення та контролювали порядок на вулицях. Потерпілим оперативно надали допомогу.",
+    "why": "Масові гуляння в центрі міста супроводжувалися порушеннями порядку.",
+    "bullets": [
+     "Інцидент в Альтштадті",
+     "Петарди кидали в натовп",
+     "Працювали посилені патрулі поліції"
+    ]
+   },
+   "de": {
+    "title": "Großeinsatz der Polizei und Böllervorfälle in der Düsseldorfer Altstadt",
+    "text": "In der Silvesternacht kam es in der Düsseldorfer Altstadt und an der Rheinuferpromenade zu gefährlichen Vorfällen, bei denen Feuerwerkskörper gezielt in Menschenmengen geworfen wurden. Angesichts des dichten Gedränges musste die Polizei mit einem Großaufgebot einschreiten. Die Beamtinnen und Beamten unterbanden Straftaten und sorgten für Sicherheit; Verletzte wurden umgehend versorgt.",
+    "why": "Ausschreitungen und Böllerwürfe trübten die Silvesterfeiern im Zentrum.",
+    "bullets": [
+     "Vorfälle in der Altstadt",
+     "Böller in Menschenmengen geworfen",
+     "Polizei mit verstärkten Kräften im Einsatz"
+    ]
+   },
+   "en": {
+    "title": "Police operation in central Düsseldorf after fireworks hurled into crowds",
+    "text": "New Year's Eve celebrations in Düsseldorf's Altstadt and along the Rhine promenade saw dangerous incidents involving firecrackers launched directly into crowds. Facing packed public squares and hazardous conditions, police carried out a large-scale operation to curb offenses and restore public order. Medical assistance was provided to those injured.",
+    "why": "Crowds in the city center faced safety risks from reckless behavior.",
+    "bullets": [
+     "Incidents in the Altstadt",
+     "Firecrackers thrown into crowds",
+     "Heavy police presence deployed"
+    ]
+   },
+   "tr": {
+    "title": "Düsseldorf merkezinde polis operasyonu ve havai fişek atımı",
+    "text": "Yılbaşı gecesi Düsseldorf'un eski şehir bölgesinde (Altstadt) ve Ren nehrinin kıyısında, kalabalığın içine havai fişek atılmasıyla büyük bir olay meydana geldi. Yoğun kalabalık ve tehlikeli durumlar nedeniyle polisin büyük çaplı bir operasyon düzenlemesi gereketi. Güvenlik güçleri yasadışı eylemleri durdurdu ve sokaklarda güvenliği sağladı. Yaralılara gerekli yardım yapıldı.",
+    "why": "Merkezdeki toplu kutlamalar asayiş ihlalleriyle geçti.",
+    "bullets": [
+     "Altstadt'taki olay",
+     "Kalabalığa petard atıldı",
+     "Güçlendirilmiş polis ekibi görev yaptı"
+    ]
+   },
+   "ar": {
+    "title": "عملية للشرطة وإطلاق ألعاب نارية في وسط دوسلدورف",
+    "text": "حدثت واقعة كبيرة في ليلة رأس السنة في المنطقة القديمة بدوسلدورف وعلى كورنيش الراين تمثلت في إطلاق المفرقعات في وسط الحشود. بسبب التجمع البشري الكبير والمواقف الخطيرة، اضطرت الشرطة لتنفيذ عملية واسعة النطاق. قامت قوات الأمن بقمع المخالفات وحراسة الأمن في الشوارع. تم تقديم المساعدة اللازمة للمصابين.",
+    "why": "صاحبت الاحتفالات الجماهيرية في المركز خروقات للنظام.",
+    "bullets": [
+     "حادث في البلدة القديمة (ألتشتات)",
+     "تم رمي المفرقعات وسط الحشود",
+     "عمل فرقة شرطة معززة"
+    ]
+   },
+   "pl": {
+    "title": "Operacja policyjna i odpalanie pirotechniki w centrum Düsseldorfu",
+    "text": "W sylwestrową noc na Starym Mieście w Düsseldorfie oraz nad promenadą Renu doszło do poważnego incydentu z rzucaniem petard w tłum. Z powodu dużego zgromadzenia ludzi i niebezpiecznych sytuacji policja musiała przeprowadzić dużą operację. Funkcjonariusze powstrzymali naruszenia porządku i pilnowali bezpieczeństwa na ulicach. Poszkodowanym udzielono niezbędnej pomocy.",
+    "why": "Masowe świętowanie w centrum wiązało się z naruszeniami porządku.",
+    "bullets": [
+     "Incydent na Starym Mieście",
+     "Petardy rzucane w tłum",
+     "Działał wzmożony patrol policji"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "6139c4c00079bb4b",
+  "city": "duesseldorf",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-ogranicheniya-dvizheniya-v-tunnele-koe-bogen-v-tsentre-dyusseldorfa-6139",
+  "source": "News.de",
+  "source_url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQakVGQ3pUWmJyeVQtbVQzeVR5X3FwX2E1dkdwTV9TR1ExbGoxV3ZOTG1qRE9zUmNJVzJJU0xsSk1waTZxMjFoQUVpakZLcHpfV0RmT0pZemtiWGRqY2ZMZ2haajR0QVl3aC1hb1FtMGpqam0wZlcyR3NHMU15N0pLSUZFZEd4c1pkSmp4SGlrblZaeUl4Z0pjRGJOdF9UdnN5bUJOZVlyZ1B4MDR2M2UzQktuOGgzNW1rUk5NbWdJcHR6UmdzcFBBZ3g2QlJzdkQxUVBrRWFlSnk0QUkxNl83Ni14SF9fN3BPbVQzOWZ0R0M5UGE1cW1XRTJjQ2N1WF9DNWE0blBVclM4Z190YVI3YTJtN0ZqZkdGejNKN0JRLWRCbFgwMzU0aUs2Vm1kTzNqbUFoTnYxRGVUTjllRTlTMHkzeVNwaUJFcjRzdmZTbTl6dGZxX2Zr?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Düsseldorf: Einschränkungen am Kö-Bogen-Tunnel in Stadtmitte noch bis Freitag, 01.01.2027 - News.de",
+  "tr": {
+   "ru": {
+    "title": "Ограничения движения в туннеле Kö-Bogen в центре Дюссельдорфа",
+    "text": "В центре Дюссельдорфа сохраняются временные ограничения движения транспорта в районе туннеля Kö-Bogen. Проезд затруднен из-за ремонтных и обслуживающих работ. Водителям рекомендуется объезжать данный участок через соседние улицы центральной части города. Ограничения будут действовать до конца рабочей недели.",
+    "why": "Возможны пробки в центре города при поездках на машине.",
+    "bullets": [
+     "Ремонт в туннеле Kö-Bogen",
+     "Движение ограничено до пятницы",
+     "Используйте пути объезда"
+    ]
+   },
+   "uk": {
+    "title": "Обмеження руху в тунелі Kö-Bogen у центрі Дюссельдорфа",
+    "text": "У центрі Дюссельдорфа продовжують діяти тимчасові обмеження руху в районі тунелю Kö-Bogen. Проїзд ускладнено через проведення ремонтних та технічних робіт. Водіям радять об'їжджати проблемну ділянку прилеглими вулицями центральної частини міста. Обмеження діятимуть до кінця робочого тижня.",
+    "why": "Можливі затори в центрі міста під час поїздок на авто.",
+    "bullets": [
+     "Ремонт у тунелі Kö-Bogen",
+     "Рух обмежено до п'ятниці",
+     "Обирайте об'їзні шляхи"
+    ]
+   },
+   "de": {
+    "title": "Verkehrseinschränkungen im Kö-Bogen-Tunnel in Düsseldorf",
+    "text": "Im Düsseldorfer Zentrum kommt es rund um den Kö-Bogen-Tunnel weiterhin zu spürbaren Behinderungen. Grund dafür sind laufende Wartungs- und Instandsetzungsarbeiten. Der Verkehr fließt nur eingeschränkt, weshalb Autofahrenden empfohlen wird, das Areal über benachbarte Straßen zu umfahren. Die Einschränkungen bleiben voraussichtlich bis zum Ende der Arbeitswoche bestehen.",
+    "why": "Staugefahr für Autofahrende in der Düsseldorfer Innenstadt.",
+    "bullets": [
+     "Arbeiten im Kö-Bogen-Tunnel",
+     "Einschränkungen bis Freitag",
+     "Umleitungsempfehlungen beachten"
+    ]
+   },
+   "en": {
+    "title": "Traffic restrictions in Düsseldorf's Kö-Bogen tunnel",
+    "text": "Temporary traffic restrictions remain in effect in central Düsseldorf around the Kö-Bogen tunnel. Maintenance and repair work have reduced lane capacity and slowed traffic flow. Motorists are advised to bypass the area using adjacent downtown streets. The disruption is expected to continue through the end of the workweek.",
+    "why": "Drivers should anticipate delays and congestion in the city center.",
+    "bullets": [
+     "Maintenance in Kö-Bogen tunnel",
+     "Restrictions in place until Friday",
+     "Use alternate city routes"
+    ]
+   },
+   "tr": {
+    "title": "Düsseldorf merkezindeki Kö-Bogen tünelinde trafik kısıtlamaları",
+    "text": "Düsseldorf merkezinde Kö-Bogen tüneli çevresinde geçici trafik kısıtlamaları devam ediyor. Onarım ve bakım çalışmaları nedeniyle geçişler zorlaşmaktadır. Sürücülerin bu bölgeyi şehrin merkezindeki yan sokaklar üzerinden dolaşmaları tavsiye edilir. Kısıtlamalar hafta sonuna kadar geçerli olacak.",
+    "why": "Araba ile şehir merkezine seyahat ederken trafik sıkışıklığı yaşanabilir.",
+    "bullets": [
+     "Kö-Bogen tünelinde onarım",
+     "Cuma gününe kadar trafik kısıtlı",
+     "Alternatif güzergahları kullanın"
+    ]
+   },
+   "ar": {
+    "title": "قيود المرور في نفق كوي-بوغن (Kö-Bogen) بوسط دوسلدورف",
+    "text": "تستمر القيود المرورية المؤقتة على حركة المرور في وسط دوسلدورف في منطقة نفق كوي-بوغن. الحركة المرورية متعثرة بسبب أعمال الصيانة والإصلاح. يُنصح السائقون بتجاوز هذا القسم عبر الشوارع المجاورة في وسط المدينة. ستستمر القيود حتى نهاية الأسبوع العملي.",
+    "why": "احتمال حدوث ازدحام مروري في وسط المدينة عند السفر بالسيارة.",
+    "bullets": [
+     "أعمال صيانة في نفق كوي-بوغن",
+     "حركة المرور مقيدة حتى يوم الجمعة",
+     "استخدم مسارات الالتفاف"
+    ]
+   },
+   "pl": {
+    "title": "Ograniczenia w ruchu w tunelu Kö-Bogen w centrum Düsseldorfu",
+    "text": "W centrum Düsseldorfu utrzymują się tymczasowe ograniczenia w ruchu w rejonie tunelu Kö-Bogen. Przejazd jest utrudniony z powodu prac remontowych i konserwacyjnych. Kierowcom zaleca się omijanie tego odcinka przez sąsiednie ulice w centrum miasta. Ograniczenia będą obowiązywać do końca tygodnia pracy.",
+    "why": "Możliwe korki w centrum miasta podczas podróży samochodem.",
+    "bullets": [
+     "Remont w tunelu Kö-Bogen",
+     "Ruch ograniczony do piątku",
+     "Korzystaj z objazdów"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "edf18d086c209733",
+  "city": "frankfurt",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-novye-pravila-i-prava-dlya-roditeley-shkolnikov-v-gessene-edf1",
+  "source": "fnp.de",
+  "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmtZeHlDSjNYRXQ3WUFZaTVOUERwMkkxUzA5X0ItTDE0NGFTbFVseTEybUQ0M2paVHUxVmdjenhWVnJpR3VSRGlSN25kTTcyTUxHbnRraXZDYmxtX3hMREN6R2p6M2p5Z1paaURMOUJnWlMxUlBrX05VUGJUeWtrcS1NY2QyNlVJd0JXWXJVa2tLdE1TZ0p5ZzdfcVREY193bXhPdVRXVGJrQ0R3SEhJMHM1X2U?oc=5",
+  "tags": [
+   "законы",
+   "образование"
+  ],
+  "cat": "obshchestvo",
+  "rank": 3,
+  "district": "",
+  "src_title": "Schulen in Hessen: Was neuer Anspruch ab 2027 für Eltern und Familien ändert - fnp.de",
+  "tr": {
+   "ru": {
+    "title": "Новые правила и права для родителей школьников в Гессене",
+    "text": "В земле Гессен вступили в силу новые законодательные нормы, меняющие систему образования для школьников. Изменения затрагивают права родителей и поддержку семей с детьми школьного возраста. Нововведения направлены на улучшение организации учебного процесса и продленного дня. Администрация школ уже начала внедрение обновленных стандартов.",
+    "why": "Семьи со школьниками получат новые возможности поддержки.",
+    "bullets": [
+     "Новые правила для школ",
+     "Больше поддержки семьям",
+     "Узнайте детали в школе"
+    ]
+   },
+   "uk": {
+    "title": "Нові правила та права для батьків школярів у Гессені",
+    "text": "У федеральній землі Гессен набули чинності нові законодавчі норми, які змінюють правила у системі шкільної освіти. Зміни стосуються прав батьків та додаткової підтримки сімей із дітьми шкільного віку. Нововведення спрямовані на вдосконалення навчального процесу та системи груп продовженого дня. Керівництво шкіл уже почало впроваджувати оновлені стандарти.",
+    "why": "Сім'ї зі школярами отримають нові можливості та підтримку.",
+    "bullets": [
+     "Нові правила для шкіл",
+     "Більше підтримки для родин",
+     "Деталі можна уточнити у школі"
+    ]
+   },
+   "de": {
+    "title": "Neue Schulregeln und Rechte für Eltern in Hessen",
+    "text": "In Hessen sind neue gesetzliche Vorgaben in Kraft getreten, die das Schulsystem des Bundeslandes modernisieren. Die Anpassungen stärken die Mitspracherechte von Eltern und weiten die Unterstützung für schulpflichtige Familien aus. Zudem soll die Unterrichtsorganisation und Ganztagsbetreuung verbessert werden. Die Schulleitungen haben bereits mit der Umsetzung der Richtlinien begonnen.",
+    "why": "Familien mit Schulkindern profitieren von verbesserten Rechten und Förderangeboten.",
+    "bullets": [
+     "Neue Vorgaben für Schulen",
+     "Mehr Unterstützung für Familien",
+     "Details direkt an der Schule erfragen"
+    ]
+   },
+   "en": {
+    "title": "New school regulations and rights for parents take effect in Hesse",
+    "text": "New legislative provisions have taken effect in the state of Hesse, reshaping aspects of the local school system. The reforms bolster parental rights and expand support programs for families with school-age children. The changes aim to improve classroom organization and after-school care. School administrations have already begun implementing the revised standards.",
+    "why": "School families gain access to expanded support and rights.",
+    "bullets": [
+     "Updated rules for schools",
+     "Increased support for families",
+     "Check details with your school"
+    ]
+   },
+   "tr": {
+    "title": "Hessen'de okul çocuklarının ebeveynleri için yeni kurallar ve haklar",
+    "text": "Hessen eyaletinde, okul çocukları için eğitim sistemini değiştiren yeni yasal normlar yürürlüğe girdi. Değişiklikler, ebeveynlerin haklarını ve okul çağında çocuğu olan ailelere yönelik destekleri kapsıyor. Yenilikler, eğitim sürecinin ve tam gün okul organizasyonunun iyileştirilmesini amaçlıyor. Okul yönetimi güncellenmiş standartların uygulanmasına şimdiden başladı.",
+    "why": "Okul çocuklu aileler yeni destek imkanlarına kavuşacak.",
+    "bullets": [
+     "Okullar için yeni kurallar",
+     "Aylülere daha fazla destek",
+     "Detayları okuldan öğrenin"
+    ]
+   },
+   "ar": {
+    "title": "قواعد وحقوق جديدة لأولياء أمور طلاب المدارس في هيسن",
+    "text": "دخلت تشريعات جديدة حيز التنفيذ في ولاية هيسن، لتغير النظام التعليمي لطلاب المدارس. تؤثر التغييرات على حقوق الآباء والدعم للعائلات التي لديها أطفال في سن الدراسة. تهدف الابتكارات إلى تحسين تنظيم العملية التعليمية وأيام الدراسة الطويلة. بدأت إدارة المدارس بالفعل في تطبيق المعايير المحدثة.",
+    "why": "ستحصل العائلات التي لديها أطفال في المدارس على فرص دعم جديدة.",
+    "bullets": [
+     "قواعد جديدة للمدارس",
+     "مزيد من الدعم للعائلات",
+     "معرفة التفاصيل في المدرسة"
+    ]
+   },
+   "pl": {
+    "title": "Nowe zasady i prawa dla rodziców uczniów w Hesji",
+    "text": "W kraju związkowym Hesja weszły w życie nowe przepisy prawne zmieniające system edukacji dla uczniów. Zmiany dotyczą praw rodziców oraz wsparcia dla rodzin z dziećmi w wieku szkolnym. Nowości mają na celu poprawę organizacji procesu nauczania oraz świetlic. Administracja szkół rozpoczęła już wdrażanie zaktualizowanych standardów.",
+    "why": "Rodziny z uczniami zyskają nowe możliwości wsparcia.",
+    "bullets": [
+     "Nowe zasady dla szkół",
+     "Więcej wsparcia dla rodzin",
+     "Dowiedz się szczegółów w szkole"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c9588b889e3fabda",
+  "city": "frankfurt",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-probki-i-perekrytiya-na-dorogah-frankfurta-i-regiona-c958",
+  "source": "Frankfurter Rundschau",
+  "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTNnN1Y2cU5hZWJCZzhWWjd2UzR2TTA1R1dyYVprN25seGpSVHowTzdtVXJaWGJQNzREa0JESjZ0N3hiMHgtZFh6WkRPbjY2eFVkWnl2cVN5X1N0Y1NLc2I0TW9SNE50WGlmbHpEUktZTW9TUlJweklkWC1ZWWIyR0kwb29mQ0U3amVLXzhuMHFFR1E?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "",
+  "src_title": "Verkehrslage in Hessen aktuell: Sperrungen auf A66 und A661 sowie Behinderungen auf A3 und A5 - Frankfurter Rundschau",
+  "tr": {
+   "ru": {
+    "title": "Пробки и перекрытия на дорогах Франкфурта и региона",
+    "text": "Водителей во Франкфурте и окрестностях ждут серьезные задержки в пути из-за дорожных работ и перекрытий. Ограничения движения затронули ключевые автомагистрали A66 и A661. Также фиксируются плотный трафик и заторы на трассах A3 и A5. Автомобилистам стоит закладывать дополнительное время на поездки.",
+    "why": "Планируйте поездки по городу и региону заранее с учетом пробок.",
+    "bullets": [
+     "Перекрытия на A66 и A661",
+     "Заторы на A3 и A5",
+     "Закладывайте больше времени"
+    ]
+   },
+   "uk": {
+    "title": "Затори й перекриття на дорогах Франкфурта та регіону",
+    "text": "Водіям у Франкфурті та його околицях варто готуватися до серйозних затримок через дорожні роботи й перекриття руху. Обмеження торкнулися ключових автобанів A66 та A661. Крім того, спостерігається щільний трафік і тягучки на магістралях A3 та A5. Автомобілістам радять закладати додатковий час на поїздки.",
+    "why": "Варто завчасно планувати поїздки містом та регіоном з огляду на затори.",
+    "bullets": [
+     "Перекриття на A66 та A661",
+     "Затори на A3 та A5",
+     "Закладайте більше часу на дорогу"
+    ]
+   },
+   "de": {
+    "title": "Staus und Sperrungen rund um Frankfurt",
+    "text": "Auf Autofahrende in und um Frankfurt kommen wegen Baustellen und Teilsperrungen erhebliche Verzögerungen zu. Betroffen sind insbesondere die Autobahnen A66 und A661. Auch auf den Fernstraßen A3 und A5 kommt es zu dichtem Verkehr und zähfließenden Abschnitten. Es wird empfohlen, für Fahrten im Rhein-Main-Gebiet mehr Fahrzeit einzuplanen.",
+    "why": "Fahrten in der Region sollten frühzeitig und mit Zeitpuffer geplant werden.",
+    "bullets": [
+     "Sperrungen auf A66 und A661",
+     "Staugefahr auf A3 und A5",
+     "Zusätzliche Fahrzeit einrechnen"
+    ]
+   },
+   "en": {
+    "title": "Traffic jams and road closures hit Frankfurt and surrounding region",
+    "text": "Drivers in Frankfurt and across the metro area face notable travel delays due to ongoing construction and road closures. Lane restrictions have disrupted traffic on key highways including the A66 and A661, while heavy congestion is also affecting the A3 and A5. Commuters are advised to factor extra travel time into their journeys.",
+    "why": "Plan regional trips early to avoid being stuck in heavy traffic.",
+    "bullets": [
+     "Closures on the A66 and A661",
+     "Slow-moving traffic on the A3 and A5",
+     "Allow extra time for travel"
+    ]
+   },
+   "tr": {
+    "title": "Frankfurt ve bölgesinde yollarda trafik sıkışıklığı ve kapanmalar",
+    "text": "Frankfurt ve çevresindeki sürücüleri, yol çalışmaları ve kapanmalar nedeniyle uzun süreli seyahat gecikmeleri bekliyor. Trafik kısıtlamaları A66 ve A661 gibi ana otoyolları etkiliyor. Ayrıca A3 ve A5 otoyollarında da yoğun trafik ve tıkanıklıklar kaydediliyor. Sürücüler seyahatleri için ekstra zaman planlamalıdır.",
+    "why": "Trafik yoğunluğunu hesaba katarak şehir içi ve bölge seyahatlerinizi önceden planlayın.",
+    "bullets": [
+     "A66 ve A661'de yol kapanmaları",
+     "A3 ve A5'te trafik sıkışıklığı",
+     "Yolculuk için daha fazla zaman ayırın"
+    ]
+   },
+   "ar": {
+    "title": "اختناقات مرورية وإغلاقات على طرق فرانكفورت والمنطقة",
+    "text": "ينتظر السائقين في فرانكفورت والمناطق المحيطة تأخيرات كبيرة في الرحلات بسبب أعمال الطرق والإغلاقات. أثرت قيود حركة المرور على الطرق السريعة الرئيسية A66 و A661. كما تم تسجيل ازدحام مروري كثيف على الطرق السريعة A3 و A5. يجب على سائقي السيارات تخصيص وقت إضافي لرحلاتهم.",
+    "why": "خطط لرحلاتك في المدن والمنطقة مسبقاً مع الأخذ في الاعتبار الاختناقات المرورية.",
+    "bullets": [
+     "إغلاقات على الطريقين A66 و A661",
+     "اختناقات على الطريقين A3 و A5",
+     "خصص وقتاً إضافياً للرحلات"
+    ]
+   },
+   "pl": {
+    "title": "Korki i zamknięcia dróg we Frankfurcie i regionie",
+    "text": "Kierowców we Frankfurcie i okolicach czekają poważne opóźnienia w podróży z powodu prac drogowych i zamknięć. Ograniczenia w ruchu objęły kluczowe autostrady A66 i A661. Notuje się także duży ruch i korki na autostradach A3 i A5. Kierowcy powinni zaplanować dodatkowy czas na przejazd.",
+    "why": "Planuj podróże po mieście i regionie z wyprzedzeniem, biorąc pod uwagę korki.",
+    "bullets": [
+     "Zamknięcia na A66 i A661",
+     "Korki na A3 i A5",
+     "Zarezerwuj więcej czasu na podróż"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "4dd49aa42ebcd6d8",
+  "city": "koeln",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-napadeniya-na-spasateley-keln-podvel-neveselye-itogi-novogodney-nochi-4dd4",
+  "source": "DIE ZEIT",
+  "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3E3UmRuLWFWaDlDOUxTb2RFWWtrRFplaUFwSldiXzhMczltdC1odWpnSE9tSkpYMzUzVVdZUlItaUgxdktjNi05VWt1M1BpZ1pCX2hzR3dod09KTFVBNU92MTVSdUJrZnZJLTVIemhrN1hBbEozMDEwa0lnNkFYMUthUmd0cmdtRUpfX3JsVm10bFU?oc=5",
+  "tags": [
+   "безопасность",
+   "события"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "innenstadt",
+  "src_title": "Silvesterbilanz: Angriffe auf Einsatzkräfte in Kölner Silvesternacht - DIE ZEIT",
+  "tr": {
+   "ru": {
+    "title": "Нападения на спасателей: Кёльн подвел невеселые итоги новогодней ночи",
+    "text": "Полиция и спасательные службы Кёльна сообщили о многочисленных инцидентах и нападениях на сотрудников экстренных служб во время празднования Нового года. Праздничная ночь сопровождалась массовым запуском пиротехники вблизи людей, что привело к травмам и вызовам скорой помощи. Правоохранительные органы задержали нарушителей порядка на улицах города. Точное число пострадавших среди личного состава уточняется.",
+    "why": "Проблемы с безопасностью и агрессивное поведение толпы в новогоднюю ночь.",
+    "bullets": [
+     "Атаки на спасателей в Кёльне",
+     "Опасное использование пиротехники",
+     "Проводятся задержания нарушителей"
+    ]
+   },
+   "uk": {
+    "title": "Напади на рятувальників: Кельн підбив невтішні підсумки новорічної ночі",
+    "text": "Поліція та рятувальні служби Кельна повідомили про численні інциденти й напади на своїх співробітників під час святкування Нового року. Ніч супроводжувалася масовим використанням піротехніки поблизу перехожих, що призвело до травм і численних викликів швидкої допомоги. Правоохоронці затримали порушників порядку. Точна кількість постраждалих рятувальників уточнюється.",
+    "why": "Загострення проблем із безпекою та агресія в натовпі затьмарили свято.",
+    "bullets": [
+     "Атаки на рятувальників у Кельні",
+     "Небезпечне використання піротехніки",
+     "Затримання порушників порядку"
+    ]
+   },
+   "de": {
+    "title": "Angriffe auf Einsatzkräfte: Ernüchternde Kölner Silvesterbilanz",
+    "text": "Polizei und Rettungsdienste in Köln ziehen nach der Silvesternacht eine ernüchternde Bilanz: Einsatzkräfte wurden wiederholt attackiert und behindert. Der massive Beschuss mit Pyrotechnik in Personengruppen führte zu Verletzungen und etlichen Rettungseinsätzen. Die Polizei nahm mehrere Randalierer vorläufig fest. Die genaue Zahl der verletzten Rettungskräfte wird noch ermittelt.",
+    "why": "Aggression und Angriffe auf Rettungskräfte überschatteten die Neujahrsnacht.",
+    "bullets": [
+     "Angriffe auf Einsatzkräfte in Köln",
+     "Gefährliche Böller- und Raketenwürfe",
+     "Mehrere Festnahmen gemeldet"
+    ]
+   },
+   "en": {
+    "title": "Attacks on first responders: Cologne reports grim New Year's Eve toll",
+    "text": "Police and emergency services in Cologne have reported multiple incidents involving attacks on first responders during New Year's celebrations. The night saw fireworks repeatedly fired into crowds, causing injuries and triggering waves of ambulance dispatches. Law enforcement detained several unruly individuals, while the final count of injured personnel is still being compiled.",
+    "why": "Safety concerns and crowd aggression marred the New Year festivities.",
+    "bullets": [
+     "Attacks on first responders in Cologne",
+     "Reckless use of pyrotechnics",
+     "Suspects detained by police"
+    ]
+   },
+   "tr": {
+    "title": "Kurtarma görevlilerine saldırılar: Köln, yılbaşı gecesinin kasvetli bilançosunu çıkardı",
+    "text": "Köln polisi ve acil durum servisleri, yılbaşı kutlamaları sırasında acil durum personelini hedef alan çok sayıda olay ve saldırı rapor etti. Bayram gecesi, insanların yakınında kitlesel havai fişek atımlarıyla geçti; bu durum yaralanmalara ve ambulans çağrılarına yol açtı. Kolluk kuvvetleri şehir sokaklarında asayişi bozanları gözaltına aldı. Personel arasındaki kesin yaralı sayısı netleştiriliyor.",
+    "why": "Yılbaşı gecesinde güvenlik sorunları ve agresif kalabalık davranışı yaşandı.",
+    "bullets": [
+     "Köln'de kurtarma görevlilerine saldırılar",
+     "Tehlikeli piroteknik kullanımı",
+     "Kural ihlal edenler gözaltına alınıyor"
+    ]
+   },
+   "ar": {
+    "title": "اعتداءات على عناصر الإنقاذ: كولونيا تسجل حصيلة محزنة لليلة رأس السنة",
+    "text": "أبلغت الشرطة وخدمات الإنقاذ في كولونيا عن حوادث واعتداءات عديدة على موظفي الطوارئ خلال احتفالات رأس السنة. صاحبت ليلة الاحتفال إطلاق مكثف للألعاب النارية بالقرب من الناس، مما أدى إلى وقوع إصابات وطلبات إسعاف. قامت قوات إنفاذ القانون بتوقيف مخترقي النظام في شوارع المدينة. يتم التدقيق في العدد الدقيق للإصابات بين أفراد طاقم العمل.",
+    "why": "مشاكل أمنية وسلوك عدواني للحشود في ليلة رأس السنة.",
+    "bullets": [
+     "اعتداءات على رجال الإنقاذ في كولونيا",
+     "استخدام خطير للألعاب النارية",
+     "جاري توقيف المخالفين"
+    ]
+   },
+   "pl": {
+    "title": "Ataki na ratowników: Kolonia podsumowuje smutny bilans nocy sylwestrowej",
+    "text": "Policja i służby ratunkowe w Kolonii poinformowały o licznych incydentach i atakach na pracowników służb ratunkowych podczas obchodów Nowego Roku. Świątecznej nocy towarzyszyło masowe odpalanie pirotechniki w pobliżu ludzi, co doprowadziło do obrażeń i wezwań pogotowia. Organy ścigania zatrzymały zakłócających porządek na ulicach miasta. Dokładna liczba poszkodowanych wśród personelu jest ustalana.",
+    "why": "Problemy z bezpieczeństwem i agresywne zachowanie tłumu w nocy sylwestrowej.",
+    "bullets": [
+     "Ataki na ratowników w Kolonii",
+     "Niebezpieczne użycie pirotechniki",
+     "Trwają zatrzymania sprawców"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "97187f48b9a7a688",
+  "city": "koeln",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-keln-dolgosrochnyy-remont-i-perekrytiya-na-avtomagistrali-a4-do-2029-g-9718",
+  "source": "News.de",
+  "source_url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPQkxrRG5PelY4bmVfekhTVS15WUFBTG5sMk9kUFpCbHhBVzcyWFhXVUN1anVaU0tYeVBBX3c4SC1NLVdHc3F3TjBKV09pLW1aMlQ2VXhObC1CS3RnbnZmekQ3V2xQb0dTWDdRSE9qaWl0MUY0Xzg5SEVsNkRQejhJVGZEbVNISGM1WXltUDQxbjVIbk5XUVRtT25pZHFkRkVjM1p0NkZBNUp1ekdiZXJnaVBMTDdoXzMxWFhQcFlza2lPYnRLMERjRHFWSnFsdmx3SFRPcEtWZWdnbHhsWmg5ckZWSVhCR3l5Z2hDWWRPS1JMSWZibVljd3dmNFB4RjJ0VmcxVTl5d05UYlptMFZPOFhfRHpkNkFhYlh1Z2hlNW1IX2pwRmdkVkd6VllQYWtJbU92dUJkNTBuUlZycFdMbjlVMkJLOXNhSEpjRGNnMFdNcGY1T19ISmc3czRsSUNEQ3VSYk1QcEVhMEE?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "kalk",
+  "src_title": "Köln: Dauerbaustelle mit Sperrung auf der A4 nahe Kalk noch bis September 2029 - News.de",
+  "tr": {
+   "ru": {
+    "title": "Кёльн: долгосрочный ремонт и перекрытия на автомагистрали A4 до 2029 года",
+    "text": "Водителей в Кёльне ждет серьезное испытание на прочность из-за масштабной дорожной стройки на автомагистрали A4 в районе Калк. Участок станет постоянной зоной проведения ремонтных работ с ограничением движения вплоть до сентября 2029 года. Водителям рекомендуется заранее планировать маршруты объезда и закладывать больше времени на поездки. Ограничения связаны с капитальным ремонтом дорожного полотна и мостов.",
+    "why": "Серьезные пробки и задержки для всех автомобилистов, пользующихся трассой A4.",
+    "bullets": [
+     "Ремонт на A4 возле района Калк",
+     "Ограничения продлятся до сентября 2029 года",
+     "Используйте пути объезда"
+    ]
+   },
+   "uk": {
+    "title": "Кельн: тривалий ремонт і перекриття на автобані A4 до 2029 року",
+    "text": "На водіїв у Кельні чекають серйозні випробування через масштабні дорожні роботи на автобані A4 поблизу району Кальк. Ця ділянка стане постійною зоною ремонту зі звуженням смуг аж до вересня 2029 року. Автомобілістам радять заздалегідь шукати шляхи об'їзду та закладати більше часу на дорогу. Причиною обмежень є капітальний ремонт дорожнього покриття та мостів.",
+    "why": "Серйозні затори й затримки для всіх, хто користується автобаном A4.",
+    "bullets": [
+     "Ремонт на A4 біля району Кальк",
+     "Обмеження діятимуть до вересня 2029 року",
+     "Користуйтеся шляхами об'їзду"
+    ]
+   },
+   "de": {
+    "title": "Köln: Langzeitbaustelle und Einschränkungen auf der A4 bis 2029",
+    "text": "Auf Autofahrer in Köln kommt eine echte Geduldsprobe zu: Wegen einer Großbaustelle auf der Autobahn A4 nahe Kalk wird der Abschnitt bis September 2029 zur Dauerbaustelle mit spürbaren Verkehrseinschränkungen. Verkehrsteilnehmern wird geraten, weiträumige Umleitungen einzuplanen und mehr Fahrzeit einzukalkulieren. Grund für die Behinderungen ist die grundlegende Sanierung von Fahrbahn und Brücken.",
+    "why": "Erhebliche Staus und Zeitverluste für alle Pendler und Reisenden auf der A4.",
+    "bullets": [
+     "Baustelle auf der A4 bei Kalk",
+     "Einschränkungen bis September 2029",
+     "Umleitungsstrecken nutzen"
+    ]
+   },
+   "en": {
+    "title": "Cologne: Major roadworks and lane closures on A4 until 2029",
+    "text": "Drivers in Cologne are in for a test of patience due to extensive construction work on the A4 motorway near Kalk. The section will remain a long-term roadwork zone with traffic restrictions until September 2029. Motorists are advised to plan alternative routes and allow extra travel time. The measures are part of a comprehensive overhaul of the road surface and bridge structures.",
+    "why": "Heavy traffic congestion and delays for everyone traveling on the A4.",
+    "bullets": [
+     "Roadworks on the A4 near Kalk",
+     "Disruptions to last until September 2029",
+     "Drivers urged to use detour routes"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "178b1b6ca29fd85d",
+  "city": "muenchen",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-myunhen-stanet-pervym-gorodom-v-germanii-s-zapuskom-robotaksi-178b",
+  "source": "Onetz",
+  "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSF8zMEZyUjd1Z1RjaUJPcmpPaFBOM0doWGxMTXpyOHYwZkttaW9IUmFIemZkeWtWRkdCN0FvdkxteW52eFpjbTFCeTg2aWJQT3NDVEVyWVpHNHZ6QU9uOGprVC1yOVVNVmh3a0lwY0FEeGpLV1B4ekNVZHJ5U096V0w4dl9LTzhqX1RJVU1FX251ZGRaV1pfLTZLOEttbVZk?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "schwabing",
+  "src_title": "Die Robotaxis kommen - wohl zuerst in München - Onetz",
+  "tr": {
+   "ru": {
+    "title": "Мюнхен станет первым городом в Германии с запуском роботакси",
+    "text": "Автономные автомобили без водителей появятся на дорогах Германии в ближайшее время, и Мюнхен выбран пилотным городом для этого проекта. Новая транспортная услуга позволит пассажирам передвигаться по городу на беспилотном транспорте. Разработчики получили необходимые разрешения для тестовых поездок в городских условиях. Дата официального запуска для широкой публики пока уточняется.",
+    "why": "Новый вид экологичного и инновационного транспорта в городской среде.",
+    "bullets": [
+     "Мюнхен станет первым городом с роботакси",
+     "Тестирование начнется на улицах",
+     "Проект изменит городской трафик"
+    ]
+   },
+   "uk": {
+    "title": "Мюнхен стане першим містом Німеччини із запуском роботаксі",
+    "text": "Автономні автомобілі без водіїв з'являться на дорогах Німеччини вже найближчим часом, і саме Мюнхен обрали пілотним містом для цього проєкту. Новий сервіс дасть змогу пасажирам пересуватися містом на безпілотному транспорті. Розробники вже отримали необхідні дозволи для тестових поїздок у реальних міських умовах. Дата офіційного старту для широкого загалу наразі уточнюється.",
+    "why": "Новий вид екологічного та інноваційного міського транспорту.",
+    "bullets": [
+     "Мюнхен стане першим містом із роботаксі",
+     "Тестування стартує на вулицях міста",
+     "Проєкт суттєво змінить міський рух"
+    ]
+   },
+   "de": {
+    "title": "München wird erste deutsche Stadt mit fahrerlosen Robotaxis",
+    "text": "Fahrerlose autonome Fahrzeuge rollen bald über deutsche Straßen – München wurde als Pilotstadt für dieses zukunftsweisende Projekt ausgewählt. Der neue Mobilitätsdienst soll es Fahrgästen ermöglichen, autonom durch die Stadt zu reisen. Die Entwickler haben bereits die erforderlichen Genehmigungen für Testfahrten im Stadtverkehr erhalten. Ein offizieller Starttermin für die Öffentlichkeit steht derzeit noch nicht fest.",
+    "why": "Ein innovatives und umweltfreundliches Mobilitätsangebot im Stadtverkehr.",
+    "bullets": [
+     "München als Pionierstadt für Robotaxis",
+     "Testfahrten auf öffentlichen Straßen",
+     "Projekt wird den Stadtverkehr verändern"
+    ]
+   },
+   "en": {
+    "title": "Munich to become first German city to launch robotaxis",
+    "text": "Driverless autonomous vehicles are heading to German streets soon, with Munich selected as the pilot city for the rollout. The new mobility service will enable passengers to navigate the city in fully autonomous shuttles. Developers have secured the necessary permits to run test drives in real traffic conditions. The official public launch date is yet to be announced.",
+    "why": "A new wave of innovative, eco-friendly transport in the urban landscape.",
+    "bullets": [
+     "Munich selected as first city for robotaxis",
+     "Real-world street testing to begin soon",
+     "Project to reshape urban mobility"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "33631864cbb496f8",
+  "city": "muenchen",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-gde-kupit-produkty-v-bavarii-1-yanvarya-spisok-otkrytyh-magazinov-3363",
+  "source": "Merkur.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXBWaXRzYjVYMWdCb1B0RjdwRF9YTkVIanhlMmt3UWVFWjJENTFKNHpXaDVPVEhvc0E5VDBGUUV6MEtpVlg4WFhpSU85OTRDbXZmYnRPS3YtNGd5ck8tTlAxVzhvZzkzWDlHdklBb01KWGplNWx3TkNPQU1VbXpTT3ZkSnB6NlQ0VVZRQkMyS0ZXVmtXM0FGN3RTOHloSE1CQy1R?oc=5",
+  "tags": [
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 2,
+  "district": "altstadt",
+  "src_title": "Einkaufen an Neujahr in Bayern: Diese Supermärkte und 24/7-Läden haben am 1. Januar geöffnet - Merkur.de",
+  "tr": {
+   "ru": {
+    "title": "Где купить продукты в Баварии 1 января: список открытых магазинов",
+    "text": "Несмотря на официальный выходной день 1 января, некоторые торговые точки и круглосуточные магазины в Мюнхене и Баварии продолжили работу. Жители смогли приобрести необходимые продукты в специальных магазинах на вокзалах и заправочных станциях. Большинство крупных супермаркетов оставались закрытыми в связи с праздником. С 2 января торговля возвращается к обычному графику.",
+    "why": "Полезная информация для тех, кому срочно понадобились продукты в праздничный день.",
+    "bullets": [
+     "Большинство супермаркетов закрыты 1 января",
+     "Работу продолжили магазины на вокзалах",
+     "Обычный режим вернется 2 января"
+    ]
+   },
+   "uk": {
+    "title": "Де купити продукти в Баварії 1 січня: перелік відкритих магазинів",
+    "text": "Попри офіційний святковий вихідний 1 січня, окремі торгові точки та цілодобові магазини в Мюнхені та Баварії продовжили працювати. Мешканці могли придбати необхідні товари в чергових магазинах на залізничних вокзалах і автозаправках. Більшість супермаркетів цього дня були зачинені. З 2 січня торгівля повертається до звичного графіку.",
+    "why": "Корисна інформація для тих, кому терміново знадобилися продукти у свято.",
+    "bullets": [
+     "Більшість супермаркетів зачинені 1 січня",
+     "Працюють точки на вокзалах і АЗС",
+     "Звичний розклад повертається 2 січня"
+    ]
+   },
+   "de": {
+    "title": "Einkaufen am 1. Januar in Bayern: Diese Geschäfte hatten geöffnet",
+    "text": "Trotz des Feiertags am 1. Januar blieben in München und ganz Bayern vereinzelte Verkaufsstellen und Spätverkaufs-Shops geöffnet. So konnten sich Verbraucher an Notverkaufsstellen in Bahnhöfen und an Tankstellen mit dem Nötigsten versorgen. Reguläre Supermärkte blieben feiertagsbedingt geschlossen. Ab dem 2. Januar läuft der Handel wieder im Normalbetrieb.",
+    "why": "Wichtige Orientierung für alle, die an Feiertagen dringend Einkäufe erledigen müssen.",
+    "bullets": [
+     "Große Supermärkte am 1. Januar geschlossen",
+     "Shops an Bahnhöfen und Tankstellen geöffnet",
+     "Reguläre Öffnungszeiten ab 2. Januar"
+    ]
+   },
+   "en": {
+    "title": "Where to buy groceries in Bavaria on January 1: Open stores list",
+    "text": "Despite January 1 being a public holiday, selected retail outlets and convenience stores in Munich and Bavaria remained open. Residents were able to pick up essentials at specialized shops located in major railway stations and petrol stations. Most supermarkets stayed shut for the holiday. Regular shopping hours resume on January 2.",
+    "why": "Crucial information for anyone needing last-minute groceries on a public holiday.",
+    "bullets": [
+     "Most supermarkets closed on New Year's Day",
+     "Station and petrol station shops remain open",
+     "Normal opening hours resume January 2"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "433b38f38f6825f2",
+  "city": "hamburg",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-zhizn-v-gamburge-dorozhaet-novye-rashody-dlya-gorozhan-v-novom-godu-433b",
+  "source": "STERN.de",
+  "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0tMbUlhUU52Y3dUNVFtS2VmMXVJZVVYZ3BpanhTYmZ3dl80VkZjZGd4aFN2QklsRVVfV1hOenJzcTFZb2c3c3pKUzk3T05wdnp1YlM4QThDV09WS2xOS3BHaTVwOXdxSkFkUXpUX3dmdklNUHBDdzcyckpoUDlwNkZhY1JEeExjN1JwM1RRMXNUbEs1N2pDSUJkdEVyb2xHem8tc3lZQnJsczJNbGFnSElYVXFlelRIY1E4UDJadGpvazVBUHdlTDgxNjVfZkFKY25OM2xkaGZhdVd5MHJRaw?oc=5",
+  "tags": [
+   "деньги",
+   "цены"
+  ],
+  "cat": "dengi",
+  "rank": 4,
+  "district": "mitte",
+  "src_title": "Lebenshaltung: Was für die Einwohner Hamburgs jetzt teurer ist - STERN.de",
+  "tr": {
+   "ru": {
+    "title": "Жизнь в Гамбурге дорожает: новые расходы для горожан в новом году",
+    "text": "Жители Гамбурга столкнулись с ростом стоимости жизни с наступлением 2027 года. Подорожание затронуло коммунальные услуги, городской транспорт и некоторые повседневные товары и услуги. Эксперты отмечают, что местным домохозяйствам придется тщательнее планировать свои расходы на фоне общеэкономической ситуации. Новые тарифы уже вступили в силу.",
+    "why": "Рост цен напрямую отразится на ежемесячных тратах жителей города.",
+    "bullets": [
+     "Цены на услуги в Гамбурге выросли",
+     "Изменения коснулись коммуналки и транспорта",
+     "Стоит пересмотреть статьи регулярных расходов"
+    ]
+   },
+   "uk": {
+    "title": "Життя в Гамбурзі дорожчає: нові витрати для містян у новому році",
+    "text": "З настанням 2027 року мешканці Гамбурга відчули зростання вартості життя. Подорожчання торкнулося комунальних послуг, міського транспорту та низки повсякденних товарів і сервісів. Експерти зазначають, що місцевим родинам доведеться ретельніше планувати бюджет на тлі загальної економічної ситуації. Нові тарифи вже набули чинності.",
+    "why": "Зростання цін безпосередньо вплине на щомісячні витрати городян.",
+    "bullets": [
+     "Ціни на послуги в Гамбурзі зросли",
+     "Зміни торкнулися комуналки і транспорту",
+     "Варто переглянути регулярні щомісячні витрати"
+    ]
+   },
+   "de": {
+    "title": "Leben in Hamburg wird teurer: Höhere Kosten für Bürger im neuen Jahr",
+    "text": "Hamburger müssen sich mit Beginn des Jahres 2027 auf spürbar steigende Lebenshaltungskosten einstellen. Preisanpassungen betreffen Nebenkosten, den Nahverkehr sowie verschiedene Waren und Dienstleistungen des täglichen Bedarfs. Fachleute raten Privathaushalten, ihre Budgets vor dem Hintergrund der allgemeinen Wirtschaftslage straffer zu planen. Die neuen Tarife gelten bereits.",
+    "why": "Preissteigerungen wirken sich direkt auf die monatlichen Ausgaben der Haushalte aus.",
+    "bullets": [
+     "Kosten für Dienstleistungen in Hamburg steigen",
+     "ÖPNV und Nebenkosten betroffen",
+     "Monatliche Fixkosten sollten überprüft werden"
+    ]
+   },
+   "en": {
+    "title": "Cost of living rises in Hamburg: New expenses for residents in 2027",
+    "text": "Hamburg residents are facing higher living costs as 2027 gets underway. Price increases have hit utility bills, local public transport, and various everyday goods and services. Experts advise local households to review and tighten their budgets amid broader economic pressures. The updated tariffs are already in effect.",
+    "why": "Higher prices directly impact households' regular monthly expenses.",
+    "bullets": [
+     "Service and consumer costs rise in Hamburg",
+     "Public transit and utility rates affected",
+     "Households urged to reassess regular spending"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "98161ad409613866",
+  "city": "hamburg",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-v-vandsbeke-postroyat-novye-zhilye-doma-basseyn-i-molodezhnyy-sovet-9816",
+  "source": "Hamburger Abendblatt",
+  "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ2RwdDZvOWllUTZzUlJoX0FHSHh5aWxEY1ZfdWxma1hLdnhicEdwcXpTRE5VM3o3X2t0X1B1SWVtYXd2Uk5CZ01zMFVvRDVTdWxjbU9qU3pOOFgweFBZa3hsbndVSlcyM0s1NnVzNXNPTjM2OEJySHpJMWVQOXZNN3RrRlJHaFYyakZqanZEaW1jTFV1Z05BREYzUHJWWHlDcFcxbDViTHhRbUZwYVJsUGEwTEFBYjZsWWVJQ0RlMGFzZF9KYnY5OGxvY3UtY2kzeUFJTXJOSE5CM2M?oc=5",
+  "tags": [
+   "жильё",
+   "город"
+  ],
+  "cat": "zhilye",
+  "rank": 3,
+  "district": "wandsbek",
+  "src_title": "Wandsbek 2027: Bezirk plant neue Wohnungen, Schwimmbecken und Jugendbeirat - Hamburger Abendblatt",
+  "tr": {
+   "ru": {
+    "title": "В Вандсбеке построят новые жилые дома, бассейн и молодежный совет",
+    "text": "Округ Вандсбек представил планы развития на 2027 год, предусматривающие масштабное строительство нового жилья для горожан. Помимо жилых объектов, в районе появится современный плавательный бассейн для местных жителей и любителей спорта. Также власти создают специальный молодежный совет для вовлечения подрастающего поколения в принятие решений. Реализация проектов начнется в ближайшие месяцы.",
+    "why": "Улучшение инфраструктуры и появление новых квартир в северной части города.",
+    "bullets": [
+     "Запланировано строительство нового жилья",
+     "В районе появится бассейн",
+     "Создается молодежный совет округа"
+    ]
+   },
+   "uk": {
+    "title": "У Вандсбеку збудують нове житло, басейн і створять молодіжну раду",
+    "text": "Округ Вандсбек представив план розвитку на 2027 рік, що передбачає масштабне будівництво нового житла. Крім житлових кварталів, у районі з'явиться сучасний плавальний басейн для відпочинку та занять спортом. Місцева влада також створює районну молодіжну раду, щоб активніше залучати підлітків і молодь до ухвалення рішень. Втілення проєктів стартує вже найближчими місяцями.",
+    "why": "Розвиток інфраструктури та нові квартири в північній частині міста.",
+    "bullets": [
+     "Заплановано масштабне житлове будівництво",
+     "У районі зведуть новий басейн",
+     "Створюється молодіжна рада округу"
+    ]
+   },
+   "de": {
+    "title": "Wandsbek plant Neubauten: Mehr Wohnraum, neues Schwimmbad und Jugendrat",
+    "text": "Der Bezirk Wandsbek hat seine Entwicklungspläne für 2027 vorgestellt, die einen deutlichen Ausbau des Wohnraums vorsehen. Neben neuen Wohngebäuden soll auch ein modernes Schwimmbad für den Breiten- und Freizeitsport entstehen. Zudem wird ein neuer Jugendrat gegründet, um junge Menschen gezielt an kommunalen Entscheidungen zu beteiligen. Die Umsetzung der Vorhaben startet in den kommenden Monaten.",
+    "why": "Gezielter Infrastrukturausbau und neuer Wohnraum im Norden der Stadt.",
+    "bullets": [
+     "Umfangreicher Wohnungsneubau geplant",
+     "Modernes Schwimmbad für den Bezirk",
+     "Gründung eines bezirklichen Jugendrats"
+    ]
+   },
+   "en": {
+    "title": "Wandsbek outlines development: New housing, swimming pool, and youth council",
+    "text": "The Hamburg borough of Wandsbek has unveiled its 2027 development plans, highlighted by extensive residential construction. In addition to new housing developments, the area will gain a modern swimming pool for sports and leisure. Borough authorities are also establishing a dedicated youth council to involve the younger generation in local governance. Projects will break ground in the coming months.",
+    "why": "Improved infrastructure and expanded housing supply in the city's north.",
+    "bullets": [
+     "Extensive residential construction planned",
+     "New community swimming pool in the works",
+     "District youth council to be launched"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "727fc0df2220bdda",
+  "city": "berlin",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-itogi-novogodney-nochi-v-berline-okolo-200-zaderzhaniy-i-napadeniya-na-727f",
+  "source": "Tagesspiegel",
+  "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLVJpcVBKWERVZ0stWkFOOWtpRDJLbURNMU80cXRqZGxVZWtHTjJaSVdZcjhWbTNvaEdVZDNibVowakVfRS1VbWFFMHREbWEzb0ZYTUdla1lpRTVYMzMtR29vZG42ZXppTm9BN1RLNVhJYnpiOW5WZVhfZWEwSG1GRTBZXzFoRC1Ybk9jZEhUdDVEeG9JVDhHTkhJcXl3UURLaUZFT2xVbm5SamVEVERqUERNcFR4T2RqaGZXZ0pvUWx5dDZUMkZybHFnWGQ3ZFRHeVV1elVBd0d3VHRVQmQ0NS1uNzBuanZJcmVQS2ItZVJfUEhMa1hLTlpkdFpFcTZmbG5JbjJZX2I5czNKNjdDQjd2dw?oc=5",
+  "tags": [
+   "безопасность",
+   "события"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "",
+  "src_title": "200 Festnahmen in Berlin, Pyro-Angriffe auf Sicherheitskräfte So lief die Silvesternacht in Deutschland – eine erste Bilanz - Tagesspiegel",
+  "tr": {
+   "ru": {
+    "title": "Итоги новогодней ночи в Берлине: около 200 задержаний и нападения на полицию",
+    "text": "Полиция Берлина подвела первые итоги прошедшей новогодней ночи, зафиксировав около 200 задержаний по всему городу. Во время праздничных гуляний сотрудники экстренных служб и полиции неоднократно подвергались агрессивным атакам с использованием пиротехники. Несмотря на масштабные беспорядки, тысячи горожан мирно встретили начало года у Бранденбургских ворот. Спасательные службы работали в усиленном режиме из-за сотен вызовов.",
+    "why": "Повышенный уровень опасности и беспорядки в ряде районов столицы.",
+    "bullets": [
+     "Около 200 задержаний за ночь",
+     "Зафиксированы атаки пиротехникой на силовики",
+     "Службы спасения работали в усиленном режиме"
+    ]
+   },
+   "uk": {
+    "title": "Підсумки новорічної ночі в Берліні: близько 200 затримань і напади на поліцію",
+    "text": "Поліція Берліна підбила перші підсумки новорічної ночі: по всьому місту затримали близько 200 осіб. Під час святкових гулянь поліцейські та рятувальники неодноразово зазнавали нападів із застосуванням піротехніки. Попри окремі сутички, тисячі людей мирно зустріли Новий рік біля Бранденбурзьких воріт. Екстрені служби працювали в посиленому режимі, опрацьовуючи сотні викликів.",
+    "why": "Підвищений рівень небезпеки та вуличні інциденти в кількох районах столиці.",
+    "bullets": [
+     "Близько 200 затримань за ніч",
+     "Атаки піротехнікою на екстрені служби",
+     "Рятувальники чергували в посиленому режимі"
+    ]
+   },
+   "de": {
+    "title": "Silvesterbilanz in Berlin: Rund 200 Festnahmen und Angriffe auf Einsatzkräfte",
+    "text": "Die Berliner Polizei hat eine erste Bilanz der Silvesternacht gezogen: Im gesamten Stadtgebiet kam es zu rund 200 Festnahmen. Einsatzkräfte von Polizei und Rettungsdiensten wurden im Verlauf der Feierlichkeiten wiederholt gezielt mit Pyrotechnik attackiert. Trotz der Ausschreitungen feierten Zehntausende friedlich am Brandenburger Tor. Die Rettungskräfte waren wegen hunderter Einsätze im Dauereinsatz.",
+    "why": "Erhöhte Gefahrenlage und Krawalle in mehreren Teilen der Hauptstadt.",
+    "bullets": [
+     "Rund 200 Festnahmen im Stadtgebiet",
+     "Böllerangriffe auf Polizei und Feuerwehr",
+     "Einsatzkräfte arbeiteten unter Hochdruck"
+    ]
+   },
+   "en": {
+    "title": "New Year's Eve in Berlin: Around 200 arrests and attacks on police",
+    "text": "Berlin police have released their initial balance sheet for New Year's Eve, recording approximately 200 arrests across the capital. Emergency personnel and police officers repeatedly came under targeted attack with fireworks during the celebrations. Despite scattered unrest, thousands gathered peacefully at the Brandenburg Gate. First responders operated at maximum capacity to handle hundreds of emergency calls.",
+    "why": "Heightened safety risks and isolated disturbances in several city districts.",
+    "bullets": [
+     "Around 200 arrests reported overnight",
+     "First responders targeted with fireworks",
+     "Emergency services stretched by heavy caseload"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "ff0fb906f70dba8c",
+  "city": "germany",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-novye-zakony-2027-goda-15-izmeneniy-dlya-koshelkov-zhiteley-ff0f",
+  "source": "Business Insider Deutschland",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN05TUG5zX0xiTkFlbmczUldNQ0J0SnZ6dU4tOElLYjJpdkRFTXhRS3d0U2FrV0xyblVlaWNCVlVkcGZoS3c5Zm1DRnNYaVQtU3hnLV9WSmVybFZXZWlqMUFldVNONHVXa1VjbVMzM1Uycnk5MWdsNjVyUzF4eHFtMEFETUhzSTA1OFJEbERxbWJKcU00aWM4VFhfU2VfaXlJSGxhY21RWWZ4NW9vT0ZkTkFSR0xWdjVJckN3?oc=5",
+  "tags": [
+   "законы",
+   "деньги"
+  ],
+  "cat": "dengi",
+  "rank": 5,
+  "district": "",
+  "src_title": "Neue Gesetze ab 2027 – diese 15 Änderungen betreffen euren Geldbeutel - Business Insider Deutschland",
+  "tr": {
+   "ru": {
+    "title": "Новые законы 2027 года: 15 изменений для кошельков жителей",
+    "text": "С начала 2027 года в Германии вступают в силу 15 ключевых законодательных изменений, которые напрямую затронут финансы граждан. Нововведения касаются налогов, сферы энергетики и обязательного медицинского страхования. Часть тарифов и сборов увеличится, в то время как другие статьи расходов могут стать выгоднее. Эксперты советуют заранее ознакомиться со списком изменений для планирования семейного бюджета.",
+    "why": "Изменения коснутся личных расходов каждого домохозяйства в стране.",
+    "bullets": [
+     "Вступило в силу 15 новых законов",
+     "Затронуты налоги, энергия и страховка",
+     "Проверьте свой бюджет на текущий год"
+    ]
+   },
+   "uk": {
+    "title": "Нові закони 2027 року: 15 змін, що вплинуть на гаманці мешканців",
+    "text": "З початку 2027 року в Німеччині набирають чинності 15 ключових законодавчих змін, які відчутно вплинуть на фінанси громадян. Нововведення зачіпають сферу оподаткування, енергетику та систему обов'язкового медичного страхування. Частина тарифів і зборів підвищиться, проте за іншими статтями з'являться можливості заощадити. Експерти радять заздалегідь розібратися в деталях для перегляду сімейного бюджету.",
+    "why": "Зміни позначаться на витратах майже кожного домогосподарства в країні.",
+    "bullets": [
+     "Набули чинності 15 нових законів",
+     "Зміни торкнулися податків, енергетики та страховок",
+     "Варто переглянути свій річний бюджет"
+    ]
+   },
+   "de": {
+    "title": "Neue Gesetze 2027: 15 finanzielle Änderungen für Bürger im Überblick",
+    "text": "Zu Beginn des Jahres 2027 treten in Deutschland 15 wesentliche gesetzliche Neuregelungen in Kraft, die sich unmittelbar auf den Geldbeutel der Bürger auswirken. Die Änderungen betreffen vor allem Steuern, den Energiesektor und die gesetzliche Krankenversicherung. Während manche Abgaben und Tarife steigen, bieten andere Posten finanzielle Entlastung. Verbraucherschützer raten, die eigenen Finanzen zeitnah anzupassen.",
+    "why": "Direkte finanzielle Konsequenzen für nahezu jeden Privathaushalt in Deutschland.",
+    "bullets": [
+     "15 gesetzliche Neuregelungen in Kraft",
+     "Steuern, Energie und Krankenkassen betroffen",
+     "Finanzplanung für das neue Jahr überprüfen"
+    ]
+   },
+   "en": {
+    "title": "New regulations in 2027: 15 legal changes affecting personal finances",
+    "text": "As 2027 begins, 15 major legislative changes take effect across Germany, bringing direct repercussions for consumers' wallets. The new measures encompass taxes, the energy sector, and statutory health insurance. While some fees and contributions will climb, other areas offer potential savings. Financial experts recommend reviewing household budgets early in the year.",
+    "why": "The regulatory shifts will alter household spending nationwide.",
+    "bullets": [
+     "15 key legislative reforms take effect",
+     "Impact on taxes, energy costs, and healthcare",
+     "Recommended to review current household budgets"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "eaaab7999dd1ce16",
+  "city": "germany",
+  "date": "2027-01-01T06:06+00:00",
+  "slug": "2027-01-01-shtorm-v-germanii-poryvy-vetra-dostigayut-130-kilometrov-v-chas-eaaa",
+  "source": "BILD",
+  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTU1T1I0aEVLX1JMTi1pbG1vRnl3VnY3QUoxanNjaW16a2dGQUNIYksyLTU2SlZNYl9SQUhMUDMwYktoMjItS1Nhb1RJZWoyREFsNjE1VXItZUtGQ19aM0dPWmk2OTMxVl8zZks0eGJPX2ZjZDFkREZfWEp4Wk9sRVNwaktWd185ME1IMFc4NjhvdFc0cmVRdlJZRnY0OTI1dlBFWUNMWllqZlZHRzFObkFVQ1VsdFk5ZXc?oc=5",
+  "tags": [
+   "погода"
+  ],
+  "cat": "gorod",
+  "rank": 5,
+  "district": "",
+  "src_title": "Orkanböen bis 130 km/h: Neujahrs-Sturm fegt über Deutschland! - BILD",
+  "tr": {
+   "ru": {
+    "title": "Шторм в Германии: порывы ветра достигают 130 километров в час",
+    "text": "Мощный ураганный шторм обрушился на Германию в первый день нового года, принеся с собой штормовые порывы ветра до 130 километров в час. Неблагоприятные погодные условия охватили многие регионы страны, создавая опасные ситуации на дорогах и открытой местности. Метеорологи призывают жителей по возможности оставаться дома и следить за официальными предупреждениями. Стихия также затронула движение общественного транспорта и работу экстренных служб.",
+    "why": "Порывы ветра представляют угрозу для пешеходов и водителей на дорогах.",
+    "bullets": [
+     "Шторм охватил Германию 1 января",
+     "Ветер достигает 130 км/ч",
+     "Избегайте поездок и парковки под деревьями"
+    ]
+   },
+   "uk": {
+    "title": "Шторм у Німеччині: пориви вітру сягають 130 км/год",
+    "text": "Потужний зимовий шторм накрив Німеччину в перший день нового року, спричинивши ураганні пориви вітру швидкістю до 130 кілометрів на годину. Негода охопила кілька федеральних земель, створюючи небезпечні умови на дорогах і відкритих просторах. Метеорологи закликають жителів по можливості залишатися вдома та стежити за екстреними сповіщеннями. Стихія також ускладнила рух транспорту та роботу аварійних служб.",
+    "why": "Шквальний вітер становить пряму загрозу для пішоходів і водіїв.",
+    "bullets": [
+     "Штормовий циклон накрив країну 1 січня",
+     "Пориви вітру досягають 130 км/год",
+     "Уникайте поїздок і паркування під деревами"
+    ]
+   },
+   "de": {
+    "title": "Sturmtief über Deutschland: Orkanböen mit bis zu 130 km/h",
+    "text": "Ein heftiges Sturmtief ist am Neujahrstag über Deutschland hinweggezogen und hat orkanartige Böen von bis zu 130 Kilometern pro Stunde mit sich gebracht. Das unbeständige Wetter beeinträchtigte weite Teile des Landes und sorgte für gefährliche Situationen auf den Straßen. Meteorologen rieten dazu, Aufenthalte im Freien zu vermeiden und Unwetterwarnungen zu beachten. Auch Bahn- und Straßenverkehr waren spürbar behindert.",
+    "why": "Schwere Sturmböen gefährden Fußgänger und den Straßenverkehr.",
+    "bullets": [
+     "Sturmtief am 1. Januar über Deutschland",
+     "Windspitzen von bis zu 130 km/h gemessen",
+     "Fahrten meiden und nicht unter Bäumen parken"
+    ]
+   },
+   "en": {
+    "title": "Severe winter storm batters Germany: Wind gusts reach 130 km/h",
+    "text": "A powerful storm swept across Germany on New Year's Day, unleashing hurricane-force gusts of up to 130 kilometers per hour. Dangerous weather conditions affected multiple regions, causing hazardous driving conditions and fallen debris. Meteorologists urged residents to remain indoors where possible and monitor official warnings. The extreme conditions also triggered disruption across public transit networks.",
+    "why": "Violent gusts pose immediate hazards to pedestrians and drivers.",
+    "bullets": [
+     "Severe storm hits Germany on January 1",
+     "Peak winds reach 130 km/h",
+     "Avoid travel and do not park under trees"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "6a8c3929ffccbd3d",
   "city": "koeln",
   "date": "2026-12-31T09:56+00:00",
@@ -23,6 +2624,36 @@
      "Тарифы на проезд вырастут",
      "Изменения затрагивают весь регион",
      "Закладывайте больше денег на билеты"
+    ]
+   },
+   "uk": {
+    "title": "Подорожчання проїзду у громадському транспорті Північного Рейну-Вестфалії",
+    "text": "Пасажирам громадського транспорту в землі Північний Рейн-Вестфалія доведеться платити більше через чергове підвищення вартості квитків. Оновлені тарифи набирають чинності в межах щорічної індексації місцевих транспортних об'єднань. Зміни відчують як регулярні пасажири, так і ті, хто купує разові квитки. Придбати проїзні за старими цінами заздалегідь більше неможливо.",
+    "why": "Щоденні поїздки громадським транспортом стануть дорожчими.",
+    "bullets": [
+     "Тарифи на проїзд зростають",
+     "Зміни охоплюють весь регіон NRW",
+     "Варто закласти більше коштів на транспорт"
+    ]
+   },
+   "de": {
+    "title": "Ticketpreise im Nahverkehr in NRW steigen",
+    "text": "Fahrgäste von Bussen und Bahnen in Nordrhein-Westfalen müssen künftig tiefer in die Tasche greifen. Im Rahmen der regulären Tarifanpassungen der Verkehrsverbünde treten zum Jahreswechsel Preiserhöhungen in Kraft. Davon betroffen sind sowohl Pendler mit Abonnements als auch Gelegenheitsfahrer mit Einzeltickets. Ein Vorratskauf zum alten Tarif ist nicht mehr möglich.",
+    "why": "Fahrten im öffentlichen Personennahverkehr werden teurer.",
+    "bullets": [
+     "ÖPNV-Tarife in NRW steigen",
+     "Änderungen betreffen das gesamte Bundesland",
+     "Höhere Ausgaben für Fahrkarten einplanen"
+    ]
+   },
+   "en": {
+    "title": "Public transit fares set to rise across North Rhine-Westphalia",
+    "text": "Transit passengers in North Rhine-Westphalia will soon face higher costs as regional transport networks enact ticket price hikes. The revised rates come as part of regular tariff adjustments across local transit associations. The increases will impact both daily commuters and occasional riders purchasing single tickets. Buying tickets in advance at the previous rates is no longer an option.",
+    "why": "Daily commuting and public transit travel will become more expensive.",
+    "bullets": [
+     "Transit fares increase across NRW",
+     "Changes affect both passes and single tickets",
+     "Budget extra funds for public transport"
     ]
    }
   },
@@ -52,6 +2683,36 @@
      "KVB увеличивает число рейсов",
      "Транспорт ходит дольше обычного",
      "Проверьте праздничное расписание заранее"
+    ]
+   },
+   "uk": {
+    "title": "Подовжений графік роботи громадського транспорту Кельна в новорічну ніч",
+    "text": "Транспортне підприємство KVB у Кельні забезпечило рух поїздів метротрамваю та автобусів за подовженим графіком у новорічну ніч. Додаткові рейси дозволили містянам і гостям безпечно дістатися до святкових локацій і без проблем повернутися додому. Детальний святковий розклад було оприлюднено на офіційному сайті перевізника. Пасажирам рекомендували планувати пересування містом завчасно.",
+    "why": "Зручна можливість користуватися громадським транспортом до пізньої ночі.",
+    "bullets": [
+     "KVB збільшує кількість рейсів",
+     "Транспорт курсує довше, ніж зазвичай",
+     "Перевіряйте святковий розклад заздалегідь"
+    ]
+   },
+   "de": {
+    "title": "KVB erweitert Fahrplan in Köln für die Silvesternacht",
+    "text": "Die Kölner Verkehrs-Betriebe (KVB) boten in der Silvesternacht einen erweiterten Sonderfahrplan auf den Bus- und Stadtbahnlinien an. Mit zusätzlichen Fahrten und einem verdichteten Takt kamen Feiernde sicher zu den Veranstaltungsorten und wieder nach Hause. Der genaue Festtagsfahrplan war vorab auf der Website des Unternehmens einsehbar. Fahrgäste wurden gebeten, Fahrten vorausschauend zu planen.",
+    "why": "Längere Betriebszeiten erleichtern die Rückfahrt in der Festnacht.",
+    "bullets": [
+     "KVB stockt Fahrtenangebot auf",
+     "Bahnen und Busse länger im Einsatz",
+     "Sonderfahrplan vorab online prüfen"
+    ]
+   },
+   "en": {
+    "title": "Cologne's KVB runs extended public transit service on New Year's Eve",
+    "text": "Cologne transit operator KVB scheduled an extended timetable for light rail and bus routes on New Year's Eve. Extra departures helped residents and visitors reach celebration hotspots and return home safely late at night. Complete holiday schedules were published on the company's official portal, with riders advised to organize their journeys ahead of time.",
+    "why": "Extended night service allows easy travel during holiday festivities.",
+    "bullets": [
+     "KVB adds extra services for the night",
+     "Transit runs longer than standard hours",
+     "Check special timetables in advance"
     ]
    }
   },
@@ -83,6 +2744,36 @@
      "Затронуты адреса рассылки SWM",
      "Проверьте почту на наличие уведомлений"
     ]
+   },
+   "uk": {
+    "title": "Витік даних у Stadtwerke München",
+    "text": "Комунальне підприємство Stadtwerke München повідомило про несанкціонований доступ до своєї бази електронної розсилки. Фахівці вже розслідують інцидент і впроваджують додаткові заходи безпеки для захисту персональних даних клієнтів. Усі постраждалі користувачі отримали детальні інструкції електронною поштою. Споживачів закликають бути особливо пильними щодо підозрілих листів.",
+    "why": "Ваші контактні дані могли потрапити до третіх осіб.",
+    "bullets": [
+     "Виявлено несанкціонований доступ",
+     "Постраждали адреси розсилки SWM",
+     "Перевірте пошту на наявність сповіщень"
+    ]
+   },
+   "de": {
+    "title": "Datenleck bei den Stadtwerken München",
+    "text": "Die Stadtwerke München (SWM) haben einen unbefugten Zugriff auf ihren E-Mail-Verteiler gemeldet. IT-Sicherheitsexperten untersuchen den Vorfall und haben Maßnahmen ergriffen, um den Schutz persönlicher Kundendaten zu gewährleisten. Betroffene Nutzer wurden per E-Mail informiert und erhielten Handlungsempfehlungen. Kunden werden gebeten, bei verdächtigen Nachrichten erhöhte Wachsamkeit walten zu lassen.",
+    "why": "Personenbezogene Daten könnten in fremde Hände geraten sein.",
+    "bullets": [
+     "Unbefugter Datenzugriff gemeldet",
+     "E-Mail-Verteiler der SWM betroffen",
+     "Kunden auf verdächtige Mails hinweisen"
+    ]
+   },
+   "en": {
+    "title": "Data breach at Stadtwerke München",
+    "text": "Municipal utility Stadtwerke München (SWM) has reported unauthorized access involving its email distribution list. Security teams are investigating the incident and rolling out safeguards to protect customer data. Affected subscribers were notified by email with guidance on precautionary steps. Residents are urged to remain vigilant regarding potential phishing attempts and suspicious messages.",
+    "why": "Personal contact details may have been exposed to unauthorized third parties.",
+    "bullets": [
+     "Unauthorized data access detected",
+     "SWM email subscriber list affected",
+     "Check inbox for official notifications"
+    ]
    }
   },
   "posted": true,
@@ -112,6 +2803,36 @@
      "Многие клубы прекратили работу",
      "Помещения ищут новое применение",
      "Следите за развитием проектов в районах"
+    ]
+   },
+   "uk": {
+    "title": "Доля клубів Берліна, що закрилися",
+    "text": "Останніми роками в Берліні припинили роботу кілька культових закладів, серед яких Watergate, Schwuz і Griessmühle. Міська влада та громадськість ведуть активні дискусії щодо подальшого використання спорожнілих будівель у різних районах столиці. Це питання безпосередньо стосується збереження самобутньої нічної культури та музичної спадщини Берліна. Майбутнє кожного приміщення вирішується окремо.",
+    "why": "Культурне середовище та образ відомих районів столиці зазнають змін.",
+    "bullets": [
+     "Чимало відомих клубів припинили діяльність",
+     "Приміщенням шукають нове призначення",
+     "Варто стежити за локальними ініціативами"
+    ]
+   },
+   "de": {
+    "title": "Berlins Clubszene im Wandel: Wie geht es mit geschlossenen Locations weiter?",
+    "text": "In den vergangenen Jahren mussten mehrere renommierte Berliner Szene-Institutionen wie das Watergate, das Schwuz und die Griessmühle schließen. Stadtgesellschaft und Politik diskutieren intensiv über die Nachnutzung der leerstehenden Gewerbe- und Kulturflächen in verschiedenen Kiezen. Im Fokus steht dabei der Erhalt der unverwechselbaren Berliner Clubkultur und ihrer musikalischen Identität. Über jedes Gebäude wird einzeln entschieden.",
+    "why": "Das kulturelle Profil und das Nachtleben der Stadtteile verändern sich spürbar.",
+    "bullets": [
+     "Mehrere bekannte Clubs dauerhaft geschlossen",
+     "Nachnutzungskonzepte in Diskussion",
+     "Lokale Kiez-Entwicklungen im Blick behalten"
+    ]
+   },
+   "en": {
+    "title": "The future of Berlin's shuttered nightclub spaces",
+    "text": "Over recent years, several iconic Berlin nightspots—including Watergate, Schwuz, and Griessmühle—have shut their doors permanently. Local authorities and cultural initiatives are actively debating what should become of the vacant spaces across the city's districts. The issue touches on preserving the capital's unique club culture and music legacy. Development decisions for each venue are being handled individually.",
+    "why": "The cultural fabric and nightlife identity of Berlin's neighborhoods are shifting.",
+    "bullets": [
+     "Several landmark clubs have closed",
+     "Future use of properties under debate",
+     "Local district initiatives under review"
     ]
    }
   },
@@ -143,6 +2864,36 @@
      "Нововведения коснутся автошкол",
      "Ждите официального старта реформы"
     ]
+   },
+   "uk": {
+    "title": "Реформа водійських прав у Німеччині",
+    "text": "У Німеччині планують суттєво здешевити та повністю цифровізувати процес отримання водійських посвідчень. Нові правила покликані зменшити бюрократичне навантаження на автошколи та кандидатів у водії. Зміни торкнуться майбутніх кермувальників по всій країні. Точні терміни набуття чинності нововведеннями оголосять пізніше.",
+    "why": "Скласти іспит і отримати права стане простіше та дешевше.",
+    "bullets": [
+     "Процес стане дешевшим і повністю цифровим",
+     "Нововведення торкнуться автошкіл",
+     "Слідкуйте за офіційним стартом реформи"
+    ]
+   },
+   "de": {
+    "title": "Führerscheinreform in Deutschland",
+    "text": "In Deutschland soll der Erwerb des Führerscheins spürbar günstiger und komplett digitalisiert werden. Die neuen Regeln zielen darauf ab, den bürokratischen Aufwand für Fahrschulen und Prüflinge zu reduzieren. Die Änderungen gelten bundesweit für alle angehenden Fahrerinnen und Fahrer. Der genaue Zeitpunkt für das Inkrafttreten wird noch bekannt gegeben.",
+    "why": "Der Weg zum Führerschein soll einfacher und bezahlbarer werden.",
+    "bullets": [
+     "Günstigeres und digitales Verfahren",
+     "Neuerungen betreffen Fahrschulen",
+     "Offizieller Start der Reform steht noch aus"
+    ]
+   },
+   "en": {
+    "title": "Driving License Reform in Germany",
+    "text": "Germany is planning to make obtaining a driver's license significantly cheaper and fully digital. The new regulations aim to cut red tape for both driving schools and applicants. The changes will apply nationwide to all prospective drivers. The exact timeline for when the rules take effect will be announced later.",
+    "why": "Getting a driver's license will become simpler and more affordable.",
+    "bullets": [
+     "A cheaper, fully digital process",
+     "Driving schools will see procedural changes",
+     "Official rollout date to be announced"
+    ]
    }
   },
   "posted": true,
@@ -172,6 +2923,36 @@
      "Выделено 18,6 млн евро от государства",
      "Цель — ремонт и открытие башни",
      "Следите за графиком строительных работ"
+    ]
+   },
+   "uk": {
+    "title": "Федеральні кошти на ремонт телевежі в Гамбурзі",
+    "text": "Федеральний уряд Німеччини виділив 18,6 мільйона євро на реконструкцію та підготовку до відкриття знаменитої телевежі в Гамбурзі. Кошти спрямують на будівельні роботи, необхідні для того, щоб зробити споруду безпечною для відвідувачів. Дату завершення відновлення поки не називають. Проєкт має ключове значення для відродження міської пам'ятки.",
+    "why": "Місто знову отримає популярний оглядовий майданчик та оновлену пам'ятку.",
+    "bullets": [
+     "Держава виділила 18,6 млн євро",
+     "Мета — ремонт і повторне відкриття вежі",
+     "Слідкуйте за графіком будівельних робіт"
+    ]
+   },
+   "de": {
+    "title": "Bundeszuschuss für die Sanierung des Hamburger Fernsehturms",
+    "text": "Die Bundesregierung stellt 18,6 Millionen Euro für die Sanierung und Vorbereitung der Wiedereröffnung des bekannten Hamburger Fernsehturms bereit. Die Gelder fließen in erforderliche Baumaßnahmen, um das Bauwerk für den Besucherverkehr sicher zu machen. Ein Fertigstellungstermin steht bislang noch nicht fest. Das Projekt ist ein wichtiger Meilenstein für die Wiederbelebung des Wahrzeichens.",
+    "why": "Die Stadt erhält ihre Aussichtsplattform und ein wichtiges Wahrzeichen zurück.",
+    "bullets": [
+     "18,6 Millionen Euro Fördermittel vom Bund",
+     "Ziel: Sanierung und Wiedereröffnung",
+     "Zeitplan der Arbeiten wird noch konkretisiert"
+    ]
+   },
+   "en": {
+    "title": "Federal Funding for Hamburg TV Tower Restoration",
+    "text": "The German federal government has allocated €18.6 million to renovate and prepare Hamburg's iconic television tower for its reopening. The funds will cover essential construction work to ensure the site is safe for public access. A completion date has not yet been announced. The project is a major step toward reviving one of the city's key landmarks.",
+    "why": "The city will regain an upgraded observation deck and a beloved landmark.",
+    "bullets": [
+     "€18.6M allocated by the federal government",
+     "Aim is full renovation and reopening",
+     "Construction timeline to follow"
     ]
    }
   },
