@@ -1,5 +1,237 @@
 [
  {
+  "id": "f523e6927ccde2a1",
+  "city": "koeln",
+  "date": "2027-01-02T09:46+00:00",
+  "slug": "2027-01-02-aeroport-keln-bonn-fiksiruet-rost-chisla-opasnyh-zapuskov-dronov-f523",
+  "source": "Radio Erft",
+  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3NSTC1GU0w3Z2ZEZnNBa0x5UGpxLW5yRDBwcV9CQmxZOWJ6UTdNbGxRQi1FQzBNV2NiRTEyQmg0ZXRMRFI5VGpxMV9lVERjVk9QVVVsaEZfTWVqc1pscUM4X3VzY2FzeC0xMUhDYlVudnotajEzM0pYSS1XdXhHRkU0OWx6OU9FVHFrc0xZTi1EblZTRUMwcEhuX3pQZGJLTWgyd0lLVQ?oc=5",
+  "tags": [
+   "транспорт",
+   "безопасность"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "porz",
+  "src_title": "Mehr Drohnen-Sichtungen an den Flughäfen Köln und Düsseldorf - Radio Erft",
+  "tr": {
+   "ru": {
+    "title": "Аэропорт Кёльн/Бонн фиксирует рост числа опасных запусков дронов",
+    "text": "Специалисты зафиксировали заметное увеличение количества случаев несанкционированного появления беспилотников в районе аэропортов Кёльн/Bonn и Дюссельдорф. Подобные инциденты создают серьезную угрозу для взлетающих и садящихся пассажирских лайнеров. Федеральная полиция ведет мониторинг воздушного пространства для пресечения нарушений.",
+    "why": "Незаконные полеты дронов могут привести к временным задержкам рейсов.",
+    "bullets": [
+     "Рост числа дронов у аэропорта Кёльн/Bonn",
+     "Угроза безопасности авиаперелетов",
+     "Запуск беспилотников строго запрещен"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "e381d7d8e9e2545b",
+  "city": "koeln",
+  "date": "2027-01-02T09:46+00:00",
+  "slug": "2027-01-02-nachalas-masshtabnaya-rekonstruktsiya-ploschadi-barbarossaplats-v-keln-e381",
+  "source": "Verliebt in Köln",
+  "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94MVdZemJoMG5iTzlLUEVaekFncEpJMmROOHBhWUlzV2xXZTNsaVN3LWxTQ3RWT1laRnE2VXhpNUpURE80eXJ4MlRtTEZNeFN4eDM1VzJmNG40NW5nbEdfRDM5bF9rdXJuRFNoSF93?oc=5",
+  "tags": [
+   "транспорт",
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 4,
+  "district": "innenstadt",
+  "src_title": "Köln: So wird der Barbarossaplatz ab Januar 2027 umgebaut - Verliebt in Köln",
+  "tr": {
+   "ru": {
+    "title": "Началась масштабная реконструкция площади Барбароссаплац в Кёльне",
+    "text": "Городские службы Кёльна приступили к практическому этапу перестройки оживленной транспортной и пешеходной зоны Барбароссаплац. Проект направлен на улучшение инфраструктуры и организацию безопасного движения для всех участников. Работы затронут схемы проезда общественного транспорта и автомобилистов.",
+    "why": "В районе площади изменятся привычные маршруты движения транспорта и пешеходов.",
+    "bullets": [
+     "Реконструкция Барбароссаплац в Кёльне",
+     "Изменения для транспорта и пешеходов",
+     "Учитывайте задержки при поездках"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "3c3d33d2d3d0c600",
+  "city": "muenchen",
+  "date": "2027-01-02T09:46+00:00",
+  "slug": "2027-01-02-gruppa-bon-jovi-vystupit-v-myunhene-v-ramkah-novogo-turne-3c3d",
+  "source": "Augsburger Allgemeine",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNG9yR2prcWVaTGR4TVRMWjBjUDh0U0tfZWFzNFFrMDAxQ0FadGtEQlByODRJaUo2ZGlQYU9mOU5tVjZycFZiZzNXZWFsWFMwclBocFZDb1FZQnFhUm43YzA2a282UEJIUTU0cjRFbXJNakwyTE9ENG5hZ3duSlNXT0dvSlVZOVd3T1JwUng1ZHZveXdVM2ViV2VnZlpSUThzTEU2OXpFWGpNbnVjQzBmZTJtUmJjUU1pR2pV?oc=5",
+  "tags": [
+   "события",
+   "культура"
+  ],
+  "cat": "sobytiya",
+  "rank": 3,
+  "district": "altstadt",
+  "src_title": "Bon Jovi auf „Forever“-Tour 2027: Diese Konzerte sind in München geplant - Augsburger Allgemeine",
+  "tr": {
+   "ru": {
+    "title": "Группа Bon Jovi выступит в Мюнхене в рамках нового турне",
+    "text": "Легендарный рок-коллектив Bon Jovi анонсировал концертные выступления в Мюнхене в рамках своего масштабного гастрольного тура Forever на 2027 год. Музыканты исполнят главные хиты и новые композиции для баварской публики. Продажа билетов начнется на специализированных билетных платформах.",
+    "why": "Поклонникам рока стоит заранее приобрести билеты на предстоящее шоу.",
+    "bullets": [
+     "Концерт Bon Jovi в Мюнхене",
+     "Мировое турне 2027 года",
+     "Следите за стартом продаж билетов"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "11dcb15e990e8d08",
+  "city": "muenchen",
+  "date": "2027-01-02T09:46+00:00",
+  "slug": "2027-01-02-zapuschen-pryamoy-zheleznodorozhnyy-marshrut-iz-myunhena-v-rim-11dc",
+  "source": "Augsburger Allgemeine",
+  "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekZvQi05ZEN1R29JWUc4cUlWUXlDbVNzdEJLeHJLUlFMak84YnJVYjlaVjlqNUczczlmQlBDQmZfUXVWbHZNTnB1UjVwOTFQZW00TGZWWDF1ZXZMVU1YUFE5TnZ3OFNxdkpwNEl2aGVNMFRoanItWWpmMldvZHlhUnpjOUcxc2xnbmtiVktJRHRtRC15NElBYVNGYnRSUmhINkVWTmhDY3NZQTVzT3haanRnOWJPb2Fud1dwNXdBUGRYdVhMZzFvUTk3bE9LOHhZa0E?oc=5",
+  "tags": [
+   "транспорт",
+   "события"
+  ],
+  "cat": "transport",
+  "rank": 4,
+  "district": "altstadt",
+  "src_title": "Europäische Premiere: Starttermin für den Direktzug von München nach Rom steht fest - Augsburger Allgemeine",
+  "tr": {
+   "ru": {
+    "title": "Запущен прямой железнодорожный маршрут из Мюнхена в Рим",
+    "text": "Прямое пассажирское железнодорожное сообщение между Мюнхеном и столицей Италии Римом получило официальную дату запуска в рамках европейской премьеры. Новый международный маршрут позволит путешествовать между городами без пересадок. Билеты и расписание рейсов станут доступны пассажирам в соответствии с графиком перевозчика.",
+    "why": "Появился удобный способ путешествовать в Италию напрямую из баварской столицы.",
+    "bullets": [
+     "Новый поезд Мюнхен – Рим",
+     "Прямое железнодорожное сообщение",
+     "Удобно для поездок в Италию"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "2d1c464a14a56cad",
+  "city": "berlin",
+  "date": "2027-01-02T09:46+00:00",
+  "slug": "2027-01-02-neizvestnye-vzorvali-okonnyy-fasad-shkoly-v-lihtenfelde-2d1c",
+  "source": "Tagesspiegel",
+  "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS2RYYmhmWldTU1NiREVwbXM2UzltQ1RQUk15UW9SRlFBVVRNYzJ2UFl6YnZ4ZjB0VzllNFhOcVhocHhiY2NLbDR6UjVBVHcxbDlPem94cHFicGUxR01sLTJCaGlvdG9IWFJCTjlBR3UyUUx3Tml1VnU3YV9ySXpCbUxNdXhxdFNCTFpudEoyZEQxczBtem5mblozS3lvWXgzWHpiUXFaMHkxeHZrVVR2S3hjM1JBaHZ6Wm1jaF9mRjNlNUN1ZmcxMEhEZXdpUEtCTzFlNXFxM0JGeG1ySFo3el9VUGZ2WXhw?oc=5",
+  "tags": [
+   "безопасность",
+   "происшествия"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "steglitz-zehlendorf",
+  "src_title": "„Kriminelle Tat der übelsten Art“ Unbekannte sprengen mit Silvesterknallern Fensterfront aus Klassenraum in Berlin-Lichterfelde - Tagesspiegel",
+  "tr": {
+   "ru": {
+    "title": "Неизвестные взорвали оконный фасад школы в Лихтенфельде",
+    "text": "Вандалы применили мощную пиротехнику для уничтожения оконного фасада учебного класса в берлинском районе Лихтенфельде. Взрыв полностью разрушил стеклопакеты в школьном помещении. Правоохранительные органы квалифицировали происшествие как тяжкое имущественное преступление.",
+    "why": "Пострадали помещения учебного заведения, полиция ведет поиск причастных лиц.",
+    "bullets": [
+     "Взрыв петарды в школе Лихтенфельде",
+     "Разбита стеклянная стена класса",
+     "Полиция расследует акт вандализма"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "b9b7d2f1f275ffb4",
+  "city": "berlin",
+  "date": "2027-01-02T09:46+00:00",
+  "slug": "2027-01-02-ogromnyy-proval-grunta-zablokiroval-vhod-v-vysotku-v-lihtenberge-b9b7",
+  "source": "TAG24",
+  "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSVRfcTg4dmRsNmplQlNEUk9pUUN1OUFxQXQ3MVpBZnRyTDhpMXhBblMzanVsRjA5NUJZVmdDQ09fYUF3SVdKajY5T2tuU1VGSVBHbVNnZ29mbEhjaV9YM1VlRlJ1MmlNLXlvQmZBX3dETHdUQjdSaVNRQWVqX013SWNYYnJRR1gzRWVrU2R0eG5SZEVsM2hvUEt5a3hHcURMWGN1a2F4SWJENjllbW04VEEwcXdyVi1YWG91NzYtQUtESTMxN1dNbGx2SjY5alhDWVlQLVJmUEJ1Sjg?oc=5",
+  "tags": [
+   "жильё",
+   "происшествия"
+  ],
+  "cat": "zhilye",
+  "rank": 4,
+  "district": "lichtenberg",
+  "src_title": "Berlin-Friedrichsfelde - Riesiger Krater versperrt Hochhaus-Eingang: Bewohner kommen nicht mehr rein und raus - TAG24",
+  "tr": {
+   "ru": {
+    "title": "Огромный провал грунта заблокировал вход в высотку в Лихтенберге",
+    "text": "Масштабный провал образовался прямо перед входом в многоэтажный жилой дом в берлинском районе Лихтенберг. Из-за опасного кратера жильцы временно лишились возможности свободно входить в здание и выходить из него. На месте работают специалисты для оценки повреждений и проведения ремонтных работ.",
+    "why": "Жителям дома приходится искать обходные пути для выхода на улицу.",
+    "bullets": [
+     "Провал грунта у подъезда в Лихтенберге",
+     "Вход в здание заблокирован",
+     "Избегайте опасной зоны у дома"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "38f0a80edf90c177",
+  "city": "hamburg",
+  "date": "2027-01-02T09:46+00:00",
+  "slug": "2027-01-02-lobovoe-stolknovenie-mashin-v-barenfelde-perekrylo-dvizhenie-38f0",
+  "source": "MOPO",
+  "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlljVm10VDhFcU9SMFcyQngzOGJJRW5lOENDbzNic0twemhNTUg5VmZKSzVZU2VTczJmVFoybGxfNE16cmdxVFJ3bWszOXB3V2FwQ19saC03QlVhM0xoVEJaMThMWVlBUGx2UjJnVHloN3BwNktycl9LTkdNbktTajZBYjdNWDMzOXNHSUZuU2RCSEJEMjNfQlM5ZlVEczF2dEItNGp3?oc=5",
+  "tags": [
+   "транспорт",
+   "происшествия"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "altona",
+  "src_title": "Frontalcrash in Bahrenfeld: Warum geriet das Auto in den Gegenverkehr? - MOPO",
+  "tr": {
+   "ru": {
+    "title": "Лобовое столкновение машин в Баренфельде перекрыло движение",
+    "text": "Две легковые машины марок Hyundai и Peugeot столкнулись лоб в лоб на дорогах гамбургского района Баренфельд. На проезжей части осталось множество обломков и осколков, затруднивших проезд транспорта. На месте происшествия работали экстренные службы для ликвидации последствий аварии.",
+    "why": "Водителям стоит объезжать данный участок дороги из-за возможных заторов.",
+    "bullets": [
+     "Лобовая авария в Баренфельде",
+     "Дорога усыпана обломками",
+     "Планируйте пути объезда"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "1be4124fdd59ca37",
+  "city": "hamburg",
+  "date": "2027-01-02T09:46+00:00",
+  "slug": "2027-01-02-vzryv-petardy-povredil-tsentr-obsluzhivaniya-klientov-v-harburge-1be4",
+  "source": "MOPO",
+  "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1RmZVRSU204bHAzZm5qN0ZuRE9EZ0tDeDZpcTI2RnFQS3ltNUJsMzNmdWhlU1JFcGRmdnh2VHRzMUJkTG5GRkEtX2xNMUVSc21RdjFnTHRjS3dMaFFSYmRKQTdzTXgyZF9Ya2pVMjdOMFZuY0N6MDJNb2FkLVRDbnJuaVJubmFvVVpaUUJnUFpVSTFKRmRGTl8zdWthZGpB?oc=5",
+  "tags": [
+   "безопасность",
+   "происшествия"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "harburg",
+  "src_title": "Böller beschädigt Harburger Kundenzentrum - MOPO",
+  "tr": {
+   "ru": {
+    "title": "Взрыв петарды повредил центр обслуживания клиентов в Харбурге",
+    "text": "Мощный взрыв пиротехники повредил здание центра обслуживания клиентов в гамбургском районе Харбург. Инцидент привел к срабатыванию пожарной сигнализации и возгоранию на месте происшествия. В результате происшествия пострадали элементы фасада и входная группа городского учреждения.",
+    "why": "Возможны временные ограничения на прием граждан в районном ведомстве из-за ремонтных работ.",
+    "bullets": [
+     "Повреждено здание ведомства в Харбурге",
+     "Сработало пиротехническое изделие",
+     "Уточняйте график работы центра перед визитом"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "4f62bf9c2d2ebf01",
   "city": "germany",
   "date": "2027-01-02T05:52+00:00",
