@@ -1,5 +1,2268 @@
 [
  {
+  "id": "4f62bf9c2d2ebf01",
+  "city": "germany",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-kolebaniya-neftyanyh-kotirovok-posle-obostreniya-obstanovki-na-blizhne-4f62",
+  "source": "AktienCheck.de",
+  "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84dER2RWVMbFVHUkFxazRNaU5rczBaODJpLUJ0LVNyNEVrR21SdkZsdnRtRWFaSms5VGhsWVdMT0ZoeTNvWGVEWWp5c1RXWWR2dy1WejRrcjNWR3c4dm9JcDRfaUdEZi1MUk9ta1Z1a1FBYVhP?oc=5",
+  "tags": [
+   "нефть",
+   "цены",
+   "энергетика"
+  ],
+  "cat": "finansy",
+  "rank": 3,
+  "district": "",
+  "src_title": "US-Angriff auf Iran: Der erste Ölpreis lag zweimal falsch - AktienCheck.de",
+  "tr": {
+   "ru": {
+    "title": "Колебания нефтяных котировок после обострения обстановки на Ближнем Востоке",
+    "text": "Мировые цены на сырую нефть показали резкую волатильность после ударов по объектам в Иране. Первоначальные прогнозы аналитиков относительно масштабов скачка стоимости топлива пока не оправдались. Эксперты продолжают следить за поставками сырья через Персидский залив, так как задержки танкеров могут спровоцировать подорожание энергоносителей в Европе.",
+    "why": "Колебания на сырьевых биржах могут отразиться на стоимости бензина и дизеля на АЗС.",
+    "bullets": [
+     "Рынок нефти реагирует на военные действия в ближневосточном регионе",
+     "Динамика цен пока расходится с предварительными прогнозами аналитиков",
+     "Возможно изменение розничных цен на автомобильное топливо"
+    ]
+   },
+   "uk": {
+    "title": "Коливання нафтових котирувань після загострення на Близькому Сході",
+    "text": "Світові ціни на сиру нафту продемонстрували різку волатильність після ударів по об'єктах в Ірані. Початкові прогнози аналітиків щодо масштабів стрибка вартості пального поки не справдилися. Експерти продовжують стежити за постачанням сировини через Перську затоку, оскільки затримки танкерів можуть спровокувати подорожчання енергоносіїв у Європі.",
+    "why": "Коливання на сировинних біржах можуть позначитися на вартості бензину та дизеля на АЗС.",
+    "bullets": [
+     "Ринок нафти реагує на воєнні дії в близькосхідному регіоні",
+     "Динаміка цін поки розходиться з попередніми прогнозами аналітиків",
+     "Можлива зміна роздрібних цін на автомобільне пальне"
+    ]
+   },
+   "de": {
+    "title": "Ölpreise schwanken nach Eskalation im Nahen Osten",
+    "text": "Die weltweiten Rohölpreise zeigten sich nach Angriffen auf Ziele im Iran äußerst volatil. Frühere Prognosen von Analysten über das Ausmaß des Preissprungs haben sich bislang nicht bestätigt. Experten beobachten die Rohstofflieferungen durch den Persischen Golf weiterhin genau, da Verzögerungen bei Tankschiffen die Energiepreise in Europa in die Höhe treiben könnten.",
+    "why": "Schwankungen an den Rohstoffmärkten können sich auf die Benzin- und Dieselpreise an den Tankstellen auswirken.",
+    "bullets": [
+     "Ölmarkt reagiert auf militärische Spannungen im Nahen Osten",
+     "Preisentwicklung weicht vorerst von Analystenprognosen ab",
+     "Veränderungen der Kraftstoffpreise an Zapfsäulen möglich"
+    ]
+   },
+   "en": {
+    "title": "Oil prices fluctuate following Middle East escalation",
+    "text": "Global crude oil prices saw sharp volatility following strikes on targets in Iran. Early analyst forecasts regarding the scale of a price surge have not yet materialized. Experts continue to monitor crude shipments through the Persian Gulf closely, as tanker delays could drive up energy costs across Europe.",
+    "why": "Fluctuations in commodity markets could affect petrol and diesel prices at the pump.",
+    "bullets": [
+     "Oil market reacts to military action in the Middle East",
+     "Price trends currently diverge from early analyst forecasts",
+     "Retail fuel prices may see adjustments"
+    ]
+   },
+   "tr": {
+    "title": "Orta Doğu'daki gerilimin ardından petrol fiyatlarında dalgalanma",
+    "text": "İran'daki tesislere düzenlenen saldırıların ardından küresel ham petrol fiyatları keskin bir dalgalanma yaşadı. Analistlerin yakıt fiyatlarındaki artışın boyutuna ilişkin ilk tahminleri şimdilik doğrulanmadı. Uzmanlar, Basra Körfezi üzerinden yapılan hammadde sevkiyatlarını yakından izliyor, zira tanker gecikmeleri Avrupa'da enerji fiyatlarının yükselmesine yol açabilir.",
+    "why": "Emtia borsalarındaki dalgalanmalar benzin ve mazotun pompa fiyatlarına yansıyabilir.",
+    "bullets": [
+     "Petrol piyasası Orta Doğu'daki askeri hareketliliğe tepki veriyor",
+     "Fiyat hareketliliği şimdilik analistlerin ön tahminleriyle uyuşmuyor",
+     "Araç yakıtlarının perakende fiyatlarında değişiklik olabilir"
+    ]
+   },
+   "ar": {
+    "title": "تقلبات في أسعار النفط عقب تصاعد التوتر في الشرق الأوسط",
+    "text": "شهدت أسعار النفط الخام العالمية تقلبات حادة بعد الهجمات على منشآت في إيران. ولم تتأكد بعد التوقعات الأولية للمحللين بشأن حجم قفزة أسعار الوقود. ويتابع الخبراء عن كثب إمدادات المواد الخام عبر الخليج العربي، إذ إن تأخير ناقلات النفط قد يتسبب في ارتفاع أسعار الطاقة في أوروبا.",
+    "why": "قد تنعكس التقلبات في بورصات السلع الأساسية على أسعار البنزين والديزل في محطات الوقود.",
+    "bullets": [
+     "سوق النفط يتفاعل مع العمليات العسكرية في منطقة الشرق الأوسط",
+     "دینامیکیة الأسعار لا تتطابق حالياً مع التوقعات الأولية للمحللين",
+     "احتمال تغير أسعار التجزئة لوقود السيارات"
+    ]
+   },
+   "pl": {
+    "title": "Wahania notowań ropy naftowej po eskalacji sytuacji na Bliskim Wschodzie",
+    "text": "Światové ceny ropy naftowej wykazały dużą zmienność po atakach na obiekty w Iranie. Wstępne prognozy analityków dotyczące skali wzrostu cen paliw na razie się nie sprawdziły. Eksperci śledzą dostawy surowca przez Zatokę Perską, ponieważ opóźnienia tankowców mogą wywołać wzrost cen energii w Europie.",
+    "why": "Wahania na giełdach surowcowych mogą wpłynąć na ceny benzyny i diesla na stacjach benzynowych.",
+    "bullets": [
+     "Rynek ropy reaguje na działania zbrojne w regionie Bliskiego Wschodu",
+     "Dynamika cen na razie rozmija się z wstępnymi prognozami analityków",
+     "Możliwa zmiana cen detalicznych paliw samochodowych"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "finansy"
+ },
+ {
+  "id": "c5e5e6b91859c421",
+  "city": "germany",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-spisanie-naloga-na-investitsii-investorov-predupredili-o-vyplate-4-yan-c5e5",
+  "source": "Börse Online",
+  "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN1oyd2MzS2RhbE8wQ05mblNLNzcyN0gyTXAxOXU2eWdwNGRGTjk3UFU4UF9Ca3BybV8xbGNWLWxwQV9NT1B2LUhSNGk2VkpVbTZfLWhqaFA3NGsybGtPVXlhM0xNOURVM0l4YlJTUXljdHA1X05fS3g5LUE5cWFLTGpkM0V0b2tGV1JNYzBlZTFLcUVsWEZIM3lMQ3FRZ3o4U3VzdS1BYWpOc0ZiOU8wLU5nanl4RVFUM19jXzNsdEcxRHlHOVE?oc=5",
+  "tags": [
+   "налоги",
+   "банки",
+   "деньги"
+  ],
+  "cat": "finansy",
+  "rank": 4,
+  "district": "",
+  "src_title": "Warnung an Anleger: Diese Abgabe wird am 4. Januar fällig - Börse Online",
+  "tr": {
+   "ru": {
+    "title": "Списание налога на инвестиции: инвесторов предупредили о выплате 4 января",
+    "text": "Владельцам инвестиционных фондов в Германии предстоит уплата ежегодного базового налога. Немецкие банки и брокеры списывают Vorabpauschale со счетов инвесторов в первые рабочие дни января. На текущем счете должна находиться достаточная сумма, иначе брокер может передать информацию о неуплате в Finanzamt.",
+    "why": "Инвесторам нужно пополнить расчетный счет у брокера во избежание овердрафта.",
+    "bullets": [
+     "Банки списывают налог Vorabpauschale по инвестиционным фондам и ETF",
+     "Списание средств касается держателей ценных бумаг в немецких банках",
+     "Проверьте баланс брокерского счета и наличие свободных средств"
+    ]
+   },
+   "uk": {
+    "title": "Списання податку на інвестиції: інвесторів попередили про виплату 4 січня",
+    "text": "Власникам інвестиційних фондів у Німеччині доведеться сплатити щорічний базовий податок. Німецькі банки та брокери списують Vorabpauschale з рахунків інвесторів у перші робочі дні січня. На поточному рахунку має бути достатня сума, інакше брокер може повідомити про несплату у Finanzamt.",
+    "why": "Інвесторам потрібно поповнити розрахунковий рахунок у брокера, щоб уникнути овердрафту.",
+    "bullets": [
+     "Банки списують податок Vorabpauschale з інвестиційних фондів та ETF",
+     "Списання коштів стосується власників цінних паперів у німецьких банках",
+     "Перевірте баланс брокерського рахунку та наявність вільних коштів"
+    ]
+   },
+   "de": {
+    "title": "Steuerabzug auf Investments: Anleger vor Belastung am 4. Januar gewarnt",
+    "text": "Fonds- und ETF-Anleger in Deutschland müssen sich auf den jährlichen Steuerabzug einstellen. Deutsche Banken und Broker buchen die Vorabpauschale in den ersten Werktagen des Januars von den Verrechnungskonten ab. Das Konto sollte ausreichend gedeckt sein, andernfalls kann der Broker eine Nichtzahlung an das Finanzamt melden.",
+    "why": "Anleger sollten ihr Verrechnungskonto rechtzeitig decken, um einen Dispo oder Gebühren zu vermeiden.",
+    "bullets": [
+     "Banken ziehen Vorabpauschale für Investmentfonds und ETFs ein",
+     "Abbuchung betrifft Depotinhaber bei deutschen Kreditinstituten",
+     "Depot- und Verrechnungskonto auf ausreichende Deckung prüfen"
+    ]
+   },
+   "en": {
+    "title": "Investment tax deduction: Investors warned of January 4 charge",
+    "text": "Fund investors in Germany face the annual advance lump-sum tax. German banks and brokers deduct the Vorabpauschale directly from settlement accounts during the first working days of January. Accounts must have sufficient funds, otherwise brokers may report the shortfall to the Finanzamt.",
+    "why": "Investors should ensure sufficient funds in their settlement accounts to avoid overdrafts.",
+    "bullets": [
+     "Banks deduct Vorabpauschale tax on investment funds and ETFs",
+     "Charge affects securities account holders at German banks",
+     "Check brokerage account balances for sufficient cleared funds"
+    ]
+   },
+   "tr": {
+    "title": "Yatırım vergisi kesintisi: Yatırımcılara 4 Ocak ödemesi için uyarı",
+    "text": "Almanya'daki yatırım fonu sahipleri yıllık taban vergisini ödemek zorunda. Alman bankaları ve brokerleri, ocak ayının ilk iş günlerinde yatırımcıların hesaplarından Vorabpauschale kesintisi yapıyor. Vadesiz hesapta yeterli miktarda para bulunması gerekiyor, aksi takdirde broker ödemenin yapılmadığına dair bilgiyi Finanzamt'a bildirebilir.",
+    "why": "Yatırımcıların hesaptaki eksi bakiye durumunu (overdraft) önlemek için broker nezdindeki hesaplarına para yatırması gerekiyor.",
+    "bullets": [
+     "Bankalar yatırım fonları ve ETF'ler üzerinden Vorabpauschale vergisini tahsil ediyor",
+     "Para kesintisi Almanya'daki bankalarda menkul kıymet bulunduranları ilgilendiriyor",
+     "Broker hesabı bakiyesini ve kullanılabilir nakit durumunu kontrol edin"
+    ]
+   },
+   "ar": {
+    "title": "خصم ضريبة الاستثمار: تحذير المستثمرين بشأن دفعة 4 يناير",
+    "text": "يتعين على مالكي صناديق والاستثمار في ألمانيا دفع الضريبة الأساسية السنوية. تقوم البنوك والوسطاء الألمان بخصم ضريبة Vorabpauschale من حسابات المستثمرين في أيام العمل الأولى من شهر يناير. يجب أن يتوفر مبلغ كافٍ في الحساب الجاري، وإلا فقد يقوم الوسيط بتحويل معلومات عدم الدفع إلى مصلحة الضرائب Finanzamt.",
+    "why": "يحتاج المستثمرون إلى تعبئة حساباتهم لدى الوسيط لتجنب السحب على المكشوف.",
+    "bullets": [
+     "البنوك تخصم ضريبة Vorabpauschale الخاصة بصناديق الاستثمار وصناديق المؤشرات المتداولة ETF",
+     "خصم الأموال يطال حاملي الأوراق المالية في البنوك الألمانية",
+     "تحقق من رصيد حساب الوساطة ووجود أموال سائلة"
+    ]
+   },
+   "pl": {
+    "title": "Rozliczenie podatku inwestycyjnego: inwestorze ostrzeżeni przed płatnością 4 stycznia",
+    "text": "Posiadacze funduszy inwestycyjnych w Niemczech muszą uiścić roczny podatek bazowy. Niemieckie banki i brokerzy pobierają Vorabpauschale z rachunków inwestorów w pierwszych dniach roboczych stycznia. Na koncie bieżącym musi znajdować się odpowiednia kwota, w przeciwnym razie broker może przekazać informacje o braku płatności do Finanzamt.",
+    "why": "Inwestorze muszą zasilić rachunek u brokera, aby uniknąć niedozwolonego debetu.",
+    "bullets": [
+     "Banki pobierają podatek Vorabpauschale od funduszy inwestycyjnych i ETF",
+     "Pobranie środków dotyczy posiadaczy papierów wartościowych w niemieckich bankach",
+     "Sprawdź saldo rachunku maklerskiego i dostępne środki"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "finansy"
+ },
+ {
+  "id": "3ee079430187065d",
+  "city": "germany",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-pensionnyy-investschet-komu-podhodit-proekt-altersvorsorgedepot-3ee0",
+  "source": "SWR",
+  "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnpaRkZaQ0x5NUZBUFpDbEtsUlFXZmFIeHNjS3c1aW1hd2lKZG85bFgycjlwRFBTQjRoc0dFdDJLNF9xc0U3UkJqZE1BOHpORlZKaVVzN2E4SmVvMWRWV3h1R0l6LThqZFdXVkVhU2dQeWJPN0J5WDNRQS11alVHYkdobHhVWEFHaDVwbVJZMWEtNVBNQXg4cXkxN19iT253Wlc3VS02NGtQcXpGRmNhVmVnSWVkMi1LZGJV?oc=5",
+  "tags": [
+   "пенсии",
+   "инвестиции",
+   "деньги"
+  ],
+  "cat": "finansy",
+  "rank": 4,
+  "district": "",
+  "src_title": "Altersvorsorgedepot: Wem das Investieren in Aktien was bringt und wem nicht - SWR",
+  "tr": {
+   "ru": {
+    "title": "Пенсионный инвестсчет: кому подходит проект Altersvorsorgedepot",
+    "text": "В Германии представлена концепция частного пенсионного обеспечения через фондовый рынок. Модель Altersvorsorgedepot предусматривает налоговые льготы для тех, кто вкладывает средства в акции и индексные фонды.",
+    "why": "Жители Германии смогут копить на пенсию через биржевые фонды на льготных условиях.",
+    "bullets": [
+     "В Германии готовят налоговые льготы для пенсионных счетов с акциями",
+     "Программа ориентирована на работников с долгосрочным горизонтом накоплений",
+     "Перед открытием счетов вкладчикам рекомендуют оценить рыночные риски"
+    ]
+   },
+   "uk": {
+    "title": "Пенсійний інвест-рахунок: кому підходить проєкт Altersvorsorgedepot",
+    "text": "У Німеччині представили концепцію приватного пенсійного забезпечення через фондовий ринок. Модель Altersvorsorgedepot передбачає податкові пільги для тих, хто інвестує в акції та індексні фонди.",
+    "why": "Жителі Німеччини зможуть збирати гроші на пенсію через біржові фонди на пільгових умовах.",
+    "bullets": [
+     "У Німеччині готують податкові пільги для пенсійних рахунків з акціями",
+     "Програма орієнтована на працівників із довгостроковим горизонтом накопичень",
+     "Перед відкриттям рахунку вкладникам радять зважити ринкові ризики"
+    ]
+   },
+   "de": {
+    "title": "Altersvorsorgedepot: Für wen sich das neue Vorsorgemodell eignet",
+    "text": "In Deutschland wurde das Konzept für eine aktienbasierte private Altersvorsorge vorgestellt. Das Modell des Altersvorsorgedepots sieht steuerliche Vorteile für Sparer vor, die ihr Geld in Aktien und Indexfonds anlegen.",
+    "why": "Verbraucher in Deutschland können künftig zu vergünstigten steuerlichen Bedingungen mit ETFs fürs Alter vorsorgen.",
+    "bullets": [
+     "Steuerliche Anreize für aktienbasierte Altersvorsorgedepots geplant",
+     "Konzept richtet sich an Sparer mit langfristigem Anlagehorizont",
+     "Vor Vertragsabschluss sollten Anleger Marktrisiken sorgfältig abwägen"
+    ]
+   },
+   "en": {
+    "title": "Pension investment account: Who benefits from the Altersvorsorgedepot",
+    "text": "Germany has unveiled a framework for capital-market-based private pension provision. The Altersvorsorgedepot model offers tax incentives for individuals investing in stocks and index funds for retirement.",
+    "why": "Residents in Germany will be able to build retirement savings through ETFs under preferential tax rules.",
+    "bullets": [
+     "Germany plans tax breaks for equity-based retirement accounts",
+     "Scheme targets employees with a long-term investment horizon",
+     "Savers are advised to evaluate market risks before opening accounts"
+    ]
+   },
+   "tr": {
+    "title": "Emeklilik yatırım hesabı: Altersvorsorgedepot projesi kime uygun?",
+    "text": "Almanya'da borsa aracılığıyla özel emeklilik birikimi konsepti tanıtıldı. Altersvorsorgedepot modeli, hisse senedi ve borsa yatırım fonlarına (ETF) yatırım yapanlara vergi avantajları öngörüyor.",
+    "why": "Almanya'da yaşayanlar, avantajlı koşullarda borsa fonları aracılığıyla emeklilik birikimi yapabilecek.",
+    "bullets": [
+     "Almanya'da hisse senedi içeren emeklilik hesapları için vergi avantajları hazırlanıyor",
+     "Program, uzun vadeli birikim yapma hedefi olan çalışanlara yönelik",
+     "Hesap açılmadan önce tasarruf sahiplerine piyasa risklerini değerlendirmeleri tavsiye ediliyor"
+    ]
+   },
+   "ar": {
+    "title": "حساب التقاعد الاستثماري: لمن يناسب مشروع Altersvorsorgedepot؟",
+    "text": "تم تقديم مفهوم توفير المعاشات التقاعدية الخاصة عبر سوق الأسهم في ألمانيا. يتضمن نموذج Altersvorsorgedepot مزايا ضريبية لأولئك الذين يستثمرون الأموال في الأسهم والصناديق المتداولة.",
+    "why": "سيكون بمقدور المقيمين في ألمانيا ادخار أموال التقاعد عبر صناديق البورصة بشروط تفضيلية.",
+    "bullets": [
+     "ألمانيا تجهز إعفاءات ضريبية لحسابات التقاعد التي تتضمن أسهماً",
+     "البرنامج موجه للموظفين ذوي الأفق الادخاري طويل الأجل",
+     "يُنصح المدخرون بتقييم المخاطر السوقية قبل فتح الحسابات"
+    ]
+   },
+   "pl": {
+    "title": "Emerytalne konto inwestycyjne: dla kogo projekt Altersvorsorgedepot",
+    "text": "W Niemczech zaprezentowano koncepcję prywatnego zabezpieczenia emerytalnego poprzez rynek akcji. Model Altersvorsorgedepot przewiduje ulgi podatkowe dla osób inwestujących środki w akcje i fundusze indeksowe.",
+    "why": "Mieszkańcy Niemiec będą mogli odkładać na emeryturę za pośrednictwem funduszy giełdowych na preferencyjnych warunkach.",
+    "bullets": [
+     "W Niemczech przygotowywane są ulgi podatkowe dla kont emerytalnych z akcjami",
+     "Program jest skierowany do pracowników z długoterminowym horyzontem oszczędnościowym",
+     "Przed otwarciem kont zaleca się inwestorom ocenę ryzyka rynkowego"
+    ]
+   }
+  },
+  "posted": true,
+  "fc_removed": 1,
+  "section": "finansy"
+ },
+ {
+  "id": "f383d08d08b2dbb7",
+  "city": "germany",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-v-ukraine-zavershilos-peremirie-obyavlena-trevoga-f383",
+  "source": "tagesschau.de",
+  "source_url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+  "tags": [
+   "безопасность"
+  ],
+  "cat": "mir",
+  "rank": 3,
+  "district": "",
+  "src_title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+  "tr": {
+   "ru": {
+    "title": "В Украине завершилось перемирие: объявлена тревога",
+    "text": "Режим прекращения огня в Украине официально подошел к концу минувшей ночью. Сразу после истечения срока перемирия система противовоздушной обороны объявила масштабную ракетную тревогу. Срок действия временного перемирия был коротким, а сама договоренность соблюдалась с перебоями.",
+    "why": "",
+    "bullets": [
+     "Официальный срок действия временного перемирия завершился",
+     "В регионах объявлена воздушная и ракетная тревога",
+     "Жителям рекомендуется следовать инструкциям местных служб безопасности"
+    ]
+   },
+   "uk": {
+    "title": "В Україні завершилося перемир'я: оголошено тривогу",
+    "text": "Режим припинення вогню в Україні офіційно добіг кінця минулої ночі. Одразу після закінчення терміну перемир'я система протиповітряної оборони оголосила масштабну ракетну тривогу. Термін дії тимчасового перемир'я був коротким, а сама домовленість виконувалася з перебоями.",
+    "why": "",
+    "bullets": [
+     "Офіційний термін дії тимчасового перемир'я закінчився",
+     "У регіонах оголошено повітряну та ракетну тривогу",
+     "Жителям радять дотримуватися вказівок місцевих служб безпеки"
+    ]
+   },
+   "de": {
+    "title": "Waffenruhe in der Ukraine beendet: Luftalarm ausgerufen",
+    "text": "Die vorübergehende Feuerpause in der Ukraine ist in der vergangenen Nacht offiziell ausgelaufen. Unmittelbar nach Fristablauf löste die Luftverteidigung großflächig Raketenalarm aus. Die vereinbarte Waffenruhe war nur von kurzer Dauer und wurde immer wieder durch Angriffe unterbrochen.",
+    "why": "",
+    "bullets": [
+     "Offizielle Frist der befristeten Waffenruhe ist abgelaufen",
+     "In mehreren Regionen Luft- und Raketenalarm ausgelöst",
+     "Bevölkerung aufgerufen, Anweisungen der Sicherheitsbehörden zu folgen"
+    ]
+   },
+   "en": {
+    "title": "Truce in Ukraine expires: Air raid alerts sound",
+    "text": "The temporary ceasefire in Ukraine officially expired last night. Immediately after the deadline lapsed, air defence systems triggered nationwide missile alerts. The duration of the truce was brief, and the agreement had faced repeated disruptions throughout.",
+    "why": "",
+    "bullets": [
+     "Official temporary ceasefire period has concluded",
+     "Air and missile alerts declared across regions",
+     "Residents urged to follow instructions from local security services"
+    ]
+   },
+   "tr": {
+    "title": "Ukrayna'da ateşkes sona erdi: Alarm ilan edildi",
+    "text": "Ukrayna'daki ateşkes rejimi geçen gece resmen sona erdi. Ateşkes süresinin dolmasının hemen ardından hava savunma sistemi geniş çaplı füze alarmı ilan etti. Geçici ateşkesin süresi kısaydı ve anlaşmanın kendisine de kesintilerle uyuluyordu.",
+    "why": "",
+    "bullets": [
+     "Geçici ateşkesin resmi geçerlilik süresi doldu",
+     "Bölgelerde hava ve füze alarmı ilan edildi",
+     "Sakinlerin yerel güvenlik birimlerinin talimatlarına uyması tavsiye ediliyor"
+    ]
+   },
+   "ar": {
+    "title": "انتهاء الهدنة في أوكرانيا وإعلان حالة الإنذار",
+    "text": "انتهى رسمياً نظام وقف إطلاق النار في أوكرانيا الليلة الماضية. وفور انتهاء مهلة الهدنة، أعلن نظام الدفاع الجوي حالة إنذار صاروخي واسعة النطاق. كانت مدة الهدنة المؤقتة قصيرة، كما تم الالتزام بالاتفاق نفسه بشكل متقطع.",
+    "why": "",
+    "bullets": [
+     "انتهت المدة الرسمية للهدنة المؤقتة",
+     "إعلان إنذار جوي وصاروخي في الأقاليم",
+     "يُنصح السكان باتباع تعليمات أجهزة الأمن المحلية"
+    ]
+   },
+   "pl": {
+    "title": "W Ukrainie zakończył się rozejm: ogłoszono alarm",
+    "text": "Reżim zawieszenia broni w Ukrainie oficjalnie dobiegł końca minionej nocy. Zaraz po wygaśnięciu rozejmu obrona przeciwlotnicza ogłosiła masowy alarm rakietowy. Okres obowiązywania tymczasowego rozejmu był krótki, a samo porozumienie było przestrzegane z przerwami.",
+    "why": "",
+    "bullets": [
+     "Oficjalny okres obowiązywania tymczasowego rozejmu dobiegł końca",
+     "W regionach ogłoszono alarm powietrzny i rakietowy",
+     "Mieszkańcom zaleca się stosowanie do instrukcji lokalnych służb bezpieczeństwa"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "mir"
+ },
+ {
+  "id": "244fe5dccafca239",
+  "city": "germany",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-udary-ssha-i-izrailya-po-iranu-eskalatsiya-konflikta-na-blizhnem-vosto-244f",
+  "source": "tagesschau.de",
+  "source_url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+  "tags": [
+   "безопасность",
+   "конфликт"
+  ],
+  "cat": "mir",
+  "rank": 4,
+  "district": "",
+  "src_title": "USA und Israel greifen Iran an",
+  "tr": {
+   "ru": {
+    "title": "Удары США и Израиля по Ирану: эскалация конфликта на Ближнем Востоке",
+    "text": "США и Израиль атаковали военные объекты на территории Ирана. В нескольких крупных иранских городах прогремели взрывы. В ответ иранская сторона запустила ракеты по израильской территории. Обострение конфликта вызвало повышенную тревогу на международных рынках и в авиасообщении.",
+    "why": "События могут повлиять на стоимость энергоносителей и безопасность перелетов.",
+    "bullets": [
+     "США и Израиль нанесли удары по объектам в нескольких городах Ирана",
+     "Иран ответил ракетным обстрелом израильской территории",
+     "Следите за изменениями в расписании международных авиарейсов"
+    ]
+   },
+   "uk": {
+    "title": "Удари США та Ізраїлю по Ірану: ескалація конфлікту на Близькому Сході",
+    "text": "США та Ізраїль атакували військові об'єкти на території Ірану. У кількох великих іранських містах пролунали вибухи. У відповідь іранська сторона запустила ракети по ізраїльській території. Загострення конфлікту викликало підвищену тривогу на міжнародних ринках і в авіасполученні.",
+    "why": "Події можуть вплинути на вартість енергоносіїв і безпеку перельотів.",
+    "bullets": [
+     "США та Ізраїль завдали ударів по об'єктах у кількох містах Ірану",
+     "Іран відповів ракетним обстрілом ізраїльської території",
+     "Пасажирам радять стежити за змінами в розкладі міжнародних авіарейсів"
+    ]
+   },
+   "de": {
+    "title": "US- und israelische Angriffe im Iran: Eskalation im Nahen Osten",
+    "text": "Die USA und Israel haben militärische Ziele im Iran angegriffen. In mehreren iranischen Großstädten waren Explosionen zu hören. Als Reaktion darauf feuerte der Iran Raketen auf israelisches Staatsgebiet ab. Die jüngste Zuspitzung sorgt für erhebliche Unruhe an den internationalen Finanzmärkten und im weltweiten Flugverkehr.",
+    "why": "Die Ereignisse können sich auf Energiepreise und die Sicherheit internationaler Flugrouten auswirken.",
+    "bullets": [
+     "USA und Israel attackieren Ziele in mehreren iranischen Städten",
+     "Iran reagiert mit Raketenbeschuss auf israelisches Gebiet",
+     "Reisende sollten Flugpläne auf mögliche Änderungen prüfen"
+    ]
+   },
+   "en": {
+    "title": "US and Israeli strikes hit Iran: Conflict escalates in Middle East",
+    "text": "The United States and Israel have launched strikes against military targets across Iran, with explosions reported in several major cities. In retaliation, Iran fired missiles toward Israeli territory. The sharp escalation has sparked widespread concern across international markets and global aviation.",
+    "why": "The developments could impact energy prices and international flight routes.",
+    "bullets": [
+     "US and Israel strike targets across multiple Iranian cities",
+     "Iran retaliates with missile barrages targeting Israel",
+     "Travelers advised to monitor international flight schedules"
+    ]
+   },
+   "tr": {
+    "title": "ABD ve İsrail'den İran'a saldırılar: Orta Doğu'da çatışma tırmanıyor",
+    "text": "ABD ve İsrail, İran topraklarındaki askeri tesisleri hedef aldı. Birçok büyük İran şehrinde patlamalar meydana geldi. Buna karşılık İran tarafı İsrail topraklarına füzeler fırlattı. Çatışmanın şiddetlenmesi uluslararası piyasalarda ve hava ulaşımında büyük endişeye yol açtı.",
+    "why": "Yaşanan olaylar enerji maliyetlerini ve uçuş güvenliğini etkileyebilir.",
+    "bullets": [
+     "ABD ve İsrail, İran'ın çeşitli şehirlerindeki tesisleri vurdu",
+     "İran, İsrail topraklarını füze atışlarıyla yanıtladı",
+     "Uluslararası uçuş tarifelerindeki değişiklikleri takip edin"
+    ]
+   },
+   "ar": {
+    "title": "ضربات أمريكية وإسرائيلية على إيران: تصعيد النزاع في الشرق الأوسط",
+    "text": "هاجمت الولايات المتحدة وإسرائيل منشآت عسكرية على الأراضي الإيرانية. ودوّت انفجارات في عدة مدن إيرانية كبرى. وريادةً للرد، أطلق الجانب الإيراني صواريخ على الأراضي الإسرائيلية. وأثار تفاقم النزاع قلقاً متزايداً في الأسواق الدولية وحركة الطيران.",
+    "why": "قد تؤثر هذه الأحداث على تكاليف الطاقة وسلامة الرحلات الجوية.",
+    "bullets": [
+     "الولايات المتحدة وإسرائيل تشنان ضربات على منشآت في عدة مدن إيرانية",
+     "إيران ترد بإطلاق قذائف صاروخية على الأراضي الإسرائيلية",
+     "راقب التغييرات في جدول رحلات الطيران الدولية"
+    ]
+   },
+   "pl": {
+    "title": "Ataki USA i Izraela na Iran: eskalacja konfliktu na Bliskim Wschodzie",
+    "text": "USA i Izrael zaatakowały obiekty wojskowe na terytorium Iranu. W kilku dużych irańskich miastach zagrzmiały wybuchy. W odpowiedzi strona irańska wystrzeliła rakiety w stronę terytorium Izraela. Zaostrzenie konfliktu wywołało duży niepokój na rynkach międzynarodowych oraz w ruchu lotniczym.",
+    "why": "Wydarzenia mogą wpłynąć na koszty surowców energetycznych oraz bezpieczeństwo lotów.",
+    "bullets": [
+     "USA i Izrael przeprowadziły ataki na obiekty w kilku miastach Iranu",
+     "Iran odpowiedział ostrzałem rakietowym terytorium Izraela",
+     "Należy śledzić zmiany w rozkładzie międzynarodowych połączeń lotniczych"
+    ]
+   }
+  },
+  "posted": true,
+  "section": "mir"
+ },
+ {
+  "id": "cebe47c8ba690326",
+  "city": "essen",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-udostoverenie-lichnosti-mozhno-zagruzit-v-smartfon-cherez-prilozhenie-cebe",
+  "source": "Radio Essen",
+  "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODJDYmhzTXlZeThQY3lOSWJ6dm5IWklWay01STViSi1ZZ1RySnM3eVluZ2pvWFlkQ003UHFTNjh5ME9XVlg2YXYwT2FJQzRXVlFGU2U3MXo1aHg0NnhmaWp5MkVNQkQyaDYybGFJSEhVR1FPdm1vRGQwY2d5SmFJSnRkMUQwQ3AtOW5nNWhSUWhWa3hFSzFr?oc=5",
+  "tags": [
+   "документы"
+  ],
+  "cat": "dokumenty",
+  "rank": 3,
+  "district": "",
+  "src_title": "Personalausweis auf dem Handy - was die «d-you«-App bringt - Radio Essen",
+  "tr": {
+   "ru": {
+    "title": "Удостоверение личности можно загрузить в смартфон через приложение d-you",
+    "text": "Жителям Германии представили новые возможности использования удостоверения личности Personalausweis в мобильном приложении d-you. Цифровой формат позволяет безопасно хранить документ на смартфоне и подтверждать возраст или личность в интернете. Сервис ориентирован на быстрый доступ к государственным услугам и коммерческим сервисам без предъявления пластиковой карты. Система защищена современными протоколами шифрования персональных данных.",
+    "why": "Использование цифрового удостоверения упростит жителям оформление документов и верификацию в сети.",
+    "bullets": [
+     "Немецкий Personalausweis можно интегрировать в мобильное приложение d-you",
+     "Сервис упрощает идентификацию на государственных порталах и в сервисах",
+     "Данные пользователя защищены по европейским стандартам безопасности"
+    ]
+   },
+   "uk": {
+    "title": "Посвідчення особи можна завантажити в смартфон через застосунок d-you",
+    "text": "Жителям Німеччини представили нові можливості використання посвідчення особи Personalausweis у мобільному застосунку d-you. Цифровий формат дає змогу безпечно зберігати документ на смартфоні та підтверджувати вік чи особу в інтернеті. Сервіс орієнтований на швидкий доступ до державних послуг і комерційних сервісів без пред'явлення пластикової картки. Система захищена сучасними протоколами шифрування персональних даних.",
+    "why": "Використання цифрового документа спростить оформлення послуг та онлайн-верифікацію.",
+    "bullets": [
+     "Німецький Personalausweis можна інтегрувати в мобільний застосунок d-you",
+     "Сервіс спрощує ідентифікацію на державних порталах та онлайн-майданчиках",
+     "Дані користувачів захищені згідно з європейськими стандартами безпеки"
+    ]
+   },
+   "de": {
+    "title": "Personalausweis auf dem Smartphone: Integration via d-you-App",
+    "text": "Bürgerinnen und Bürger in Deutschland können ihren Personalausweis künftig über die d-you-App mobil nutzen. Das digitale Format ermöglicht es, das Dokument sicher auf dem Smartphone zu hinterlegen und Alters- oder Identitätsnachweise online zu erbringen. Die Anwendung soll den schnellen Zugang zu Behördendiensten und gewerblichen Angeboten ohne physische Karte erleichtern. Personenbezogene Daten werden durch moderne Verschlüsselungsstandards geschützt.",
+    "why": "Der digitale Ausweis erleichtert Behördengänge und die Online-Identifizierung im Alltag.",
+    "bullets": [
+     "Deutscher Personalausweis lässt sich in die d-you-App einbinden",
+     "Erleichterte Legitimation bei Behörden und Online-Diensten",
+     "Nutzerdaten durch europäische Sicherheitsstandards geschützt"
+    ]
+   },
+   "en": {
+    "title": "ID cards go mobile: Digital Personalausweis launches in d-you app",
+    "text": "Residents in Germany can now access their national ID card (Personalausweis) via the d-you mobile app. The digital solution allows users to securely store their ID on their smartphone and complete online age and identity checks. The service provides streamlined access to public administration and commercial platforms without the physical card, secured by advanced personal data encryption protocols.",
+    "why": "Digital ID integration simplifies paperwork and online verification for residents.",
+    "bullets": [
+     "German Personalausweis can be integrated into the d-you mobile app",
+     "Service simplifies identity verification on public and private platforms",
+     "User data is protected under European security standards"
+    ]
+   },
+   "tr": {
+    "title": "Kimlik kartı, d-you uygulaması aracılığıyla akıllı telefona yüklenebilecek",
+    "text": "Almanya'da yaşayanlara kimlik kartı Personalausweis'i mobil d-you uygulamasında kullanma imkanı sunuldu. Dijital format, belgenin akıllı telefonda güvenle saklanmasına ve internet üzerinde yaş veya kimlik doğrulamasına olanak tanıyor. Servis, plastik kart ibraz etmeden kamu hizmetlerine ve ticari hizmetlere hızlı erişim sağlamayı hedefliyor. Sistem, kişisel verilerin korunması için modern şifreleme protokolleriyle korunuyor.",
+    "why": "Dijital kimlik kullanımı, bölge sakinlerinin resmi işlemlerini ve internet üzerindeki doğrulama süreçlerini kolaylaştıracak.",
+    "bullets": [
+     "Alman Personalausweis kimliği mobil d-you uygulamasına entegre edilebiliyor",
+     "Servis, resmi portallarda ve hizmetlerde kimlik doğrulamasını kolaylaştırıyor",
+     "Kullanıcı verileri Avrupa güvenlik standartlarına göre korunuyor"
+    ]
+   },
+   "ar": {
+    "title": "إمكانية تحميل هوية الشخصية على الهاتف الذكي عبر تطبيق d-you",
+    "text": "تم تقديم إمكانيات جديدة لاستخدام بطاقة الهوية Personalausweis في تطبيق الهاتف المحمول d-you للمقيمين في ألمانيا. تتيح الصيغة الرقمية تخزين الوثيقة بأمان على الهاتف الذكي وإثبات العمر أو الهوية عبر الإنترنت. ويهدف الخدمة إلى توفير وصول سريع إلى الخدمات الحكومية والتجارية دون الحاجة لإبراز البطاقة البلاستيكية. النظام محمي ببروتوكولات حديثة لتشفير البيانات الشخصية.",
+    "why": "استخدام الهوية الرقمية سيُسهّل على السكان إنجاز المعاملات والتحقق عبر الشبكة.",
+    "bullets": [
+     "يمكن دمج بطاقة الهوية الألمانية Personalausweis في تطبيق d-you للهواتف المحمولة",
+     "الخدمة تُسهّل عمليات التعريف على البوابات الحكومية وفي الخدمات المختلفة",
+     "بيانات المستخدم محمية وفق معايير الأمان الأوروبية"
+    ]
+   },
+   "pl": {
+    "title": "Dowód osobisty można pobrać na smartfon za pomocą aplikacji d-you",
+    "text": "Mieszkańcom Niemiec przedstawiono nowe możliwości korzystania z dowodu osobistego Personalausweis w aplikacji mobilnej d-you. Format cyfrowy pozwala na bezpieczne przechowywanie dokumentu na smartfonie oraz potwierdzanie wieku lub tożsamości w Internecie. Usługa jest skierowana na szybki dostęp do usług publicznych i komercyjnych bez konieczności okazujania plastykowej karty. System jest chroniony nowoczesnymi protokołami szyfrowania danych osobowych.",
+    "why": "Korzystanie z cyfrowego dokumentu ułatwi mieszkańcom załatwianie urzędowych spraw i weryfikację w sieci.",
+    "bullets": [
+     "Niemiecki Personalausweis można zintegrować z aplikacją mobilną d-you",
+     "Usługa ułatwia identyfikację na portalach rządowych i w usługach",
+     "Dane użytkownika są chronione zgodnie z europejskimi standardami bezpieczeństwa"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "a538a9e033b14a7d",
+  "city": "essen",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-v-essene-vyrosla-yavka-bezrabotnyh-na-priemy-v-jobcenter-a538",
+  "source": "WAZ",
+  "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeW9nREJ6aXpvNHJhWWlyVFpkVjhEZEo3U1pvYWNaWGlwZVNsWGdwT2VDWENGZnFhbTMxd1hpZVNpZ1h4VjlqZEhBbEhYendjSC1uZXVGMlJ4Wmhua2pSSXQyejBwT1YwQ0hiMEYySlBhd1hyODFwcTJDNGJOY0t4T1FZdjI1V3VNZTloM250cVlXSDZQeW1OV0tYNFhsaXQ5SUtYLTJtX21MZDBzVVdzdUlFWWxUcjB2RWRIMGhqWjBnUmRzSm9UT2tad2xCMGdlelE?oc=5",
+  "tags": [
+   "работа",
+   "деньги"
+  ],
+  "cat": "rabota",
+  "rank": 3,
+  "district": "",
+  "src_title": "Härtere Sanktionen: Arbeitslose erscheinen wieder häufiger zu Terminen im Jobcenter Essen - WAZ",
+  "tr": {
+   "ru": {
+    "title": "В Эссене выросла явка безработных на приёмы в Jobcenter",
+    "text": "Получатели пособий в Эссене стали значительно реже пропускать назначенные визиты в местный Jobcenter. Городское ведомство связывает дисциплину клиентов с ужесточением правил и введением более строгих финансовых санкций за неявку без уважительной причины. Регулярные встречи требуются для согласования мер поддержки и планов по выходу на рынок труда. При повторных нарушениях гражданам грозит временное сокращение выплат.",
+    "why": "Получателям выплат Bürgergeld в Эссене необходимо строго соблюдать назначенные даты визитов.",
+    "bullets": [
+     "Безработные в Эссене стали чаще приходить на обязательные консультации",
+     "Посещаемость выросла на фоне ужесточения правил и штрафных мер",
+     "Пропуск приёма без уважительной причины влечет сокращение пособия"
+    ]
+   },
+   "uk": {
+    "title": "В Ессені зросла явка безробітних на прийоми в Jobcenter",
+    "text": "Одержувачі виплат в Ессені стали значно рідше пропускати призначені візити до місцевого Jobcenter. Муніципальне відомство пов'язує дисципліну клієнтів із посиленням правил і запровадженням суворіших фінансових санкцій за неявку без поважної причини. Регулярні зустрічі необхідні для узгодження заходів підтримки та планів інтеграції на ринку праці. За повторні порушення громадянам загрожує тимчасове скорочення виплат.",
+    "why": "Одержувачам Bürgergeld в Ессені необхідно суворо дотримуватися призначених дат візитів.",
+    "bullets": [
+     "Безробітні в Ессені частіше приходять на обов'язкові консультації",
+     "Відвідуваність зросла на тлі суворіших правил та штрафних заходів",
+     "Пропуск зустрічі без поважної причини веде до скорочення виплат"
+    ]
+   },
+   "de": {
+    "title": "Jobcenter Essen verzeichnet deutlich weniger Terminversäumnisse",
+    "text": "Leistungsbezieher in Essen verpassen ihre Termine beim örtlichen Jobcenter spürbar seltener. Die Behörde führt die verbesserte Termintreue auf verschärfte Regelungen und spürbare Sanktionen bei unentschuldigtem Fehlen zurück. Die regelmäßigen Vorsprachen dienen der Abstimmung von Fördermaßnahmen und der beruflichen Eingliederung. Bei wiederholten Verstößen drohen vorübergehende Leistungskürzungen.",
+    "why": "Bürgergeld-Empfänger in Essen sollten vereinbarte Termine zwingend wahrnehmen.",
+    "bullets": [
+     "Deutlich höhere Termintreue beim Jobcenter Essen",
+     "Strengere Sanktionen sorgen für diszipliniertere Vorsprache",
+     "Unentschuldigtes Fehlen führt zu spürbaren Leistungskürzungen"
+    ]
+   },
+   "en": {
+    "title": "Jobcenter attendance rises in Essen following stricter rules",
+    "text": "Benefit recipients in Essen are missing scheduled appointments at the local Jobcenter far less frequently. The municipal agency attributes the improved attendance to tighter compliance rules and stricter financial sanctions for unexcused absences. Regular meetings are required to coordinate support measures and employment integration plans; repeat violations can trigger temporary benefit cuts.",
+    "why": "Bürgergeld recipients in Essen must strictly keep their scheduled appointments.",
+    "bullets": [
+     "Essen jobseekers show higher attendance at mandatory consultations",
+     "Turnout increased following tighter rules and stricter sanctions",
+     "Unexcused absences result in temporary cuts to welfare benefits"
+    ]
+   },
+   "tr": {
+    "title": "Essen'de işsizlerin Jobcenter randevularına katılımı arttı",
+    "text": "Essen'deki sosyal yardım alıcıları, yerel Jobcenter'ın belirlediği randevuları artık çok daha az oranda aksatıyor. Kent dairesi bu disiplini, kuralların sıkılaştırılmasına ve mazeretsiz katılmama durumunda daha katı mali yaptırımların getirilmesine bağlıyor. Düzenli görüşmeler, destek önlemlerinin ve iş piyasasına geçiş planlarının koordine edilmesi için şart. Tekrarlanan ihlallerde vatandaşların ödemelerinde geçici kesintiler yapılması riski bulunuyor.",
+    "why": "Essen'deki Bürgergeld (vatandaşlık ödeneği) alıcılarının belirlenen randevu tarihlerine kesinlikle uyması gerekiyor.",
+    "bullets": [
+     "Essen'deki işsizler zorunlu danışmanlık görüşmelerine daha sık gelmeye başladı",
+     "Katılım oranı, kuralların sertleştirilmesi ve cezai tedbirler sayesinde arttı",
+     "Mazeretsiz randevu iptali ödenek kesintisine yol açıyor"
+    ]
+   },
+   "ar": {
+    "title": "ارتفاع نسبة حضور العاطلين عن العمل لمواعيد مركز العمل Jobcenter في إيسن",
+    "text": "بات مستحقو المساعدات في إيسن أقل تغيباً عن المواعيد المحددة في مركز العمل المحلي Jobcenter. وتربط الدائرة البلدي الانضباط بتشديد القواعد وفرض عقوبات مالية أكثر صرامة في حال التخلف عن الحضور دون عذر مقبول. اللقاءات المنتظمة مطلوبة لتنسيق تدابير الدعم وخطط دخول سوق العمل. وفي حال تكرار المخالفات، يواجه المواطنون خطر تقليص المؤقت للمدفوعات.",
+    "why": "يجب على مستحقي إعانة Bürgergeld في إيسن الالتزام الصارم بمواعيد الزيارات المحددة.",
+    "bullets": [
+     "العاطلون عن العمل في إيسن باتوا يحضرون الاستشارات الإجبارية بشكل أكبر",
+     "ارتفعت نسبة الحضور على خلفية تشديد القواعد وإجراءات العقوبات",
+     "الغياب عن الموعد دون عذر مقبول يترتب عليه تخفيض الإعانة"
+    ]
+   },
+   "pl": {
+    "title": "Wzrost frekwencji bezrobotnych na wizytach w Jobcenter w Essen",
+    "text": "Osoby pobierające świadczenia w Essen znacznie rzadziej opuszczają wyznaczone wizyty w lokalnym Jobcenter. Miejski urzęd przypisuje tę dyscyplinę zaostrzeniu przepisów i wprowadzeniu surowszych sankcji finansowych za nieobecność bez usprawiedliwienia. Regularne spotkania są wymagane do uzgodnienia działań wspierających i planów wejścia na rynek pracy. W przypadku powtarzających się naruszeń obywatelom grozi tymczasowe obniżenie świadczeń.",
+    "why": "Osoby pobierające Bürgergeld w Essen muszą ściśle przestrzegać wyznaczonych terminów wizyt.",
+    "bullets": [
+     "Bezrobotni w Essen zaczęli częściej przychodzić na obowiązkowe konsultacje",
+     "Frekwencja wzrosła w obliczu zaostrzenia przepisów i środków karnych",
+     "Pominięcie wizyty bez usprawiedliwienia pociąga za sobą obniżenie świadczenia"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "b94d47b05eab47bc",
+  "city": "dortmund",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-v-dortmunde-buksuet-programma-po-sokrascheniyu-byurokratii-b94d",
+  "source": "Ruhr Nachrichten",
+  "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGp4V0RJMWIyQVlfY3dFdWZyS2FyZERkdnk4VTkxNzdLZHRxM0lSWWthRGJRX0xjRV9pb1B5d0I0UzNzX0hYYnBPU1NyYnl6TkxzLVVxcmR3YWRUcDNjRHZUOXgyV0NfeTR1Yms2ZWJlNGNrUnpYWXRvRDBjaU5lVFIxUFFwMGpIdUFkYmNZVnBoQS1xX3BxVE5kaUxkYk9TaXp5Wm1lM2IxRUhWazZuZEJlY05kQWMyQl9WdTZwdng3TjVhU1N0OVd3?oc=5",
+  "tags": [
+   "город",
+   "документы"
+  ],
+  "cat": "gorod",
+  "rank": 2,
+  "district": "",
+  "src_title": "Kalouti versprach 200 Initiativen gegen Bürokratie: Umgesetzt nach 12 Monaten ist eine - Ruhr Nachrichten",
+  "tr": {
+   "ru": {
+    "title": "В Дортмунде буксует программа по сокращению бюрократии",
+    "text": "В Дортмунде подвели предварительные итоги муниципальной программы по оптимизации административных процедур. Из двухсот заявленных мер по борьбе с бюрократическими барьерами за прошедший год была полностью реализована только одна. Представители местных властей ссылаются на сложные согласования и необходимость масштабной перестройки рабочих процессов. Горожане и предприниматели по-прежнему сталкиваются с долгими сроками оформления документов.",
+    "why": "Задержка реформ означает сохранение очередей и длительного ожидания при обращении в городские службы.",
+    "bullets": [
+     "В Дортмунде за год выполнили лишь одну меру против бюрократии из двухсот",
+     "Перевод административных услуг в цифру сталкивается с задержками",
+     "Жители и бизнес города продолжают тратить много времени на справки"
+    ]
+   },
+   "uk": {
+    "title": "У Дортмунді пробуксовує програма зі скорочення бюрократії",
+    "text": "У Дортмунді підбили попередні підсумки муніципальної програми з оптимізації адміністративних процедур. З двохсот заявлених заходів щодо подолання бюрократичних бар'єрів за минулий рік було повністю реалізовано лише один. Представники місцевої влади посилаються на складні узгодження та необхідність масштабної перебудови робочих процесів. Містяни та підприємці й надалі стикаються з тривалим очікуванням на оформлення документів.",
+    "why": "Затримка реформ означає збереження черг і тривалого очікування під час звернення до міських служб.",
+    "bullets": [
+     "У Дортмунді за рік виконали лише один захід проти бюрократії з двохсот",
+     "Цифровізація адміністративних послуг стикається зі значними затримками",
+     "Містяни та бізнес продовжують витрачати багато часу на довідки"
+    ]
+   },
+   "de": {
+    "title": "Bürokratieabbau in Dortmund kommt nur schleppend voran",
+    "text": "Dortmund zieht eine ernüchternde Zwischenbilanz bei der Entlastung von Verwaltungsprozessen. Von rund 200 geplanten Maßnahmen zum Bürokratieabbau wurde im vergangenen Jahr lediglich eine einzige vollständig umgesetzt. Die Stadtverwaltung verweist auf komplexe Abstimmungsprozesse und umfangreiche Umstrukturierungen im Verwaltungsalltag. Bürger und Unternehmen klagen weiterhin über lange Bearbeitungszeiten bei Behördenangelegenheiten.",
+    "why": "Verzögerungen bei der Reform bedeuten für Bürger und Betriebe weiterhin lange Wartezeiten bei städtischen Ämtern.",
+    "bullets": [
+     "Nur eine von 200 Maßnahmen zum Bürokratieabbau in Dortmund umgesetzt",
+     "Digitalisierung von Behördendiensten gerät ins Stocken",
+     "Bürger und Unternehmen warten weiterhin lange auf behördliche Bescheide"
+    ]
+   },
+   "en": {
+    "title": "Dortmund red-tape reduction drive stalls",
+    "text": "Dortmund has presented an interim assessment of its municipal campaign to streamline administrative procedures. Out of 200 proposed measures to cut red tape, only one was fully implemented over the past year. Local authorities cite complex coordination requirements and extensive structural overhauls. Residents and local businesses continue to face lengthy processing times for basic paperwork.",
+    "why": "Delayed reforms mean persistent queues and long waiting times at municipal offices.",
+    "bullets": [
+     "Dortmund implemented only one out of 200 red-tape measures within a year",
+     "Efforts to digitize administrative services face recurring setbacks",
+     "Residents and businesses continue to endure lengthy administrative delays"
+    ]
+   },
+   "tr": {
+    "title": "Dortmund'da bürokrasiyi azaltma programı tıkandı",
+    "text": "Dortmund'da idari prosedürlerin optimize edilmesine yönelik belediye programının ön sonuçları açıklandı. Bürokrasi engelleriyle mücadele için beyan edilen iki yüz önlemden geçen yıl sadece bir tanesi tamamen hayata geçirildi. Yerel yetkililer, karmaşık onay süreçlerine ve iş süreçlerinin kapsamlı bir şekilde yeniden yapılandırılması gerektiğine işaret ediyor. Kent sakinleri ve girişimciler evrak işlerinde hâlâ uzun süreler beklemek zorunda kalıyor.",
+    "why": "Reformlardaki gecikme, belediye birimlerine başvurulduğunda kuyrukların ve uzun bekleme sürelerinin devam edeceği anlamına geliyor.",
+    "bullets": [
+     "Dortmund'da bürokrasiye karşı duyurulan ikiyüz tedbirden sadece biri bir yılda uygulandı",
+     "İdari hizmetlerin dijitalleştirilmesi gecikmelerle karşılaşıyor",
+     "Şehir sakinleri ve işletmeler belge almak için hala çok zaman harcıyor"
+    ]
+   },
+   "ar": {
+    "title": "تعثر برنامج تقليص البيروقراطية في دورتموند",
+    "text": "استعرضت مدينة دورتموند النتائج الأولية لبرنامجها البلدي لتحسين الإجراءات الإدارية. من بين مئتي تدبير مُعلن لمكافحة العوائق البيروقراطية، تم تنفيذ إجراء واحد بالكامل خلال العام الماضي. ويشير ممثلو السلطات المحلية إلى تعقيد الموافقات وضرورة إعادة هيكلة عمليات العمل بشكل شامل. وما زال المواطنون ورواد الأعمال يواجهون مدد انتظار طويلة في إنجاز الأوراق.",
+    "why": "التأخير في الإصلاحات يعني استمرار طوابير الانتظار والفترات الطويلة عند مراجعة الدوائر البلدية.",
+    "bullets": [
+     "تنفيذ إجراء واحد فقط ضد البيروقراطية من أصل مئتين في دورتموند خلال عام",
+     "تحويل الخدمات الإدارية إلى الشكل الرقمي يواجه تأخيرات",
+     "سكان المدينة وشركاتها ما زالوا يستهلكون وقتاً طويلاً للحصول على المعاملات"
+    ]
+   },
+   "pl": {
+    "title": "W Dortmundzie grzęźnie program redukcji biurokracji",
+    "text": "W Dortmundzie podsumowano wstępne wyniki miejskiego programu optymalizacji procedur administracyjnych. Z dwustu zapowiedzianych środków walki z barierami biurokratycznymi w minionym roku w pełni zrealizowano tylko jeden. Przedstawiciele lokalnych władz powołują się na skomplikowane uzgodnienia i konieczność gruntownej przebudowy procesów roboczych. Mieszkańcy i przedsiębiorcу nadal napotykają długie terminy załatwiania dokumentów.",
+    "why": "Opóźnienie reform oznacza utrzymanie kolejek i długiego oczekiwania przy zgłaszaniu się do służb miejskich.",
+    "bullets": [
+     "W Dortmundzie w ciągu roku wykonano tylko jeden środek przeciw biurokracji z dwustu",
+     "Cyfryzacja usług administracyjnych napotyka opóźnienia",
+     "Mieszkańci i biznes miasta nadal tracą dużo czasu na załatwianie zaświadczeń"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c6787151d82eec87",
+  "city": "bremen",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-na-kryshe-bunkera-v-bremene-postroyat-kvartiry-s-terrasami-c678",
+  "source": "Weser Kurier",
+  "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY2UzZnc2V09ZYmhkdkNWWnNlT1dKU0JVejhsekJyX3pQdm1PY2I1WmdyWmJZS0I2T19NN2ZKakpvbHk3ZzlMRzA4RTJmTl9IaGhXYW9aLTdFMVpzYmFSQTBXWHVjMjBLbzItdWhkYk5SWUJyYVhsQzEtUmRuZ0Z2SEpnSUhWalN1Vk9SREpkaTNQTnU4cENKYzRIeVU2dTFJZGpMSDlkdzU4MnpkaGs3RUI1c2VQMjhLUXdkSEpid0Y5Tlpaa3hOM096YzNWd1pEc0ZvSXY0aVNGQUIxOU5hczh3?oc=5",
+  "tags": [
+   "жильё",
+   "город"
+  ],
+  "cat": "zhilye",
+  "rank": 2,
+  "district": "",
+  "src_title": "Bremen: Ein Unternehmer baut auf einem Bunker Wohnungen mit Terrassen - Weser Kurier",
+  "tr": {
+   "ru": {
+    "title": "На крыше бункера в Бремене построят квартиры с террасами",
+    "text": "В Бремене запустили необычный строительный проект по надстройке жилых помещений на крыше старого бункера. Местный застройщик использует массивное историческое сооружение как основу для создания современных квартир с террасами. Такой подход позволяет развивать городскую среду без необходимости выделения новых земельных участков под застройку. Проект призван частично удовлетворить растущий спрос на качественное жилье в городе.",
+    "why": "Проект демонстрирует новые способы создания жилья в Бремене в условиях дефицита свободной земли.",
+    "bullets": [
+     "На историческом бункере в Бремене возведут жилые квартиры с террасами",
+     "Проект решает проблему нехватки свободной земли под застройку",
+     "Строительство расширит предложение нового жилья в черте города"
+    ]
+   },
+   "uk": {
+    "title": "На даху бункера в Бремені зведуть квартири з терасами",
+    "text": "У Бремені запустили незвичний будівельний проєкт із надбудови житлових приміщень на даху старого бункера. Місцевий забудовник використовує масивну історичну споруду як основу для створення сучасних квартир із терасами. Такий підхід дає змогу розвивати міське середовище без виділення нових земельних ділянок під забудову. Проєкт покликаний частково задовольнити зростаючий попит на якісне житло в місті.",
+    "why": "Проєкт демонструє нові способи створення житла в Бремені в умовах дефіциту вільної землі.",
+    "bullets": [
+     "На історичному бункері в Бремені звівши житлові квартири з терасами",
+     "Проєкт вирішує проблему браку вільних земельних ділянок",
+     "Будівництво розширить пропозицію нового житла в межах міста"
+    ]
+   },
+   "de": {
+    "title": "Bremen: Terrassenwohnungen auf historischem Hochbunker geplant",
+    "text": "In Bremen entsteht ein ungewöhnliches Wohnbauprojekt auf dem Dach eines Weltkriegsbunkers. Ein örtlicher Projektentwickler nutzt das massive historische Bauwerk als Fundament für moderne Wohnungen mit Terrassen. Dieses Konzept ermöglicht Innenverdichtung, ohne zusätzliche Freiflächen im Stadtgebiet zu versiegeln. Das Vorhaben soll zusätzlichen Wohnraum auf dem stark nachgefragten Bremer Immobilienmarkt schaffen.",
+    "why": "Das Projekt zeigt innovative Wege zur Wohnraumschaffung in Bremen bei knappen Flächenpotenzialen.",
+    "bullets": [
+     "Wohnungen mit Terrassen entstehen auf historischem Hochbunker in Bremen",
+     "Projekt begegnet dem Flächenmangel durch gezielte Nachverdichtung",
+     "Zusätzlicher moderner Wohnraum entsteht direkt im Stadtgebiet"
+    ]
+   },
+   "en": {
+    "title": "Bunker rooftop in Bremen to feature terrace apartments",
+    "text": "Bremen has launched an unconventional residential development project adding apartments atop an old bunker. A local developer is using the massive historic structure as a base to build modern apartments featuring terraces. This infill development approach allows urban densification without claiming scarce greenfield sites. The project aims to help meet growing demand for quality housing within the city.",
+    "why": "The project illustrates innovative ways to create housing in Bremen amid acute land shortages.",
+    "bullets": [
+     "Terrace apartments to be constructed atop a historic bunker in Bremen",
+     "Development tackles land scarcity through urban rooftop densification",
+     "Project expands new housing availability within city boundaries"
+    ]
+   },
+   "tr": {
+    "title": "Bremen'de sığınak çatısına teraslı daireler inşa edilecek",
+    "text": "Bremen'de eski bir sığınağın çatısına konut inşa edilmesini öngören sıra dışı bir yapı projesi başlatıldı. Yerel yatırımcı, masif tarihsel yapıyı teraslı modern daireler yaratmak için bir temel olarak kullanıyor. Bu yaklaşım, yeni arsa tahsis etmeye gerek kalmadan kentsel çevrenin geliştirilmesine olanak tanıyor. Proje, kentteki kaliteli konutlara yönelik artan talebi kısmen karşılamayı amaçlıyor.",
+    "why": "Proje, Bremen'de boş arsa kıtlığı koşullarında yeni konut üretmenin yenilikçi yollarını gösteriyor.",
+    "bullets": [
+     "Bremen'deki tarihi sığınağın üzerine konut daireleri inşa edilecek",
+     "Proje, inşaat için boş arsa eksikliği sorununa çözüm getiriyor",
+     "İnşaat, şehir içindeki yeni konut arzını genişletecek"
+    ]
+   },
+   "ar": {
+    "title": "بناء شقق بشرفات على سطح ملجأ في بريمن",
+    "text": "أُطلق في بريمن مشروع بناء غير معتاد يتمثل في إقامة وحدات سكنية على سطح ملجأ قديم. ويستخدم المطور المحلي المبنى التاريخي الضخم أساساً لإنشاء شقق حديثة مزودة بشرفات. يتيح هذا النهج تطوير البيئة الحضرية دون الحاجة إلى تخصيص أراضٍ جديدة للبناء. ويهدف المشروع إلى تلبية الطلب المتزايد على السكن الراقي في المدينة جزئياً.",
+    "why": "يُظهر المشروع طرقاً جديدة لإنشاء مساكن في بريمن في ظل شح الأراضي الفراغة.",
+    "bullets": [
+     "سيتم بناء شقق سكنية فوق ملجأ تاريخي في بريمن",
+     "المרויع يعالج مشكلة نقص الأراضي الفراغة المخصصة للبناء",
+     "سيهدف البناء إلى توسيع عرض المساكن الجديدة داخل حدود المدينة"
+    ]
+   },
+   "pl": {
+    "title": "Na dachu schronu w Bremie powstaną mieszkania z tarasami",
+    "text": "W Bremie uruchomiono nietypowy projekt budowlany polegający na nadbudowie pomieszczeń mieszkalnych na dachu starego schronu. Lokalny deweloper wykorzystuje Masywną historyczną strukturę jako bazę do stworzenia nowoczesnych mieszkań z tarasami. Takie podejście pozwala na rozwój środowiska miejskiego bez konieczności wydzielania nowych gruntów pod zabudowę. Projekt ma na celu częściowe zaspokojenie rosnącego popytu na dobrej jakości mieszkania w mieście.",
+    "why": "Projekt demonstruje nowe sposoby tworzenia mieszkań w Bremie w warunkach niedoboru wolnych gruntów.",
+    "bullets": [
+     "Na historycznym schronie w Bremie powstaną mieszkania mieszkalne z tarasami",
+     "Projekt rozwiązuje problem braku wolnych gruntów pod zabudowę",
+     "Budowa poszerzy ofertę nowych mieszkań w granicach miasta"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "6d41daec271bc9c4",
+  "city": "bremen",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-pyat-prazdnichnyh-dney-vypadut-na-vyhodnye-v-bremene-6d41",
+  "source": "buten un binnen",
+  "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGk4bGE5VzI2MEhINFc2OE9CMDdSWnZ0ME4xX2Q2dzhIV0N1c1pVa0tuWGhMU1lzT2d2VmJGZ3IwdmllRlBmU1paNFZFSTF4SFlPNDBqRy0yYXJjak1rQzBzM2UzMEN2R3JlVDJIb2xOQTlKa3FOdHZLamdJQUxzZzJWbTZDX043R0JhYg?oc=5",
+  "tags": [
+   "работа",
+   "общество"
+  ],
+  "cat": "rabota",
+  "rank": 3,
+  "district": "",
+  "src_title": "Pech für Bremer Arbeitnehmer: 5 Feiertage fallen 2027 aufs Wochenende - buten un binnen",
+  "tr": {
+   "ru": {
+    "title": "Пять праздничных дней выпадут на выходные в Бремене",
+    "text": "В Бремене пять официальных государственных праздников приходятся на субботу и воскресенье. В Германии выходные, совпавшие с праздничными датами, не компенсируются дополнительными нерабочими днями среди недели. В результате наёмные работники федеральной земли получат меньше свободного времени по сравнению с другими годами. Эксперты по трудовому праву советуют сотрудникам заранее выстраивать отпуска вокруг оставшихся праздников.",
+    "why": "Жителям Бремена стоит внимательнее подойти к планированию отпусков в этом году.",
+    "bullets": [
+     "Пять официальных праздников в Бремене совпали с субботами и воскресеньями",
+     "Перенос выпавших на выходные праздников законом не предусмотрен",
+     "Работникам рекомендуют заранее планировать график отпусков"
+    ]
+   },
+   "uk": {
+    "title": "П'ять святкових днів випадуть на вихідні в Бремені",
+    "text": "У Бремені п'ять офіційних державних свят припадають на суботу та неділю. У Німеччині вихідні, які збіглися зі святковими датами, не компенсуються додатковими неробочими днями серед тижня. У результаті наймані працівники федеральної землі матимуть менше вільного часу порівняно з іншими роками. Експерти з трудового права радять завчасно планувати відпустки з урахуванням решти свят.",
+    "why": "Жителям Бремена варто уважніше підійти до планування відпусток цього року.",
+    "bullets": [
+     "П'ять офіційних свят у Бремені припали на суботу та неділю",
+     "Перенесення святкових днів на робочі законодавством не передбачено",
+     "Працівникам радять завчасно планувати дні відпустки"
+    ]
+   },
+   "de": {
+    "title": "Ungünstige Feiertagslage: Fünf Feiertage fallen in Bremen aufs Wochenende",
+    "text": "In Bremen fallen in diesem Jahr gleich fünf gesetzliche Feiertage auf einen Samstag oder Sonntag. Da das deutsche Arbeitsrecht keinen Ausgleich für feiertagsgleiche Wochenenden vorsieht, entgehen Beschäftigten im Bundesland willkommene Brückentage und arbeitsfreie Tage unter der Woche. Arbeitsrechtler empfehlen Arbeitnehmern, ihren Erholungsurlaub rund um die verbleibenden Feiertage frühzeitig zu planen.",
+    "why": "Bremens Beschäftigte sollten ihre Urlaubsplanung in diesem Jahr besonders vorausschauend gestalten.",
+    "bullets": [
+     "Fünf gesetzliche Feiertage fallen in Bremen auf Samstag oder Sonntag",
+     "Kein gesetzlicher Nachholtag bei Feiertagen am Wochenende",
+     "Frühzeitige Abstimmung von Urlaubstagen und Brückentagen ratsam"
+    ]
+   },
+   "en": {
+    "title": "Unfavourable calendar: Five public holidays fall on weekends in Bremen",
+    "text": "In Bremen, five official statutory holidays fall on Saturdays and Sundays this year. Under German law, holidays that coincide with weekends are not compensated with substitute days off during the workweek. Consequently, employees in the federal state will enjoy fewer days off than in previous years. Employment experts advise workers to plan their annual leave around the remaining holidays well in advance.",
+    "why": "Bremen residents should take a strategic approach to annual leave planning this year.",
+    "bullets": [
+     "Five statutory holidays in Bremen coincide with Saturdays and Sundays",
+     "German law provides no compensatory weekdays off for weekend holidays",
+     "Employees are advised to coordinate holiday and bridge-day schedules early"
+    ]
+   },
+   "tr": {
+    "title": "Bremen'de beş resmi tatil hafta sonuna denk geliyor",
+    "text": "Bremen'de beş resmi devlet tatili cumartesi ve pazar günlerine rastlıyor. Almanya'da tatil günleriyle çakışan hafta sonları, hafta içinde ek tatil günleriyle telafi edilmiyor. Sonuç olarak, bu federal eyaletteki çalışanlar diğer yıllara kıyasla daha az boş zaman elde edecek. İş hukuku uzmanları, çalışanlara tatillerini kalan tatil günlerine göre önceden planlamalarını tavsiye ediyor.",
+    "why": "Bremen sakinlerinin bu yıl tatil planlamalarına daha dikkatli yaklaşmasında fayda var.",
+    "bullets": [
+     "Bremen'deki beş resmi tatil cumartesi ve pazar günleriyle çakıştı",
+     "Hafta sonuna denk gelen tatillerin kaydırılması kanunen öngörülmüyor",
+     "Çalışanlara tatil programlarını önceden planlamaları tavsiye ediliyor"
+    ]
+   },
+   "ar": {
+    "title": "خمس عطلات رسمية تصادف عطلة نهاية الأسبوع في بريمن",
+    "text": "تصادف خمس عطلات رسمية حكومية في بريمن يومي السبت والأحد. في ألمانيا، لا يتم تعويض عطلات نهاية الأسبوع التي تتزامن مع تواريخ العطل بأيام راحة إضافية خلال الأسبوع. ونتيجة لذلك، سيحصل الموظفون في هذه الولاية الاتحادية على وقت فراغ أقل مقارنة بالسنوات الأخرى. ينصح خبراء قانون العمل الموظفين بالتخطيط المسبق لإجازاتهم حول العطلات المتبقية.",
+    "why": "يجدر بسكان بريمن التعامل بحذر أكبر مع تخطيط إجازاتهم هذا العام.",
+    "bullets": [
+     "خمس عطلات رسمية في بريمن تتزامن مع يومي السبت والأحد",
+     "لا ينص القانون على ترحيل العطلات الواقعة في نهاية الأسبوع",
+     "يُُنصح الموظفون بالتخطيط لجدول الإجازات مسبقاً"
+    ]
+   },
+   "pl": {
+    "title": "Pięć dni świątecznych w Bremie wypada w weekend",
+    "text": "W Bremie pięć oficjalnych świąt państwowych przypada na sobotę i niedzielę. W Niemczech weekendy zbiegające się z dniami świątecznymi nie są rekompensowane dodatkowymi dniami wolnymi w ciągu tygodnia. W rezultacie pracownicy tego kraju związkowego otrzymają mniej czasu wolnego w porównaniu do innych lat. Eksperti prawa pracy radzą pracownikom wcześniejsze zaplanowanie urlopów wokół pozostałych świąt.",
+    "why": "Mieszkańcy Bremy powinni uważniej podejść do planowania urlopów w tym roku.",
+    "bullets": [
+     "Pięć oficjalnych świąt w Bremie pokryło się z sobotami i niedzielami",
+     "Przeniesienie świąt wypadających w weekend nie jest przewidziane przez prawo",
+     "Pracownikom zaleca się wcześniejsze zaplanowanie grafik urlopowych"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c97d840be6481310",
+  "city": "dresden",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-v-aeroportah-drezdena-i-leyptsiga-gotovyat-izmeneniya-dlya-passazhirov-c97d",
+  "source": "LVZ - Leipziger Volkszeitung",
+  "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOVl5am5oZGloY3V2V0QxLXV0bkxoOVlDejJ5Tm9neG5jdTNteEpRa0IxbmEwbTZIajdsUGhqZG9OcVNfTl9Ia1VMc2IwbnZ0TEl4QnNqUWNZM3ZxTmh2YlkyTFFBN0xxRGJmSEZ3aG1ZQkFzc3Z3WHRpSU9DNG5uZzlucHhmX1dPd1hlZTJQenoxTERxNzlGTWxFb1dLcmlTTEJKVG5qT21JNVNHeEMxMEU2eEJFaDZTZFZTOTgtN3pmNHNtZkxzWE1vQmFNRFFfQlpFSi1DUk5weXktZkF3ZGM1T0HSAYACQVVfeXFMTVl1SU5pVzBrczBJNUdmUEg0VFU1THBvOEc3dUVBenhuYk90MndYOGNLUnRUNGdja1dnSVVCNzVBNUpkMmpQRUtSY1IteFFPTS1XNTdORUNvU0ZpZXJBNzl2RkZ0TExNRHMwVllZY181bndVeXpBN3k4TktUSDR1WlFGWl8xV2xMU2tSek5fNUhGLTFnZ2lpdU5Tb3VnalpPVTZjOUwyR21FUUlERnUxcVZZeE1fVF9VU2k2ZkZ3bXV5c1VmNFZBMGFzbWtZOGJlUXBlaHQ0dkVreFhRcWRPRDRjUk5sZ0lwT1pjaXQzakRTdDd0ZEFkQXk4TzhPQjY3aA?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Pläne für Flughäfen Leipzig/Halle und Dresden: Was müssen Reisende hinnehmen? - LVZ - Leipziger Volkszeitung",
+  "tr": {
+   "ru": {
+    "title": "В аэропортах Дрездена и Лейпцига готовят изменения для пассажиров",
+    "text": "Руководство региональных аэропортов Дрездена и Лейпциг/Галле пересматривает сетку рейсов и условия обслуживания. Авиакомпании оптимизируют направления из-за повышения сборов и высоких эксплуатационных затрат в воздушных гаванях востока Германии. Власти Саксонии ведут переговоры с перевозчиками ради сохранения прямого сообщения с крупными европейскими городами. Путешественникам рекомендуют отслеживать изменения в весенне-летнем расписании.",
+    "why": "Сокращение маршрутов может повлиять на планы дрезденцев на отпуск и рабочие поездки.",
+    "bullets": [
+     "Аэропорты Дрездена и Лейпцига корректируют расписание авиарейсов",
+     "Авиакомпании пересматривают маршруты из-за роста аэропортовых сборов",
+     "Пассажирам рекомендуют заранее проверять наличие прямых рейсов"
+    ]
+   },
+   "uk": {
+    "title": "В аеропортах Дрездена та Лейпцига готують зміни для пасажирів",
+    "text": "Керівництво регіональних аеропортів Дрездена та Лейпциг/Галле переглядає розклад рейсів та умови обслуговування. Авіакомпанії оптимізують напрямки через підвищення зборів і високі експлуатаційні витрати в аеропортах на сході Німеччини. Влада Саксонії веде переговори з перевізниками задля збереження прямого сполучення з великими європейськими містами. Мандрівникам радять стежити за змінами у весняно-літньому розкладі.",
+    "why": "Скорочення маршрутів може вплинути на плани дрезденців щодо відпусток та ділових поїздок.",
+    "bullets": [
+     "Аеропорти Дрездена та Лейпцига коригують розклад рейсів",
+     "Авіакомпанії переглядають маршрути через зростання зборів",
+     "Пасажирам рекомендують заздалегідь перевіряти прямі сполучення"
+    ]
+   },
+   "de": {
+    "title": "Flughäfen Dresden und Leipzig/Halle: Änderungen für Passagiere erwartet",
+    "text": "Die mitteldeutschen Flughäfen Dresden und Leipzig/Halle stehen vor Anpassungen im Flugplan und Serviceangebot. Mehrere Fluggesellschaften streichen oder reduzieren Routen infolge steigender Standortkosten und Gebühren an den ostdeutschen Airports. Die sächsische Landespolitik verhandelt mit den Airlines, um wichtige Direktverbindungen zu europäischen Drehkreuzen zu sichern. Reisende sollten den kommenden Sommerflugplan aufmerksam verfolgen.",
+    "why": "Flugstreichungen könnten Urlaubs- und Geschäftsreisen ab Dresden und Leipzig erschweren.",
+    "bullets": [
+     "Airports Dresden und Leipzig/Halle vor Anpassungen im Flugplan",
+     "Airlines straffen Angebot wegen gestiegener Entgelte und Standortkosten",
+     "Passagiere sollten Direktverbindungen frühzeitig vor Reiseantritt prüfen"
+    ]
+   },
+   "en": {
+    "title": "Dresden and Leipzig airports face passenger service changes",
+    "text": "Management at regional hubs Dresden and Leipzig/Halle is reviewing flight networks and passenger service offerings. Airlines are scaling back routes in response to higher aviation levies and elevated operating costs across eastern German gateways. Saxon state officials are in talks with carriers to preserve key direct connections to major European cities. Travelers are advised to closely follow adjustments to the upcoming seasonal flight schedule.",
+    "why": "Route reductions may disrupt holiday and business travel plans for local passengers.",
+    "bullets": [
+     "Dresden and Leipzig/Halle airports adjust flight timetables",
+     "Airlines rethink routes over rising operating and airport charges",
+     "Passengers advised to check direct flight availability early"
+    ]
+   },
+   "tr": {
+    "title": "Dresden ve Leipzig havalimanlarında yolcular için değişiklikler hazırlanıyor",
+    "text": "Dresden ve Leipzig/Halle bölgesel havalimanlarının yönetimi, uçuş ağını ve hizmet koşullarını yeniden gözden geçiriyor. Havayolu şirketleri, Almanya'nın doğusundaki hava limanlarındaki yüksek harçlar ve işletme maliyetleri nedeniyle rotaları optimize ediyor. Saksonya yetkilileri, büyük Avrupa şehirleriyle doğrudan uçuş bağlantısını korumak amacıyla taşıyıcılarla müzakereler yürütüyor. Seyahat edenlerin ilkbahar-yaz tarifesindeki değişiklikleri takip etmeleri öneriliyor.",
+    "why": "Güzergâhların kısılması Dresdenlilerin tatil ve iş seyahati planlarını etkileyebilir.",
+    "bullets": [
+     "Dresden ve Leipzig havalimanları uçuş programlarını güncelliyor",
+     "Havayolları, artan havalimanı harçları nedeniyle rotaları yeniden düzenliyor",
+     "Yolculara doğrudan uçuşların varlığını önceden kontrol etmeleri tavsiye ediliyor"
+    ]
+   },
+   "ar": {
+    "title": "تعديلات قادمة للمسافرين في مطاري درسدن وليبزيغ",
+    "text": "تعيد إدارة مطاري درسدن وليبزيغ/هاله الإقليميين النظر في جدول رحلات الطيران وظروف الخدمة. تعمل شركات الطيران على تحسين مساراتها بسبب ارتفاع الرسوم وتكاليف التشغيل المرتفعة في مطارات شرق ألمانيا. تجري السلطات في ولاية ساكسونيا مفاوضات مع شركات النقل للحفاظ على الرحلات المباشرة مع المدن الأوروبية الكبرى. ويُنصح المسافرون بمتابعة التغييرات في جدول رحلات موسم الربيع والصيف.",
+    "why": "قد تؤثر تقليص الخطوط على خطط سكان درسدن للإجازات ورحلات العمل.",
+    "bullets": [
+     "مطارا درسدن وليبزيغ يعدلان جدول رحلات الطيران",
+     "شركات الطيران تعيد النظر في مساراتها بسبب زيادة رسوم المطارات",
+     "يُُنصح المسافرون بالتحقق مسبقاً من توفر الرحلات المباشرة"
+    ]
+   },
+   "pl": {
+    "title": "Zmiany dla pasażerów na lotniskach w Dreźnie i Lipsku",
+    "text": "Kierownictwo regionalnych lotnisk w Dreźnie i Lipsku/Halle weryfikuje siatkę połączeń oraz warunki obsługi. Linie lotnicze optymalizują kierunki z powodu rosnących opłat i wysokich kosztów operacyjnych w portach lotniczych wschodnich Niemiec. Władze Saksonii prowadzą rozmowy z przewoźnikami w celu zachowania bezpośrednich połączeń z dużymi miastami europejskimi. Podróżnym zaleca się śledzenie zmian w rozkładzie wiosenno-letnim.",
+    "why": "Ograniczenie połączeń może wpłynąć na plany urlopowe i służbowe mieszkańców Drezna.",
+    "bullets": [
+     "Lotniska w Dreźnie i Lipsku korygują rozkład lotów",
+     "Linie lotnicze weryfikują trasy z powodu wzrostu opłat lotniskowych",
+     "Pasażerom zaleca się wcześniejsze sprawdzanie dostępności połączeń bezpośrednich"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "a13f2ef2620d4db4",
+  "city": "dresden",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-leyptsig-voshel-v-desyatku-gorodov-germanii-po-chislu-graffiti-a13f",
+  "source": "n-tv.de",
+  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1RTc2VCMXIzNDh5R3F6emxkZVZpQ2FPQkhuWXlUUGR4VTR4dkl1cDJaNjlxSG9YYVg5bDhrd3UtR2VQUF9XYUF3d3hVUkdqYmtnRF8xRmNjS2xOdGZBMTBsU2xjNlBPLURuUzZ2bkZqRXg4MDBZelVFT2dXMk1qMHp3Q2tzSW5BRnA3MTlHR1NRMVV2RTlPN0tCQm9zZHJiNzBITnprSQ?oc=5",
+  "tags": [
+   "город",
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "",
+  "src_title": "Sachsen: Graffiti-Delikte: Leipzig und Dresden unter Top 10 - n-tv.de",
+  "tr": {
+   "ru": {
+    "title": "Лейпциг вошел в десятку городов Германии по числу граффити",
+    "text": "Лейпциг занял место в первой десятке немецких городов с наибольшим количеством зарегистрированных правонарушений из-за граффити. Городские службы и транспортные компании регулярно тратят средства на удаление несанкционированных рисунков и надписей. Ущерб общественной и частной собственности исчисляется миллионами евро в год. Полиция и администрация планируют усилить профилактические меры и наблюдение в пострадавших кварталах.",
+    "why": "Жителям стоит ожидать более строгого контроля в районах с частыми случаями вандализма.",
+    "bullets": [
+     "Лейпциг попал в десятку лидеров Германии по случаям нелегальных граффити",
+     "Ущерб городскому имуществу и транспорту достигает крупных сумм",
+     "Власти города намерены усилить надзор и меры профилактики вандализма"
+    ]
+   },
+   "uk": {
+    "title": "Лейпциг увійшов до десятки міст Німеччини за кількістю графіті",
+    "text": "Лейпциг потрапив до першої десятки німецьких міст із найбільшою кількістю зареєстрованих правопорушень через графіті. Комунальні служби та транспортні підприємства щороку витрачають значні кошти на ліквідацію несанкціонованих написів і малюнків. Збитки для громадського та приватного майна обчислюються мільйонами євро. Поліція та мерія планують посилити профілактичні заходи й спостереження в найбільш постраждалих районах.",
+    "why": "Жителям варто очікувати суворішого контролю в районах із частими випадками вандалізму.",
+    "bullets": [
+     "Лейпциг увійшов до топ-10 міст Німеччини за кількістю нелегальних графіті",
+     "Збитки для міської інфраструктури та транспорту сягають мільйонів євро",
+     "Міська влада планує посилити нагляд і профілактику вандалізму"
+    ]
+   },
+   "de": {
+    "title": "Graffiti-Schwerpunkt: Leipzig gehört bundesweit zu den Top 10",
+    "text": "Leipzig zählt zu den zehn deutschen Städten mit den meisten polizeilich erfassten Graffiti-Straftaten. Stadtreinigung, Verkehrsbetriebe und Immobilieneigentümer investieren jährlich erhebliche Summen, um illegale Schmierereien und Tags zu entfernen. Die Schäden an öffentlichem und privatem Eigentum gehen in die Millionen. Stadt und Polizei wollen nun die Prävention und Kontrollen in besonders betroffenen Stadtteilen verstärken.",
+    "why": "Anwohner in betroffenen Stadtvierteln müssen sich auf verstärkte Kontrollen und Polizeipräsenz einstellen.",
+    "bullets": [
+     "Leipzig rangiert bundesweit unter den Top 10 bei Graffiti-Delikten",
+     "Schäden an Gebäuden und Verkehrsmitteln in Millionenhöhe",
+     "Behörden planen verstärkte Überwachung und Präventionsmaßnahmen"
+    ]
+   },
+   "en": {
+    "title": "Leipzig ranks among Germany's top ten cities for illegal graffiti",
+    "text": "Leipzig has been ranked among the top ten German cities for recorded graffiti offences. Municipal services, local transit operators, and private property owners spend heavily each year to remove unauthorized tags and murals. Annual damages to public and private infrastructure reach millions of euros. Police and city officials plan to step up prevention programs and surveillance in heavily affected neighbourhoods.",
+    "why": "Residents can expect increased surveillance in areas hit hardest by property vandalism.",
+    "bullets": [
+     "Leipzig enters Germany's top ten for illegal graffiti offences",
+     "Property and transit damage totals millions of euros annually",
+     "City authorities and police aim to ramp up monitoring and prevention"
+    ]
+   },
+   "tr": {
+    "title": "Leipzig, Almanya'nın en çok grafiti görülen ilk on şehri arasına girdi",
+    "text": "Leipzig, yasadışı grafiti nedeniyle en çok kayıtlı suçun işlendiği Alman şehirleri arasında ilk ona girdi. Belediye birimleri ve toplu taşıma şirketleri, izinsiz çizimlerin ve yazıların temizlenmesi için düzenli olarak bütçe ayırıyor. Kamu ve özel mülkiyete verilen zararın yılda milyonlarca euroyu bulduğu belirtiliyor. Polis ve idare, etkilenen mahallelerde önleyici tedbirleri ve gözetimi artırmayı planlıyor.",
+    "why": "Sokak sanatının ve vandalizmin yaygın olduğu mahallelerde sakinleri daha sıkı kontroller bekleyebilir.",
+    "bullets": [
+     "Leipzig, yasadışı grafiti vakalarında Almanya'nın ilk onunda yer aldı",
+     "Belediye mülkiyetine ve ulaşıma verilen zarar büyük miktarlara ulaşıyor",
+     "Kent yönetimi gözetimi ve vandalizmle mücadele önlemlerini artırmayı hedefliyor"
+    ]
+   },
+   "ar": {
+    "title": "ليبزيغ تدخل ضمن المدن العشر الأوائل في ألمانيا بعدد رسومات الغرايتي",
+    "text": "دخلت مدينة ليبزيغ قائمة المدن الألمانية العشر الأولى التي تسجل أكبر عدد من المخالفات المرتبطة بالكتابة على الجدران (غرافيتي). تنفق الجهات البلدية وشركات النقل أموالاً باستمرار لإزالة الرسومات والكتابات غير المصرح بها. ويُقدر حجم الأضرار التي تلحق بالممتلكات العامة والخاصة بملايين اليوروهات سنوياً. وتعتزم الشرطة والإدارة تعزيز التدابير الوقائية والمراقبة في الأحياء المتضررة.",
+    "why": "يتعين على السكان توقع رقابة أشد صرامة في الأحياء التي تشهد حالات متكررة من التخريب.",
+    "bullets": [
+     "ليبزيغ دخلت قائمة المدن العشر الأوائل في ألمانيا لحالات الغرايتي غير القانونية",
+     "الخسائر المادية التي تلحق بممتلكات المدينة ووسائل النقل تصل إلى مبالغ طائلة",
+     "سلطات المدينة تعتزم تعزيز الرقابة والتدابير الوقائية ضد أعمال التخريب"
+    ]
+   },
+   "pl": {
+    "title": "Lipsk w pierwszej dziesiątce niemieckich miast pod względem liczby graffiti",
+    "text": "Lipsk znalazł się w pierwszej dziesiątce niemieckich miast z największą liczbą zarejestrowanych wykępów z powodu graffiti. Służby miejskie i firmy transportowe regularnie przeznaczają środki na usuwanie nielegalnych rysunków i napisów. Szacowane szkody w mieniu publicznym i prywatnym sięgają milionów euro rocznie. Policja i administracja planują wzmocnienie środków zapobiegawczych oraz nadzoru w poszkodowanych dzielnicach.",
+    "why": "Mieszkańci powinni spodziewać się surowszej kontroli w rejonach z częstymi przypadkami wandalizmu.",
+    "bullets": [
+     "Lipsk trafił do czołowej dziesiątki Niemiec pod względem przypadków nielegalnego graffiti",
+     "Szkody w mieniu miejskim i transporcie osiągają duże kwoty",
+     "Władze miasta zamierzają zintensyfikować nadzór i działania zapobiegające wandalizmowi"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "be91d8e267527f8d",
+  "city": "leipzig",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-poezda-re10-mezhdu-leyptsigom-i-kotbusom-hodyat-s-pereboyami-be91",
+  "source": "Lausitzer Rundschau",
+  "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaVlMeEl3b0FEV3A1WTNVV3RySVctbnBjWWMwek0zTUh1MXpqSFdSWXJNU3FINURpUi1zd193SlkxYXU0SXBQdlM0eGV0elpFbG85RDdHZnNJMEtsNVNrNGFZMXF2dkZkUHVhRmRmMlhfUWhURzJsTzBMZlhjSGNsTmdjRGJKQlNnTWlsa0NBU0tvckVJTmJwekJCQTRfSzAwM1NBSFBZN2dJWko2TWtuend5c1pIV3BudFA3MktRdU9QMTJGeUpUVlNxVQ?oc=5",
+  "tags": [
+   "транспорт"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Bahn bei Guben: Ausfälle bei RE10 zum Jahresanfang, das müssen Reisende wissen - Lausitzer Rundschau",
+  "tr": {
+   "ru": {
+    "title": "Поезда RE10 между Лейпцигом и Котбусом ходят с перебоями",
+    "text": "На железнодорожной линии регионального экспресса RE10, связывающего Лейпциг и Бранденбург, в начале года происходят отмены поездов. Железнодорожный перевозчик предупредил о сбоях в расписании на отдельных перегонах из-за технических сложностей. Пассажирам рекомендуется заблаговременно уточнять актуальное движение составов на вокзалах и в цифровых сервисах. На проблемных участках организованы компенсационные автобусные маршруты.",
+    "why": "Пассажирам пригородных поездов из Лейпцига следует закладывать больше времени на дорогу.",
+    "bullets": [
+     "На линии RE10 в начале года происходят отмены и задержки рейсов",
+     "Сбои затронули пригородные маршруты между Саксонией и Бранденбургом",
+     "Пассажирам советуют проверять расписание перед поездкой"
+    ]
+   },
+   "uk": {
+    "title": "Поїзди RE10 між Лейпцигом та Котбусом курсують із перебоями",
+    "text": "На залізничній лінії регіонального експреса RE10, що зв'язує Лейпциг і Бранденбург, на початку року стаються скасування поїздів. Залізничний перевізник попередив про збої в розкладі на окремих ділянках через технічні складнощі. Пасажирам рекомендують завчасно уточнювати актуальний рух потягів на вокзалах та в цифрових сервісах. На проблемних відрізках організовано компенсаційні автобусні маршрути.",
+    "why": "Пасажирам приміських поїздів із Лейпцига варто закладати більше часу на дорогу.",
+    "bullets": [
+     "На лінії RE10 на початку року стаються скасування та затримки рейсів",
+     "Збої торкнулися приміських маршрутів між Саксонією та Бранденбургом",
+     "Пасажирам радять перевіряти розклад перед поїздкою"
+    ]
+   },
+   "de": {
+    "title": "RE10-Züge zwischen Leipzig und Cottbus fahren mit Einschränkungen",
+    "text": "Auf der Strecke des Regionalexpress RE10 zwischen Leipzig und Brandenburg kommt es zu Beginn des Jahres zu Zugausfällen. Die Bahngesellschaft hat wegen technischer Schwierigkeiten vor Fahrplanabweichungen auf einzelnen Abschnitten gewarnt. Fahrgästen wird empfohlen, sich vorab an den Bahnhöfen oder über digitale Dienste über den aktuellen Fahrplan zu informieren. Auf den betroffenen Streckenabschnitten wurden Ersatzbusse eingerichtet.",
+    "why": "Pendler ab Leipzig sollten mehr Reisezeit einplanen.",
+    "bullets": [
+     "RE10-Linie verzeichnet zu Jahresbeginn Ausfälle und Verspätungen",
+     "Verbindungen zwischen Sachsen und Brandenburg betroffen",
+     "Fahrgäste sollten vor der Fahrt den Fahrplan prüfen"
+    ]
+   },
+   "en": {
+    "title": "RE10 trains between Leipzig and Cottbus face disruptions",
+    "text": "The RE10 regional express line connecting Leipzig and Brandenburg is experiencing train cancellations at the start of the year. The railway operator has warned of schedule disruptions on certain sections due to technical difficulties. Passengers are advised to check the current train schedule in advance at stations and via digital services. Replacement bus services have been organized for the affected sections.",
+    "why": "Commuters traveling from Leipzig should allow extra time for their journeys.",
+    "bullets": [
+     "RE10 line sees cancellations and delays early in the year",
+     "Suburban routes between Saxony and Brandenburg affected",
+     "Passengers are advised to check timetables before traveling"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "c2026c7809ceb219",
+  "city": "nuernberg",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-v-nyurnberge-nachinaetsya-pyatiletnyaya-masshtabnaya-stroyka-s-obezdny-c202",
+  "source": "t-online – Nürnberg",
+  "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUXYxcVk2WUtuaVRDdmN6NFJvS19KNER5UXZMVWlNai1iVUtJZkhEVDhiQnBXZVlxYkZkQ19lY3ZDUEFRN2Z6UVhZcDFXZ2JTdHBqUFAtU1ZQRml1X296ZmdxQzFQc2ZFa2tHeVRiSTA1Z19ZdnU2ejVCVndaajNXMy0wM1d2QjRJSklkWExrNUtfeUg4cDVER2IySmNiZ0J0dkpJenN4dlBMb2g2Z3diYWN2NTFyQzFHenJzVE9OQ3JEbWFhLWtJV0oxaw?oc=5",
+  "tags": [
+   "транспорт",
+   "стройка",
+   "дороги"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Fünf Jahre Großbaustelle kommen auf Nürnberg zu – Umleitungen geplant - t-online – Nürnberg",
+  "tr": {
+   "ru": {
+    "title": "В Нюрнберге начинается пятилетняя масштабная стройка с объездными путями",
+    "text": "Крупный инфраструктурный проект приведет к перекрытиям и масштабным дорожным работам в Нюрнберге на ближайшие пять лет. Городские службы уже разработали долгосрочную схему движения и обустроили специальные объездные маршруты для транспорта. Строительные работы затронут как частные автомобили, так и линии общественного транспорта, маршруты которых временно скорректируют. Водителей призывают ориентироваться на новые указатели и объезжать ремонтируемые зоны.",
+    "why": "Привычные маршруты поездок по городу изменятся на длительный пятилетний срок.",
+    "bullets": [
+     "В Нюрнберге стартует крупная дорожная стройка на пять лет",
+     "Касается водителей и пассажиров наземного транспорта",
+     "Следите за дорожными знаками объезда и меняйте привычный путь"
+    ]
+   },
+   "uk": {
+    "title": "У Нюрнберзі починається п'ятирічне масштабне будівництво з об'їзними шляхами",
+    "text": "Великий інфраструктурний проєкт призведе до перекриттів і масштабних дорожніх робіт у Нюрнберзі на найближчі п'ять років. Міські служби вже розробили довгострокову схему руху та облаштували спеціальні об'їзні маршрути для транспорту. Будівельні роботи зачеплять як приватні автомобілі, так і лінії громадського транспорту, маршрути яких тимчасово скоригують. Водіїв закликають орієнтуватися на нові вказівники та об'їжджати зони ремонту.",
+    "why": "Звичні маршрути поїздок містом зміняться на тривалий п'ятирічний термін.",
+    "bullets": [
+     "У Нюрнберзі стартує масштабне дорожнє будівництво на п'ять років",
+     "Торкається водіїв і пасажирів наземного транспорту",
+     "Стежте за дорожніми знаками об'їзду та змінюйте звичний шлях"
+    ]
+   },
+   "de": {
+    "title": "Großbaustelle in Nürnberg startet mit fünfjähriger Umleitungsphase",
+    "text": "Ein großes Infrastrukturprojekt sorgt für Sperrungen und umfangreiche Bauarbeiten in Nürnberg in den kommenden fünf Jahren. Die städtischen Dienste haben bereits ein langfristiges Verkehrskonzept erarbeitet und spezielle Umleitungsstrecken eingerichtet. Die Bauarbeiten betreffen sowohl den Autoverkehr als auch den öffentlichen Nahverkehr, dessen Linien vorübergehend angepasst werden. Autofahrer werden gebeten, auf die neue Beschilderung zu achten und Baustellen zu umfahren.",
+    "why": "Gewohnte Wege durch die Stadt ändern sich für die Dauer von fünf Jahren.",
+    "bullets": [
+     "Fünfjährige Großbaustelle in Nürnberg beginnt",
+     "Autofahrer und ÖPNV-Fahrgäste sind betroffen",
+     "Auf Umleitungsschilder achten und Route anpassen"
+    ]
+   },
+   "en": {
+    "title": "Major five-year construction project with detours begins in Nuremberg",
+    "text": "A major infrastructure project will lead to closures and extensive roadworks in Nuremberg over the next five years. City services have already developed a long-term traffic scheme and set up special detour routes for traffic. The construction work will affect both private cars and public transport lines, which will be temporarily adjusted. Drivers are urged to follow new signs and avoid the construction zones.",
+    "why": "Familiar routes through the city will change for a prolonged five-year period.",
+    "bullets": [
+     "Major five-year road construction kicks off in Nuremberg",
+     "Affects drivers and public transport users",
+     "Follow detour signs and adjust your usual route"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "15ad3be6df6528ed",
+  "city": "nuernberg",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-na-nyurnberg-nadvigaetsya-shtorm-s-poryvami-vetra-do-90-km-ch-15ad",
+  "source": "t-online – Nürnberg",
+  "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcXhtWmhhYjNGNzcyVExzUDhQZzVUYUZGR25rOHJwb1hyX0JXTTYwZVZFNmJxd1E0WXNuakhVUkVNTElKdFY0YnMyZXhaVUFCYnkzY2tzcmpqZGJLbk5fZ0ZMN25LcEcxTE5JVFpxaS1KaXZEYVA4bmx4RG0yMG90UWdRWkcybWFMY0sxZ2NUZDlPXzc5aGUySC1YMWVMb0F5WUJwUkJaRHVmWGdTa1JYV0hWWGlLU2g5MkFXX2xKWGJjRjFzaC1JWHZGVFA1QQ?oc=5",
+  "tags": [
+   "погода",
+   "шторм",
+   "безопасность"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "",
+  "src_title": "Sturmtief trifft Nürnberg und Bayern: Warnung vor Sturmböen bis 90 km/h - t-online – Nürnberg",
+  "tr": {
+   "ru": {
+    "title": "На Нюрнберг надвигается шторм с порывами ветра до 90 км/ч",
+    "text": "Штормовой циклон приближается к Нюрнбергу и территории Баварии, метеорологи предупреждают о ветре со скоростью до 90 километров в час. Непогода способна повредить легкие конструкции, повалить ветхие деревья и сорвать черепицу с крыш. Горожанам рекомендуют занести в дом или надежно закрепить предметы на балконах и террасах. Службы спасения переведены в состояние повышенной готовности к ликвидации последствий шквалов.",
+    "why": "Возможны локальные задержки транспорта и опасность травм от падающих веток.",
+    "bullets": [
+     "В Нюрнберге прогнозируют штормовой ветер с порывами до 90 км/ч",
+     "Касается всех жителей города и пригородов",
+     "Уберите вещи с балконов и избегайте прогулок возле деревьев"
+    ]
+   },
+   "uk": {
+    "title": "На Нюрнберг насувається шторм із поривами вітру до 90 км/год",
+    "text": "Штормовий циклон наближається до Нюрнберга та території Баварії, метеорологи попереджають про вітер зі швидкістю до 90 кілометрів на годину. Негода здатна пошкодити легкі конструкції, повалити старі дерева та зірвати черепицю з дахів. Містянам рекомендують занести до будинку або надійно закріпити предмети на балконах і терасах. Служби порятунку переведено в стан підвищеної готовності до ліквідації наслідків шквалів.",
+    "why": "Можливі локальні затримки транспорту та небезпека травм від гілок, що падають.",
+    "bullets": [
+     "У Нюрнберзі прогнозують штормовий вітер із поривами до 90 км/год",
+     "Стосується всіх мешканців міста та передмість",
+     "Приберіть речі з балконів і уникайте прогулянок поблизу дерев"
+    ]
+   },
+   "de": {
+    "title": "Sturmfront mit Windböen bis zu 90 km/h zieht auf Nürnberg zu",
+    "text": "Ein Sturmtief nähert sich Nürnberg und Teilen Bayerns, Meteorologen warnen vor Windgeschwindigkeiten von bis zu 90 Stundenkilometern. Das Unwetter kann Leichtbauten beschädigen, mürbe Bäume umstürzen und Dachziegel abdecken. Bürger werden gebeten, Gegenstände auf Balkonen und Terrassen wegzuräumen oder sicher zu befestigen. Rettungsdienste sind in Alarmbereitschaft versetzt worden, um Sturmschäden zu beseitigen.",
+    "why": "Örtliche Verkehrsbehinderungen und Verletzungsgefahr durch herabfallende Äste möglich.",
+    "bullets": [
+     "Sturmwarnung mit Böen bis 90 km/h für Nürnberg",
+     "Betrifft alle Einwohner in Stadt und Umland",
+     "Gegenstände von Balkonen sichern und Spaziergänge unter Bäumen meiden"
+    ]
+   },
+   "en": {
+    "title": "Storm with wind gusts up to 90 km/h approaches Nuremberg",
+    "text": "A storm front is approaching Nuremberg and parts of Bavaria, with meteorologists warning of winds reaching up to 90 kilometers per hour. The severe weather could damage lightweight structures, blow down old trees, and tear tiles off roofs. Residents are advised to bring items inside or secure them properly on balconies and terraces. Emergency services have been placed on standby to deal with the aftermath of the squalls.",
+    "why": "Local transport delays and risk of injury from falling branches are possible.",
+    "bullets": [
+     "Storm warning with gusts up to 90 km/h forecast for Nuremberg",
+     "Affects all residents in the city and surrounding areas",
+     "Clear items from balconies and avoid walking near trees"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "2aef877f6b47478b",
+  "city": "hannover",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-kamery-fiksatsii-skorosti-popolnili-byudzhet-gannovera-na-milliony-evr-2aef",
+  "source": "HAZ",
+  "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWGZqd3NTMUpmV3gwX0hoWWhzOUItYk9fd3FCYk9BWVlHdGhmVzBkNk1HTTgxUHdCSUxFZmFqYVNpbzF2MVdhYWJ4X3NPWG1XZWhFWkZLY0JNT2tvLVZhRlJZYkJjUGpDb20zYnNibFlxNFVQRDFwMGVoQVI5MHZ2YVhyZ1dUbVk1UnFuRVZQaHhnS0NMMGxLcTJzTElHaUVkUDl2dGY4T0ZIUFBaN0dqQldwUlhqM2FJTUpvZ2NiM2dMcllMQURkX0JQeE5UUGl6di1kenpYbkpUZ9IB9gFBVV95cUxQMFhRUkFWSmV6Ukt3MW1TUE5BRzlSUXJkOVlEd1BnNVVTRFNYZnpxeUNTVVk2WmhuNjVOaE1BZmpranl1Z2t2cFRYQ0Y0Qjd0cUdvRmd1T3dnX1JtZG9DNUhScDVpWTRVV3lCOGI2VXd2VkFMc2RmdWs1bEw0T1NlOVVZZVhLN1B3d3JrZFRDa0FxNUpoNDBmOXZrYVZ4MUdoNFZSSmZaVlpNdDQtd3hUbk5tNXJaR1FhYThNZzlkUXZnNEN4b0tIMUtITlQ3ZHd6WV9kMC1pUmYxaUEyT21pQjBSczRZazUzWlhSMXYyckdwc3NpRlE?oc=5",
+  "tags": [
+   "транспорт",
+   "штрафы",
+   "деньги"
+  ],
+  "cat": "dengi",
+  "rank": 3,
+  "district": "",
+  "src_title": "Millioneneinnahmen: So viel Geld haben Hannovers Blitzer der Stadt beschert - HAZ",
+  "tr": {
+   "ru": {
+    "title": "Камеры фиксации скорости пополнили бюджет Ганновера на миллионы евро",
+    "text": "Городские радары скорости в Ганновере принесли в муниципальную казну рекордные миллионные поступления по итогам прошедшего года. Больше всего нарушений зафиксировано на скоростных участках федеральных трасс B3 и B6, проходящих через городскую черту. Муниципалитет направляет полученные от штрафов средства на поддержание дорожной сети и меры по безопасности движения. Городские власти не планируют сокращать число комплексов фотовидеофиксации на опасных перекрестках.",
+    "why": "Водителям стоит строго соблюдать скоростной режим во избежание крупных штрафов.",
+    "bullets": [
+     "Фоторадары скорости принесли Ганноверу миллионы евро дохода",
+     "Касается всех водителей легковых и грузовых машин",
+     "Соблюдайте ограничения скорости, особенно на B3 и B6"
+    ]
+   },
+   "uk": {
+    "title": "Камери фіксації швидкості поповнили бюджет Ганновера на мільйони євро",
+    "text": "Міські радари швидкості в Ганновері принесли до муніципальної скарбниці рекордні мільйонні надходження за підсумками минулого року. Найбільше порушень зафіксовано на швидкісних ділянках федеральних трас B3 і B6, що проходять через міську межу. Муніципалітет спрямовує кошти, отримані від штрафів, на підтримання дорожньої мережі та заходи з безпеки руху. Міська влада не планує скорочувати кількість комплексів фотовідеофіксації на небезпечних перехрестях.",
+    "why": "Водіям варто суворо дотримуватися швидкісного режиму, щоб уникнути великих штрафів.",
+    "bullets": [
+     "Фоторадари принесли Ганноверу мільйони євро доходу",
+     "Стосується всіх водіїв легкових і вантажних автівок",
+     "Дотримуйтеся обмежень швидкості, особливо на трасах B3 і B6"
+    ]
+   },
+   "de": {
+    "title": "Blitzer spülen Millionenbeträge in Hannovers Stadtkasse",
+    "text": "Die stationären Blitzer in Hannover haben im vergangenen Jahr Rekordeinnahmen für die Stadtkasse generiert. Die meisten Verstöße wurden auf den Schnellstraßen der Bundesstraßen B3 und B6 im Stadtgebiet erfasst. Die Kommune verwendet die Einnahmen aus Bußgeldern für die Instandhaltung des Straßennetzes und Maßnahmen zur Verkehrssicherheit. Die Stadtverwaltung plant nicht, die Zahl der Geschwindigkeitsmessanlagen an Unfallschwerpunkten zu reduzieren.",
+    "why": "Autofahrer sollten sich strikt an die Geschwindigkeitsbegrenzungen halten, um hohe Bußgelder zu vermeiden.",
+    "bullets": [
+     "Geschwindigkeitsüberwachung bringt Hannover Millionen ein",
+     "Betrifft alle Autofahrer und Lkw-Fahrer",
+     "Tempolimits einhalten, besonders auf B3 und B6"
+    ]
+   },
+   "en": {
+    "title": "Speed cameras add millions of euros to Hanover's budget",
+    "text": "Fixed speed cameras in Hanover generated record revenues for the municipal treasury over the past year. Most violations were recorded on high-speed sections of federal highways B3 and B6 running through the city limits. The municipality uses the fine revenues to maintain the road network and improve traffic safety. City authorities do not plan to reduce the number of speed-enforcement systems at dangerous intersections.",
+    "why": "Drivers should strictly adhere to speed limits to avoid hefty fines.",
+    "bullets": [
+     "Speed cameras bring millions of euros in revenue to Hanover",
+     "Affects all car and truck drivers",
+     "Observe speed limits, especially on the B3 and B6"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "dddb89919c8dcd8d",
+  "city": "hannover",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-vlasti-gannovera-sohranyayut-prezhnie-tarify-na-gorodskuyu-parkovku-dddb",
+  "source": "HAZ",
+  "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZms4NTgycGZ4UjFGa0xyMFNGdDlrc09oNTlYZmpsUGpCZzRFM2xoLUNGa283WDF6b3RQdGw5ekx2VHpKcGY1T053YmhHa3J6RHdldmVMM3lDOUFCcXJLM2dMYWp4NHFJUEc5ZC1SbGVzem1ndUh4LXJDR0dpTEFjM3dscEN3TTlZQjJOYllJdUJ3QzR0LTJuemNBdnlrYlFULWVPTExfcWFuQTZXcXpQUy1qNW15VXdCZ21nOVM2Rk1EUkR5MndzMm00ejVRSlg2NGRDZTRiMFNZWnVET3NhcjIzUE9jVWlIQkpYOUZXZ9IBiwJBVV95cUxNamhnS0YxQmRJWlREanZpVnBwY2Q2ZlZhVzFiTlBLUElaalJoYWdpTjNUZDE5UHFfeGlKVk16Q0hOdUlxOTF3aDBHZnUzY3lncFNuN21IbWVwUUlWYkJtZERtNFhkc21pczhuQ0pkWlJncDJkS0xfcnZyblhXRDNLR2RkcS1aRFViRjVrcEd5SmNDSldYdnA5b2wtaVNhUTVrRUZTVC1hTmhheUdsZTJ2YTRZXzlNNWNhOXJXUUMyOFJLdHFUbDVuYWJ1SF9mbWFDX3JuSml3Tm8xbnl6UlZfQ1ZUc1J2VkllZ002dWxGMFIyTzRkNkliTE5xcWN2b013ekZrSjhRNkttNE0?oc=5",
+  "tags": [
+   "город",
+   "парковка",
+   "деньги"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "",
+  "src_title": "MHH-Arzt fordert Böllerverbot + Der nächste Kultclub gibt auf + Parkgebühren bleiben stabil - HAZ",
+  "tr": {
+   "ru": {
+    "title": "Власти Ганновера сохраняют прежние тарифы на городскую парковку",
+    "text": "Стоимость парковки на муниципальных стоянках Ганновера в ближайшее время повышаться не будет, тарифы остаются стабильными. Одновременно медики клиники MHH выступили с инициативой полного запрета бытовой пиротехники на праздники ради безопасности граждан. Также стало известно о закрытии еще одной известной ганноверской клубной площадки из-за возросших расходов. Вопрос упорядочивания городского пространства и контроля за шумом остается в центре внимания городских властей.",
+    "why": "Автомобилисты города не столкнутся с ростом цен на оплату парковочных мест.",
+    "bullets": [
+     "Парковочные сборы в Ганновере решено оставить без изменений",
+     "Касается автомобилистов, паркующихся в центре города",
+     "Оплачивайте парковку по действующим ранее тарифам"
+    ]
+   },
+   "uk": {
+    "title": "Влада Ганновера зберігає колишні тарифи на міське паркування",
+    "text": "Вартість паркування на муніципальних стоянках Ганновера найближчим часом не підвищуватиметься, тарифи залишаються стабільними. Водночас медики клініки MHH виступили з ініціативою повної заборони побутової піротехніки на свята заради безпеки громадян. Також стало відомо про закриття ще одного відомого ганноверського клубу через зростання витрат. Питання впорядкування міського простору та контролю за шумом залишається в центрі уваги міської влади.",
+    "why": "Автомобілісти міста не зіткнуться зі зростанням цін на оплату паркувальних місць.",
+    "bullets": [
+     "Паркувальні збори в Ганновері вирішено залишити без змін",
+     "Стосується автомобілістів, які паркуються в центрі міста",
+     "Оплачуйте паркування за чинними раніше тарифами"
+    ]
+   },
+   "de": {
+    "title": "Hannover hält an bisherigen Parkgebühren fest",
+    "text": "Die Parkgebühren auf städtischen Parkplätzen in Hannover werden in nächster Zeit nicht steigen, die Tarife bleiben stabil. Gleichzeitig haben Mediziner der MHH-Klinik gefordert, privates Feuerwerk an den Feiertagen im Interesse der Sicherheit komplett zu verbieten. Zudem wurde die Schließung eines weiteren bekannten hannoverschen Clubs wegen gestiegener Kosten bekannt. Die Fragen der Stadtgestaltung und des Lärmschutzes bleiben im Fokus der Kommunalpolitik.",
+    "why": "Autofahrer in der Stadt müssen nicht mit höheren Parkkosten rechnen.",
+    "bullets": [
+     "Parkgebühren in Hannover bleiben unverändert",
+     "Betrifft Autofahrer, die im Stadtzentrum parken",
+     "Gebühren nach bisherigen Tarifen entrichten"
+    ]
+   },
+   "en": {
+    "title": "Hanover authorities keep city parking fees unchanged",
+    "text": "Parking fees in municipal lots in Hanover will not increase in the near future, with tariffs remaining stable. At the same time, medical professionals at the MHH clinic have called for a complete ban on consumer fireworks during the holidays for public safety. It was also announced that another well-known Hanover club is closing due to rising costs. Urban space management and noise control remain a focus for city authorities.",
+    "why": "City motorists will not face higher costs for parking spaces.",
+    "bullets": [
+     "Parking fees in Hanover decided to remain unchanged",
+     "Affects drivers parking in the city center",
+     "Pay for parking according to previously established tariffs"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "618bbf37e300b9c7",
+  "city": "stuttgart",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-silnyy-snegopad-i-shtormovoy-veter-ozhidayutsya-v-shtutgarte-v-subbotu-618b",
+  "source": "Newsflash24",
+  "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWFJaS3F6UjkxYTdTaG54cFNZTVIyd1JwN01FTDJZSzhqMTNNb3RKUC1rcllBbXMwNVdXVHNUOXV0T1lDLUJZY2NMdk1XUkxNbm01UmNGVWltSS1CcTVVRXNod2pNNkU2aVJHcjVLNU54NFVVbXFVTXV0Z2FXSWlWUW03b3AtZ0V2OERmc0dybG5HeEFJTVRkdTlWY2R3VXI1Q2RnblFTY1dJLUp2UmNRd2VkSWlDcGN2NExHVlZkbGFHRGF4MlRUNDdieXhNR083NEJlY2ZsakFNUjg?oc=5",
+  "tags": [
+   "погода",
+   "безопасность",
+   "транспорт"
+  ],
+  "cat": "bezopasnost",
+  "rank": 4,
+  "district": "",
+  "src_title": "Stuttgart: Starke Schneefälle und Sturmwarnungen prägen den Samstag - Newsflash24",
+  "tr": {
+   "ru": {
+    "title": "Сильный снегопад и штормовой ветер ожидаются в Штутгарте в субботу",
+    "text": "Метеорологи выпустили предупреждение о сильных снегопадах и штормовых порывах ветра в районе Штутгарта на субботу. Резкое ухудшение погоды может привести к гололедице на проезжей части и тротуарах, а также к падению веток. Коммунальные службы города готовятся к обработке улиц противогололедными смесями. Водителям советуют воздержаться от поездок без зимней резины, а пешеходам проявлять повышенную осторожность.",
+    "why": "Непогода может затруднить движение транспорта и создать риск падений на скользких дорогах.",
+    "bullets": [
+     "В Штутгарте объявлено штормовое предупреждение со снегопадом",
+     "Касается всех пешеходов и водителей в городе",
+     "Будьте осторожны на дорогах и соблюдайте дистанцию за рулем"
+    ]
+   },
+   "uk": {
+    "title": "Сильний снігопад і штормовий вітер очікуються у Штутгарті в суботу",
+    "text": "Метеорологи випустили попередження про сильні снігопади та штормові пориви вітру в районі Штутгарта на суботу. Різке погіршення погоди може призвести до ожеледиці на проїжджій частині та тротуарах, а також до падіння гілок. Комунальні служби міста готуються до обробки вулиць протиожеледними сумішами. Водіям радять утриматися від поїздок без зимової гуми, а пішоходам виявляти підвищену обережність.",
+    "why": "Непогода може ускладнити рух транспорту та створити ризик падінь на слизьких дорогах.",
+    "bullets": [
+     "У Штутгарті оголошено штормове попередження зі снігопадом",
+     "Стосується всіх пішоходів і водіїв у місті",
+     "Будьте обережні на дорогах і дотримуйтеся дистанції за кермом"
+    ]
+   },
+   "de": {
+    "title": "Starker Schneefall und Sturmböen am Samstag in Stuttgart erwartet",
+    "text": "Meteorologen haben für Samstag eine Warnung vor starkem Schneefall und Sturmböen im Raum Stuttgart herausgegeben. Der abrupte Wetterumschwung kann zu glatten Straßen und Gehwegsflächen sowie zu herabfallenden Ästen führen. Städtische Räumdienste bereiten sich darauf vor, die Straßen mit Streugut zu behandeln. Autofahrern wird geraten, Fahrten ohne Winterreifen zu vermeiden, während Fußgänger besondere Vorsicht walten lassen sollten.",
+    "why": "Das Unwetter könnte den Verkehr behindern und Rutschgefahr auf glatten Wegen verursachen.",
+    "bullets": [
+     "Unwetterwarnung mit Schneefall für Stuttgart herausgegeben",
+     "Betrifft alle Fußgänger und Autofahrer im Stadtgebiet",
+     "Vorsicht im Straßenverkehr und ausreichend Abstand halten"
+    ]
+   },
+   "en": {
+    "title": "Heavy snowfall and storm winds expected in Stuttgart on Saturday",
+    "text": "Meteorologists have issued a warning for heavy snow and storm gusts in the Stuttgart area for Saturday. The sudden deterioration in weather could lead to icy roads and sidewalks, as well as falling branches. Municipal services are preparing to treat streets with anti-ice mixtures. Drivers are advised to avoid traveling without winter tires, and pedestrians should exercise heightened caution.",
+    "why": "The severe weather could disrupt transport and create slip hazards on slick roads.",
+    "bullets": [
+     "Storm warning with snowfall announced in Stuttgart",
+     "Affects all pedestrians and drivers in the city",
+     "Be careful on roads and keep a safe following distance"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "3db121b929a94880",
+  "city": "duesseldorf",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-v-dyusseldorfe-proydet-detskaya-muzeynaya-noch-na-15-kulturnyh-ploscha-3db1",
+  "source": "LokalKlick",
+  "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVGZjQVZrR2E2VG1RMGRib1RYNTQwSkJzanNHc0JadEJwV3VOMVZSTWdZQXBuZzcydlZHTl81MmdDSF9JSFdDODlsa3Z5R3E0a19QN29tdUQxb1lZWnhWbThKb0s2dHpEbDhKQWdXbXp2UXROa2Vjc3ZkeV96cUwzbk5CUGFZYkVkbGliLXRB?oc=5",
+  "tags": [
+   "дети",
+   "культура",
+   "события"
+  ],
+  "cat": "sobytiya",
+  "rank": 2,
+  "district": "",
+  "src_title": "Ab durch Raum und Zeit: Düsseldorfer Kindermuseumsnacht mit 15 Kulturorten - LokalKlick",
+  "tr": {
+   "ru": {
+    "title": "В Дюссельдорфе пройдет детская музейная ночь на 15 культурных площадках",
+    "text": "Дюссельдорф готовит специальную программу детской музейной ночи с участием 15 выставочных пространств и музеев города. Юные посетители и их родители смогут принять участие в интерактивных экскурсиях, тематических мастер-классах и исторических квестах. Площадки предложат активности для разных возрастных категорий, посвященные науке, искусству и городской истории. Билеты и подробное расписание мероприятий доступны на официальных городских порталах.",
+    "why": "Семьи с детьми могут спланировать познавательный досуг на выходные со скидками на вход.",
+    "bullets": [
+     "В Дюссельдорфе организуют детскую музейную ночь в 15 центрах",
+     "Касается родителей, школьников и дошкольников",
+     "Изучайте программу площадок и бронируйте билеты заранее"
+    ]
+   },
+   "uk": {
+    "title": "У Дюссельдорфі пройде дитяча музейна ніч на 15 культурних майданчиках",
+    "text": "Дюссельдорф готує спеціальну програму дитячої музейної ночі за участю 15 виставкових просторів і музеїв міста. Юні відвідувачі та їхні батьки зможуть взяти участь в інтерактивних екскурсіях, тематичних майстер-класах та історичних квестах. Майданчики запропонують активності для різних вікових категорій, присвячені науці, мистецтву та міській історії. Квитки та детальний розклад заходів доступні на офіційних міських порталах.",
+    "why": "Сім'ї з дітьми можуть спланувати пізнавальне дозвілля на вихідні зі знижками на вхід.",
+    "bullets": [
+     "У Дюссельдорфі організують дитячу музейну ніч у 15 центрах",
+     "Стосується батьків, школярів і дошкільнят",
+     "Вивчайте програму майданчиків і бронюйте квитки завчасно"
+    ]
+   },
+   "de": {
+    "title": "Düsseldorf lädt zur Kindernacht der Museen an 15 Standorten ein",
+    "text": "Düsseldorf bereitet ein spezielles Programm für eine Kindernacht der Museen mit 15 Ausstellungshäusern und Museen in der Stadt vor. Junge Besucher und ihre Eltern können an interaktiven Führungen, Themen-Workshops und historischen Rallyes teilnehmen. Die Veranstaltungsorte bieten Aktivitäten für verschiedene Altersgruppen rund um Wissenschaft, Kunst und Stadtgeschichte. Tickets und detaillierte Zeitpläne sind auf den offiziellen städtischen Portalen abrufbar.",
+    "why": "Familien mit Kindern können ein lehrreiches Wochenendprogramm planen.",
+    "bullets": [
+     "Kindernacht der Museen an 15 Orten in Düsseldorf",
+     "Betrifft Eltern, Schulkinder und Vorschulkinder",
+     "Programm prüfen und Tickets im Voraus sichern"
+    ]
+   },
+   "en": {
+    "title": "Children's museum night to be held across 15 cultural venues in Düsseldorf",
+    "text": "Düsseldorf is preparing a special children's museum night program involving 15 exhibition spaces and museums across the city. Young visitors and their parents can take part in interactive tours, themed workshops, and historical quests. The venues will offer activities for various age groups dedicated to science, art, and urban history. Tickets and a detailed schedule of events are available on official city portals.",
+    "why": "Families with children can plan an educational weekend leisure activity.",
+    "bullets": [
+     "Children's museum night organized in 15 centers in Düsseldorf",
+     "Affects parents, schoolchildren, and preschoolers",
+     "Check the venue program and book tickets in advance"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "bfcb7d02ba044112",
+  "city": "duesseldorf",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-na-regionalnoy-linii-rb-39-mezhdu-dyusseldorfom-i-noysom-otmenyayut-su-bfcb",
+  "source": "Netz Trends",
+  "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fMFJTQXBZVXdublQxU0U2eFJKbzFjcGszV282a2hjNGxTZnlmR2o4cW9SZWdLWUhuSXlwZW80Z21VSlFHNWU5LWhRSDNRUFlUMWhSVkREbmJJNDVkcGZuRFF4Rk1NYmlCU2Z2Z2JWZw?oc=5",
+  "tags": [
+   "транспорт",
+   "поезд",
+   "вокзал"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "RB 39 Düsseldorf–Neuss: Zugausfälle am Samstag - Netz Trends",
+  "tr": {
+   "ru": {
+    "title": "На региональной линии RB 39 между Дюссельдорфом и Нойсом отменяют субботние поезда",
+    "text": "Железнодорожный маршрут RB 39 столкнулся с отменой ряда рейсов в субботу на перегоне между главным вокзалом Дюссельдорфа и Нойсом. Перевозчик предупредил пассажиров о сбоях в расписании и возможных задержках в пути. Для поездок между двумя городами пассажирам рекомендуют использовать альтернативные линии S-Bahn и городские трамваи. Информацию об актуальном графике движения просят уточнять перед отправлением через приложения и табло вокзалов.",
+    "why": "Пассажирам на маршруте между Дюссельдорфом и Нойсом придется выбирать альтернативный транспорт.",
+    "bullets": [
+     "В субботу отменяются рейсы регионального поезда RB 39",
+     "Касается пассажиров, следующих между Дюссельдорфом и Нойсом",
+     "Выбирайте городские электрички S-Bahn или трамваи Rheinbahn"
+    ]
+   },
+   "uk": {
+    "title": "На регіональній лінії RB 39 між Дюссельдорфом і Нойсом скасовують суботні поїзди",
+    "text": "Залізничний маршрут RB 39 зіткнувся зі скасуванням низки рейсів у суботу на перегоні між головним вокзалом Дюссельдорфа та Нойсом. Перевізник попередив пасажирів про збої в розкладі та можливі затримки в дорозі. Для поїздок між двома містами пасажирам рекомендують використовувати альтернативні лінії S-Bahn і міські трамваї. Інформацію про актуальний графік руху просять уточнювати перед відправленням через додатки та табло вокзалів.",
+    "why": "Пасажирам на маршруті між Дюссельдорфом і Нойсом доведеться обирати альтернативний транспорт.",
+    "bullets": [
+     "У суботу скасовуються рейси регіонального поїзда RB 39",
+     "Стосується пасажирів, які прямують між Дюссельдорфом і Нойсом",
+     "Обирайте міські електрички S-Bahn або трамваї Rheinbahn"
+    ]
+   },
+   "de": {
+    "title": "Samstagsausfälle auf der Regionalbahnlinie RB 39 zwischen Düsseldorf und Neuss",
+    "text": "Auf der Bahnstrecke der RB 39 kommt es am Samstag zu vereinzelten Zugausfällen auf dem Abschnitt zwischen dem Düsseldorfer Hauptbahnhof und Neuss. Das Verkehrsunternehmen hat die Fahrgäste vor Fahrplanunregelmäßigkeiten und möglichen Verzögerungen gewarnt. Für Fahrten zwischen den beiden Städten wird empfohlen, auf S-Bahn-Linien und Stadtbahnen umzusteigen. Aktuelle Fahrplaninformationen sollten vor der Abfahrt über Apps und Bahnhofsanzeiger geprüft werden.",
+    "why": "Fahrgäste auf der Verbindung zwischen Düsseldorf und Neuss müssen auf alternative Verkehrsmittel ausweichen.",
+    "bullets": [
+     "Fahrten der Regionalbahn RB 39 fallen am Samstag aus",
+     "Betrifft Reisende zwischen Düsseldorf und Neuss",
+     "Auf S-Bahnen oder Rheinbahn-Tramlinien ausweichen"
+    ]
+   },
+   "en": {
+    "title": "Saturday trains canceled on regional line RB 39 between Düsseldorf and Neuss",
+    "text": "The RB 39 railway route is facing cancellations of several services on Saturday along the section between Düsseldorf main station and Neuss. The operator has warned passengers of schedule disruptions and potential delays en route. For travel between the two cities, passengers are advised to use alternative S-Bahn lines and city trams. Current timetable information should be checked before departure via apps and station boards.",
+    "why": "Passengers traveling between Düsseldorf and Neuss will have to choose alternative transport.",
+    "bullets": [
+     "Regional train RB 39 services canceled on Saturday",
+     "Affects passengers traveling between Düsseldorf and Neuss",
+     "Choose S-Bahn commuter trains or trams as alternatives"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "34d30e67682d9cab",
+  "city": "frankfurt",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-zhiteli-novogo-frankfurtskogo-kvartala-schoenhofviertel-vynuzhdeny-del-34d3",
+  "source": "fnp.de",
+  "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM0VZdUM1cWdLYmJHclVVXy0xbUsyVHl6MTh0U2U3dWMyd2w2VG9kZkVWd2JOdkpRRFhpTUVEdFRTeUtDWDNld3J3YnpNYjJvVEhnc294Sk5IbU5HQlNvNDh2V0VveWVIamRlTXIwbjBIOUtvYmZQWWhraDF6VFZkc3lFcVQ5dmFNa3EwWXBlZnlhYmFhWVhwLU5FYnZTeXFaQnQwbFBPMVh1VUhDbVB2dnNkS3p2MTd5aUE?oc=5",
+  "tags": [
+   "транспорт",
+   "жилье",
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 2,
+  "district": "",
+  "src_title": "350 Meter Luftlinie, 1,3 km Umweg: Schönhofviertel wartet auf Bahnhofs-Anbindung - fnp.de",
+  "tr": {
+   "ru": {
+    "title": "Жители нового франкфуртского квартала Schönhofviertel вынуждены делать крюк к поездам",
+    "text": "Новый жилой квартал Schönhofviertel во Франкфурте до сих пор не получил прямого пешеходного выхода к ближайшей станции городской электрички. Расстояние по прямой до платформы составляет всего 350 метров, однако фактический путь в обход занимает около 1,3 километра. Жители квартала выражают недовольство затянувшимися сроками согласования короткого перехода. Городские власти и инвесторы продолжают согласовывать проект безопасного маршрута через железнодорожные пути.",
+    "why": "",
+    "bullets": [
+     "Квартал Schönhofviertel не соединили со станцией S-Bahn напрямую",
+     "Касается жителей нового микрорайона без прямого прохода",
+     "Используйте временный обходной маршрут длиной 1,3 километра"
+    ]
+   },
+   "uk": {
+    "title": "Жителі нового франкфуртського кварталу Schönhofviertel змушені робити гак до поїздів",
+    "text": "Новий житловий квартал Schönhofviertel у Франкфурті досі не отримав прямого пішохідного виходу до найближчої станції міської електрички. Відстань по прямій до платформи становить лише 350 метрів, проте фактичний шлях в обхід займає близько 1,3 кілометра. Жителі кварталу висловлюють невдоволення затягнутими термінами погодження короткого переходу. Міська влада та інвестори продовжують погоджувати проєкт безпечного маршруту через залізничні колії.",
+    "why": "",
+    "bullets": [
+     "Квартал Schönhofviertel не з'єднали зі станцією S-Bahn напряму",
+     "Стосується жителів нового мікрорайону без прямого проходу",
+     "Використовуйте тимчасовий обхідний маршрут завдовжки 1,3 кілометра"
+    ]
+   },
+   "de": {
+    "title": "Bewohner des Frankfurter Schönhofviertels müssen Umwege zur S-Bahn in Kauf nehmen",
+    "text": "Das neue Wohnquartier Schönhofviertel in Frankfurt hat nach wie vor keinen direkten Fußgängerzugang zur nächstgelegenen S-Bahn-Station. Die Luftlinie zur Bahnsteigkante beträgt zwar nur 350 Meter, der tatsächliche Umweg beläuft sich jedoch auf rund 1,3 Kilometer. Bewohner des Viertels äußern Unmut über die langwierigen Planungen für den kurzen Durchgang. Stadtverwaltung und Investoren stimmen sich weiterhin über einen sicheren Übergang über die Gleisanlagen ab.",
+    "why": "",
+    "bullets": [
+     "Schönhofviertel bisher ohne direkte Anbindung an die S-Bahn",
+     "Betrifft Anwohner des neuen Wohngebiets ohne kurzen Fußweg",
+     "Derzeit ist ein 1,3 Kilometer langer Umweg nötig"
+    ]
+   },
+   "en": {
+    "title": "Residents of Frankfurt's Schönhofviertel forced to take detours to trains",
+    "text": "The new Schönhofviertel residential district in Frankfurt still lacks a direct pedestrian exit to the nearest S-Bahn station. The straight-line distance to the platform is only 350 meters, but the actual detour route takes about 1.3 kilometers. Residents of the district are expressing dissatisfaction with delayed approval times for the short connection. City authorities and investors continue to coordinate a safe route project across the railway tracks.",
+    "why": "",
+    "bullets": [
+     "Schönhofviertel not directly connected to the S-Bahn station",
+     "Affects residents of the new neighborhood lacking a direct path",
+     "Use the temporary 1.3-kilometer detour route"
+    ]
+   }
+  },
+  "posted": false,
+  "fc_removed": 1
+ },
+ {
+  "id": "39051d1136814385",
+  "city": "frankfurt",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-povrezhdeniya-dorozhnogo-polotna-na-avtobanah-a3-i-a5-zatrudnyayut-dvi-3905",
+  "source": "Frankfurter Rundschau",
+  "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTUJKSDAtMlVvWko1dU9vNHZoQ2l3WjRPNmpNMnhtRjluaFJCeHlERllmaHNFa0JSMTlkR0hvdjNmU21iZ0cyOVhUMFJZME9BUXc4c2J1Njc1amJkVFhyQzNhR0g5WVpkTFdQRUc2cHg2SVJBWkU1R3A3SmJNdWc1R0xqWGthNlZZcnRtY3pRemxiLWxZ?oc=5",
+  "tags": [
+   "транспорт",
+   "автобан",
+   "дороги"
+  ],
+  "cat": "transport",
+  "rank": 3,
+  "district": "",
+  "src_title": "Verkehrslage in Hessen aktuell: Straßenschäden auf A3 und A5 sowie Sperrung am Hanauer Kreuz - Frankfurter Rundschau",
+  "tr": {
+   "ru": {
+    "title": "Повреждения дорожного полотна на автобанах A3 и A5 затрудняют движение возле Франкфурта",
+    "text": "На ключевых участках автобанов A3 и A5 возле Франкфурта, а также на развязке Hanauer Kreuz возникли серьезные заторы из-за повреждений дорожного покрытия и перекрытий. Дорожные службы вынуждены ограничивать скорость и закрывать отдельные полосы для срочного ремонта асфальта. Водителям приходится закладывать значительно больше времени на поездки через франкфуртский транспортный узел. Проблемы с проездом затрагивают пригородное сообщение и дальние маршруты по всей земле Гессен.",
+    "why": "Поездки на автомобиле вокруг города займут больше времени из-за дорожных работ.",
+    "bullets": [
+     "На A3, A5 и развязке Hanauer Kreuz повреждено покрытие",
+     "Касается автомобилистов и пассажиров пригородных автобусов",
+     "Проверяйте загруженность трасс и закладывайте время на дорогу"
+    ]
+   },
+   "uk": {
+    "title": "Пошкодження дорожнього полотна на автобанах A3 і A5 ускладнюють рух біля Франкфурта",
+    "text": "На ключових ділянках автобанів A3 і A5 біля Франкфурта, а також на розв'язці Hanauer Kreuz виникли серйозні затори через пошкодження дорожнього покриття та перекриття. Дорожні служби змушені обмежувати швидкість і закривати окремі смуги для термінового ремонту асфальту. Водіям доводиться закладати значно більше часу на поїздки через франкфуртський транспортний вузол. Проблеми з проїздом зачіпають приміське сполучення та дальні маршрути по всій землі Гессен.",
+    "why": "Поїздки на автомобілі навколо міста займуть більше часу через дорожні роботи.",
+    "bullets": [
+     "На A3, A5 і розв'язці Hanauer Kreuz пошкоджено покриття",
+     "Стосується автомобілістів і пасажирів приміських автобусів",
+     "Перевіряйте завантаженість трас і закладайте час на дорогу"
+    ]
+   },
+   "de": {
+    "title": "Fahrbahnschäden auf den Autobahnen A3 und A5 sorgen für Verkehrsbehinderungen bei Frankfurt",
+    "text": "An zentralen Abschnitten der Autobahnen A3 und A5 nahe Frankfurt sowie am Hanauer Kreuz ist es wegen Straßenschäden und Sperrungen zu erheblichen Staus gekommen. Die Straßenmeisterei muss zur dringenden Asphaltsanierung das Tempo drosseln und Fahrstreifen sperren. Autofahrer müssen deutlich mehr Fahrzeit für die Passage des Frankfurter Kreuzungsbereichs einplanen. Die Verkehrsprobleme beeinträchtigen den Pendler- und Fernverkehr in ganz Hessen.",
+    "why": "Autofahrten rund um die Stadt dauern wegen der Bauarbeiten länger.",
+    "bullets": [
+     "Fahrbahnschäden auf A3, A5 und am Hanauer Kreuz",
+     "Betrifft Autofahrer und Pendlerbusse",
+     "Verkehrslage prüfen und extra Fahrzeit einplanen"
+    ]
+   },
+   "en": {
+    "title": "Road surface damage on the A3 and A5 autobahns disrupts traffic near Frankfurt",
+    "text": "Key sections of the A3 and A5 autobahns near Frankfurt, as well as the Hanauer Kreuz interchange, have experienced serious traffic jams due to road surface damage and closures. Road crews are forced to limit speeds and close individual lanes for emergency asphalt repairs. Drivers have to allow significantly more time for trips through the Frankfurt transport hub. The transit problems affect commuter and long-distance routes throughout Hesse.",
+    "why": "Car journeys around the city will take longer due to roadworks.",
+    "bullets": [
+     "Pavement damaged on the A3, A5, and Hanauer Kreuz",
+     "Affects motorists and regional bus passengers",
+     "Check traffic congestion levels and allow extra travel time"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "27f0fe1a54a5eac6",
+  "city": "koeln",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-politsiya-kelna-podvela-predvaritelnye-itogi-ohrany-poryadka-v-novogod-27f0",
+  "source": "Verliebt in Köln",
+  "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWZ2MUFhdE5qUlh6LUxTM21SN3k5WW5TVHVUdm8tenpmTGFLZzlnQ0l0V2hFcTVZV0RqNGd3SVZuLVl4bHEtc1dSOE5fYUhWR25KQTlWWWMtRFc5UmJqQXVPN013Ul9PZVlTVnFtQjRFcHdlSHRJeE0xcHBmYXdlOE52c3BGdnlTV3c?oc=5",
+  "tags": [
+   "безопасность",
+   "город"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "innenstadt",
+  "src_title": "Silvester in Köln 2026/27: Das ist die erste Polizeibilanz - Verliebt in Köln",
+  "tr": {
+   "ru": {
+    "title": "Полиция Кёльна подвела предварительные итоги охраны порядка в новогоднюю ночь",
+    "text": "Правоохранительные органы опубликовали первый отчет о работе сил безопасности в период празднования смены года. На улицах города дежурили усиленные наряды полиции для предотвращения беспорядков и пресечения правонарушений. Большинство жителей и гостей города встретили праздник мирно, однако без мелких конфликтов и задержаний не обошлось. Подробная статистика правонарушений будет представлена в ближайшие дни.",
+    "why": "Дает представление о безопасности на улицах в праздники.",
+    "bullets": [
+     "Полиция отчиталась о дежурстве в новогоднюю ночь",
+     "На улицах работали усиленные патрули",
+     "Зафиксированы отдельные случаи нарушений порядка"
+    ]
+   },
+   "uk": {
+    "title": "Поліція Кёльна підбила попередні підсумки охорони порядку в новорічну ніч",
+    "text": "Правоохоронні органи опублікували перший звіт про роботу сил безпеки в період святкування зміни року. На вулицях міста чергували посилені наряди поліції для запобігання заворушенням і припинення правопорушень. Більшість жителів і гостей міста зустріли свято мирно, проте без дрібних конфліктів і затримань не обійшлося. Детальна статистика правопорушень буде представлена найближчими днями.",
+    "why": "Дає уявлення про безпеку на вулицях у свята.",
+    "bullets": [
+     "Поліція відчиталася про чергування в новорічну ніч",
+     "На вулицях працювали посилені патрулі",
+     "Зафіксовано окремі випадки порушень порядку"
+    ]
+   },
+   "de": {
+    "title": "Kölner Polizei zieht vorläufige Bilanz zum Einsatz in der Silvesternacht",
+    "text": "Die Sicherheitskräfte haben einen ersten Bericht über den Einsatz während der Silvesterfeierlichkeiten vorgelegt. In der Stadt waren verstärkte Polizeistreifen im Einsatz, um Ausschreitungen zu verhindern und Straftaten zu unterbinden. Die Mehrheit der Einwohner und Gäste feierte friedlich, allerdings kam es dennoch zu kleineren Streitigkeiten und Festnahmen. Eine detaillierte Kriminalstatistik wird in den kommenden Tagen veröffentlicht.",
+    "why": "Gibt Einblick in die Sicherheitslage auf den Straßen während der Feiertage.",
+    "bullets": [
+     "Polizei berichtet über Silvestereinsatz",
+     "Verstärkte Streifen waren auf den Straßen unterwegs",
+     "Einzelne Fälle von Ordnungsstörungen registriert"
+    ]
+   },
+   "en": {
+    "title": "Cologne police release preliminary security summary for New Year's Eve",
+    "text": "Law enforcement agencies have published an initial report on security force operations during the New Year celebrations. Increased police patrols were deployed on city streets to prevent unrest and crack down on offenses. Most residents and visitors celebrated peacefully, though minor conflicts and arrests still occurred. Detailed crime statistics will be presented in the coming days.",
+    "why": "Provides insight into street safety during the holidays.",
+    "bullets": [
+     "Police reported on duty shifts during New Year's Eve",
+     "Reinforced patrols operated on the streets",
+     "Isolated cases of public disorder recorded"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "92a4048050982521",
+  "city": "koeln",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-pervye-novorozhdennye-2027-goda-v-kelne-v-roddomah-poyavilis-selinay-i-92a4",
+  "source": "LokalKlick",
+  "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSEhzNEVCX1RKUy1tR2owSDJIYTF2VXZMTEhqbWpBTV93Y1IydDE2OTkzM1pMR3NSdnFvMnlhNkd6T3hMOHRnc0RhUEwxOG1KWG9VRFAxWHczdE5IZ1Iyd25MTi0yU1dXVEZXaE9vVzg3TWowTmFvazRkWG4wM1JSZ09hcENxeFVBY1VLakZEUQ?oc=5",
+  "tags": [
+   "общество",
+   "город"
+  ],
+  "cat": "obshchestvo",
+  "rank": 2,
+  "district": "innenstadt",
+  "src_title": "Selinay und Roslyn: Köln freut sich über seine Neujahrsbabys 2027 - LokalKlick",
+  "tr": {
+   "ru": {
+    "title": "Первые новорожденные 2027 года в Кёльне: в роддомах появились Селинай и Рослин",
+    "text": "Родильные отделения города встретили первых младенцев нового года в первые минуты января. Малышки по имени Селинай и Рослин появились на свет в городских клиниках здоровыми и крепкими. Семьи новорожденных получили традиционные поздравления от представителей медицинских учреждений. Врачи отмечают стабильное число родов в праздничные дни по всему региону.",
+    "why": "Приятная позитивная новость для жителей города.",
+    "bullets": [
+     "Первые дети года родились в Кёльне",
+     "Малышек назвали Селинай и Рослин",
+     "Родители принимают поздравления от врачей"
+    ]
+   },
+   "uk": {
+    "title": "Перші новонароджені 2027 року в Кельні: у пологових будинках з'явилися Селінай і Рослін",
+    "text": "Пологові відділення міста зустріли перших немовлят нового року в перші хвилини січня. Дівчатка на ім'я Селінай і Рослін з'явилися на світ у міських клініках здоровими та міцними. Сім'ї новонароджених отримали традиційні привітання від представників медичних закладів. Лікарі відзначають стабільну кількість пологів у святкові дні по всьому регіону.",
+    "why": "Приємна позитивна новина для мешканців міста.",
+    "bullets": [
+     "Перші діти року народилися в Кельні",
+     "Дівчаток назвали Селінай і Рослін",
+     "Батьки приймають привітання від лікарів"
+    ]
+   },
+   "de": {
+    "title": "Die ersten Neugeborenen des Jahres 2027 in Köln: Selinay und Roslin in Kliniken geboren",
+    "text": "Die Geburtsstationen der Stadt haben in den ersten Minuten des Januars die ersten Babys des neuen Jahres begrüßt. Die Mädchen Selinay und Roslin kamen gesund und kräftig in städtischen Kliniken zur Welt. Die Familien der Neugeborenen erhielten traditionelle Glückwünsche von Vertretern der medizinischen Einrichtungen. Ärzte verzeichnen eine stabile Geburtenrate während der Feiertage in der gesamten Region.",
+    "why": "Erfreuliche und positive Nachrichten für die Stadtbewohner.",
+    "bullets": [
+     "Erste Babys des Jahres in Köln geboren",
+     "Die Mädchen heißen Selinay und Roslin",
+     "Eltern nehmen Glückwünsche von Ärzten entgegen"
+    ]
+   },
+   "en": {
+    "title": "First newborns of 2027 in Cologne: Selinay and Roslin arrive in maternity wards",
+    "text": "The city's maternity wards welcomed the first babies of the new year in the opening minutes of January. Baby girls named Selinay and Roslin were born healthy and strong in municipal clinics. The families of the newborns received traditional congratulations from medical facility representatives. Doctors note a stable number of births during the holiday days throughout the region.",
+    "why": "Pleasant and positive news for city residents.",
+    "bullets": [
+     "First babies of the year born in Cologne",
+     "The baby girls are named Selinay and Roslin",
+     "Parents receive congratulations from doctors"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "dd1badc8dc697cd3",
+  "city": "muenchen",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-myunhen-zanyal-vtoroe-mesto-v-antireytinge-po-chislu-graffiti-na-trans-dd1b",
+  "source": "DIE ZEIT",
+  "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOTNUMTl4TERNRXNBclV0ZmYwUmMydDVad18yOFRwWkZYQVJNWl9KY18wQkhDRjdubXNhX19fbHRTUmJiSUlhV01RNkJldGZ6X2pzUFpGZVpNdmdZUWZKM1ItcUd4NE4xWGRvMlc4MjNQYXlmWTdQN0k2NFVpWERBSnBuVlRMVk1TZWRqTQ?oc=5",
+  "tags": [
+   "безопасность",
+   "транспорт"
+  ],
+  "cat": "bezopasnost",
+  "rank": 2,
+  "district": "",
+  "src_title": "An Zügen und Bahnhöfen: München zweiter Graffiti-Hotspot in Deutschland - DIE ZEIT",
+  "tr": {
+   "ru": {
+    "title": "Мюнхен занял второе место в антирейтинге по числу граффити на транспорте",
+    "text": "Баварская столица закрепила за собой вторую строчку в стране по количеству случаев порчи вандалами поездов и вокзалов. Транспортные предприятия ежегодно тратят миллионы евро на очистку подвижного состава от незаконных рисунков. Руководство железных дорог требует ужесточить наказания для нарушителей ради сохранения порядка. Пассажиры могут сообщать о подозрительных лицах сотрудникам охраны.",
+    "why": "Затрагивает состояние и чистоту городского транспорта.",
+    "bullets": [
+     "Мюнхен – второй в Германии по числу граффити",
+     "Ущерб исчисляется миллионами евро",
+     "Охрана станций и депо будет усилена"
+    ]
+   },
+   "uk": {
+    "title": "Мюнхен посів друге місце в антирейтингу за кількістю графіті на транспорті",
+    "text": "Баварська столиця закріпила за собою другу сходинку в країні за кількістю випадків псування вандалами поїздів і вокзалів. Транспортні підприємства щороку витрачають мільйони євро на очищення рухомого складу від незаконних малюнків. Керівництво залізниць вимагає посилити покарання для порушників заради збереження порядку. Пасажири можуть повідомляти про підозрілих осіб співробітникам охорони.",
+    "why": "Стосується стану та чистоти міського транспорту.",
+    "bullets": [
+     "Мюнхен — другий у Німеччині за кількістю графіті",
+     "Збитки обчислюються мільйонами євро",
+     "Охорону станцій та депо буде посилено"
+    ]
+   },
+   "de": {
+    "title": "München belegt zweiten Platz im Negativranking bei Graffiti im Nahverkehr",
+    "text": "Die bayerische Landeshauptstadt hat ihren zweiten Platz im bundesweiten Vergleich bei Schmierereien an Zügen und Bahnhöfen verteidigt. Verkehrsbetriebe geben jährlich Millionen Euro für die Reinigung der Fahrzeuge aus. Die Bahnführung fordert härtere Strafen für Täter, um die Ordnung zu wahren. Fahrgäste werden gebeten, verdächtige Personen dem Sicherheitspersonal zu melden.",
+    "why": "Betrifft den Zustand und die Sauberkeit des öffentlichen Nahverkehrs.",
+    "bullets": [
+     "München ist bundesweit die Nummer zwei bei Graffiti",
+     "Schäden gehen in die Millionen Euro",
+     "Sicherheit an Bahnhöfen und Depots wird erhöht"
+    ]
+   },
+   "en": {
+    "title": "Munich takes second place in ranking for graffiti on public transport",
+    "text": "The Bavarian capital has secured second place nationwide for incidents of vandalism on trains and at stations. Transport companies spend millions of euros every year cleaning unauthorized drawings off their rolling stock. Railway management is calling for harsher penalties for offenders to maintain order. Passengers are advised to report suspicious individuals to security staff.",
+    "why": "Affects the condition and cleanliness of public transport.",
+    "bullets": [
+     "Munich ranks second in Germany for graffiti",
+     "Damage amounts to millions of euros",
+     "Station and depot security will be stepped up"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "2a4405e9e039fed5",
+  "city": "muenchen",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-astronomicheskiy-kalendar-dlya-myunhena-glavnye-nebesnye-yavleniya-yan-2a44",
+  "source": "Merkur.de",
+  "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTlBWVRXZ3lOeUNENFZNZ1ltY2lqMngwV1VOMjVyYmx6RXN1clN1LWxfUWN4UmEtS2pYdFk3aGxFNk1zTTZUcGQ3ekNNd3JYWXE2TTEwc3FmOWt3b2diTmVuQXNvdWFlUEZGQjZ1Qi12X0dnY2tTdkRCc2VsOGhscWpTU0RtcWc3eEdSVDc4UjhqZWxwQmZZNUpGN2licXltNG53OGJJcw?oc=5",
+  "tags": [
+   "события",
+   "город"
+  ],
+  "cat": "sobytiya",
+  "rank": 2,
+  "district": "",
+  "src_title": "Highlights am Nachthimmel im Januar 2027: Sternschnuppen-Maximum, Super-Wolfsmond und „Erdnuss“-Komet - Merkur.de",
+  "tr": {
+   "ru": {
+    "title": "Астрономический календарь для Мюнхена: главные небесные явления января",
+    "text": "Жители Мюнхена смогут наблюдать в течение первого месяца года сразу несколько редких астрономических явлений. В ночном небе ожидается пик метеорного потока, появление суперлуны и пролет необычного кометного объекта. При благоприятной погоде и вдали от городской засветки все события будут хорошо видны невооруженным глазом. Планетарий города подготовил специальную программу для любителей астрономии.",
+    "why": "Интересная возможность для наблюдения за ночным небом.",
+    "bullets": [
+     "В январе видны метеоры и суперлуна",
+     "Для наблюдений лучше выезжать за город",
+     "Следите за прогнозом погоды для ясного неба"
+    ]
+   },
+   "uk": {
+    "title": "Астрономічний календар для Мюнхена: головні небесні явища січня",
+    "text": "Мешканці Мюнхена зможуть спостерігати протягом першого місяця року одразу кілька рідкісних астрономічних явищ. У нічному небі очікується пік метеорного потоку, поява супермісяця та проліт незвичайного кометного об'єкта. За сприятливої погоди та подалі від міського засвічення всі події будуть добре видні неозброєним оком. Планетарій міста підготував спеціальну програму для аматорів астрономії.",
+    "why": "Цікава можливість для спостереження за нічним небом.",
+    "bullets": [
+     "У січні можна побачити метеори та супермісяць",
+     "Для спостережень краще виїжджати за місто",
+     "Стежте за прогнозом погоди заради ясного неба"
+    ]
+   },
+   "de": {
+    "title": "Astronomischer Kalender für München: Die wichtigsten Himmelsereignisse im Januar",
+    "text": "Münchnerinnen und Münchner können im ersten Monat des Jahres gleich mehrere seltene astronomische Phänomene beobachten. Am Nachthimmel erwarten uns der Höhepunkt eines Meteorenschwarms, ein Supermond und der Vorbeiflug eines ungewöhnlichen Kometen. Bei gutem Wetter und fernab der城市lichter sind alle Ereignisse mitbloßem Auge gut zu erkennen. Das Planetarium hat ein spezielles Programm für Sternenfreunde vorbereitet.",
+    "why": "Interessante Gelegenheit, den Nachthimmel zu beobachten.",
+    "bullets": [
+     "Im Januar sind Meteore und Supermond zu sehen",
+     "Für Beobachtungen lohnt sich der Weg aus der Stadt",
+     "Wetterbericht für klaren Himmel im Blick behalten"
+    ]
+   },
+   "en": {
+    "title": "Astronomical calendar for Munich: Key celestial events in January",
+    "text": "Residents of Munich will be able to observe several rare astronomical phenomena throughout the first month of the year. The night sky will feature the peak of a meteor shower, a supermoon, and the passage of an unusual comet. With favorable weather and away from city light pollution, all events will be clearly visible to the naked eye. The city planetarium has prepared a special program for astronomy enthusiasts.",
+    "why": "An interesting opportunity for stargazing.",
+    "bullets": [
+     "Meteors and a supermoon visible in January",
+     "Best to head out of town for observations",
+     "Keep an eye on the weather forecast for clear skies"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "797859ba62dc4698",
+  "city": "berlin",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-chp-v-berline-v-novogodnyuyu-noch-avtomobil-vyehal-na-peshehodnuyu-zon-7978",
+  "source": "WEB.DE",
+  "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3lIVmlJaFExZ1ViWFdIcVRnd0pzdi00NWlOMFZyV1NmMHpDSkJtbDNENFVQdTA3ejhlUTNqd1dSc29VUVZkUFRBRlJBdGF2UVNWdG9NQ0tMbzY5NUlOWmJiN1p0SlNCR2FWdW85enUzX3Y2N1Z2SzExcFdRN0psVGYtd3VWV1dBWGg1cDY1Sk9GQi1sbmxaSnN5UVJoZE5GQW4weW5CY3Q3c0RkQlUyY20tdXVnZw?oc=5",
+  "tags": [
+   "безопасность",
+   "происшествия"
+  ],
+  "cat": "bezopasnost",
+  "rank": 3,
+  "district": "treptow-koepenick",
+  "src_title": "Berlin-Adlershof: Auto fährt in Silvesternacht auf Marktplatz - WEB.DE",
+  "tr": {
+   "ru": {
+    "title": "ЧП в Берлине: в новогоднюю ночь автомобиль выехал на пешеходную зону в Адлерсхофе",
+    "text": "Инцидент произошел на рыночной площади в районе Адлерсхоф в первые часы нового года. Легковой автомобиль по неизвестным причинам въехал на пешеходную территорию, напугав прохожих. На место происшествия оперативно прибыли наряды полиции и скорой помощи для выяснения обстоятельств. Сведения о пострадавших и деталях происшествия уточняются правоохранительными органами.",
+    "why": "Напоминает о мерах безопасности во время массовых гуляний.",
+    "bullets": [
+     "Машина выехала на площадь в Адлерсхофе",
+     "Инцидент случился в праздничную ночь",
+     "Полиция проводит расследование обстоятельств"
+    ]
+   },
+   "uk": {
+    "title": "НП у Берліні: у новорічну ніч автомобіль виїхав на пішохідну зону в Адлерсгофі",
+    "text": "Інцидент стався на ринковій площі в районі Адлерсгоф у перші години нового року. Легковий автомобіль із невідомих причин в'їхав на пішохідну територію, налякавши перехожих. На місце події оперативно прибули наряди поліції та швидкої допомоги для з'ясування обставин. Дані про постраждалих та деталі події уточнюються правоохоронцями.",
+    "why": "Нагадує про заходи безпеки під час масових гулянь.",
+    "bullets": [
+     "Машина виїхала на площу в Адлерсгофі",
+     "Інцидент стався у святкову ніч",
+     "Поліція розслідує обставини події"
+    ]
+   },
+   "de": {
+    "title": "Vorfall in Berlin: Auto gerät in der Silvesternacht in Adlershofer Fußgängerzone",
+    "text": "Der Vorfall ereignete sich in den ersten Stunden des neuen Jahres auf dem Marktplatz im Ortsteil Adlershof. Ein Pkw fuhr aus bislang ungeklärten Gründen in den Fußgängerbereich und versetzte Passanten in Schrecken. Polizei und Rettungsdienst rückten sofort aus, um die Umstände zu klären. Angaben zu möglichen Verletzten und genauen Details werden von den Ermittlungsbehörden noch geprüft.",
+    "why": "Erinnert an Sicherheitsmaßnahmen bei Großveranstaltungen.",
+    "bullets": [
+     "Wagen fuhr auf Marktplatz in Adlershof",
+     "Vorfall passierte in der Neujahrsnacht",
+     "Polizei ermittelt zu den Hintergründen"
+    ]
+   },
+   "en": {
+    "title": "Incident in Berlin: Car drives into pedestrian zone in Adlershof on New Year's Eve",
+    "text": "The incident occurred in the market square in the Adlershof district during the early hours of the New Year. For reasons as yet unknown, a car drove into the pedestrian area, startling passersby. Police and emergency services promptly arrived at the scene to clarify the circumstances. Details regarding injuries and the exact course of events are being investigated by law enforcement.",
+    "why": "Serves as a reminder of safety measures during festive gatherings.",
+    "bullets": [
+     "Car drove onto the square in Adlershof",
+     "Incident happened on New Year's night",
+     "Police are investigating the circumstances"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "e80842054661f90c",
+  "city": "berlin",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-statistika-vandalizma-v-berline-stolitsa-ostaetsya-liderom-po-graffiti-e808",
+  "source": "Tagesspiegel",
+  "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd1RGR3k0TVlJUk9CVzhjNmtuY2tucktDaklSMl8wd29ETURWUmRhdElkYlotLUNPanNzNnZaaU83S2UxNXVsaFJBMDhWXzRKdGR4b0RjQ3c4UElfQnNmUnVtX2ZiZExFTWhmTmpYa3dSSXhmN0EyM3F0dUVXU29wMVQ5VmRjWlVnT3lFRkRuZ1paeEhLLWxBN2pjRU83ME1mT2VpWExLa1JaOW5Gam1GR001YUtKcG5QaExPZ3Jxa0duck9jdnFVS3JXQl8xbWptNzBJ?oc=5",
+  "tags": [
+   "безопасность",
+   "транспорт"
+  ],
+  "cat": "bezopasnost",
+  "rank": 2,
+  "district": "mitte",
+  "src_title": "Erste Bilanz 2026: Weniger Schmierereien an Bahnen – Berlin bleibt vorn - Tagesspiegel",
+  "tr": {
+   "ru": {
+    "title": "Статистика вандализма в Берлине: столица остается лидером по граффити на транспорте",
+    "text": "Опубликована предварительная статистика правонарушений, связанных с порчей имущества общественного транспорта за прошлый год. Берлин по-прежнему удерживает первое место по количеству случаев незаконного нанесения граффити на поездах и станциях. При этом общая динамика показывает некоторое снижение числа инцидентов по сравнению с предыдущими периодами. Транспортные компании продолжают усиливать меры охраны депо.",
+    "why": "Влияет на внешний вид городского транспорта и расходы на ремонт.",
+    "bullets": [
+     "Берлин сохраняет первое место по граффити на поездах",
+     "Общее число случаев за год снизилось",
+     "Операторы продолжают бороться с вандализмом"
+    ]
+   },
+   "uk": {
+    "title": "Статистика вандалізму в Берліні: столиця залишається лідером за графіті на транспорті",
+    "text": "Опубліковано попередню статистику правопорушень, пов'язаних із псуванням майна громадського транспорту за минулий рік. Берлін, як і раніше, утримує перше місце за кількістю випадків незаконного нанесення графіті на поїзди та станції. Водночас загальна динаміка демонструє деяке зниження кількості інцидентів порівняно з попередніми періодами. Транспортні компанії продовжують посилювати заходи охорони депо.",
+    "why": "Впливає на зовнішній вигляд міського транспорту та витрати на ремонт.",
+    "bullets": [
+     "Берлін зберігає перше місце за графіті на поїздах",
+     "Загальна кількість випадків за рік зменшилася",
+     "Оператори продовжують боротися з вандалізмом"
+    ]
+   },
+   "de": {
+    "title": "Vandalismusstatistik für Berlin: Hauptstadt bleibt Spitzenreiter bei Bahngraffiti",
+    "text": "Die vorläufige Kriminalitätsstatistik zu Sachbeschädigungen im öffentlichen Nahverkehr aus dem vergangenen Jahr wurde veröffentlicht. Berlin belegt nach wie vor den ersten Platz bei illegalen Graffiti an Zügen und Bahnhöfen. Die Gesamttendenz zeigt jedoch einen leichten Rückgang im Vergleich zu den Vorjahren. Verkehrsbetriebe verstärken weiterhin die Sicherheitsvorkehrungen in den Depots.",
+    "why": "Beeinflusst das Erscheinungsbild des Nahverkehrs und die Instandhaltungskosten.",
+    "bullets": [
+     "Berlin bleibt Nummer eins bei Zugschmierereien",
+     "Gesamtzahl der Vorfälle im Jahresvergleich gesunken",
+     "Betreiber setzen Kampf gegen Vandalismus fort"
+    ]
+   },
+   "en": {
+    "title": "Vandalism statistics in Berlin: Capital remains leader in transport graffiti",
+    "text": "Preliminary crime statistics relating to property damage on public transport over the past year have been published. Berlin continues to hold first place for the number of illegal graffiti incidents on trains and stations. At the same time, the overall trend shows a slight decrease in incidents compared to previous periods. Transport companies are continuing to step up security measures at depots.",
+    "why": "Affects the appearance of public transport and repair costs.",
+    "bullets": [
+     "Berlin keeps first place for train graffiti",
+     "Total number of cases dropped over the year",
+     "Operators continue to tackle vandalism"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "750027ac84027ab5",
+  "city": "hamburg",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-kulturnyy-dosug-v-gamburge-gde-besplatno-ili-deshevo-posetit-muzei-i-t-7500",
+  "source": "Hamburger Abendblatt",
+  "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZjkyUnZvRjNzSnlBTkxVV0xLR3Uwa3Y5T2tfSEpYTmlSSUJneHdnYm9IcjAyUkhBZFNiWVllZEVEZzc1eWJ0dE1VMHJ1dVQ0aFE2ZDNJOTY2MFpQLTltb1VDOXFjdjM0aDVwclQweGxUeGdieXluWjBYYzlDaUlGbU82RkRHWE9fcm15UVFGUFhvVFZpcnRpSHYxdnpMTEp0all5TDdGdnpBZEExVUxpRzJKeDQ0ZHhlVkRlU0ZlOHVERWlyb0tzbVZkUXczeHNLWTNac3V3TEI?oc=5",
+  "tags": [
+   "события",
+   "город"
+  ],
+  "cat": "sobytiya",
+  "rank": 3,
+  "district": "",
+  "src_title": "Veranstaltungen in Hamburg günstig: Theater, Konzerte, Kino und Museen ab 0 Euro - Hamburger Abendblatt",
+  "tr": {
+   "ru": {
+    "title": "Культурный досуг в Гамбурге: где бесплатно или дешево посетить музеи и театр",
+    "text": "Городские площадки Гамбурга предлагают жителям широкий выбор бюджетных вариантов для проведения досуга в новом году. Посетить некоторые выставки, кинопоказы и театральные постановки можно по цене от нуля евро при соблюдении определенных условий. Программа рассчитана на семьи с разным уровнем дохода, желающие приобщиться к искусству. Информация о льготных днях опубликована на порталах культурных учреждений.",
+    "why": "Позволяет сэкономить на развлечениях и культурных мероприятиях.",
+    "bullets": [
+     "Доступны бесплатные билеты в музеи и театры",
+     "Акция действует для всех жителей города",
+     "Уточняйте расписание льготных дней на сайтах"
+    ]
+   },
+   "uk": {
+    "title": "Культурне дозвілля в Гамбурзі: де безплатно чи дешево відвідати музеї та театр",
+    "text": "Міські майданчики Гамбурга пропонують мешканцям широкий вибір бюджетних варіантів для проведення дозвілля в новому році. Відвідати деякі виставки, кінопокази та театральні постановки можна за ціною від нуля євро за дотримання певних умов. Програма розрахована на сім'ї з різним рівнем долучення до мистецтва, які прагнуть долучитися до культури. Інформацію про пільгові дні опубліковано на порталах культурних закладів.",
+    "why": "Дозволяє заощадити на розвагах та культурних заходах.",
+    "bullets": [
+     "Доступні безплатні квитки до музеїв і театрів",
+     "Акція діє для всіх містян",
+     "Уточнюйте розклад пільгових днів на сайтах"
+    ]
+   },
+   "de": {
+    "title": "Kultur in Hamburg: Wo man Museen und Theater kostenlos oder günstig besucht",
+    "text": "Hamburger Kulturorte bieten den Bürgerinnen und Bürgern im neuen Jahr eine große Auswahl an budgetfreundlichen Freizeitangeboten. Unter bestimmten Bedingungen kosten manche Ausstellungen, Filmvorführungen und Theaterstücke keinen Cent. Das Programm richtet sich an Familien mit unterschiedlichem Budget, die Kunst erleben möchten. Informationen zu den Aktionstagen finden sich auf den Websites der Kulturinstitutionen.",
+    "why": "Ermöglicht es, bei Freizeit- und Kulturaktivitäten zu sparen.",
+    "bullets": [
+     "Kostenlose Tickets für Museen und Theater verfügbar",
+     "Angebot gilt für alle Stadtbewohner",
+     "Termine für Aktionstage online prüfen"
+    ]
+   },
+   "en": {
+    "title": "Cultural leisure in Hamburg: Where to visit museums and theaters for free or cheap",
+    "text": "Hamburg's cultural venues are offering residents a wide range of budget-friendly leisure options in the new year. Certain exhibitions, film screenings, and theater performances can be visited for zero euros under specific conditions. The program is designed for families with varying incomes who want to experience art. Information on discount days has been published on the portals of cultural institutions.",
+    "why": "Helps save money on entertainment and cultural events.",
+    "bullets": [
+     "Free tickets available for museums and theaters",
+     "The initiative is open to all city residents",
+     "Check websites for discount schedules"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "aa2a63aad77e1e7d",
+  "city": "hamburg",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-glavnye-sobytiya-i-izmeneniya-v-gamburgskom-rayone-harburg-na-2027-god-aa2a",
+  "source": "Hamburger Abendblatt",
+  "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGljaXc3cklIVkNFVUxCM1FfWEdjQXI0SWFWRkJuN1YxS2dOWUhhMXBGVzhULXBvWl9ORUlzTk1ucjZjUHA3aXRvVzY5RlczdldTclRyOGJJV1ZmOEg4ODFLYURwN2dyV0J1M3RRcHlmSEIyWk1oSXRlb1pXN09hTHFTQmpTRGdPdFNPQURlLVFnTnlsQm5rel95Z256akE3NjNkM2ZFQlFwOG11Q0JZeUNtMFlhU0owQ0hyeDQxa0lWQ0RzQnMtNzRfZ2U?oc=5",
+  "tags": [
+   "события",
+   "город"
+  ],
+  "cat": "gorod",
+  "rank": 3,
+  "district": "harburg",
+  "src_title": "Große Vorschau: Diese Ereignisse werden Harburg im Jahr 2027 prägen - Hamburger Abendblatt",
+  "tr": {
+   "ru": {
+    "title": "Главные события и изменения в гамбургском районе Харбург на 2027 год",
+    "text": "Местные власти опубликовали план ключевых мероприятий и инфраструктурных проектов, которые преобразят Харбург в течение года. Жителей ждут ремонтные работы на дорогах, культурные фестивали и новые социальные инициативы. План призван улучшить качество жизни в южной части мегаполиса и привлечь новых предпринимателей. Подробное расписание проектов появится на сайте районного управления.",
+    "why": "Поможет местным жителям заранее узнать о стройках и праздниках.",
+    "bullets": [
+     "Опубликован план развития района на год",
+     "Запланированы дорожные работы и культурные акции",
+     "Следите за расписанием на сайте управы"
+    ]
+   },
+   "uk": {
+    "title": "Головні події та зміни в гамбурзькому районі Гарбург на 2027 рік",
+    "text": "Місцева влада опублікувала план ключових заходів та інфраструктурних проєктів, які змінять Гарбург протягом року. На мешканців чекають дорожні ремонти, культурні фестивалі та нові соціальні ініціативи. План покликаний покращити якість життя у південній частині мегаполіса та залучити нових підприємців. Детальний розклад проєктів з'явиться на сайті районного управління.",
+    "why": "Допоможе місцевим жителям завчасно дізнатися про будівництва та свята.",
+    "bullets": [
+     "Опубліковано план розвитку району на рік",
+     "Заплановано дорожні роботи та культурні акції",
+     "Стежте за розкладом на сайті управи"
+    ]
+   },
+   "de": {
+    "title": "Wichtige Ereignisse und Veränderungen im Hamburger Bezirk Harburg für 2027",
+    "text": "Die Kommunalpolitik hat den Plan für Schlüsselprojekte und Infrastrukturvorhaben veröffentlicht, die Harburg im Laufe des Jahres prägen werden. Anwohnerinnen und Anwohner erwarten Straßensanierungen, Kulturfeste und neue soziale Initiativen. Das Konzept soll die Lebensqualität im Süden der Metropole steigern und neue Gewerbetreibende anlocken. Ein genauer Terminkalender wird auf der Website des Bezirksamts veröffentlicht.",
+    "why": "Hilft Anwohnern, sich frühzeitig auf Baustellen und Feste einzustellen.",
+    "bullets": [
+     "Jahresplan für die Bezirksentwicklung veröffentlicht",
+     "Straßenarbeiten und Kulturaktionen geplant",
+     "Zeitplan auf der Website des Bezirksamts abrufbar"
+    ]
+   },
+   "en": {
+    "title": "Main events and changes in Hamburg's Harburg district for 2027",
+    "text": "Local authorities have published a roadmap of key events and infrastructure projects that will transform Harburg over the course of the year. Residents can look forward to road repairs, cultural festivals, and new social initiatives. The plan aims to improve the quality of life in the southern part of the metropolis and attract new businesses. A detailed schedule of projects will appear on the district office's website.",
+    "why": "Helps locals plan ahead for construction work and festivals.",
+    "bullets": [
+     "District development plan for the year published",
+     "Roadworks and cultural events scheduled",
+     "Check the district office website for schedules"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "7c363f34267cf114",
+  "city": "germany",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-dolya-mobilnyh-platezhey-v-germanii-vyrosla-pochti-do-10-protsentov-7c36",
+  "source": "BornCity",
+  "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdUhVUFQ4OEJoMTFTUGJiSDdyalRVZFFWODRtRDA0Y19PbU1IaGw3TVFCbVd5eDhqVWJmb0hjSTY0S3ZaZDBsanJCaTdRUE5NTFo3Vk04RTk1aDhkb1lZUzZDYzZTc1RvZ2NMWG9ZdGktMGl1RVdwUExhd2RfUXNQNUdZSl9QdHRISnA0XzNBTkFmcDlaZHhPdE5Xemx2Z1VlZHdN?oc=5",
+  "tags": [
+   "деньги",
+   "общество"
+  ],
+  "cat": "dengi",
+  "rank": 3,
+  "district": "",
+  "src_title": "Mobile Zahlungen: Anteil in Deutschland verdoppelt sich fast auf 10 Prozent - BornCity",
+  "tr": {
+   "ru": {
+    "title": "Доля мобильных платежей в Германии выросла почти до 10 процентов",
+    "text": "Популярность бесконтактной оплаты со смартфонами и умными часами в магазинах страны заметно выросла за последний год. На текущий момент доля таких транзакций приближается к десятой части от общего объема розничных платежей. Эксперты связывают тенденцию с распространением цифровых кошельков среди населения. Наличные деньги по-прежнему остаются лидерами, но уступают позиции.",
+    "why": "Отражает изменение привычек при оплате покупок на кассе.",
+    "bullets": [
+     "Мобильные платежи занимают почти 10% рынка",
+     "Тренду следуют все крупные торговые сети",
+     "Настройте цифровую карту в смартфоне"
+    ]
+   },
+   "uk": {
+    "title": "Частка мобільних платежів у Німеччині зросла майже до 10 відсотків",
+    "text": "Популярність безконтактної оплати за допомогою смартфонів та розумних годинників у магазинах країни помітно зросла за останній рік. Наразі частка таких транзакцій наближається до десятої частини від загального обсягу роздрібних платежів. Експерти пов'язують цю тенденцію з поширенням цифрових гаманців серед населення. Готівка, як і раніше, залишається лідером, але поступливо здає позиції.",
+    "why": "Відображає зміну звичок під час оплати покупок на касі.",
+    "bullets": [
+     "Мобільні платежі займають майже 10% ринку",
+     "Цього тренду дотримуються всі великі торгові мережі",
+     "Налаштуйте цифрову картку у своєму смартфоні"
+    ]
+   },
+   "de": {
+    "title": "Anteil mobiler Zahlungen in Deutschland auf fast zehn Prozent gestiegen",
+    "text": "Die Beliebtheit des kontaktlosen Bezahlens mit Smartphones und Smartwatches ist im vergangenen Jahr deutlich gewachsen. Mittlerweile macht dieser Anteil knapp ein Zehntel des gesamten Einzelhandelsumsatzes aus. Experten führen diesen Trend auf die weite Verbreitung digitaler Wallets zurück. Bargeld bleibt zwar weiterhin an der Spitze, verliert jedoch an Boden.",
+    "why": "Spiegelt das veränderte Zahlungsverhalten an der Ladenkasse wider.",
+    "bullets": [
+     "Mobiles Bezahlen erreicht fast 10% Marktanteil",
+     "Große Handelsketten unterstützen den Trend",
+     "Digitale Karte auf dem Smartphone einrichten"
+    ]
+   },
+   "en": {
+    "title": "Share of mobile payments in Germany climbs to nearly 10 percent",
+    "text": "The popularity of contactless payment using smartphones and smartwatches in stores across the country grew noticeably over the past year. Currently, the share of such transactions is approaching a tenth of total retail payments. Experts attribute this trend to the widespread adoption of digital wallets among the public. Cash still remains the leader, but is steadily losing ground.",
+    "why": "Reflects changing habits when paying at the checkout.",
+    "bullets": [
+     "Mobile payments account for nearly 10% of the market",
+     "Major retail chains are following the trend",
+     "Set up your digital card on your smartphone"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
+  "id": "d54464c8e775867e",
+  "city": "germany",
+  "date": "2027-01-02T05:52+00:00",
+  "slug": "2027-01-02-izmeneniya-v-finansah-germanii-s-2027-goda-nalogi-pensiya-i-minimalnay-d544",
+  "source": "Tageblatt",
+  "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHZJaEhZZzhCbXI2QmlKeldPak15TTRiaFF1bVUtdVloUmhMUzdWRXk0enFLZWpGaXh2WUctV1pfWFdUSkVWQW1oUnRZU1BmVzRocFM4cEFwbk5jdmF1Nnd1bE55dUE5bHRuNkdMeE9YUkJQaW5sOEpWN21Xb1UxUDEzM2pXTVUxU3lfQ0x6Y1FBeWk0cDNpbDlsbkZzaFlvZ1AtNmFvdWNfS2VVaVNJ?oc=5",
+  "tags": [
+   "деньги",
+   "законы"
+  ],
+  "cat": "dengi",
+  "rank": 5,
+  "district": "",
+  "src_title": "Steuern, Rente, Mindestlohn – was sich 2027 im Geldbeutel ändert - Tageblatt",
+  "tr": {
+   "ru": {
+    "title": "Изменения в финансах Германии с 2027 года: налоги, пенсия и минимальная зарплата",
+    "text": "С начала года в стране вступили в силу новые финансовые правила, затрагивающие налогообложение, пенсионные выплаты и размер минимальной оплаты труда. Жителей ждут перерасчеты обязательных сборов и новые условия накопления старости. Нововведения касаются миллионов работающих граждан и получателей социальных пособий по всей стране. Ознакомиться с точными цифрами можно в налоговой службе или у своего работодателя.",
+    "why": "Затронет доходы и расходы практически каждого жителя.",
+    "bullets": [
+     "Изменились ставки налогов и минимальная зарплата",
+     "Корректировки касаются работающих и пенсионеров",
+     "Проверьте свои расчетные листки за январь"
+    ]
+   },
+   "uk": {
+    "title": "Зміни у фінансах Німеччини з 2027 року: податки, пенсії та мінімальна зарплата",
+    "text": "З початку року в країні набули чинності нові фінансові правила, що стосуються оподаткування, пенсійних виплат та розміру мінімальної оплати праці. На мешканців чекають перерахунки обов'язкових зборів та нові умови накопичення на старість. Нововедення зачіпають мільйони працюючих громадян та одержувачів соціальних допомог по всій країні. Ознайомитися з точними цифрами можна в податковій службі або у свого роботодавця.",
+    "why": "Торкнеться доходів і витрат практично кожного жителя.",
+    "bullets": [
+     "Змінилися ставки податків та мінімальна зарплата",
+     "Коригування стосуються працюючих та пенсіонерів",
+     "Перевірте свої розрахункові листки за січень"
+    ]
+   },
+   "de": {
+    "title": "Finanzänderungen in Deutschland ab 2027: Steuern, Rente und Mindestlohn",
+    "text": "Seit Jahresbeginn gelten im Land neue Finanzregeln, die Steuern, Rentenleistungen und die Höhe des Mindestlohns betreffen. Bürgerinnen und Bürger müssen sich auf Neuberechnungen von Abgaben und veränderte Bedingungen für die Altersvorsorge einstellen. Die Neuerungen betreffen Millionen von Arbeitnehmenden sowie Sozialleistungsempfänger im ganzen Land. Die genauen Zahlen lassen sich beim Finanzamt oder beim Arbeitgeber erfragen.",
+    "why": "Betrifft Einnahmen und Ausgaben nahezu jeder Person.",
+    "bullets": [
+     "Steuersätze und Mindestlohn haben sich geändert",
+     "Anpassungen betreffen Erwerbstätige und Rentner",
+     "Januar-Gehaltsabrechnung überprüfen"
+    ]
+   },
+   "en": {
+    "title": "Financial changes in Germany from 2027: Taxes, pensions, and minimum wage",
+    "text": "New financial rules regarding taxation, pension payouts, and the minimum wage came into effect across the country at the start of the year. Residents can expect recalculated mandatory contributions and new conditions for old-age provisions. These updates affect millions of working citizens and welfare recipients nationwide. Exact figures can be checked with the tax office or your employer.",
+    "why": "Will impact the income and expenses of practically every resident.",
+    "bullets": [
+     "Tax rates and minimum wage have changed",
+     "Adjustments affect both employees and retirees",
+     "Check your January pay slips"
+    ]
+   }
+  },
+  "posted": false
+ },
+ {
   "id": "9d9e5eec587762f8",
   "city": "germany",
   "date": "2027-01-01T06:06+00:00",
