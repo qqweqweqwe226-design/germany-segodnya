@@ -26,7 +26,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 108
  },
  {
   "id": "e381d7d8e9e2545b",
@@ -55,7 +56,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 109
  },
  {
   "id": "3c3d33d2d3d0c600",
@@ -84,7 +86,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 106
  },
  {
   "id": "11dcb15e990e8d08",
@@ -113,7 +116,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 107
  },
  {
   "id": "2d1c464a14a56cad",
@@ -142,7 +146,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 116
  },
  {
   "id": "b9b7d2f1f275ffb4",
@@ -171,7 +176,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 117
  },
  {
   "id": "38f0a80edf90c177",
@@ -200,7 +206,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 115
  },
  {
   "id": "1be4124fdd59ca37",
@@ -229,7 +236,8 @@
     ]
    }
   },
-  "posted": false
+  "posted": true,
+  "msg_id": 116
  },
  {
   "id": "4f62bf9c2d2ebf01",
